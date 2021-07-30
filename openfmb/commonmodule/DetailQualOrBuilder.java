@@ -15,6 +15,7 @@ public interface DetailQualOrBuilder extends
    * </pre>
    *
    * <code>bool badReference = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The badReference.
    */
   boolean getBadReference();
 
@@ -24,6 +25,7 @@ public interface DetailQualOrBuilder extends
    * </pre>
    *
    * <code>bool failure = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The failure.
    */
   boolean getFailure();
 
@@ -34,6 +36,7 @@ public interface DetailQualOrBuilder extends
    * </pre>
    *
    * <code>bool inaccurate = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The inaccurate.
    */
   boolean getInaccurate();
 
@@ -43,6 +46,7 @@ public interface DetailQualOrBuilder extends
    * </pre>
    *
    * <code>bool inconsistent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The inconsistent.
    */
   boolean getInconsistent();
 
@@ -55,6 +59,7 @@ public interface DetailQualOrBuilder extends
    * </pre>
    *
    * <code>bool oldData = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The oldData.
    */
   boolean getOldData();
 
@@ -74,6 +79,7 @@ public interface DetailQualOrBuilder extends
    * </pre>
    *
    * <code>bool oscillatory = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The oscillatory.
    */
   boolean getOscillatory();
 
@@ -88,6 +94,7 @@ public interface DetailQualOrBuilder extends
    * </pre>
    *
    * <code>bool outOfRange = 7 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The outOfRange.
    */
   boolean getOutOfRange();
 
@@ -100,6 +107,7 @@ public interface DetailQualOrBuilder extends
    * </pre>
    *
    * <code>bool overflow = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The overflow.
    */
   boolean getOverflow();
 }

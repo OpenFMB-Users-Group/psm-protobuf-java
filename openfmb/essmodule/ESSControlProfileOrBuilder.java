@@ -13,6 +13,7 @@ public interface ESSControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlMessageInfo field is set.
    */
   boolean hasControlMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface ESSControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlMessageInfo.
    */
   openfmb.commonmodule.ControlMessageInfo getControlMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface ESSControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the ess field is set.
    */
   boolean hasEss();
   /**
@@ -46,6 +49,7 @@ public interface ESSControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The ess.
    */
   openfmb.commonmodule.ESS getEss();
   /**
@@ -63,6 +67,7 @@ public interface ESSControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSControl essControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the essControl field is set.
    */
   boolean hasEssControl();
   /**
@@ -71,6 +76,7 @@ public interface ESSControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSControl essControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The essControl.
    */
   openfmb.essmodule.ESSControl getEssControl();
   /**
@@ -81,29 +87,4 @@ public interface ESSControlProfileOrBuilder extends
    * <code>.essmodule.ESSControl essControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.essmodule.ESSControlOrBuilder getEssControlOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
 }

@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ControlING}
  */
-public  final class ControlING extends
+public final class ControlING extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ControlING)
     ControlINGOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ControlING() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ControlING();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -104,7 +110,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>int32 setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The setVal.
    */
+  @java.lang.Override
   public int getSetVal() {
     return setVal_;
   }
@@ -117,7 +125,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Unit units = 2;</code>
+   * @return Whether the units field is set.
    */
+  @java.lang.Override
   public boolean hasUnits() {
     return units_ != null;
   }
@@ -127,7 +137,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Unit units = 2;</code>
+   * @return The units.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Unit getUnits() {
     return units_ == null ? openfmb.commonmodule.Unit.getDefaultInstance() : units_;
   }
@@ -138,6 +150,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Unit units = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.UnitOrBuilder getUnitsOrBuilder() {
     return getUnits();
   }
@@ -485,7 +498,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>int32 setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The setVal.
      */
+    @java.lang.Override
     public int getSetVal() {
       return setVal_;
     }
@@ -495,6 +510,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>int32 setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The setVal to set.
+     * @return This builder for chaining.
      */
     public Builder setSetVal(int value) {
       
@@ -508,6 +525,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>int32 setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearSetVal() {
       
@@ -525,6 +543,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Unit units = 2;</code>
+     * @return Whether the units field is set.
      */
     public boolean hasUnits() {
       return unitsBuilder_ != null || units_ != null;
@@ -535,6 +554,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Unit units = 2;</code>
+     * @return The units.
      */
     public openfmb.commonmodule.Unit getUnits() {
       if (unitsBuilder_ == null) {

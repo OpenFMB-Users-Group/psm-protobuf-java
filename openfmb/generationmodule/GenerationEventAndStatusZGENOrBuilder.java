@@ -13,6 +13,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
   boolean hasLogicalNodeForEventAndStatus();
   /**
@@ -21,6 +22,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
   openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus();
   /**
@@ -38,6 +40,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS AuxPwrSt = 2;</code>
+   * @return Whether the auxPwrSt field is set.
    */
   boolean hasAuxPwrSt();
   /**
@@ -46,6 +49,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS AuxPwrSt = 2;</code>
+   * @return The auxPwrSt.
    */
   openfmb.commonmodule.StatusSPS getAuxPwrSt();
   /**
@@ -63,6 +67,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 3;</code>
+   * @return Whether the dynamicTest field is set.
    */
   boolean hasDynamicTest();
   /**
@@ -71,6 +76,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 3;</code>
+   * @return The dynamicTest.
    */
   openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest();
   /**
@@ -88,6 +94,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS EmgStop = 4;</code>
+   * @return Whether the emgStop field is set.
    */
   boolean hasEmgStop();
   /**
@@ -96,6 +103,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS EmgStop = 4;</code>
+   * @return The emgStop.
    */
   openfmb.commonmodule.StatusSPS getEmgStop();
   /**
@@ -113,6 +121,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS GnSynSt = 5;</code>
+   * @return Whether the gnSynSt field is set.
    */
   boolean hasGnSynSt();
   /**
@@ -121,6 +130,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS GnSynSt = 5;</code>
+   * @return The gnSynSt.
    */
   openfmb.commonmodule.StatusSPS getGnSynSt();
   /**
@@ -138,6 +148,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationPointStatus PointStatus = 6;</code>
+   * @return Whether the pointStatus field is set.
    */
   boolean hasPointStatus();
   /**
@@ -146,6 +157,7 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationPointStatus PointStatus = 6;</code>
+   * @return The pointStatus.
    */
   openfmb.generationmodule.GenerationPointStatus getPointStatus();
   /**

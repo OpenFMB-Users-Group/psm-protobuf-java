@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ASG}
  */
-public  final class ASG extends
+public final class ASG extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ASG)
     ASGOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ASG() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ASG();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -46,30 +52,9 @@ private static final long serialVersionUID = 0L;
           case 0:
             done = true;
             break;
-          case 10: {
-            openfmb.commonmodule.AnalogueValueCtl.Builder subBuilder = null;
-            if (setMag_ != null) {
-              subBuilder = setMag_.toBuilder();
-            }
-            setMag_ = input.readMessage(openfmb.commonmodule.AnalogueValueCtl.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(setMag_);
-              setMag_ = subBuilder.buildPartial();
-            }
+          case 9: {
 
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.Unit.Builder subBuilder = null;
-            if (units_ != null) {
-              subBuilder = units_.toBuilder();
-            }
-            units_ = input.readMessage(openfmb.commonmodule.Unit.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(units_);
-              units_ = subBuilder.buildPartial();
-            }
-
+            setMag_ = input.readDouble();
             break;
           }
           default: {
@@ -105,69 +90,18 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int SETMAG_FIELD_NUMBER = 1;
-  private openfmb.commonmodule.AnalogueValueCtl setMag_;
+  private double setMag_;
   /**
    * <pre>
    * The value of the analogue setting.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>double setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The setMag.
    */
-  public boolean hasSetMag() {
-    return setMag_ != null;
-  }
-  /**
-   * <pre>
-   * The value of the analogue setting.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.AnalogueValueCtl getSetMag() {
-    return setMag_ == null ? openfmb.commonmodule.AnalogueValueCtl.getDefaultInstance() : setMag_;
-  }
-  /**
-   * <pre>
-   * The value of the analogue setting.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.AnalogueValueCtlOrBuilder getSetMagOrBuilder() {
-    return getSetMag();
-  }
-
-  public static final int UNITS_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.Unit units_;
-  /**
-   * <pre>
-   * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-   * </pre>
-   *
-   * <code>.commonmodule.Unit units = 2;</code>
-   */
-  public boolean hasUnits() {
-    return units_ != null;
-  }
-  /**
-   * <pre>
-   * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-   * </pre>
-   *
-   * <code>.commonmodule.Unit units = 2;</code>
-   */
-  public openfmb.commonmodule.Unit getUnits() {
-    return units_ == null ? openfmb.commonmodule.Unit.getDefaultInstance() : units_;
-  }
-  /**
-   * <pre>
-   * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-   * </pre>
-   *
-   * <code>.commonmodule.Unit units = 2;</code>
-   */
-  public openfmb.commonmodule.UnitOrBuilder getUnitsOrBuilder() {
-    return getUnits();
+  @java.lang.Override
+  public double getSetMag() {
+    return setMag_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -184,11 +118,8 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (setMag_ != null) {
-      output.writeMessage(1, getSetMag());
-    }
-    if (units_ != null) {
-      output.writeMessage(2, getUnits());
+    if (setMag_ != 0D) {
+      output.writeDouble(1, setMag_);
     }
     unknownFields.writeTo(output);
   }
@@ -199,13 +130,9 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (setMag_ != null) {
+    if (setMag_ != 0D) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getSetMag());
-    }
-    if (units_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getUnits());
+        .computeDoubleSize(1, setMag_);
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -222,16 +149,9 @@ private static final long serialVersionUID = 0L;
     }
     openfmb.commonmodule.ASG other = (openfmb.commonmodule.ASG) obj;
 
-    if (hasSetMag() != other.hasSetMag()) return false;
-    if (hasSetMag()) {
-      if (!getSetMag()
-          .equals(other.getSetMag())) return false;
-    }
-    if (hasUnits() != other.hasUnits()) return false;
-    if (hasUnits()) {
-      if (!getUnits()
-          .equals(other.getUnits())) return false;
-    }
+    if (java.lang.Double.doubleToLongBits(getSetMag())
+        != java.lang.Double.doubleToLongBits(
+            other.getSetMag())) return false;
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -243,14 +163,9 @@ private static final long serialVersionUID = 0L;
     }
     int hash = 41;
     hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasSetMag()) {
-      hash = (37 * hash) + SETMAG_FIELD_NUMBER;
-      hash = (53 * hash) + getSetMag().hashCode();
-    }
-    if (hasUnits()) {
-      hash = (37 * hash) + UNITS_FIELD_NUMBER;
-      hash = (53 * hash) + getUnits().hashCode();
-    }
+    hash = (37 * hash) + SETMAG_FIELD_NUMBER;
+    hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+        java.lang.Double.doubleToLongBits(getSetMag()));
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
     return hash;
@@ -388,18 +303,8 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (setMagBuilder_ == null) {
-        setMag_ = null;
-      } else {
-        setMag_ = null;
-        setMagBuilder_ = null;
-      }
-      if (unitsBuilder_ == null) {
-        units_ = null;
-      } else {
-        units_ = null;
-        unitsBuilder_ = null;
-      }
+      setMag_ = 0D;
+
       return this;
     }
 
@@ -426,16 +331,7 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.ASG buildPartial() {
       openfmb.commonmodule.ASG result = new openfmb.commonmodule.ASG(this);
-      if (setMagBuilder_ == null) {
-        result.setMag_ = setMag_;
-      } else {
-        result.setMag_ = setMagBuilder_.build();
-      }
-      if (unitsBuilder_ == null) {
-        result.units_ = units_;
-      } else {
-        result.units_ = unitsBuilder_.build();
-      }
+      result.setMag_ = setMag_;
       onBuilt();
       return result;
     }
@@ -484,11 +380,8 @@ private static final long serialVersionUID = 0L;
 
     public Builder mergeFrom(openfmb.commonmodule.ASG other) {
       if (other == openfmb.commonmodule.ASG.getDefaultInstance()) return this;
-      if (other.hasSetMag()) {
-        mergeSetMag(other.getSetMag());
-      }
-      if (other.hasUnits()) {
-        mergeUnits(other.getUnits());
+      if (other.getSetMag() != 0D) {
+        setSetMag(other.getSetMag());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -519,51 +412,32 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private openfmb.commonmodule.AnalogueValueCtl setMag_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.AnalogueValueCtl, openfmb.commonmodule.AnalogueValueCtl.Builder, openfmb.commonmodule.AnalogueValueCtlOrBuilder> setMagBuilder_;
+    private double setMag_ ;
     /**
      * <pre>
      * The value of the analogue setting.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The setMag.
      */
-    public boolean hasSetMag() {
-      return setMagBuilder_ != null || setMag_ != null;
+    @java.lang.Override
+    public double getSetMag() {
+      return setMag_;
     }
     /**
      * <pre>
      * The value of the analogue setting.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The setMag to set.
+     * @return This builder for chaining.
      */
-    public openfmb.commonmodule.AnalogueValueCtl getSetMag() {
-      if (setMagBuilder_ == null) {
-        return setMag_ == null ? openfmb.commonmodule.AnalogueValueCtl.getDefaultInstance() : setMag_;
-      } else {
-        return setMagBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * The value of the analogue setting.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setSetMag(openfmb.commonmodule.AnalogueValueCtl value) {
-      if (setMagBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        setMag_ = value;
-        onChanged();
-      } else {
-        setMagBuilder_.setMessage(value);
-      }
-
+    public Builder setSetMag(double value) {
+      
+      setMag_ = value;
+      onChanged();
       return this;
     }
     /**
@@ -571,258 +445,14 @@ private static final long serialVersionUID = 0L;
      * The value of the analogue setting.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setSetMag(
-        openfmb.commonmodule.AnalogueValueCtl.Builder builderForValue) {
-      if (setMagBuilder_ == null) {
-        setMag_ = builderForValue.build();
-        onChanged();
-      } else {
-        setMagBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * The value of the analogue setting.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeSetMag(openfmb.commonmodule.AnalogueValueCtl value) {
-      if (setMagBuilder_ == null) {
-        if (setMag_ != null) {
-          setMag_ =
-            openfmb.commonmodule.AnalogueValueCtl.newBuilder(setMag_).mergeFrom(value).buildPartial();
-        } else {
-          setMag_ = value;
-        }
-        onChanged();
-      } else {
-        setMagBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * The value of the analogue setting.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearSetMag() {
-      if (setMagBuilder_ == null) {
-        setMag_ = null;
-        onChanged();
-      } else {
-        setMag_ = null;
-        setMagBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * The value of the analogue setting.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.AnalogueValueCtl.Builder getSetMagBuilder() {
       
+      setMag_ = 0D;
       onChanged();
-      return getSetMagFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * The value of the analogue setting.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.AnalogueValueCtlOrBuilder getSetMagOrBuilder() {
-      if (setMagBuilder_ != null) {
-        return setMagBuilder_.getMessageOrBuilder();
-      } else {
-        return setMag_ == null ?
-            openfmb.commonmodule.AnalogueValueCtl.getDefaultInstance() : setMag_;
-      }
-    }
-    /**
-     * <pre>
-     * The value of the analogue setting.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.AnalogueValueCtl, openfmb.commonmodule.AnalogueValueCtl.Builder, openfmb.commonmodule.AnalogueValueCtlOrBuilder> 
-        getSetMagFieldBuilder() {
-      if (setMagBuilder_ == null) {
-        setMagBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.AnalogueValueCtl, openfmb.commonmodule.AnalogueValueCtl.Builder, openfmb.commonmodule.AnalogueValueCtlOrBuilder>(
-                getSetMag(),
-                getParentForChildren(),
-                isClean());
-        setMag_ = null;
-      }
-      return setMagBuilder_;
-    }
-
-    private openfmb.commonmodule.Unit units_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.Unit, openfmb.commonmodule.Unit.Builder, openfmb.commonmodule.UnitOrBuilder> unitsBuilder_;
-    /**
-     * <pre>
-     * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-     * </pre>
-     *
-     * <code>.commonmodule.Unit units = 2;</code>
-     */
-    public boolean hasUnits() {
-      return unitsBuilder_ != null || units_ != null;
-    }
-    /**
-     * <pre>
-     * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-     * </pre>
-     *
-     * <code>.commonmodule.Unit units = 2;</code>
-     */
-    public openfmb.commonmodule.Unit getUnits() {
-      if (unitsBuilder_ == null) {
-        return units_ == null ? openfmb.commonmodule.Unit.getDefaultInstance() : units_;
-      } else {
-        return unitsBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-     * </pre>
-     *
-     * <code>.commonmodule.Unit units = 2;</code>
-     */
-    public Builder setUnits(openfmb.commonmodule.Unit value) {
-      if (unitsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        units_ = value;
-        onChanged();
-      } else {
-        unitsBuilder_.setMessage(value);
-      }
-
       return this;
-    }
-    /**
-     * <pre>
-     * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-     * </pre>
-     *
-     * <code>.commonmodule.Unit units = 2;</code>
-     */
-    public Builder setUnits(
-        openfmb.commonmodule.Unit.Builder builderForValue) {
-      if (unitsBuilder_ == null) {
-        units_ = builderForValue.build();
-        onChanged();
-      } else {
-        unitsBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-     * </pre>
-     *
-     * <code>.commonmodule.Unit units = 2;</code>
-     */
-    public Builder mergeUnits(openfmb.commonmodule.Unit value) {
-      if (unitsBuilder_ == null) {
-        if (units_ != null) {
-          units_ =
-            openfmb.commonmodule.Unit.newBuilder(units_).mergeFrom(value).buildPartial();
-        } else {
-          units_ = value;
-        }
-        onChanged();
-      } else {
-        unitsBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-     * </pre>
-     *
-     * <code>.commonmodule.Unit units = 2;</code>
-     */
-    public Builder clearUnits() {
-      if (unitsBuilder_ == null) {
-        units_ = null;
-        onChanged();
-      } else {
-        units_ = null;
-        unitsBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-     * </pre>
-     *
-     * <code>.commonmodule.Unit units = 2;</code>
-     */
-    public openfmb.commonmodule.Unit.Builder getUnitsBuilder() {
-      
-      onChanged();
-      return getUnitsFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-     * </pre>
-     *
-     * <code>.commonmodule.Unit units = 2;</code>
-     */
-    public openfmb.commonmodule.UnitOrBuilder getUnitsOrBuilder() {
-      if (unitsBuilder_ != null) {
-        return unitsBuilder_.getMessageOrBuilder();
-      } else {
-        return units_ == null ?
-            openfmb.commonmodule.Unit.getDefaultInstance() : units_;
-      }
-    }
-    /**
-     * <pre>
-     * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-     * </pre>
-     *
-     * <code>.commonmodule.Unit units = 2;</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.Unit, openfmb.commonmodule.Unit.Builder, openfmb.commonmodule.UnitOrBuilder> 
-        getUnitsFieldBuilder() {
-      if (unitsBuilder_ == null) {
-        unitsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.Unit, openfmb.commonmodule.Unit.Builder, openfmb.commonmodule.UnitOrBuilder>(
-                getUnits(),
-                getParentForChildren(),
-                isClean());
-        units_ = null;
-      }
-      return unitsBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.ESSStatusProfile}
  */
-public  final class ESSStatusProfile extends
+public final class ESSStatusProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.ESSStatusProfile)
     ESSStatusProfileOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ESSStatusProfile() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ESSStatusProfile();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -85,19 +91,6 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
-          case 34: {
-            openfmb.commonmodule.IED.Builder subBuilder = null;
-            if (ied_ != null) {
-              subBuilder = ied_.toBuilder();
-            }
-            ied_ = input.readMessage(openfmb.commonmodule.IED.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ied_);
-              ied_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
           default: {
             if (!parseUnknownField(
                 input, unknownFields, extensionRegistry, tag)) {
@@ -138,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasStatusMessageInfo() {
     return statusMessageInfo_ != null;
   }
@@ -148,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusMessageInfo getStatusMessageInfo() {
     return statusMessageInfo_ == null ? openfmb.commonmodule.StatusMessageInfo.getDefaultInstance() : statusMessageInfo_;
   }
@@ -159,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusMessageInfoOrBuilder getStatusMessageInfoOrBuilder() {
     return getStatusMessageInfo();
   }
@@ -171,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the ess field is set.
    */
+  @java.lang.Override
   public boolean hasEss() {
     return ess_ != null;
   }
@@ -181,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The ess.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ESS getEss() {
     return ess_ == null ? openfmb.commonmodule.ESS.getDefaultInstance() : ess_;
   }
@@ -192,6 +194,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ESSOrBuilder getEssOrBuilder() {
     return getEss();
   }
@@ -204,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the essStatus field is set.
    */
+  @java.lang.Override
   public boolean hasEssStatus() {
     return essStatus_ != null;
   }
@@ -214,7 +219,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The essStatus.
    */
+  @java.lang.Override
   public openfmb.essmodule.ESSStatus getEssStatus() {
     return essStatus_ == null ? openfmb.essmodule.ESSStatus.getDefaultInstance() : essStatus_;
   }
@@ -225,41 +232,9 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.ESSStatusOrBuilder getEssStatusOrBuilder() {
     return getEssStatus();
-  }
-
-  public static final int IED_FIELD_NUMBER = 4;
-  private openfmb.commonmodule.IED ied_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasIed() {
-    return ied_ != null;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IED getIed() {
-    return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-    return getIed();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -285,9 +260,6 @@ private static final long serialVersionUID = 0L;
     if (essStatus_ != null) {
       output.writeMessage(3, getEssStatus());
     }
-    if (ied_ != null) {
-      output.writeMessage(4, getIed());
-    }
     unknownFields.writeTo(output);
   }
 
@@ -308,10 +280,6 @@ private static final long serialVersionUID = 0L;
     if (essStatus_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getEssStatus());
-    }
-    if (ied_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getIed());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -343,11 +311,6 @@ private static final long serialVersionUID = 0L;
       if (!getEssStatus()
           .equals(other.getEssStatus())) return false;
     }
-    if (hasIed() != other.hasIed()) return false;
-    if (hasIed()) {
-      if (!getIed()
-          .equals(other.getIed())) return false;
-    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -370,10 +333,6 @@ private static final long serialVersionUID = 0L;
     if (hasEssStatus()) {
       hash = (37 * hash) + ESSSTATUS_FIELD_NUMBER;
       hash = (53 * hash) + getEssStatus().hashCode();
-    }
-    if (hasIed()) {
-      hash = (37 * hash) + IED_FIELD_NUMBER;
-      hash = (53 * hash) + getIed().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -530,12 +489,6 @@ private static final long serialVersionUID = 0L;
         essStatus_ = null;
         essStatusBuilder_ = null;
       }
-      if (iedBuilder_ == null) {
-        ied_ = null;
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
       return this;
     }
 
@@ -576,11 +529,6 @@ private static final long serialVersionUID = 0L;
         result.essStatus_ = essStatus_;
       } else {
         result.essStatus_ = essStatusBuilder_.build();
-      }
-      if (iedBuilder_ == null) {
-        result.ied_ = ied_;
-      } else {
-        result.ied_ = iedBuilder_.build();
       }
       onBuilt();
       return result;
@@ -639,9 +587,6 @@ private static final long serialVersionUID = 0L;
       if (other.hasEssStatus()) {
         mergeEssStatus(other.getEssStatus());
       }
-      if (other.hasIed()) {
-        mergeIed(other.getIed());
-      }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
       return this;
@@ -680,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the statusMessageInfo field is set.
      */
     public boolean hasStatusMessageInfo() {
       return statusMessageInfoBuilder_ != null || statusMessageInfo_ != null;
@@ -690,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The statusMessageInfo.
      */
     public openfmb.commonmodule.StatusMessageInfo getStatusMessageInfo() {
       if (statusMessageInfoBuilder_ == null) {
@@ -833,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the ess field is set.
      */
     public boolean hasEss() {
       return essBuilder_ != null || ess_ != null;
@@ -843,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The ess.
      */
     public openfmb.commonmodule.ESS getEss() {
       if (essBuilder_ == null) {
@@ -986,6 +935,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the essStatus field is set.
      */
     public boolean hasEssStatus() {
       return essStatusBuilder_ != null || essStatus_ != null;
@@ -996,6 +946,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The essStatus.
      */
     public openfmb.essmodule.ESSStatus getEssStatus() {
       if (essStatusBuilder_ == null) {
@@ -1128,159 +1079,6 @@ private static final long serialVersionUID = 0L;
         essStatus_ = null;
       }
       return essStatusBuilder_;
-    }
-
-    private openfmb.commonmodule.IED ied_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> iedBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasIed() {
-      return iedBuilder_ != null || ied_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED getIed() {
-      if (iedBuilder_ == null) {
-        return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      } else {
-        return iedBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ied_ = value;
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(
-        openfmb.commonmodule.IED.Builder builderForValue) {
-      if (iedBuilder_ == null) {
-        ied_ = builderForValue.build();
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (ied_ != null) {
-          ied_ =
-            openfmb.commonmodule.IED.newBuilder(ied_).mergeFrom(value).buildPartial();
-        } else {
-          ied_ = value;
-        }
-        onChanged();
-      } else {
-        iedBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearIed() {
-      if (iedBuilder_ == null) {
-        ied_ = null;
-        onChanged();
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED.Builder getIedBuilder() {
-      
-      onChanged();
-      return getIedFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-      if (iedBuilder_ != null) {
-        return iedBuilder_.getMessageOrBuilder();
-      } else {
-        return ied_ == null ?
-            openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> 
-        getIedFieldBuilder() {
-      if (iedBuilder_ == null) {
-        iedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder>(
-                getIed(),
-                getParentForChildren(),
-                isClean());
-        ied_ = null;
-      }
-      return iedBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

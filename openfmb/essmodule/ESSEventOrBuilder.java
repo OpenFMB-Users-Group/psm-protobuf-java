@@ -13,6 +13,7 @@ public interface ESSEventOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventValue field is set.
    */
   boolean hasEventValue();
   /**
@@ -21,6 +22,7 @@ public interface ESSEventOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventValue.
    */
   openfmb.commonmodule.EventValue getEventValue();
   /**
@@ -38,6 +40,7 @@ public interface ESSEventOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.EssEventZBAT essEventZBAT = 2;</code>
+   * @return Whether the essEventZBAT field is set.
    */
   boolean hasEssEventZBAT();
   /**
@@ -46,6 +49,7 @@ public interface ESSEventOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.EssEventZBAT essEventZBAT = 2;</code>
+   * @return The essEventZBAT.
    */
   openfmb.essmodule.EssEventZBAT getEssEventZBAT();
   /**
@@ -63,6 +67,7 @@ public interface ESSEventOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSEventZGEN essEventZGEN = 3;</code>
+   * @return Whether the essEventZGEN field is set.
    */
   boolean hasEssEventZGEN();
   /**
@@ -71,6 +76,7 @@ public interface ESSEventOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSEventZGEN essEventZGEN = 3;</code>
+   * @return The essEventZGEN.
    */
   openfmb.essmodule.ESSEventZGEN getEssEventZGEN();
   /**

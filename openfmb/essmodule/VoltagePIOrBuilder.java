@@ -13,6 +13,7 @@ public interface VoltagePIOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue voltagePICtl = 1;</code>
+   * @return Whether the voltagePICtl field is set.
    */
   boolean hasVoltagePICtl();
   /**
@@ -21,6 +22,7 @@ public interface VoltagePIOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue voltagePICtl = 1;</code>
+   * @return The voltagePICtl.
    */
   com.google.protobuf.BoolValue getVoltagePICtl();
   /**
@@ -38,6 +40,7 @@ public interface VoltagePIOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.VoltageRegulation voltageRegulation = 2;</code>
+   * @return Whether the voltageRegulation field is set.
    */
   boolean hasVoltageRegulation();
   /**
@@ -46,6 +49,7 @@ public interface VoltagePIOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.VoltageRegulation voltageRegulation = 2;</code>
+   * @return The voltageRegulation.
    */
   openfmb.essmodule.VoltageRegulation getVoltageRegulation();
   /**

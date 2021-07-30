@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.CapacityFirming}
  */
-public  final class CapacityFirming extends
+public final class CapacityFirming extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.CapacityFirming)
     CapacityFirmingOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private CapacityFirming() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new CapacityFirming();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -125,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue capacityFirmingCtl = 1;</code>
+   * @return Whether the capacityFirmingCtl field is set.
    */
+  @java.lang.Override
   public boolean hasCapacityFirmingCtl() {
     return capacityFirmingCtl_ != null;
   }
@@ -135,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue capacityFirmingCtl = 1;</code>
+   * @return The capacityFirmingCtl.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getCapacityFirmingCtl() {
     return capacityFirmingCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : capacityFirmingCtl_;
   }
@@ -146,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.BoolValue capacityFirmingCtl = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getCapacityFirmingCtlOrBuilder() {
     return getCapacityFirmingCtl();
   }
@@ -160,7 +171,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue limitNegative_dp_dt = 2;</code>
+   * @return Whether the limitNegativeDpDt field is set.
    */
+  @java.lang.Override
   public boolean hasLimitNegativeDpDt() {
     return limitNegativeDpDt_ != null;
   }
@@ -172,7 +185,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue limitNegative_dp_dt = 2;</code>
+   * @return The limitNegativeDpDt.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getLimitNegativeDpDt() {
     return limitNegativeDpDt_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : limitNegativeDpDt_;
   }
@@ -185,6 +200,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue limitNegative_dp_dt = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getLimitNegativeDpDtOrBuilder() {
     return getLimitNegativeDpDt();
   }
@@ -199,7 +215,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue limitPositive_dp_dt = 3;</code>
+   * @return Whether the limitPositiveDpDt field is set.
    */
+  @java.lang.Override
   public boolean hasLimitPositiveDpDt() {
     return limitPositiveDpDt_ != null;
   }
@@ -211,7 +229,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue limitPositive_dp_dt = 3;</code>
+   * @return The limitPositiveDpDt.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getLimitPositiveDpDt() {
     return limitPositiveDpDt_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : limitPositiveDpDt_;
   }
@@ -224,6 +244,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue limitPositive_dp_dt = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getLimitPositiveDpDtOrBuilder() {
     return getLimitPositiveDpDt();
   }
@@ -616,6 +637,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue capacityFirmingCtl = 1;</code>
+     * @return Whether the capacityFirmingCtl field is set.
      */
     public boolean hasCapacityFirmingCtl() {
       return capacityFirmingCtlBuilder_ != null || capacityFirmingCtl_ != null;
@@ -626,6 +648,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue capacityFirmingCtl = 1;</code>
+     * @return The capacityFirmingCtl.
      */
     public com.google.protobuf.BoolValue getCapacityFirmingCtl() {
       if (capacityFirmingCtlBuilder_ == null) {
@@ -771,6 +794,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue limitNegative_dp_dt = 2;</code>
+     * @return Whether the limitNegativeDpDt field is set.
      */
     public boolean hasLimitNegativeDpDt() {
       return limitNegativeDpDtBuilder_ != null || limitNegativeDpDt_ != null;
@@ -783,6 +807,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue limitNegative_dp_dt = 2;</code>
+     * @return The limitNegativeDpDt.
      */
     public com.google.protobuf.FloatValue getLimitNegativeDpDt() {
       if (limitNegativeDpDtBuilder_ == null) {
@@ -942,6 +967,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue limitPositive_dp_dt = 3;</code>
+     * @return Whether the limitPositiveDpDt field is set.
      */
     public boolean hasLimitPositiveDpDt() {
       return limitPositiveDpDtBuilder_ != null || limitPositiveDpDt_ != null;
@@ -954,6 +980,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue limitPositive_dp_dt = 3;</code>
+     * @return The limitPositiveDpDt.
      */
     public com.google.protobuf.FloatValue getLimitPositiveDpDt() {
       if (limitPositiveDpDtBuilder_ == null) {

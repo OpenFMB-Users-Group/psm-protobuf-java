@@ -13,6 +13,7 @@ public interface SwitchStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusMessageInfo field is set.
    */
   boolean hasStatusMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface SwitchStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusMessageInfo.
    */
   openfmb.commonmodule.StatusMessageInfo getStatusMessageInfo();
   /**
@@ -37,32 +39,8 @@ public interface SwitchStatusProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the protectedSwitch field is set.
    */
   boolean hasProtectedSwitch();
   /**
@@ -70,7 +48,8 @@ public interface SwitchStatusProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The protectedSwitch.
    */
   openfmb.switchmodule.ProtectedSwitch getProtectedSwitch();
   /**
@@ -78,7 +57,7 @@ public interface SwitchStatusProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.switchmodule.ProtectedSwitchOrBuilder getProtectedSwitchOrBuilder();
 
@@ -87,7 +66,8 @@ public interface SwitchStatusProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.SwitchStatus switchStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.SwitchStatus switchStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the switchStatus field is set.
    */
   boolean hasSwitchStatus();
   /**
@@ -95,7 +75,8 @@ public interface SwitchStatusProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.SwitchStatus switchStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.SwitchStatus switchStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The switchStatus.
    */
   openfmb.switchmodule.SwitchStatus getSwitchStatus();
   /**
@@ -103,7 +84,7 @@ public interface SwitchStatusProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.SwitchStatus switchStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.SwitchStatus switchStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.switchmodule.SwitchStatusOrBuilder getSwitchStatusOrBuilder();
 }

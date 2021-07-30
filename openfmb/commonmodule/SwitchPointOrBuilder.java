@@ -13,6 +13,7 @@ public interface SwitchPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlDPC Pos = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the pos field is set.
    */
   boolean hasPos();
   /**
@@ -21,6 +22,7 @@ public interface SwitchPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlDPC Pos = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The pos.
    */
   openfmb.commonmodule.ControlDPC getPos();
   /**
@@ -38,6 +40,7 @@ public interface SwitchPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the startTime field is set.
    */
   boolean hasStartTime();
   /**
@@ -46,6 +49,7 @@ public interface SwitchPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The startTime.
    */
   openfmb.commonmodule.ControlTimestamp getStartTime();
   /**

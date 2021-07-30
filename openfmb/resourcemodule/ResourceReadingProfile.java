@@ -10,7 +10,7 @@ package openfmb.resourcemodule;
  *
  * Protobuf type {@code resourcemodule.ResourceReadingProfile}
  */
-public  final class ResourceReadingProfile extends
+public final class ResourceReadingProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:resourcemodule.ResourceReadingProfile)
     ResourceReadingProfileOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ResourceReadingProfile() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ResourceReadingProfile();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -73,19 +79,6 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 26: {
-            openfmb.commonmodule.IED.Builder subBuilder = null;
-            if (ied_ != null) {
-              subBuilder = ied_.toBuilder();
-            }
-            ied_ = input.readMessage(openfmb.commonmodule.IED.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ied_);
-              ied_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
             openfmb.resourcemodule.ResourceReading.Builder subBuilder = null;
             if (resourceReading_ != null) {
               subBuilder = resourceReading_.toBuilder();
@@ -138,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the readingMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasReadingMessageInfo() {
     return readingMessageInfo_ != null;
   }
@@ -148,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The readingMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
     return readingMessageInfo_ == null ? openfmb.commonmodule.ReadingMessageInfo.getDefaultInstance() : readingMessageInfo_;
   }
@@ -159,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfoOrBuilder getReadingMessageInfoOrBuilder() {
     return getReadingMessageInfo();
   }
@@ -171,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the conductingEquipment field is set.
    */
+  @java.lang.Override
   public boolean hasConductingEquipment() {
     return conductingEquipment_ != null;
   }
@@ -181,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The conductingEquipment.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ConductingEquipment getConductingEquipment() {
     return conductingEquipment_ == null ? openfmb.commonmodule.ConductingEquipment.getDefaultInstance() : conductingEquipment_;
   }
@@ -192,52 +194,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ConductingEquipmentOrBuilder getConductingEquipmentOrBuilder() {
     return getConductingEquipment();
   }
 
-  public static final int IED_FIELD_NUMBER = 3;
-  private openfmb.commonmodule.IED ied_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasIed() {
-    return ied_ != null;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IED getIed() {
-    return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-    return getIed();
-  }
-
-  public static final int RESOURCEREADING_FIELD_NUMBER = 4;
+  public static final int RESOURCEREADING_FIELD_NUMBER = 3;
   private openfmb.resourcemodule.ResourceReading resourceReading_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the resourceReading field is set.
    */
+  @java.lang.Override
   public boolean hasResourceReading() {
     return resourceReading_ != null;
   }
@@ -246,8 +218,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The resourceReading.
    */
+  @java.lang.Override
   public openfmb.resourcemodule.ResourceReading getResourceReading() {
     return resourceReading_ == null ? openfmb.resourcemodule.ResourceReading.getDefaultInstance() : resourceReading_;
   }
@@ -256,8 +230,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.resourcemodule.ResourceReadingOrBuilder getResourceReadingOrBuilder() {
     return getResourceReading();
   }
@@ -282,11 +257,8 @@ private static final long serialVersionUID = 0L;
     if (conductingEquipment_ != null) {
       output.writeMessage(2, getConductingEquipment());
     }
-    if (ied_ != null) {
-      output.writeMessage(3, getIed());
-    }
     if (resourceReading_ != null) {
-      output.writeMessage(4, getResourceReading());
+      output.writeMessage(3, getResourceReading());
     }
     unknownFields.writeTo(output);
   }
@@ -305,13 +277,9 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getConductingEquipment());
     }
-    if (ied_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getIed());
-    }
     if (resourceReading_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getResourceReading());
+        .computeMessageSize(3, getResourceReading());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -338,11 +306,6 @@ private static final long serialVersionUID = 0L;
       if (!getConductingEquipment()
           .equals(other.getConductingEquipment())) return false;
     }
-    if (hasIed() != other.hasIed()) return false;
-    if (hasIed()) {
-      if (!getIed()
-          .equals(other.getIed())) return false;
-    }
     if (hasResourceReading() != other.hasResourceReading()) return false;
     if (hasResourceReading()) {
       if (!getResourceReading()
@@ -366,10 +329,6 @@ private static final long serialVersionUID = 0L;
     if (hasConductingEquipment()) {
       hash = (37 * hash) + CONDUCTINGEQUIPMENT_FIELD_NUMBER;
       hash = (53 * hash) + getConductingEquipment().hashCode();
-    }
-    if (hasIed()) {
-      hash = (37 * hash) + IED_FIELD_NUMBER;
-      hash = (53 * hash) + getIed().hashCode();
     }
     if (hasResourceReading()) {
       hash = (37 * hash) + RESOURCEREADING_FIELD_NUMBER;
@@ -524,12 +483,6 @@ private static final long serialVersionUID = 0L;
         conductingEquipment_ = null;
         conductingEquipmentBuilder_ = null;
       }
-      if (iedBuilder_ == null) {
-        ied_ = null;
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
       if (resourceReadingBuilder_ == null) {
         resourceReading_ = null;
       } else {
@@ -571,11 +524,6 @@ private static final long serialVersionUID = 0L;
         result.conductingEquipment_ = conductingEquipment_;
       } else {
         result.conductingEquipment_ = conductingEquipmentBuilder_.build();
-      }
-      if (iedBuilder_ == null) {
-        result.ied_ = ied_;
-      } else {
-        result.ied_ = iedBuilder_.build();
       }
       if (resourceReadingBuilder_ == null) {
         result.resourceReading_ = resourceReading_;
@@ -636,9 +584,6 @@ private static final long serialVersionUID = 0L;
       if (other.hasConductingEquipment()) {
         mergeConductingEquipment(other.getConductingEquipment());
       }
-      if (other.hasIed()) {
-        mergeIed(other.getIed());
-      }
       if (other.hasResourceReading()) {
         mergeResourceReading(other.getResourceReading());
       }
@@ -680,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the readingMessageInfo field is set.
      */
     public boolean hasReadingMessageInfo() {
       return readingMessageInfoBuilder_ != null || readingMessageInfo_ != null;
@@ -690,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The readingMessageInfo.
      */
     public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
       if (readingMessageInfoBuilder_ == null) {
@@ -833,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the conductingEquipment field is set.
      */
     public boolean hasConductingEquipment() {
       return conductingEquipmentBuilder_ != null || conductingEquipment_ != null;
@@ -843,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The conductingEquipment.
      */
     public openfmb.commonmodule.ConductingEquipment getConductingEquipment() {
       if (conductingEquipmentBuilder_ == null) {
@@ -977,159 +926,6 @@ private static final long serialVersionUID = 0L;
       return conductingEquipmentBuilder_;
     }
 
-    private openfmb.commonmodule.IED ied_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> iedBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasIed() {
-      return iedBuilder_ != null || ied_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED getIed() {
-      if (iedBuilder_ == null) {
-        return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      } else {
-        return iedBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ied_ = value;
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(
-        openfmb.commonmodule.IED.Builder builderForValue) {
-      if (iedBuilder_ == null) {
-        ied_ = builderForValue.build();
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (ied_ != null) {
-          ied_ =
-            openfmb.commonmodule.IED.newBuilder(ied_).mergeFrom(value).buildPartial();
-        } else {
-          ied_ = value;
-        }
-        onChanged();
-      } else {
-        iedBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearIed() {
-      if (iedBuilder_ == null) {
-        ied_ = null;
-        onChanged();
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED.Builder getIedBuilder() {
-      
-      onChanged();
-      return getIedFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-      if (iedBuilder_ != null) {
-        return iedBuilder_.getMessageOrBuilder();
-      } else {
-        return ied_ == null ?
-            openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> 
-        getIedFieldBuilder() {
-      if (iedBuilder_ == null) {
-        iedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder>(
-                getIed(),
-                getParentForChildren(),
-                isClean());
-        ied_ = null;
-      }
-      return iedBuilder_;
-    }
-
     private openfmb.resourcemodule.ResourceReading resourceReading_;
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.resourcemodule.ResourceReading, openfmb.resourcemodule.ResourceReading.Builder, openfmb.resourcemodule.ResourceReadingOrBuilder> resourceReadingBuilder_;
@@ -1138,7 +934,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the resourceReading field is set.
      */
     public boolean hasResourceReading() {
       return resourceReadingBuilder_ != null || resourceReading_ != null;
@@ -1148,7 +945,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The resourceReading.
      */
     public openfmb.resourcemodule.ResourceReading getResourceReading() {
       if (resourceReadingBuilder_ == null) {
@@ -1162,7 +960,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setResourceReading(openfmb.resourcemodule.ResourceReading value) {
       if (resourceReadingBuilder_ == null) {
@@ -1182,7 +980,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setResourceReading(
         openfmb.resourcemodule.ResourceReading.Builder builderForValue) {
@@ -1200,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder mergeResourceReading(openfmb.resourcemodule.ResourceReading value) {
       if (resourceReadingBuilder_ == null) {
@@ -1222,7 +1020,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearResourceReading() {
       if (resourceReadingBuilder_ == null) {
@@ -1240,7 +1038,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.resourcemodule.ResourceReading.Builder getResourceReadingBuilder() {
       
@@ -1252,7 +1050,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.resourcemodule.ResourceReadingOrBuilder getResourceReadingOrBuilder() {
       if (resourceReadingBuilder_ != null) {
@@ -1267,7 +1065,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceReading resourceReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceReading resourceReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.resourcemodule.ResourceReading, openfmb.resourcemodule.ResourceReading.Builder, openfmb.resourcemodule.ResourceReadingOrBuilder> 

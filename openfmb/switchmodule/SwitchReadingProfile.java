@@ -10,7 +10,7 @@ package openfmb.switchmodule;
  *
  * Protobuf type {@code switchmodule.SwitchReadingProfile}
  */
-public  final class SwitchReadingProfile extends
+public final class SwitchReadingProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:switchmodule.SwitchReadingProfile)
     SwitchReadingProfileOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private SwitchReadingProfile() {
     switchReading_ = java.util.Collections.emptyList();
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SwitchReadingProfile();
   }
 
   @java.lang.Override
@@ -61,19 +68,6 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 18: {
-            openfmb.commonmodule.IED.Builder subBuilder = null;
-            if (ied_ != null) {
-              subBuilder = ied_.toBuilder();
-            }
-            ied_ = input.readMessage(openfmb.commonmodule.IED.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ied_);
-              ied_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
             openfmb.switchmodule.ProtectedSwitch.Builder subBuilder = null;
             if (protectedSwitch_ != null) {
               subBuilder = protectedSwitch_.toBuilder();
@@ -86,10 +80,10 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
-          case 34: {
-            if (!((mutable_bitField0_ & 0x00000008) != 0)) {
+          case 26: {
+            if (!((mutable_bitField0_ & 0x00000001) != 0)) {
               switchReading_ = new java.util.ArrayList<openfmb.switchmodule.SwitchReading>();
-              mutable_bitField0_ |= 0x00000008;
+              mutable_bitField0_ |= 0x00000001;
             }
             switchReading_.add(
                 input.readMessage(openfmb.switchmodule.SwitchReading.parser(), extensionRegistry));
@@ -110,7 +104,7 @@ private static final long serialVersionUID = 0L;
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
     } finally {
-      if (((mutable_bitField0_ & 0x00000008) != 0)) {
+      if (((mutable_bitField0_ & 0x00000001) != 0)) {
         switchReading_ = java.util.Collections.unmodifiableList(switchReading_);
       }
       this.unknownFields = unknownFields.build();
@@ -130,7 +124,6 @@ private static final long serialVersionUID = 0L;
             openfmb.switchmodule.SwitchReadingProfile.class, openfmb.switchmodule.SwitchReadingProfile.Builder.class);
   }
 
-  private int bitField0_;
   public static final int READINGMESSAGEINFO_FIELD_NUMBER = 1;
   private openfmb.commonmodule.ReadingMessageInfo readingMessageInfo_;
   /**
@@ -139,7 +132,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the readingMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasReadingMessageInfo() {
     return readingMessageInfo_ != null;
   }
@@ -149,7 +144,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The readingMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
     return readingMessageInfo_ == null ? openfmb.commonmodule.ReadingMessageInfo.getDefaultInstance() : readingMessageInfo_;
   }
@@ -160,52 +157,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfoOrBuilder getReadingMessageInfoOrBuilder() {
     return getReadingMessageInfo();
   }
 
-  public static final int IED_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.IED ied_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasIed() {
-    return ied_ != null;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IED getIed() {
-    return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-    return getIed();
-  }
-
-  public static final int PROTECTEDSWITCH_FIELD_NUMBER = 3;
+  public static final int PROTECTEDSWITCH_FIELD_NUMBER = 2;
   private openfmb.switchmodule.ProtectedSwitch protectedSwitch_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the protectedSwitch field is set.
    */
+  @java.lang.Override
   public boolean hasProtectedSwitch() {
     return protectedSwitch_ != null;
   }
@@ -214,8 +181,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The protectedSwitch.
    */
+  @java.lang.Override
   public openfmb.switchmodule.ProtectedSwitch getProtectedSwitch() {
     return protectedSwitch_ == null ? openfmb.switchmodule.ProtectedSwitch.getDefaultInstance() : protectedSwitch_;
   }
@@ -224,21 +193,23 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.switchmodule.ProtectedSwitchOrBuilder getProtectedSwitchOrBuilder() {
     return getProtectedSwitch();
   }
 
-  public static final int SWITCHREADING_FIELD_NUMBER = 4;
+  public static final int SWITCHREADING_FIELD_NUMBER = 3;
   private java.util.List<openfmb.switchmodule.SwitchReading> switchReading_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public java.util.List<openfmb.switchmodule.SwitchReading> getSwitchReadingList() {
     return switchReading_;
   }
@@ -247,8 +218,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public java.util.List<? extends openfmb.switchmodule.SwitchReadingOrBuilder> 
       getSwitchReadingOrBuilderList() {
     return switchReading_;
@@ -258,8 +230,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public int getSwitchReadingCount() {
     return switchReading_.size();
   }
@@ -268,8 +241,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public openfmb.switchmodule.SwitchReading getSwitchReading(int index) {
     return switchReading_.get(index);
   }
@@ -278,8 +252,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public openfmb.switchmodule.SwitchReadingOrBuilder getSwitchReadingOrBuilder(
       int index) {
     return switchReading_.get(index);
@@ -302,14 +277,11 @@ private static final long serialVersionUID = 0L;
     if (readingMessageInfo_ != null) {
       output.writeMessage(1, getReadingMessageInfo());
     }
-    if (ied_ != null) {
-      output.writeMessage(2, getIed());
-    }
     if (protectedSwitch_ != null) {
-      output.writeMessage(3, getProtectedSwitch());
+      output.writeMessage(2, getProtectedSwitch());
     }
     for (int i = 0; i < switchReading_.size(); i++) {
-      output.writeMessage(4, switchReading_.get(i));
+      output.writeMessage(3, switchReading_.get(i));
     }
     unknownFields.writeTo(output);
   }
@@ -324,17 +296,13 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getReadingMessageInfo());
     }
-    if (ied_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getIed());
-    }
     if (protectedSwitch_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getProtectedSwitch());
+        .computeMessageSize(2, getProtectedSwitch());
     }
     for (int i = 0; i < switchReading_.size(); i++) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, switchReading_.get(i));
+        .computeMessageSize(3, switchReading_.get(i));
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -355,11 +323,6 @@ private static final long serialVersionUID = 0L;
     if (hasReadingMessageInfo()) {
       if (!getReadingMessageInfo()
           .equals(other.getReadingMessageInfo())) return false;
-    }
-    if (hasIed() != other.hasIed()) return false;
-    if (hasIed()) {
-      if (!getIed()
-          .equals(other.getIed())) return false;
     }
     if (hasProtectedSwitch() != other.hasProtectedSwitch()) return false;
     if (hasProtectedSwitch()) {
@@ -382,10 +345,6 @@ private static final long serialVersionUID = 0L;
     if (hasReadingMessageInfo()) {
       hash = (37 * hash) + READINGMESSAGEINFO_FIELD_NUMBER;
       hash = (53 * hash) + getReadingMessageInfo().hashCode();
-    }
-    if (hasIed()) {
-      hash = (37 * hash) + IED_FIELD_NUMBER;
-      hash = (53 * hash) + getIed().hashCode();
     }
     if (hasProtectedSwitch()) {
       hash = (37 * hash) + PROTECTEDSWITCH_FIELD_NUMBER;
@@ -539,12 +498,6 @@ private static final long serialVersionUID = 0L;
         readingMessageInfo_ = null;
         readingMessageInfoBuilder_ = null;
       }
-      if (iedBuilder_ == null) {
-        ied_ = null;
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
       if (protectedSwitchBuilder_ == null) {
         protectedSwitch_ = null;
       } else {
@@ -553,7 +506,7 @@ private static final long serialVersionUID = 0L;
       }
       if (switchReadingBuilder_ == null) {
         switchReading_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000001);
       } else {
         switchReadingBuilder_.clear();
       }
@@ -584,16 +537,10 @@ private static final long serialVersionUID = 0L;
     public openfmb.switchmodule.SwitchReadingProfile buildPartial() {
       openfmb.switchmodule.SwitchReadingProfile result = new openfmb.switchmodule.SwitchReadingProfile(this);
       int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
       if (readingMessageInfoBuilder_ == null) {
         result.readingMessageInfo_ = readingMessageInfo_;
       } else {
         result.readingMessageInfo_ = readingMessageInfoBuilder_.build();
-      }
-      if (iedBuilder_ == null) {
-        result.ied_ = ied_;
-      } else {
-        result.ied_ = iedBuilder_.build();
       }
       if (protectedSwitchBuilder_ == null) {
         result.protectedSwitch_ = protectedSwitch_;
@@ -601,15 +548,14 @@ private static final long serialVersionUID = 0L;
         result.protectedSwitch_ = protectedSwitchBuilder_.build();
       }
       if (switchReadingBuilder_ == null) {
-        if (((bitField0_ & 0x00000008) != 0)) {
+        if (((bitField0_ & 0x00000001) != 0)) {
           switchReading_ = java.util.Collections.unmodifiableList(switchReading_);
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000001);
         }
         result.switchReading_ = switchReading_;
       } else {
         result.switchReading_ = switchReadingBuilder_.build();
       }
-      result.bitField0_ = to_bitField0_;
       onBuilt();
       return result;
     }
@@ -661,9 +607,6 @@ private static final long serialVersionUID = 0L;
       if (other.hasReadingMessageInfo()) {
         mergeReadingMessageInfo(other.getReadingMessageInfo());
       }
-      if (other.hasIed()) {
-        mergeIed(other.getIed());
-      }
       if (other.hasProtectedSwitch()) {
         mergeProtectedSwitch(other.getProtectedSwitch());
       }
@@ -671,7 +614,7 @@ private static final long serialVersionUID = 0L;
         if (!other.switchReading_.isEmpty()) {
           if (switchReading_.isEmpty()) {
             switchReading_ = other.switchReading_;
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000001);
           } else {
             ensureSwitchReadingIsMutable();
             switchReading_.addAll(other.switchReading_);
@@ -684,7 +627,7 @@ private static final long serialVersionUID = 0L;
             switchReadingBuilder_.dispose();
             switchReadingBuilder_ = null;
             switchReading_ = other.switchReading_;
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000001);
             switchReadingBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getSwitchReadingFieldBuilder() : null;
@@ -732,6 +675,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the readingMessageInfo field is set.
      */
     public boolean hasReadingMessageInfo() {
       return readingMessageInfoBuilder_ != null || readingMessageInfo_ != null;
@@ -742,6 +686,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The readingMessageInfo.
      */
     public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
       if (readingMessageInfoBuilder_ == null) {
@@ -876,159 +821,6 @@ private static final long serialVersionUID = 0L;
       return readingMessageInfoBuilder_;
     }
 
-    private openfmb.commonmodule.IED ied_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> iedBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasIed() {
-      return iedBuilder_ != null || ied_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED getIed() {
-      if (iedBuilder_ == null) {
-        return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      } else {
-        return iedBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ied_ = value;
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(
-        openfmb.commonmodule.IED.Builder builderForValue) {
-      if (iedBuilder_ == null) {
-        ied_ = builderForValue.build();
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (ied_ != null) {
-          ied_ =
-            openfmb.commonmodule.IED.newBuilder(ied_).mergeFrom(value).buildPartial();
-        } else {
-          ied_ = value;
-        }
-        onChanged();
-      } else {
-        iedBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearIed() {
-      if (iedBuilder_ == null) {
-        ied_ = null;
-        onChanged();
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED.Builder getIedBuilder() {
-      
-      onChanged();
-      return getIedFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-      if (iedBuilder_ != null) {
-        return iedBuilder_.getMessageOrBuilder();
-      } else {
-        return ied_ == null ?
-            openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> 
-        getIedFieldBuilder() {
-      if (iedBuilder_ == null) {
-        iedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder>(
-                getIed(),
-                getParentForChildren(),
-                isClean());
-        ied_ = null;
-      }
-      return iedBuilder_;
-    }
-
     private openfmb.switchmodule.ProtectedSwitch protectedSwitch_;
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.switchmodule.ProtectedSwitch, openfmb.switchmodule.ProtectedSwitch.Builder, openfmb.switchmodule.ProtectedSwitchOrBuilder> protectedSwitchBuilder_;
@@ -1037,7 +829,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the protectedSwitch field is set.
      */
     public boolean hasProtectedSwitch() {
       return protectedSwitchBuilder_ != null || protectedSwitch_ != null;
@@ -1047,7 +840,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The protectedSwitch.
      */
     public openfmb.switchmodule.ProtectedSwitch getProtectedSwitch() {
       if (protectedSwitchBuilder_ == null) {
@@ -1061,7 +855,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setProtectedSwitch(openfmb.switchmodule.ProtectedSwitch value) {
       if (protectedSwitchBuilder_ == null) {
@@ -1081,7 +875,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setProtectedSwitch(
         openfmb.switchmodule.ProtectedSwitch.Builder builderForValue) {
@@ -1099,7 +893,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder mergeProtectedSwitch(openfmb.switchmodule.ProtectedSwitch value) {
       if (protectedSwitchBuilder_ == null) {
@@ -1121,7 +915,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearProtectedSwitch() {
       if (protectedSwitchBuilder_ == null) {
@@ -1139,7 +933,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.switchmodule.ProtectedSwitch.Builder getProtectedSwitchBuilder() {
       
@@ -1151,7 +945,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.switchmodule.ProtectedSwitchOrBuilder getProtectedSwitchOrBuilder() {
       if (protectedSwitchBuilder_ != null) {
@@ -1166,7 +960,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.switchmodule.ProtectedSwitch, openfmb.switchmodule.ProtectedSwitch.Builder, openfmb.switchmodule.ProtectedSwitchOrBuilder> 
@@ -1185,9 +979,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.switchmodule.SwitchReading> switchReading_ =
       java.util.Collections.emptyList();
     private void ensureSwitchReadingIsMutable() {
-      if (!((bitField0_ & 0x00000008) != 0)) {
+      if (!((bitField0_ & 0x00000001) != 0)) {
         switchReading_ = new java.util.ArrayList<openfmb.switchmodule.SwitchReading>(switchReading_);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000001;
        }
     }
 
@@ -1199,7 +993,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public java.util.List<openfmb.switchmodule.SwitchReading> getSwitchReadingList() {
       if (switchReadingBuilder_ == null) {
@@ -1213,7 +1007,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public int getSwitchReadingCount() {
       if (switchReadingBuilder_ == null) {
@@ -1227,7 +1021,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.switchmodule.SwitchReading getSwitchReading(int index) {
       if (switchReadingBuilder_ == null) {
@@ -1241,7 +1035,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder setSwitchReading(
         int index, openfmb.switchmodule.SwitchReading value) {
@@ -1262,7 +1056,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder setSwitchReading(
         int index, openfmb.switchmodule.SwitchReading.Builder builderForValue) {
@@ -1280,7 +1074,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addSwitchReading(openfmb.switchmodule.SwitchReading value) {
       if (switchReadingBuilder_ == null) {
@@ -1300,7 +1094,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addSwitchReading(
         int index, openfmb.switchmodule.SwitchReading value) {
@@ -1321,7 +1115,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addSwitchReading(
         openfmb.switchmodule.SwitchReading.Builder builderForValue) {
@@ -1339,7 +1133,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addSwitchReading(
         int index, openfmb.switchmodule.SwitchReading.Builder builderForValue) {
@@ -1357,7 +1151,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addAllSwitchReading(
         java.lang.Iterable<? extends openfmb.switchmodule.SwitchReading> values) {
@@ -1376,12 +1170,12 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder clearSwitchReading() {
       if (switchReadingBuilder_ == null) {
         switchReading_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
       } else {
         switchReadingBuilder_.clear();
@@ -1393,7 +1187,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder removeSwitchReading(int index) {
       if (switchReadingBuilder_ == null) {
@@ -1410,7 +1204,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.switchmodule.SwitchReading.Builder getSwitchReadingBuilder(
         int index) {
@@ -1421,7 +1215,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.switchmodule.SwitchReadingOrBuilder getSwitchReadingOrBuilder(
         int index) {
@@ -1435,7 +1229,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public java.util.List<? extends openfmb.switchmodule.SwitchReadingOrBuilder> 
          getSwitchReadingOrBuilderList() {
@@ -1450,7 +1244,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.switchmodule.SwitchReading.Builder addSwitchReadingBuilder() {
       return getSwitchReadingFieldBuilder().addBuilder(
@@ -1461,7 +1255,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.switchmodule.SwitchReading.Builder addSwitchReadingBuilder(
         int index) {
@@ -1473,7 +1267,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public java.util.List<openfmb.switchmodule.SwitchReading.Builder> 
          getSwitchReadingBuilderList() {
@@ -1486,7 +1280,7 @@ private static final long serialVersionUID = 0L;
         switchReadingBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.switchmodule.SwitchReading, openfmb.switchmodule.SwitchReading.Builder, openfmb.switchmodule.SwitchReadingOrBuilder>(
                 switchReading_,
-                ((bitField0_ & 0x00000008) != 0),
+                ((bitField0_ & 0x00000001) != 0),
                 getParentForChildren(),
                 isClean());
         switchReading_ = null;

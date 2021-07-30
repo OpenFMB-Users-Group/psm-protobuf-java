@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ActivePower}
  */
-public  final class ActivePower extends
+public final class ActivePower extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ActivePower)
     ActivePowerOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ActivePower() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ActivePower();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -125,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+   * @return Whether the multiplier field is set.
    */
+  @java.lang.Override
   public boolean hasMultiplier() {
     return multiplier_ != null;
   }
@@ -135,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+   * @return The multiplier.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_UnitMultiplierKind getMultiplier() {
     return multiplier_ == null ? openfmb.commonmodule.Optional_UnitMultiplierKind.getDefaultInstance() : multiplier_;
   }
@@ -146,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_UnitMultiplierKindOrBuilder getMultiplierOrBuilder() {
     return getMultiplier();
   }
@@ -158,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitSymbolKind unit = 2;</code>
+   * @return Whether the unit field is set.
    */
+  @java.lang.Override
   public boolean hasUnit() {
     return unit_ != null;
   }
@@ -168,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitSymbolKind unit = 2;</code>
+   * @return The unit.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_UnitSymbolKind getUnit() {
     return unit_ == null ? openfmb.commonmodule.Optional_UnitSymbolKind.getDefaultInstance() : unit_;
   }
@@ -179,6 +194,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Optional_UnitSymbolKind unit = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_UnitSymbolKindOrBuilder getUnitOrBuilder() {
     return getUnit();
   }
@@ -191,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue value = 3;</code>
+   * @return Whether the value field is set.
    */
+  @java.lang.Override
   public boolean hasValue() {
     return value_ != null;
   }
@@ -201,7 +219,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue value = 3;</code>
+   * @return The value.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getValue() {
     return value_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : value_;
   }
@@ -212,6 +232,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue value = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getValueOrBuilder() {
     return getValue();
   }
@@ -604,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+     * @return Whether the multiplier field is set.
      */
     public boolean hasMultiplier() {
       return multiplierBuilder_ != null || multiplier_ != null;
@@ -614,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+     * @return The multiplier.
      */
     public openfmb.commonmodule.Optional_UnitMultiplierKind getMultiplier() {
       if (multiplierBuilder_ == null) {
@@ -757,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_UnitSymbolKind unit = 2;</code>
+     * @return Whether the unit field is set.
      */
     public boolean hasUnit() {
       return unitBuilder_ != null || unit_ != null;
@@ -767,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_UnitSymbolKind unit = 2;</code>
+     * @return The unit.
      */
     public openfmb.commonmodule.Optional_UnitSymbolKind getUnit() {
       if (unitBuilder_ == null) {
@@ -910,6 +935,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue value = 3;</code>
+     * @return Whether the value field is set.
      */
     public boolean hasValue() {
       return valueBuilder_ != null || value_ != null;
@@ -920,6 +946,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue value = 3;</code>
+     * @return The value.
      */
     public com.google.protobuf.FloatValue getValue() {
       if (valueBuilder_ == null) {

@@ -13,6 +13,7 @@ public interface RampRateOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue negativeReactivePowerKVArPerMin = 1;</code>
+   * @return Whether the negativeReactivePowerKVArPerMin field is set.
    */
   boolean hasNegativeReactivePowerKVArPerMin();
   /**
@@ -21,6 +22,7 @@ public interface RampRateOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue negativeReactivePowerKVArPerMin = 1;</code>
+   * @return The negativeReactivePowerKVArPerMin.
    */
   com.google.protobuf.FloatValue getNegativeReactivePowerKVArPerMin();
   /**
@@ -38,6 +40,7 @@ public interface RampRateOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue negativeRealPowerKWPerMin = 2;</code>
+   * @return Whether the negativeRealPowerKWPerMin field is set.
    */
   boolean hasNegativeRealPowerKWPerMin();
   /**
@@ -46,6 +49,7 @@ public interface RampRateOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue negativeRealPowerKWPerMin = 2;</code>
+   * @return The negativeRealPowerKWPerMin.
    */
   com.google.protobuf.FloatValue getNegativeRealPowerKWPerMin();
   /**
@@ -63,6 +67,7 @@ public interface RampRateOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue positiveReactivePowerKVArPerMin = 3;</code>
+   * @return Whether the positiveReactivePowerKVArPerMin field is set.
    */
   boolean hasPositiveReactivePowerKVArPerMin();
   /**
@@ -71,6 +76,7 @@ public interface RampRateOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue positiveReactivePowerKVArPerMin = 3;</code>
+   * @return The positiveReactivePowerKVArPerMin.
    */
   com.google.protobuf.FloatValue getPositiveReactivePowerKVArPerMin();
   /**
@@ -88,6 +94,7 @@ public interface RampRateOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue positiveRealPowerKWPerMin = 4;</code>
+   * @return Whether the positiveRealPowerKWPerMin field is set.
    */
   boolean hasPositiveRealPowerKWPerMin();
   /**
@@ -96,6 +103,7 @@ public interface RampRateOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue positiveRealPowerKWPerMin = 4;</code>
+   * @return The positiveRealPowerKWPerMin.
    */
   com.google.protobuf.FloatValue getPositiveRealPowerKWPerMin();
   /**

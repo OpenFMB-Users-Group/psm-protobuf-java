@@ -13,6 +13,7 @@ public interface ESSStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusMessageInfo field is set.
    */
   boolean hasStatusMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface ESSStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusMessageInfo.
    */
   openfmb.commonmodule.StatusMessageInfo getStatusMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface ESSStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the ess field is set.
    */
   boolean hasEss();
   /**
@@ -46,6 +49,7 @@ public interface ESSStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The ess.
    */
   openfmb.commonmodule.ESS getEss();
   /**
@@ -63,6 +67,7 @@ public interface ESSStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the essStatus field is set.
    */
   boolean hasEssStatus();
   /**
@@ -71,6 +76,7 @@ public interface ESSStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The essStatus.
    */
   openfmb.essmodule.ESSStatus getEssStatus();
   /**
@@ -81,29 +87,4 @@ public interface ESSStatusProfileOrBuilder extends
    * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.essmodule.ESSStatusOrBuilder getEssStatusOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
 }

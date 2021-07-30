@@ -10,7 +10,7 @@ package openfmb.regulatormodule;
  *
  * Protobuf type {@code regulatormodule.RegulatorStatus}
  */
-public  final class RegulatorStatus extends
+public final class RegulatorStatus extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:regulatormodule.RegulatorStatus)
     RegulatorStatusOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private RegulatorStatus() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new RegulatorStatus();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusValue field is set.
    */
+  @java.lang.Override
   public boolean hasStatusValue() {
     return statusValue_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusValue.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusValue getStatusValue() {
     return statusValue_ == null ? openfmb.commonmodule.StatusValue.getDefaultInstance() : statusValue_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusValueOrBuilder getStatusValueOrBuilder() {
     return getStatusValue();
   }
@@ -144,8 +155,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
+   * @return Whether the regulatorEventAndStatusANCR field is set.
    */
+  @java.lang.Override
   public boolean hasRegulatorEventAndStatusANCR() {
     return regulatorEventAndStatusANCR_ != null;
   }
@@ -154,8 +167,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
+   * @return The regulatorEventAndStatusANCR.
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorEventAndStatusANCR getRegulatorEventAndStatusANCR() {
     return regulatorEventAndStatusANCR_ == null ? openfmb.regulatormodule.RegulatorEventAndStatusANCR.getDefaultInstance() : regulatorEventAndStatusANCR_;
   }
@@ -164,8 +179,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorEventAndStatusANCROrBuilder getRegulatorEventAndStatusANCROrBuilder() {
     return getRegulatorEventAndStatusANCR();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the statusValue field is set.
      */
     public boolean hasStatusValue() {
       return statusValueBuilder_ != null || statusValue_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The statusValue.
      */
     public openfmb.commonmodule.StatusValue getStatusValue() {
       if (statusValueBuilder_ == null) {
@@ -680,7 +698,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
+     * @return Whether the regulatorEventAndStatusANCR field is set.
      */
     public boolean hasRegulatorEventAndStatusANCR() {
       return regulatorEventAndStatusANCRBuilder_ != null || regulatorEventAndStatusANCR_ != null;
@@ -690,7 +709,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
+     * @return The regulatorEventAndStatusANCR.
      */
     public openfmb.regulatormodule.RegulatorEventAndStatusANCR getRegulatorEventAndStatusANCR() {
       if (regulatorEventAndStatusANCRBuilder_ == null) {
@@ -704,7 +724,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
      */
     public Builder setRegulatorEventAndStatusANCR(openfmb.regulatormodule.RegulatorEventAndStatusANCR value) {
       if (regulatorEventAndStatusANCRBuilder_ == null) {
@@ -724,7 +744,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
      */
     public Builder setRegulatorEventAndStatusANCR(
         openfmb.regulatormodule.RegulatorEventAndStatusANCR.Builder builderForValue) {
@@ -742,7 +762,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
      */
     public Builder mergeRegulatorEventAndStatusANCR(openfmb.regulatormodule.RegulatorEventAndStatusANCR value) {
       if (regulatorEventAndStatusANCRBuilder_ == null) {
@@ -764,7 +784,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
      */
     public Builder clearRegulatorEventAndStatusANCR() {
       if (regulatorEventAndStatusANCRBuilder_ == null) {
@@ -782,7 +802,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
      */
     public openfmb.regulatormodule.RegulatorEventAndStatusANCR.Builder getRegulatorEventAndStatusANCRBuilder() {
       
@@ -794,7 +814,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
      */
     public openfmb.regulatormodule.RegulatorEventAndStatusANCROrBuilder getRegulatorEventAndStatusANCROrBuilder() {
       if (regulatorEventAndStatusANCRBuilder_ != null) {
@@ -809,7 +829,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.regulatormodule.RegulatorEventAndStatusANCR, openfmb.regulatormodule.RegulatorEventAndStatusANCR.Builder, openfmb.regulatormodule.RegulatorEventAndStatusANCROrBuilder> 

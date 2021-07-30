@@ -10,7 +10,7 @@ package openfmb.loadmodule;
  *
  * Protobuf type {@code loadmodule.LoadEventZGLD}
  */
-public  final class LoadEventZGLD extends
+public final class LoadEventZGLD extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:loadmodule.LoadEventZGLD)
     LoadEventZGLDOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private LoadEventZGLD() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new LoadEventZGLD();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -99,7 +105,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.loadmodule.LoadEventAndStatusZGLD loadEventAndStatusZGLD = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the loadEventAndStatusZGLD field is set.
    */
+  @java.lang.Override
   public boolean hasLoadEventAndStatusZGLD() {
     return loadEventAndStatusZGLD_ != null;
   }
@@ -109,7 +117,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.loadmodule.LoadEventAndStatusZGLD loadEventAndStatusZGLD = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The loadEventAndStatusZGLD.
    */
+  @java.lang.Override
   public openfmb.loadmodule.LoadEventAndStatusZGLD getLoadEventAndStatusZGLD() {
     return loadEventAndStatusZGLD_ == null ? openfmb.loadmodule.LoadEventAndStatusZGLD.getDefaultInstance() : loadEventAndStatusZGLD_;
   }
@@ -120,6 +130,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.loadmodule.LoadEventAndStatusZGLD loadEventAndStatusZGLD = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.loadmodule.LoadEventAndStatusZGLDOrBuilder getLoadEventAndStatusZGLDOrBuilder() {
     return getLoadEventAndStatusZGLD();
   }
@@ -452,6 +463,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.loadmodule.LoadEventAndStatusZGLD loadEventAndStatusZGLD = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the loadEventAndStatusZGLD field is set.
      */
     public boolean hasLoadEventAndStatusZGLD() {
       return loadEventAndStatusZGLDBuilder_ != null || loadEventAndStatusZGLD_ != null;
@@ -462,6 +474,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.loadmodule.LoadEventAndStatusZGLD loadEventAndStatusZGLD = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The loadEventAndStatusZGLD.
      */
     public openfmb.loadmodule.LoadEventAndStatusZGLD getLoadEventAndStatusZGLD() {
       if (loadEventAndStatusZGLDBuilder_ == null) {

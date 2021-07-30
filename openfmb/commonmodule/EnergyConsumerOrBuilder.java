@@ -13,6 +13,7 @@ public interface EnergyConsumerOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the conductingEquipment field is set.
    */
   boolean hasConductingEquipment();
   /**
@@ -21,6 +22,7 @@ public interface EnergyConsumerOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The conductingEquipment.
    */
   openfmb.commonmodule.ConductingEquipment getConductingEquipment();
   /**
@@ -38,6 +40,7 @@ public interface EnergyConsumerOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue operatingLimit = 2;</code>
+   * @return Whether the operatingLimit field is set.
    */
   boolean hasOperatingLimit();
   /**
@@ -46,6 +49,7 @@ public interface EnergyConsumerOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue operatingLimit = 2;</code>
+   * @return The operatingLimit.
    */
   com.google.protobuf.StringValue getOperatingLimit();
   /**

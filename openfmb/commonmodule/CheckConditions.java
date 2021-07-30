@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.CheckConditions}
  */
-public  final class CheckConditions extends
+public final class CheckConditions extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.CheckConditions)
     CheckConditionsOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private CheckConditions() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new CheckConditions();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -114,7 +120,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue interlockCheck = 1;</code>
+   * @return Whether the interlockCheck field is set.
    */
+  @java.lang.Override
   public boolean hasInterlockCheck() {
     return interlockCheck_ != null;
   }
@@ -126,7 +134,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue interlockCheck = 1;</code>
+   * @return The interlockCheck.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getInterlockCheck() {
     return interlockCheck_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : interlockCheck_;
   }
@@ -139,6 +149,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.BoolValue interlockCheck = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getInterlockCheckOrBuilder() {
     return getInterlockCheck();
   }
@@ -151,7 +162,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue synchroCheck = 2;</code>
+   * @return Whether the synchroCheck field is set.
    */
+  @java.lang.Override
   public boolean hasSynchroCheck() {
     return synchroCheck_ != null;
   }
@@ -161,7 +174,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue synchroCheck = 2;</code>
+   * @return The synchroCheck.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getSynchroCheck() {
     return synchroCheck_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : synchroCheck_;
   }
@@ -172,6 +187,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.BoolValue synchroCheck = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getSynchroCheckOrBuilder() {
     return getSynchroCheck();
   }
@@ -536,6 +552,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue interlockCheck = 1;</code>
+     * @return Whether the interlockCheck field is set.
      */
     public boolean hasInterlockCheck() {
       return interlockCheckBuilder_ != null || interlockCheck_ != null;
@@ -548,6 +565,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue interlockCheck = 1;</code>
+     * @return The interlockCheck.
      */
     public com.google.protobuf.BoolValue getInterlockCheck() {
       if (interlockCheckBuilder_ == null) {
@@ -705,6 +723,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue synchroCheck = 2;</code>
+     * @return Whether the synchroCheck field is set.
      */
     public boolean hasSynchroCheck() {
       return synchroCheckBuilder_ != null || synchroCheck_ != null;
@@ -715,6 +734,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue synchroCheck = 2;</code>
+     * @return The synchroCheck.
      */
     public com.google.protobuf.BoolValue getSynchroCheck() {
       if (synchroCheckBuilder_ == null) {

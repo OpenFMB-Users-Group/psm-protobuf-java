@@ -13,6 +13,7 @@ public interface ESSEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventMessageInfo field is set.
    */
   boolean hasEventMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface ESSEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventMessageInfo.
    */
   openfmb.commonmodule.EventMessageInfo getEventMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface ESSEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the ess field is set.
    */
   boolean hasEss();
   /**
@@ -46,6 +49,7 @@ public interface ESSEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The ess.
    */
   openfmb.commonmodule.ESS getEss();
   /**
@@ -63,6 +67,7 @@ public interface ESSEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSEvent essEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the essEvent field is set.
    */
   boolean hasEssEvent();
   /**
@@ -71,6 +76,7 @@ public interface ESSEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSEvent essEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The essEvent.
    */
   openfmb.essmodule.ESSEvent getEssEvent();
   /**
@@ -81,29 +87,4 @@ public interface ESSEventProfileOrBuilder extends
    * <code>.essmodule.ESSEvent essEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.essmodule.ESSEventOrBuilder getEssEventOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
 }

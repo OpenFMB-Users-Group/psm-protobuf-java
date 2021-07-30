@@ -13,6 +13,7 @@ public interface BreakerDiscreteControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlMessageInfo field is set.
    */
   boolean hasControlMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface BreakerDiscreteControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlMessageInfo.
    */
   openfmb.commonmodule.ControlMessageInfo getControlMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface BreakerDiscreteControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the breaker field is set.
    */
   boolean hasBreaker();
   /**
@@ -46,6 +49,7 @@ public interface BreakerDiscreteControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The breaker.
    */
   openfmb.breakermodule.Breaker getBreaker();
   /**
@@ -63,6 +67,7 @@ public interface BreakerDiscreteControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.breakermodule.BreakerDiscreteControl breakerDiscreteControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the breakerDiscreteControl field is set.
    */
   boolean hasBreakerDiscreteControl();
   /**
@@ -71,6 +76,7 @@ public interface BreakerDiscreteControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.breakermodule.BreakerDiscreteControl breakerDiscreteControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The breakerDiscreteControl.
    */
   openfmb.breakermodule.BreakerDiscreteControl getBreakerDiscreteControl();
   /**
@@ -81,29 +87,4 @@ public interface BreakerDiscreteControlProfileOrBuilder extends
    * <code>.breakermodule.BreakerDiscreteControl breakerDiscreteControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.breakermodule.BreakerDiscreteControlOrBuilder getBreakerDiscreteControlOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
 }

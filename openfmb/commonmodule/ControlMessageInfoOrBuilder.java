@@ -13,6 +13,7 @@ public interface ControlMessageInfoOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.MessageInfo messageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the messageInfo field is set.
    */
   boolean hasMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface ControlMessageInfoOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.MessageInfo messageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The messageInfo.
    */
   openfmb.commonmodule.MessageInfo getMessageInfo();
   /**

@@ -11,7 +11,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.StatusAndEventXCBR}
  */
-public  final class StatusAndEventXCBR extends
+public final class StatusAndEventXCBR extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.StatusAndEventXCBR)
     StatusAndEventXCBROrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private StatusAndEventXCBR() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new StatusAndEventXCBR();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -74,14 +80,66 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 26: {
-            openfmb.commonmodule.StatusDPS.Builder subBuilder = null;
+            openfmb.commonmodule.PhaseDPS.Builder subBuilder = null;
             if (pos_ != null) {
               subBuilder = pos_.toBuilder();
             }
-            pos_ = input.readMessage(openfmb.commonmodule.StatusDPS.parser(), extensionRegistry);
+            pos_ = input.readMessage(openfmb.commonmodule.PhaseDPS.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(pos_);
               pos_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 34: {
+            openfmb.commonmodule.ACD.Builder subBuilder = null;
+            if (protectionPickup_ != null) {
+              subBuilder = protectionPickup_.toBuilder();
+            }
+            protectionPickup_ = input.readMessage(openfmb.commonmodule.ACD.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(protectionPickup_);
+              protectionPickup_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 42: {
+            openfmb.commonmodule.StatusINS.Builder subBuilder = null;
+            if (protectionMode_ != null) {
+              subBuilder = protectionMode_.toBuilder();
+            }
+            protectionMode_ = input.readMessage(openfmb.commonmodule.StatusINS.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(protectionMode_);
+              protectionMode_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 50: {
+            openfmb.commonmodule.PhaseSPS.Builder subBuilder = null;
+            if (recloseEnabled_ != null) {
+              subBuilder = recloseEnabled_.toBuilder();
+            }
+            recloseEnabled_ = input.readMessage(openfmb.commonmodule.PhaseSPS.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(recloseEnabled_);
+              recloseEnabled_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 58: {
+            openfmb.commonmodule.PhaseRecloseAction.Builder subBuilder = null;
+            if (reclosingAction_ != null) {
+              subBuilder = reclosingAction_.toBuilder();
+            }
+            reclosingAction_ = input.readMessage(openfmb.commonmodule.PhaseRecloseAction.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(reclosingAction_);
+              reclosingAction_ = subBuilder.buildPartial();
             }
 
             break;
@@ -126,7 +184,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ != null;
   }
@@ -136,7 +196,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ == null ? openfmb.commonmodule.LogicalNodeForEventAndStatus.getDefaultInstance() : logicalNodeForEventAndStatus_;
   }
@@ -147,6 +209,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatusOrBuilder getLogicalNodeForEventAndStatusOrBuilder() {
     return getLogicalNodeForEventAndStatus();
   }
@@ -159,7 +222,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return Whether the dynamicTest field is set.
    */
+  @java.lang.Override
   public boolean hasDynamicTest() {
     return dynamicTest_ != null;
   }
@@ -169,7 +234,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return The dynamicTest.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest() {
     return dynamicTest_ == null ? openfmb.commonmodule.ENS_DynamicTestKind.getDefaultInstance() : dynamicTest_;
   }
@@ -180,19 +247,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENS_DynamicTestKindOrBuilder getDynamicTestOrBuilder() {
     return getDynamicTest();
   }
 
   public static final int POS_FIELD_NUMBER = 3;
-  private openfmb.commonmodule.StatusDPS pos_;
+  private openfmb.commonmodule.PhaseDPS pos_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 3;</code>
+   * @return Whether the pos field is set.
    */
+  @java.lang.Override
   public boolean hasPos() {
     return pos_ != null;
   }
@@ -201,20 +271,178 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 3;</code>
+   * @return The pos.
    */
-  public openfmb.commonmodule.StatusDPS getPos() {
-    return pos_ == null ? openfmb.commonmodule.StatusDPS.getDefaultInstance() : pos_;
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseDPS getPos() {
+    return pos_ == null ? openfmb.commonmodule.PhaseDPS.getDefaultInstance() : pos_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 3;</code>
    */
-  public openfmb.commonmodule.StatusDPSOrBuilder getPosOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseDPSOrBuilder getPosOrBuilder() {
     return getPos();
+  }
+
+  public static final int PROTECTIONPICKUP_FIELD_NUMBER = 4;
+  private openfmb.commonmodule.ACD protectionPickup_;
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+   * @return Whether the protectionPickup field is set.
+   */
+  @java.lang.Override
+  public boolean hasProtectionPickup() {
+    return protectionPickup_ != null;
+  }
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+   * @return The protectionPickup.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ACD getProtectionPickup() {
+    return protectionPickup_ == null ? openfmb.commonmodule.ACD.getDefaultInstance() : protectionPickup_;
+  }
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ACDOrBuilder getProtectionPickupOrBuilder() {
+    return getProtectionPickup();
+  }
+
+  public static final int PROTECTIONMODE_FIELD_NUMBER = 5;
+  private openfmb.commonmodule.StatusINS protectionMode_;
+  /**
+   * <pre>
+   * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+   * by a circuit segment service.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+   * @return Whether the protectionMode field is set.
+   */
+  @java.lang.Override
+  public boolean hasProtectionMode() {
+    return protectionMode_ != null;
+  }
+  /**
+   * <pre>
+   * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+   * by a circuit segment service.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+   * @return The protectionMode.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.StatusINS getProtectionMode() {
+    return protectionMode_ == null ? openfmb.commonmodule.StatusINS.getDefaultInstance() : protectionMode_;
+  }
+  /**
+   * <pre>
+   * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+   * by a circuit segment service.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.StatusINSOrBuilder getProtectionModeOrBuilder() {
+    return getProtectionMode();
+  }
+
+  public static final int RECLOSEENABLED_FIELD_NUMBER = 6;
+  private openfmb.commonmodule.PhaseSPS recloseEnabled_;
+  /**
+   * <pre>
+   * Reclose enabled
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+   * @return Whether the recloseEnabled field is set.
+   */
+  @java.lang.Override
+  public boolean hasRecloseEnabled() {
+    return recloseEnabled_ != null;
+  }
+  /**
+   * <pre>
+   * Reclose enabled
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+   * @return The recloseEnabled.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPS getRecloseEnabled() {
+    return recloseEnabled_ == null ? openfmb.commonmodule.PhaseSPS.getDefaultInstance() : recloseEnabled_;
+  }
+  /**
+   * <pre>
+   * Reclose enabled
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPSOrBuilder getRecloseEnabledOrBuilder() {
+    return getRecloseEnabled();
+  }
+
+  public static final int RECLOSINGACTION_FIELD_NUMBER = 7;
+  private openfmb.commonmodule.PhaseRecloseAction reclosingAction_;
+  /**
+   * <pre>
+   * Reclose mode such idle, cycling and lockout.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+   * @return Whether the reclosingAction field is set.
+   */
+  @java.lang.Override
+  public boolean hasReclosingAction() {
+    return reclosingAction_ != null;
+  }
+  /**
+   * <pre>
+   * Reclose mode such idle, cycling and lockout.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+   * @return The reclosingAction.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseRecloseAction getReclosingAction() {
+    return reclosingAction_ == null ? openfmb.commonmodule.PhaseRecloseAction.getDefaultInstance() : reclosingAction_;
+  }
+  /**
+   * <pre>
+   * Reclose mode such idle, cycling and lockout.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseRecloseActionOrBuilder getReclosingActionOrBuilder() {
+    return getReclosingAction();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -240,6 +468,18 @@ private static final long serialVersionUID = 0L;
     if (pos_ != null) {
       output.writeMessage(3, getPos());
     }
+    if (protectionPickup_ != null) {
+      output.writeMessage(4, getProtectionPickup());
+    }
+    if (protectionMode_ != null) {
+      output.writeMessage(5, getProtectionMode());
+    }
+    if (recloseEnabled_ != null) {
+      output.writeMessage(6, getRecloseEnabled());
+    }
+    if (reclosingAction_ != null) {
+      output.writeMessage(7, getReclosingAction());
+    }
     unknownFields.writeTo(output);
   }
 
@@ -260,6 +500,22 @@ private static final long serialVersionUID = 0L;
     if (pos_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getPos());
+    }
+    if (protectionPickup_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(4, getProtectionPickup());
+    }
+    if (protectionMode_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(5, getProtectionMode());
+    }
+    if (recloseEnabled_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(6, getRecloseEnabled());
+    }
+    if (reclosingAction_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(7, getReclosingAction());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -291,6 +547,26 @@ private static final long serialVersionUID = 0L;
       if (!getPos()
           .equals(other.getPos())) return false;
     }
+    if (hasProtectionPickup() != other.hasProtectionPickup()) return false;
+    if (hasProtectionPickup()) {
+      if (!getProtectionPickup()
+          .equals(other.getProtectionPickup())) return false;
+    }
+    if (hasProtectionMode() != other.hasProtectionMode()) return false;
+    if (hasProtectionMode()) {
+      if (!getProtectionMode()
+          .equals(other.getProtectionMode())) return false;
+    }
+    if (hasRecloseEnabled() != other.hasRecloseEnabled()) return false;
+    if (hasRecloseEnabled()) {
+      if (!getRecloseEnabled()
+          .equals(other.getRecloseEnabled())) return false;
+    }
+    if (hasReclosingAction() != other.hasReclosingAction()) return false;
+    if (hasReclosingAction()) {
+      if (!getReclosingAction()
+          .equals(other.getReclosingAction())) return false;
+    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -313,6 +589,22 @@ private static final long serialVersionUID = 0L;
     if (hasPos()) {
       hash = (37 * hash) + POS_FIELD_NUMBER;
       hash = (53 * hash) + getPos().hashCode();
+    }
+    if (hasProtectionPickup()) {
+      hash = (37 * hash) + PROTECTIONPICKUP_FIELD_NUMBER;
+      hash = (53 * hash) + getProtectionPickup().hashCode();
+    }
+    if (hasProtectionMode()) {
+      hash = (37 * hash) + PROTECTIONMODE_FIELD_NUMBER;
+      hash = (53 * hash) + getProtectionMode().hashCode();
+    }
+    if (hasRecloseEnabled()) {
+      hash = (37 * hash) + RECLOSEENABLED_FIELD_NUMBER;
+      hash = (53 * hash) + getRecloseEnabled().hashCode();
+    }
+    if (hasReclosingAction()) {
+      hash = (37 * hash) + RECLOSINGACTION_FIELD_NUMBER;
+      hash = (53 * hash) + getReclosingAction().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -470,6 +762,30 @@ private static final long serialVersionUID = 0L;
         pos_ = null;
         posBuilder_ = null;
       }
+      if (protectionPickupBuilder_ == null) {
+        protectionPickup_ = null;
+      } else {
+        protectionPickup_ = null;
+        protectionPickupBuilder_ = null;
+      }
+      if (protectionModeBuilder_ == null) {
+        protectionMode_ = null;
+      } else {
+        protectionMode_ = null;
+        protectionModeBuilder_ = null;
+      }
+      if (recloseEnabledBuilder_ == null) {
+        recloseEnabled_ = null;
+      } else {
+        recloseEnabled_ = null;
+        recloseEnabledBuilder_ = null;
+      }
+      if (reclosingActionBuilder_ == null) {
+        reclosingAction_ = null;
+      } else {
+        reclosingAction_ = null;
+        reclosingActionBuilder_ = null;
+      }
       return this;
     }
 
@@ -510,6 +826,26 @@ private static final long serialVersionUID = 0L;
         result.pos_ = pos_;
       } else {
         result.pos_ = posBuilder_.build();
+      }
+      if (protectionPickupBuilder_ == null) {
+        result.protectionPickup_ = protectionPickup_;
+      } else {
+        result.protectionPickup_ = protectionPickupBuilder_.build();
+      }
+      if (protectionModeBuilder_ == null) {
+        result.protectionMode_ = protectionMode_;
+      } else {
+        result.protectionMode_ = protectionModeBuilder_.build();
+      }
+      if (recloseEnabledBuilder_ == null) {
+        result.recloseEnabled_ = recloseEnabled_;
+      } else {
+        result.recloseEnabled_ = recloseEnabledBuilder_.build();
+      }
+      if (reclosingActionBuilder_ == null) {
+        result.reclosingAction_ = reclosingAction_;
+      } else {
+        result.reclosingAction_ = reclosingActionBuilder_.build();
       }
       onBuilt();
       return result;
@@ -568,6 +904,18 @@ private static final long serialVersionUID = 0L;
       if (other.hasPos()) {
         mergePos(other.getPos());
       }
+      if (other.hasProtectionPickup()) {
+        mergeProtectionPickup(other.getProtectionPickup());
+      }
+      if (other.hasProtectionMode()) {
+        mergeProtectionMode(other.getProtectionMode());
+      }
+      if (other.hasRecloseEnabled()) {
+        mergeRecloseEnabled(other.getRecloseEnabled());
+      }
+      if (other.hasReclosingAction()) {
+        mergeReclosingAction(other.getReclosingAction());
+      }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
       return this;
@@ -606,6 +954,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNodeForEventAndStatus field is set.
      */
     public boolean hasLogicalNodeForEventAndStatus() {
       return logicalNodeForEventAndStatusBuilder_ != null || logicalNodeForEventAndStatus_ != null;
@@ -616,6 +965,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNodeForEventAndStatus.
      */
     public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
       if (logicalNodeForEventAndStatusBuilder_ == null) {
@@ -759,6 +1109,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+     * @return Whether the dynamicTest field is set.
      */
     public boolean hasDynamicTest() {
       return dynamicTestBuilder_ != null || dynamicTest_ != null;
@@ -769,6 +1120,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+     * @return The dynamicTest.
      */
     public openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest() {
       if (dynamicTestBuilder_ == null) {
@@ -903,15 +1255,16 @@ private static final long serialVersionUID = 0L;
       return dynamicTestBuilder_;
     }
 
-    private openfmb.commonmodule.StatusDPS pos_;
+    private openfmb.commonmodule.PhaseDPS pos_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.StatusDPS, openfmb.commonmodule.StatusDPS.Builder, openfmb.commonmodule.StatusDPSOrBuilder> posBuilder_;
+        openfmb.commonmodule.PhaseDPS, openfmb.commonmodule.PhaseDPS.Builder, openfmb.commonmodule.PhaseDPSOrBuilder> posBuilder_;
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 3;</code>
+     * @return Whether the pos field is set.
      */
     public boolean hasPos() {
       return posBuilder_ != null || pos_ != null;
@@ -921,11 +1274,12 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 3;</code>
+     * @return The pos.
      */
-    public openfmb.commonmodule.StatusDPS getPos() {
+    public openfmb.commonmodule.PhaseDPS getPos() {
       if (posBuilder_ == null) {
-        return pos_ == null ? openfmb.commonmodule.StatusDPS.getDefaultInstance() : pos_;
+        return pos_ == null ? openfmb.commonmodule.PhaseDPS.getDefaultInstance() : pos_;
       } else {
         return posBuilder_.getMessage();
       }
@@ -935,9 +1289,9 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 3;</code>
      */
-    public Builder setPos(openfmb.commonmodule.StatusDPS value) {
+    public Builder setPos(openfmb.commonmodule.PhaseDPS value) {
       if (posBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -955,10 +1309,10 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 3;</code>
      */
     public Builder setPos(
-        openfmb.commonmodule.StatusDPS.Builder builderForValue) {
+        openfmb.commonmodule.PhaseDPS.Builder builderForValue) {
       if (posBuilder_ == null) {
         pos_ = builderForValue.build();
         onChanged();
@@ -973,13 +1327,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 3;</code>
      */
-    public Builder mergePos(openfmb.commonmodule.StatusDPS value) {
+    public Builder mergePos(openfmb.commonmodule.PhaseDPS value) {
       if (posBuilder_ == null) {
         if (pos_ != null) {
           pos_ =
-            openfmb.commonmodule.StatusDPS.newBuilder(pos_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.PhaseDPS.newBuilder(pos_).mergeFrom(value).buildPartial();
         } else {
           pos_ = value;
         }
@@ -995,7 +1349,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 3;</code>
      */
     public Builder clearPos() {
       if (posBuilder_ == null) {
@@ -1013,9 +1367,9 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 3;</code>
      */
-    public openfmb.commonmodule.StatusDPS.Builder getPosBuilder() {
+    public openfmb.commonmodule.PhaseDPS.Builder getPosBuilder() {
       
       onChanged();
       return getPosFieldBuilder().getBuilder();
@@ -1025,14 +1379,14 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 3;</code>
      */
-    public openfmb.commonmodule.StatusDPSOrBuilder getPosOrBuilder() {
+    public openfmb.commonmodule.PhaseDPSOrBuilder getPosOrBuilder() {
       if (posBuilder_ != null) {
         return posBuilder_.getMessageOrBuilder();
       } else {
         return pos_ == null ?
-            openfmb.commonmodule.StatusDPS.getDefaultInstance() : pos_;
+            openfmb.commonmodule.PhaseDPS.getDefaultInstance() : pos_;
       }
     }
     /**
@@ -1040,20 +1394,649 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.StatusDPS, openfmb.commonmodule.StatusDPS.Builder, openfmb.commonmodule.StatusDPSOrBuilder> 
+        openfmb.commonmodule.PhaseDPS, openfmb.commonmodule.PhaseDPS.Builder, openfmb.commonmodule.PhaseDPSOrBuilder> 
         getPosFieldBuilder() {
       if (posBuilder_ == null) {
         posBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.StatusDPS, openfmb.commonmodule.StatusDPS.Builder, openfmb.commonmodule.StatusDPSOrBuilder>(
+            openfmb.commonmodule.PhaseDPS, openfmb.commonmodule.PhaseDPS.Builder, openfmb.commonmodule.PhaseDPSOrBuilder>(
                 getPos(),
                 getParentForChildren(),
                 isClean());
         pos_ = null;
       }
       return posBuilder_;
+    }
+
+    private openfmb.commonmodule.ACD protectionPickup_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ACD, openfmb.commonmodule.ACD.Builder, openfmb.commonmodule.ACDOrBuilder> protectionPickupBuilder_;
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+     * @return Whether the protectionPickup field is set.
+     */
+    public boolean hasProtectionPickup() {
+      return protectionPickupBuilder_ != null || protectionPickup_ != null;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+     * @return The protectionPickup.
+     */
+    public openfmb.commonmodule.ACD getProtectionPickup() {
+      if (protectionPickupBuilder_ == null) {
+        return protectionPickup_ == null ? openfmb.commonmodule.ACD.getDefaultInstance() : protectionPickup_;
+      } else {
+        return protectionPickupBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+     */
+    public Builder setProtectionPickup(openfmb.commonmodule.ACD value) {
+      if (protectionPickupBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        protectionPickup_ = value;
+        onChanged();
+      } else {
+        protectionPickupBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+     */
+    public Builder setProtectionPickup(
+        openfmb.commonmodule.ACD.Builder builderForValue) {
+      if (protectionPickupBuilder_ == null) {
+        protectionPickup_ = builderForValue.build();
+        onChanged();
+      } else {
+        protectionPickupBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+     */
+    public Builder mergeProtectionPickup(openfmb.commonmodule.ACD value) {
+      if (protectionPickupBuilder_ == null) {
+        if (protectionPickup_ != null) {
+          protectionPickup_ =
+            openfmb.commonmodule.ACD.newBuilder(protectionPickup_).mergeFrom(value).buildPartial();
+        } else {
+          protectionPickup_ = value;
+        }
+        onChanged();
+      } else {
+        protectionPickupBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+     */
+    public Builder clearProtectionPickup() {
+      if (protectionPickupBuilder_ == null) {
+        protectionPickup_ = null;
+        onChanged();
+      } else {
+        protectionPickup_ = null;
+        protectionPickupBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+     */
+    public openfmb.commonmodule.ACD.Builder getProtectionPickupBuilder() {
+      
+      onChanged();
+      return getProtectionPickupFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+     */
+    public openfmb.commonmodule.ACDOrBuilder getProtectionPickupOrBuilder() {
+      if (protectionPickupBuilder_ != null) {
+        return protectionPickupBuilder_.getMessageOrBuilder();
+      } else {
+        return protectionPickup_ == null ?
+            openfmb.commonmodule.ACD.getDefaultInstance() : protectionPickup_;
+      }
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ACD, openfmb.commonmodule.ACD.Builder, openfmb.commonmodule.ACDOrBuilder> 
+        getProtectionPickupFieldBuilder() {
+      if (protectionPickupBuilder_ == null) {
+        protectionPickupBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ACD, openfmb.commonmodule.ACD.Builder, openfmb.commonmodule.ACDOrBuilder>(
+                getProtectionPickup(),
+                getParentForChildren(),
+                isClean());
+        protectionPickup_ = null;
+      }
+      return protectionPickupBuilder_;
+    }
+
+    private openfmb.commonmodule.StatusINS protectionMode_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.StatusINS, openfmb.commonmodule.StatusINS.Builder, openfmb.commonmodule.StatusINSOrBuilder> protectionModeBuilder_;
+    /**
+     * <pre>
+     * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+     * by a circuit segment service.
+     * </pre>
+     *
+     * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+     * @return Whether the protectionMode field is set.
+     */
+    public boolean hasProtectionMode() {
+      return protectionModeBuilder_ != null || protectionMode_ != null;
+    }
+    /**
+     * <pre>
+     * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+     * by a circuit segment service.
+     * </pre>
+     *
+     * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+     * @return The protectionMode.
+     */
+    public openfmb.commonmodule.StatusINS getProtectionMode() {
+      if (protectionModeBuilder_ == null) {
+        return protectionMode_ == null ? openfmb.commonmodule.StatusINS.getDefaultInstance() : protectionMode_;
+      } else {
+        return protectionModeBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+     * by a circuit segment service.
+     * </pre>
+     *
+     * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+     */
+    public Builder setProtectionMode(openfmb.commonmodule.StatusINS value) {
+      if (protectionModeBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        protectionMode_ = value;
+        onChanged();
+      } else {
+        protectionModeBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+     * by a circuit segment service.
+     * </pre>
+     *
+     * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+     */
+    public Builder setProtectionMode(
+        openfmb.commonmodule.StatusINS.Builder builderForValue) {
+      if (protectionModeBuilder_ == null) {
+        protectionMode_ = builderForValue.build();
+        onChanged();
+      } else {
+        protectionModeBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+     * by a circuit segment service.
+     * </pre>
+     *
+     * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+     */
+    public Builder mergeProtectionMode(openfmb.commonmodule.StatusINS value) {
+      if (protectionModeBuilder_ == null) {
+        if (protectionMode_ != null) {
+          protectionMode_ =
+            openfmb.commonmodule.StatusINS.newBuilder(protectionMode_).mergeFrom(value).buildPartial();
+        } else {
+          protectionMode_ = value;
+        }
+        onChanged();
+      } else {
+        protectionModeBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+     * by a circuit segment service.
+     * </pre>
+     *
+     * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+     */
+    public Builder clearProtectionMode() {
+      if (protectionModeBuilder_ == null) {
+        protectionMode_ = null;
+        onChanged();
+      } else {
+        protectionMode_ = null;
+        protectionModeBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+     * by a circuit segment service.
+     * </pre>
+     *
+     * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+     */
+    public openfmb.commonmodule.StatusINS.Builder getProtectionModeBuilder() {
+      
+      onChanged();
+      return getProtectionModeFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+     * by a circuit segment service.
+     * </pre>
+     *
+     * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+     */
+    public openfmb.commonmodule.StatusINSOrBuilder getProtectionModeOrBuilder() {
+      if (protectionModeBuilder_ != null) {
+        return protectionModeBuilder_.getMessageOrBuilder();
+      } else {
+        return protectionMode_ == null ?
+            openfmb.commonmodule.StatusINS.getDefaultInstance() : protectionMode_;
+      }
+    }
+    /**
+     * <pre>
+     * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+     * by a circuit segment service.
+     * </pre>
+     *
+     * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.StatusINS, openfmb.commonmodule.StatusINS.Builder, openfmb.commonmodule.StatusINSOrBuilder> 
+        getProtectionModeFieldBuilder() {
+      if (protectionModeBuilder_ == null) {
+        protectionModeBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.StatusINS, openfmb.commonmodule.StatusINS.Builder, openfmb.commonmodule.StatusINSOrBuilder>(
+                getProtectionMode(),
+                getParentForChildren(),
+                isClean());
+        protectionMode_ = null;
+      }
+      return protectionModeBuilder_;
+    }
+
+    private openfmb.commonmodule.PhaseSPS recloseEnabled_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseSPS, openfmb.commonmodule.PhaseSPS.Builder, openfmb.commonmodule.PhaseSPSOrBuilder> recloseEnabledBuilder_;
+    /**
+     * <pre>
+     * Reclose enabled
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+     * @return Whether the recloseEnabled field is set.
+     */
+    public boolean hasRecloseEnabled() {
+      return recloseEnabledBuilder_ != null || recloseEnabled_ != null;
+    }
+    /**
+     * <pre>
+     * Reclose enabled
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+     * @return The recloseEnabled.
+     */
+    public openfmb.commonmodule.PhaseSPS getRecloseEnabled() {
+      if (recloseEnabledBuilder_ == null) {
+        return recloseEnabled_ == null ? openfmb.commonmodule.PhaseSPS.getDefaultInstance() : recloseEnabled_;
+      } else {
+        return recloseEnabledBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Reclose enabled
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+     */
+    public Builder setRecloseEnabled(openfmb.commonmodule.PhaseSPS value) {
+      if (recloseEnabledBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        recloseEnabled_ = value;
+        onChanged();
+      } else {
+        recloseEnabledBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Reclose enabled
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+     */
+    public Builder setRecloseEnabled(
+        openfmb.commonmodule.PhaseSPS.Builder builderForValue) {
+      if (recloseEnabledBuilder_ == null) {
+        recloseEnabled_ = builderForValue.build();
+        onChanged();
+      } else {
+        recloseEnabledBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Reclose enabled
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+     */
+    public Builder mergeRecloseEnabled(openfmb.commonmodule.PhaseSPS value) {
+      if (recloseEnabledBuilder_ == null) {
+        if (recloseEnabled_ != null) {
+          recloseEnabled_ =
+            openfmb.commonmodule.PhaseSPS.newBuilder(recloseEnabled_).mergeFrom(value).buildPartial();
+        } else {
+          recloseEnabled_ = value;
+        }
+        onChanged();
+      } else {
+        recloseEnabledBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Reclose enabled
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+     */
+    public Builder clearRecloseEnabled() {
+      if (recloseEnabledBuilder_ == null) {
+        recloseEnabled_ = null;
+        onChanged();
+      } else {
+        recloseEnabled_ = null;
+        recloseEnabledBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Reclose enabled
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+     */
+    public openfmb.commonmodule.PhaseSPS.Builder getRecloseEnabledBuilder() {
+      
+      onChanged();
+      return getRecloseEnabledFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Reclose enabled
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+     */
+    public openfmb.commonmodule.PhaseSPSOrBuilder getRecloseEnabledOrBuilder() {
+      if (recloseEnabledBuilder_ != null) {
+        return recloseEnabledBuilder_.getMessageOrBuilder();
+      } else {
+        return recloseEnabled_ == null ?
+            openfmb.commonmodule.PhaseSPS.getDefaultInstance() : recloseEnabled_;
+      }
+    }
+    /**
+     * <pre>
+     * Reclose enabled
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseSPS, openfmb.commonmodule.PhaseSPS.Builder, openfmb.commonmodule.PhaseSPSOrBuilder> 
+        getRecloseEnabledFieldBuilder() {
+      if (recloseEnabledBuilder_ == null) {
+        recloseEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.PhaseSPS, openfmb.commonmodule.PhaseSPS.Builder, openfmb.commonmodule.PhaseSPSOrBuilder>(
+                getRecloseEnabled(),
+                getParentForChildren(),
+                isClean());
+        recloseEnabled_ = null;
+      }
+      return recloseEnabledBuilder_;
+    }
+
+    private openfmb.commonmodule.PhaseRecloseAction reclosingAction_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseRecloseAction, openfmb.commonmodule.PhaseRecloseAction.Builder, openfmb.commonmodule.PhaseRecloseActionOrBuilder> reclosingActionBuilder_;
+    /**
+     * <pre>
+     * Reclose mode such idle, cycling and lockout.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+     * @return Whether the reclosingAction field is set.
+     */
+    public boolean hasReclosingAction() {
+      return reclosingActionBuilder_ != null || reclosingAction_ != null;
+    }
+    /**
+     * <pre>
+     * Reclose mode such idle, cycling and lockout.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+     * @return The reclosingAction.
+     */
+    public openfmb.commonmodule.PhaseRecloseAction getReclosingAction() {
+      if (reclosingActionBuilder_ == null) {
+        return reclosingAction_ == null ? openfmb.commonmodule.PhaseRecloseAction.getDefaultInstance() : reclosingAction_;
+      } else {
+        return reclosingActionBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Reclose mode such idle, cycling and lockout.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+     */
+    public Builder setReclosingAction(openfmb.commonmodule.PhaseRecloseAction value) {
+      if (reclosingActionBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        reclosingAction_ = value;
+        onChanged();
+      } else {
+        reclosingActionBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Reclose mode such idle, cycling and lockout.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+     */
+    public Builder setReclosingAction(
+        openfmb.commonmodule.PhaseRecloseAction.Builder builderForValue) {
+      if (reclosingActionBuilder_ == null) {
+        reclosingAction_ = builderForValue.build();
+        onChanged();
+      } else {
+        reclosingActionBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Reclose mode such idle, cycling and lockout.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+     */
+    public Builder mergeReclosingAction(openfmb.commonmodule.PhaseRecloseAction value) {
+      if (reclosingActionBuilder_ == null) {
+        if (reclosingAction_ != null) {
+          reclosingAction_ =
+            openfmb.commonmodule.PhaseRecloseAction.newBuilder(reclosingAction_).mergeFrom(value).buildPartial();
+        } else {
+          reclosingAction_ = value;
+        }
+        onChanged();
+      } else {
+        reclosingActionBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Reclose mode such idle, cycling and lockout.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+     */
+    public Builder clearReclosingAction() {
+      if (reclosingActionBuilder_ == null) {
+        reclosingAction_ = null;
+        onChanged();
+      } else {
+        reclosingAction_ = null;
+        reclosingActionBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Reclose mode such idle, cycling and lockout.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+     */
+    public openfmb.commonmodule.PhaseRecloseAction.Builder getReclosingActionBuilder() {
+      
+      onChanged();
+      return getReclosingActionFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Reclose mode such idle, cycling and lockout.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+     */
+    public openfmb.commonmodule.PhaseRecloseActionOrBuilder getReclosingActionOrBuilder() {
+      if (reclosingActionBuilder_ != null) {
+        return reclosingActionBuilder_.getMessageOrBuilder();
+      } else {
+        return reclosingAction_ == null ?
+            openfmb.commonmodule.PhaseRecloseAction.getDefaultInstance() : reclosingAction_;
+      }
+    }
+    /**
+     * <pre>
+     * Reclose mode such idle, cycling and lockout.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseRecloseAction, openfmb.commonmodule.PhaseRecloseAction.Builder, openfmb.commonmodule.PhaseRecloseActionOrBuilder> 
+        getReclosingActionFieldBuilder() {
+      if (reclosingActionBuilder_ == null) {
+        reclosingActionBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.PhaseRecloseAction, openfmb.commonmodule.PhaseRecloseAction.Builder, openfmb.commonmodule.PhaseRecloseActionOrBuilder>(
+                getReclosingAction(),
+                getParentForChildren(),
+                isClean());
+        reclosingAction_ = null;
+      }
+      return reclosingActionBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

@@ -15,71 +15,87 @@ public enum DynamicTestKind
     implements com.google.protobuf.ProtocolMessageEnum {
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>DynamicTestKind_UNDEFINED = 0;</code>
+   */
+  DynamicTestKind_UNDEFINED(0),
+  /**
+   * <pre>
    * None
    * </pre>
    *
-   * <code>DynamicTestKind_none = 0;</code>
+   * <code>DynamicTestKind_none = 1;</code>
    */
-  DynamicTestKind_none(0),
+  DynamicTestKind_none(1),
   /**
    * <pre>
    * Testing status
    * </pre>
    *
-   * <code>DynamicTestKind_testing = 1;</code>
+   * <code>DynamicTestKind_testing = 2;</code>
    */
-  DynamicTestKind_testing(1),
+  DynamicTestKind_testing(2),
   /**
    * <pre>
    * Operating status
    * </pre>
    *
-   * <code>DynamicTestKind_operating = 2;</code>
+   * <code>DynamicTestKind_operating = 3;</code>
    */
-  DynamicTestKind_operating(2),
+  DynamicTestKind_operating(3),
   /**
    * <pre>
    * Failed status
    * </pre>
    *
-   * <code>DynamicTestKind_failed = 3;</code>
+   * <code>DynamicTestKind_failed = 4;</code>
    */
-  DynamicTestKind_failed(3),
+  DynamicTestKind_failed(4),
   UNRECOGNIZED(-1),
   ;
 
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>DynamicTestKind_UNDEFINED = 0;</code>
+   */
+  public static final int DynamicTestKind_UNDEFINED_VALUE = 0;
+  /**
+   * <pre>
    * None
    * </pre>
    *
-   * <code>DynamicTestKind_none = 0;</code>
+   * <code>DynamicTestKind_none = 1;</code>
    */
-  public static final int DynamicTestKind_none_VALUE = 0;
+  public static final int DynamicTestKind_none_VALUE = 1;
   /**
    * <pre>
    * Testing status
    * </pre>
    *
-   * <code>DynamicTestKind_testing = 1;</code>
+   * <code>DynamicTestKind_testing = 2;</code>
    */
-  public static final int DynamicTestKind_testing_VALUE = 1;
+  public static final int DynamicTestKind_testing_VALUE = 2;
   /**
    * <pre>
    * Operating status
    * </pre>
    *
-   * <code>DynamicTestKind_operating = 2;</code>
+   * <code>DynamicTestKind_operating = 3;</code>
    */
-  public static final int DynamicTestKind_operating_VALUE = 2;
+  public static final int DynamicTestKind_operating_VALUE = 3;
   /**
    * <pre>
    * Failed status
    * </pre>
    *
-   * <code>DynamicTestKind_failed = 3;</code>
+   * <code>DynamicTestKind_failed = 4;</code>
    */
-  public static final int DynamicTestKind_failed_VALUE = 3;
+  public static final int DynamicTestKind_failed_VALUE = 4;
 
 
   public final int getNumber() {
@@ -91,6 +107,8 @@ public enum DynamicTestKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -98,12 +116,17 @@ public enum DynamicTestKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static DynamicTestKind forNumber(int value) {
     switch (value) {
-      case 0: return DynamicTestKind_none;
-      case 1: return DynamicTestKind_testing;
-      case 2: return DynamicTestKind_operating;
-      case 3: return DynamicTestKind_failed;
+      case 0: return DynamicTestKind_UNDEFINED;
+      case 1: return DynamicTestKind_none;
+      case 2: return DynamicTestKind_testing;
+      case 3: return DynamicTestKind_operating;
+      case 4: return DynamicTestKind_failed;
       default: return null;
     }
   }
@@ -122,6 +145,10 @@ public enum DynamicTestKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -130,7 +157,7 @@ public enum DynamicTestKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(12);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(14);
   }
 
   private static final DynamicTestKind[] VALUES = values();

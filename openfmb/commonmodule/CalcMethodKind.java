@@ -98,6 +98,8 @@ public enum CalcMethodKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -105,6 +107,10 @@ public enum CalcMethodKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static CalcMethodKind forNumber(int value) {
     switch (value) {
       case 0: return CalcMethodKind_UNDEFINED;
@@ -129,6 +135,10 @@ public enum CalcMethodKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -137,7 +147,7 @@ public enum CalcMethodKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(7);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(9);
   }
 
   private static final CalcMethodKind[] VALUES = values();

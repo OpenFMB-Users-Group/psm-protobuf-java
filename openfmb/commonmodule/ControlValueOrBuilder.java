@@ -13,6 +13,7 @@ public interface ControlValueOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
   boolean hasIdentifiedObject();
   /**
@@ -21,6 +22,7 @@ public interface ControlValueOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
   openfmb.commonmodule.IdentifiedObject getIdentifiedObject();
   /**
@@ -34,32 +36,61 @@ public interface ControlValueOrBuilder extends
 
   /**
    * <pre>
-   * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-   * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-   * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+   * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+   * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+   * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
    * </pre>
    *
-   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * <code>.google.protobuf.BoolValue modBlk = 3;</code>
+   * @return Whether the modBlk field is set.
    */
   boolean hasModBlk();
   /**
    * <pre>
-   * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-   * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-   * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+   * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+   * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+   * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
    * </pre>
    *
-   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * <code>.google.protobuf.BoolValue modBlk = 3;</code>
+   * @return The modBlk.
    */
   com.google.protobuf.BoolValue getModBlk();
   /**
    * <pre>
-   * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-   * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-   * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+   * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+   * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+   * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
    * </pre>
    *
-   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * <code>.google.protobuf.BoolValue modBlk = 3;</code>
    */
   com.google.protobuf.BoolValueOrBuilder getModBlkOrBuilder();
+
+  /**
+   * <pre>
+   * If true, reset the device before executing any other controls.
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue reset = 4;</code>
+   * @return Whether the reset field is set.
+   */
+  boolean hasReset();
+  /**
+   * <pre>
+   * If true, reset the device before executing any other controls.
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue reset = 4;</code>
+   * @return The reset.
+   */
+  com.google.protobuf.BoolValue getReset();
+  /**
+   * <pre>
+   * If true, reset the device before executing any other controls.
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue reset = 4;</code>
+   */
+  com.google.protobuf.BoolValueOrBuilder getResetOrBuilder();
 }

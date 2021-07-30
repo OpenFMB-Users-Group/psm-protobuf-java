@@ -15,13 +15,21 @@ public enum ValidityKind
     implements com.google.protobuf.ProtocolMessageEnum {
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>ValidityKind_UNDEFINED = 0;</code>
+   */
+  ValidityKind_UNDEFINED(0),
+  /**
+   * <pre>
    * Supervision function has detected no abnormal condition of either the acquisition function or
    * the information source.
    * </pre>
    *
-   * <code>ValidityKind_good = 0;</code>
+   * <code>ValidityKind_good = 1;</code>
    */
-  ValidityKind_good(0),
+  ValidityKind_good(1),
   /**
    * <pre>
    * Supervision function has detected an abnormal condition of the acquisition function or the
@@ -31,38 +39,46 @@ public enum ValidityKind
    * information as invalid.
    * </pre>
    *
-   * <code>ValidityKind_invalid = 1;</code>
+   * <code>ValidityKind_invalid = 2;</code>
    */
-  ValidityKind_invalid(1),
+  ValidityKind_invalid(2),
   /**
    * <pre>
    * Reserved
    * </pre>
    *
-   * <code>ValidityKind_reserved = 2;</code>
+   * <code>ValidityKind_reserved = 3;</code>
    */
-  ValidityKind_reserved(2),
+  ValidityKind_reserved(3),
   /**
    * <pre>
    * Supervision function has detected any abnormal behaviour. However, the value could still be
    * valid. It is client's responsibility to determine whether the values should be used.
    * </pre>
    *
-   * <code>ValidityKind_questionable = 3;</code>
+   * <code>ValidityKind_questionable = 4;</code>
    */
-  ValidityKind_questionable(3),
+  ValidityKind_questionable(4),
   UNRECOGNIZED(-1),
   ;
 
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>ValidityKind_UNDEFINED = 0;</code>
+   */
+  public static final int ValidityKind_UNDEFINED_VALUE = 0;
+  /**
+   * <pre>
    * Supervision function has detected no abnormal condition of either the acquisition function or
    * the information source.
    * </pre>
    *
-   * <code>ValidityKind_good = 0;</code>
+   * <code>ValidityKind_good = 1;</code>
    */
-  public static final int ValidityKind_good_VALUE = 0;
+  public static final int ValidityKind_good_VALUE = 1;
   /**
    * <pre>
    * Supervision function has detected an abnormal condition of the acquisition function or the
@@ -72,26 +88,26 @@ public enum ValidityKind
    * information as invalid.
    * </pre>
    *
-   * <code>ValidityKind_invalid = 1;</code>
+   * <code>ValidityKind_invalid = 2;</code>
    */
-  public static final int ValidityKind_invalid_VALUE = 1;
+  public static final int ValidityKind_invalid_VALUE = 2;
   /**
    * <pre>
    * Reserved
    * </pre>
    *
-   * <code>ValidityKind_reserved = 2;</code>
+   * <code>ValidityKind_reserved = 3;</code>
    */
-  public static final int ValidityKind_reserved_VALUE = 2;
+  public static final int ValidityKind_reserved_VALUE = 3;
   /**
    * <pre>
    * Supervision function has detected any abnormal behaviour. However, the value could still be
    * valid. It is client's responsibility to determine whether the values should be used.
    * </pre>
    *
-   * <code>ValidityKind_questionable = 3;</code>
+   * <code>ValidityKind_questionable = 4;</code>
    */
-  public static final int ValidityKind_questionable_VALUE = 3;
+  public static final int ValidityKind_questionable_VALUE = 4;
 
 
   public final int getNumber() {
@@ -103,6 +119,8 @@ public enum ValidityKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -110,12 +128,17 @@ public enum ValidityKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static ValidityKind forNumber(int value) {
     switch (value) {
-      case 0: return ValidityKind_good;
-      case 1: return ValidityKind_invalid;
-      case 2: return ValidityKind_reserved;
-      case 3: return ValidityKind_questionable;
+      case 0: return ValidityKind_UNDEFINED;
+      case 1: return ValidityKind_good;
+      case 2: return ValidityKind_invalid;
+      case 3: return ValidityKind_reserved;
+      case 4: return ValidityKind_questionable;
       default: return null;
     }
   }
@@ -134,6 +157,10 @@ public enum ValidityKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -142,7 +169,7 @@ public enum ValidityKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(3);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(5);
   }
 
   private static final ValidityKind[] VALUES = values();

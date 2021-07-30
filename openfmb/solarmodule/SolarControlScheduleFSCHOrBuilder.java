@@ -13,6 +13,7 @@ public interface SolarControlScheduleFSCHOrBuilder extends
    * </pre>
    *
    * <code>.solarmodule.SolarCSG ValDCSG = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the valDCSG field is set.
    */
   boolean hasValDCSG();
   /**
@@ -21,6 +22,7 @@ public interface SolarControlScheduleFSCHOrBuilder extends
    * </pre>
    *
    * <code>.solarmodule.SolarCSG ValDCSG = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The valDCSG.
    */
   openfmb.solarmodule.SolarCSG getValDCSG();
   /**

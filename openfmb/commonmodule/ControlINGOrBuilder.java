@@ -13,6 +13,7 @@ public interface ControlINGOrBuilder extends
    * </pre>
    *
    * <code>int32 setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The setVal.
    */
   int getSetVal();
 
@@ -22,6 +23,7 @@ public interface ControlINGOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Unit units = 2;</code>
+   * @return Whether the units field is set.
    */
   boolean hasUnits();
   /**
@@ -30,6 +32,7 @@ public interface ControlINGOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Unit units = 2;</code>
+   * @return The units.
    */
   openfmb.commonmodule.Unit getUnits();
   /**

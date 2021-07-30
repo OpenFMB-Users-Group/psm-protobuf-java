@@ -13,6 +13,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue baseShavingLimit = 1;</code>
+   * @return Whether the baseShavingLimit field is set.
    */
   boolean hasBaseShavingLimit();
   /**
@@ -21,6 +22,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue baseShavingLimit = 1;</code>
+   * @return The baseShavingLimit.
    */
   com.google.protobuf.FloatValue getBaseShavingLimit();
   /**
@@ -38,6 +40,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue peakShavingCtl = 2;</code>
+   * @return Whether the peakShavingCtl field is set.
    */
   boolean hasPeakShavingCtl();
   /**
@@ -46,6 +49,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue peakShavingCtl = 2;</code>
+   * @return The peakShavingCtl.
    */
   com.google.protobuf.BoolValue getPeakShavingCtl();
   /**
@@ -64,6 +68,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue peakShavingLimit = 3;</code>
+   * @return Whether the peakShavingLimit field is set.
    */
   boolean hasPeakShavingLimit();
   /**
@@ -73,6 +78,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue peakShavingLimit = 3;</code>
+   * @return The peakShavingLimit.
    */
   com.google.protobuf.FloatValue getPeakShavingLimit();
   /**
@@ -92,6 +98,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedHighLimit = 4;</code>
+   * @return Whether the socManagementAllowedHighLimit field is set.
    */
   boolean hasSocManagementAllowedHighLimit();
   /**
@@ -101,6 +108,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedHighLimit = 4;</code>
+   * @return The socManagementAllowedHighLimit.
    */
   com.google.protobuf.FloatValue getSocManagementAllowedHighLimit();
   /**
@@ -120,6 +128,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedLowLimit = 5;</code>
+   * @return Whether the socManagementAllowedLowLimit field is set.
    */
   boolean hasSocManagementAllowedLowLimit();
   /**
@@ -129,6 +138,7 @@ public interface PeakShavingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedLowLimit = 5;</code>
+   * @return The socManagementAllowedLowLimit.
    */
   com.google.protobuf.FloatValue getSocManagementAllowedLowLimit();
   /**

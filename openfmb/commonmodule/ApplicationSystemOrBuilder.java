@@ -13,6 +13,7 @@ public interface ApplicationSystemOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.NamedObject namedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the namedObject field is set.
    */
   boolean hasNamedObject();
   /**
@@ -21,6 +22,7 @@ public interface ApplicationSystemOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.NamedObject namedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The namedObject.
    */
   openfmb.commonmodule.NamedObject getNamedObject();
   /**
@@ -38,6 +40,7 @@ public interface ApplicationSystemOrBuilder extends
    * </pre>
    *
    * <code>string mRID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_uuid) = true];</code>
+   * @return The mRID.
    */
   java.lang.String getMRID();
   /**
@@ -46,6 +49,7 @@ public interface ApplicationSystemOrBuilder extends
    * </pre>
    *
    * <code>string mRID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_uuid) = true];</code>
+   * @return The bytes for mRID.
    */
   com.google.protobuf.ByteString
       getMRIDBytes();

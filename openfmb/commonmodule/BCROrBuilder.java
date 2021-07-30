@@ -14,6 +14,7 @@ public interface BCROrBuilder extends
    * </pre>
    *
    * <code>int64 actVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The actVal.
    */
   long getActVal();
 
@@ -22,7 +23,8 @@ public interface BCROrBuilder extends
    * Quality of the values in 'actVal', 'frVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
+   * @return Whether the q field is set.
    */
   boolean hasQ();
   /**
@@ -30,7 +32,8 @@ public interface BCROrBuilder extends
    * Quality of the values in 'actVal', 'frVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
+   * @return The q.
    */
   openfmb.commonmodule.Quality getQ();
   /**
@@ -38,7 +41,7 @@ public interface BCROrBuilder extends
    * Quality of the values in 'actVal', 'frVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
    */
   openfmb.commonmodule.QualityOrBuilder getQOrBuilder();
 
@@ -47,7 +50,8 @@ public interface BCROrBuilder extends
    * Timestamp of the last change of value in 'actVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
   boolean hasT();
   /**
@@ -55,7 +59,8 @@ public interface BCROrBuilder extends
    * Timestamp of the last change of value in 'actVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
   openfmb.commonmodule.Timestamp getT();
   /**
@@ -63,32 +68,7 @@ public interface BCROrBuilder extends
    * Timestamp of the last change of value in 'actVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
    */
   openfmb.commonmodule.TimestampOrBuilder getTOrBuilder();
-
-  /**
-   * <pre>
-   * Unit for value in 'pulsQty'.
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-   */
-  boolean hasUnits();
-  /**
-   * <pre>
-   * Unit for value in 'pulsQty'.
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-   */
-  openfmb.commonmodule.Optional_UnitSymbolKind getUnits();
-  /**
-   * <pre>
-   * Unit for value in 'pulsQty'.
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-   */
-  openfmb.commonmodule.Optional_UnitSymbolKindOrBuilder getUnitsOrBuilder();
 }

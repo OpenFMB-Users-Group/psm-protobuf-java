@@ -13,6 +13,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
   boolean hasLogicalNodeForEventAndStatus();
   /**
@@ -21,6 +22,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
   openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus();
   /**
@@ -38,6 +40,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatHi = 2;</code>
+   * @return Whether the batHi field is set.
    */
   boolean hasBatHi();
   /**
@@ -46,6 +49,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatHi = 2;</code>
+   * @return The batHi.
    */
   openfmb.commonmodule.StatusSPS getBatHi();
   /**
@@ -63,6 +67,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatLo = 3;</code>
+   * @return Whether the batLo field is set.
    */
   boolean hasBatLo();
   /**
@@ -71,6 +76,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatLo = 3;</code>
+   * @return The batLo.
    */
   openfmb.commonmodule.StatusSPS getBatLo();
   /**
@@ -88,6 +94,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatSt = 4;</code>
+   * @return Whether the batSt field is set.
    */
   boolean hasBatSt();
   /**
@@ -96,6 +103,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatSt = 4;</code>
+   * @return The batSt.
    */
   openfmb.commonmodule.StatusSPS getBatSt();
   /**
@@ -113,6 +121,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.MV Soc = 5;</code>
+   * @return Whether the soc field is set.
    */
   boolean hasSoc();
   /**
@@ -121,6 +130,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.MV Soc = 5;</code>
+   * @return The soc.
    */
   openfmb.commonmodule.MV getSoc();
   /**
@@ -138,6 +148,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS Stdby = 6;</code>
+   * @return Whether the stdby field is set.
    */
   boolean hasStdby();
   /**
@@ -146,6 +157,7 @@ public interface EssEventZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS Stdby = 6;</code>
+   * @return The stdby.
    */
   openfmb.commonmodule.StatusSPS getStdby();
   /**

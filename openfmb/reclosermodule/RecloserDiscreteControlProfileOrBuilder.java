@@ -13,6 +13,7 @@ public interface RecloserDiscreteControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlMessageInfo field is set.
    */
   boolean hasControlMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface RecloserDiscreteControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlMessageInfo.
    */
   openfmb.commonmodule.ControlMessageInfo getControlMessageInfo();
   /**
@@ -37,32 +39,8 @@ public interface RecloserDiscreteControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.reclosermodule.Recloser recloser = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.Recloser recloser = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the recloser field is set.
    */
   boolean hasRecloser();
   /**
@@ -70,7 +48,8 @@ public interface RecloserDiscreteControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.Recloser recloser = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.Recloser recloser = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The recloser.
    */
   openfmb.reclosermodule.Recloser getRecloser();
   /**
@@ -78,7 +57,7 @@ public interface RecloserDiscreteControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.Recloser recloser = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.Recloser recloser = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.reclosermodule.RecloserOrBuilder getRecloserOrBuilder();
 
@@ -87,7 +66,8 @@ public interface RecloserDiscreteControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.RecloserDiscreteControl recloserDiscreteControl = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.RecloserDiscreteControl recloserDiscreteControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the recloserDiscreteControl field is set.
    */
   boolean hasRecloserDiscreteControl();
   /**
@@ -95,7 +75,8 @@ public interface RecloserDiscreteControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.RecloserDiscreteControl recloserDiscreteControl = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.RecloserDiscreteControl recloserDiscreteControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The recloserDiscreteControl.
    */
   openfmb.reclosermodule.RecloserDiscreteControl getRecloserDiscreteControl();
   /**
@@ -103,7 +84,7 @@ public interface RecloserDiscreteControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.RecloserDiscreteControl recloserDiscreteControl = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.RecloserDiscreteControl recloserDiscreteControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.reclosermodule.RecloserDiscreteControlOrBuilder getRecloserDiscreteControlOrBuilder();
 }

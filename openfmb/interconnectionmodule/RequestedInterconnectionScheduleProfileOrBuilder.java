@@ -13,6 +13,7 @@ public interface RequestedInterconnectionScheduleProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlMessageInfo field is set.
    */
   boolean hasControlMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface RequestedInterconnectionScheduleProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlMessageInfo.
    */
   openfmb.commonmodule.ControlMessageInfo getControlMessageInfo();
   /**
@@ -37,25 +39,27 @@ public interface RequestedInterconnectionScheduleProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the requesterCircuitSegmentService field is set.
    */
-  boolean hasApplicationSystem();
+  boolean hasRequesterCircuitSegmentService();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The requesterCircuitSegmentService.
    */
-  openfmb.commonmodule.ApplicationSystem getApplicationSystem();
+  openfmb.commonmodule.ApplicationSystem getRequesterCircuitSegmentService();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  openfmb.commonmodule.ApplicationSystemOrBuilder getApplicationSystemOrBuilder();
+  openfmb.commonmodule.ApplicationSystemOrBuilder getRequesterCircuitSegmentServiceOrBuilder();
 
   /**
    * <pre>
@@ -63,6 +67,7 @@ public interface RequestedInterconnectionScheduleProfileOrBuilder extends
    * </pre>
    *
    * <code>.interconnectionmodule.InterconnectionSchedule interconnectionSchedule = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the interconnectionSchedule field is set.
    */
   boolean hasInterconnectionSchedule();
   /**
@@ -71,6 +76,7 @@ public interface RequestedInterconnectionScheduleProfileOrBuilder extends
    * </pre>
    *
    * <code>.interconnectionmodule.InterconnectionSchedule interconnectionSchedule = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The interconnectionSchedule.
    */
   openfmb.interconnectionmodule.InterconnectionSchedule getInterconnectionSchedule();
   /**
@@ -81,4 +87,58 @@ public interface RequestedInterconnectionScheduleProfileOrBuilder extends
    * <code>.interconnectionmodule.InterconnectionSchedule interconnectionSchedule = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.interconnectionmodule.InterconnectionScheduleOrBuilder getInterconnectionScheduleOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the tiePoint field is set.
+   */
+  boolean hasTiePoint();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The tiePoint.
+   */
+  openfmb.commonmodule.ConductingEquipment getTiePoint();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  openfmb.commonmodule.ConductingEquipmentOrBuilder getTiePointOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the responderCircuitSegmentService field is set.
+   */
+  boolean hasResponderCircuitSegmentService();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The responderCircuitSegmentService.
+   */
+  openfmb.commonmodule.ApplicationSystem getResponderCircuitSegmentService();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  openfmb.commonmodule.ApplicationSystemOrBuilder getResponderCircuitSegmentServiceOrBuilder();
 }

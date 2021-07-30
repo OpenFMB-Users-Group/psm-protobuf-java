@@ -13,6 +13,7 @@ public interface LoadEventZGLDOrBuilder extends
    * </pre>
    *
    * <code>.loadmodule.LoadEventAndStatusZGLD loadEventAndStatusZGLD = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the loadEventAndStatusZGLD field is set.
    */
   boolean hasLoadEventAndStatusZGLD();
   /**
@@ -21,6 +22,7 @@ public interface LoadEventZGLDOrBuilder extends
    * </pre>
    *
    * <code>.loadmodule.LoadEventAndStatusZGLD loadEventAndStatusZGLD = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The loadEventAndStatusZGLD.
    */
   openfmb.loadmodule.LoadEventAndStatusZGLD getLoadEventAndStatusZGLD();
   /**

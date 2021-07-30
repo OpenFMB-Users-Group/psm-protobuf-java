@@ -13,6 +13,7 @@ public interface TerminalOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ACDCTerminal aCDCTerminal = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the aCDCTerminal field is set.
    */
   boolean hasACDCTerminal();
   /**
@@ -21,6 +22,7 @@ public interface TerminalOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ACDCTerminal aCDCTerminal = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The aCDCTerminal.
    */
   openfmb.commonmodule.ACDCTerminal getACDCTerminal();
   /**
@@ -39,6 +41,7 @@ public interface TerminalOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_PhaseCodeKind phases = 2;</code>
+   * @return Whether the phases field is set.
    */
   boolean hasPhases();
   /**
@@ -48,6 +51,7 @@ public interface TerminalOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_PhaseCodeKind phases = 2;</code>
+   * @return The phases.
    */
   openfmb.commonmodule.Optional_PhaseCodeKind getPhases();
   /**

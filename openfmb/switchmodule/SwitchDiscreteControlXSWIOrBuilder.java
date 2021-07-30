@@ -13,6 +13,7 @@ public interface SwitchDiscreteControlXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForControl field is set.
    */
   boolean hasLogicalNodeForControl();
   /**
@@ -21,6 +22,7 @@ public interface SwitchDiscreteControlXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForControl.
    */
   openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl();
   /**
@@ -37,7 +39,8 @@ public interface SwitchDiscreteControlXSWIOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC Pos = 2;</code>
+   * <code>.commonmodule.PhaseDPC Pos = 2;</code>
+   * @return Whether the pos field is set.
    */
   boolean hasPos();
   /**
@@ -45,15 +48,43 @@ public interface SwitchDiscreteControlXSWIOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC Pos = 2;</code>
+   * <code>.commonmodule.PhaseDPC Pos = 2;</code>
+   * @return The pos.
    */
-  openfmb.commonmodule.ControlDPC getPos();
+  openfmb.commonmodule.PhaseDPC getPos();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC Pos = 2;</code>
+   * <code>.commonmodule.PhaseDPC Pos = 2;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getPosOrBuilder();
+  openfmb.commonmodule.PhaseDPCOrBuilder getPosOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+   * @return Whether the resetProtectionPickup field is set.
+   */
+  boolean hasResetProtectionPickup();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+   * @return The resetProtectionPickup.
+   */
+  openfmb.commonmodule.ControlSPC getResetProtectionPickup();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+   */
+  openfmb.commonmodule.ControlSPCOrBuilder getResetProtectionPickupOrBuilder();
 }

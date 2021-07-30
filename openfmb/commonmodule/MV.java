@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.MV}
  */
-public  final class MV extends
+public final class MV extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.MV)
     MVOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private MV() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new MV();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -46,17 +52,9 @@ private static final long serialVersionUID = 0L;
           case 0:
             done = true;
             break;
-          case 10: {
-            openfmb.commonmodule.AnalogueValue.Builder subBuilder = null;
-            if (mag_ != null) {
-              subBuilder = mag_.toBuilder();
-            }
-            mag_ = input.readMessage(openfmb.commonmodule.AnalogueValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(mag_);
-              mag_ = subBuilder.buildPartial();
-            }
+          case 9: {
 
+            mag_ = input.readDouble();
             break;
           }
           case 18: {
@@ -131,7 +129,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int MAG_FIELD_NUMBER = 1;
-  private openfmb.commonmodule.AnalogueValue mag_;
+  private double mag_;
   /**
    * <pre>
    * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
@@ -142,40 +140,12 @@ private static final long serialVersionUID = 0L;
    * is not the same as 'mag' of the constructed attribute class 'Vector'.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>double mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The mag.
    */
-  public boolean hasMag() {
-    return mag_ != null;
-  }
-  /**
-   * <pre>
-   * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-   * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-   * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-   * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-   * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-   * is not the same as 'mag' of the constructed attribute class 'Vector'.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.AnalogueValue getMag() {
-    return mag_ == null ? openfmb.commonmodule.AnalogueValue.getDefaultInstance() : mag_;
-  }
-  /**
-   * <pre>
-   * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-   * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-   * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-   * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-   * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-   * is not the same as 'mag' of the constructed attribute class 'Vector'.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.AnalogueValueOrBuilder getMagOrBuilder() {
-    return getMag();
+  @java.lang.Override
+  public double getMag() {
+    return mag_;
   }
 
   public static final int Q_FIELD_NUMBER = 2;
@@ -185,8 +155,10 @@ private static final long serialVersionUID = 0L;
    * Quality of the values in 'instMag', 'mag', 'range'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
+   * @return Whether the q field is set.
    */
+  @java.lang.Override
   public boolean hasQ() {
     return q_ != null;
   }
@@ -195,8 +167,10 @@ private static final long serialVersionUID = 0L;
    * Quality of the values in 'instMag', 'mag', 'range'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
+   * @return The q.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Quality getQ() {
     return q_ == null ? openfmb.commonmodule.Quality.getDefaultInstance() : q_;
   }
@@ -205,8 +179,9 @@ private static final long serialVersionUID = 0L;
    * Quality of the values in 'instMag', 'mag', 'range'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.QualityOrBuilder getQOrBuilder() {
     return getQ();
   }
@@ -219,8 +194,10 @@ private static final long serialVersionUID = 0L;
    * 'range' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
+  @java.lang.Override
   public boolean hasT() {
     return t_ != null;
   }
@@ -230,8 +207,10 @@ private static final long serialVersionUID = 0L;
    * 'range' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Timestamp getT() {
     return t_ == null ? openfmb.commonmodule.Timestamp.getDefaultInstance() : t_;
   }
@@ -241,8 +220,9 @@ private static final long serialVersionUID = 0L;
    * 'range' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.TimestampOrBuilder getTOrBuilder() {
     return getT();
   }
@@ -255,7 +235,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Unit units = 4;</code>
+   * @return Whether the units field is set.
    */
+  @java.lang.Override
   public boolean hasUnits() {
     return units_ != null;
   }
@@ -265,7 +247,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Unit units = 4;</code>
+   * @return The units.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Unit getUnits() {
     return units_ == null ? openfmb.commonmodule.Unit.getDefaultInstance() : units_;
   }
@@ -276,6 +260,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Unit units = 4;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.UnitOrBuilder getUnitsOrBuilder() {
     return getUnits();
   }
@@ -294,8 +279,8 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (mag_ != null) {
-      output.writeMessage(1, getMag());
+    if (mag_ != 0D) {
+      output.writeDouble(1, mag_);
     }
     if (q_ != null) {
       output.writeMessage(2, getQ());
@@ -315,9 +300,9 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (mag_ != null) {
+    if (mag_ != 0D) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getMag());
+        .computeDoubleSize(1, mag_);
     }
     if (q_ != null) {
       size += com.google.protobuf.CodedOutputStream
@@ -346,11 +331,9 @@ private static final long serialVersionUID = 0L;
     }
     openfmb.commonmodule.MV other = (openfmb.commonmodule.MV) obj;
 
-    if (hasMag() != other.hasMag()) return false;
-    if (hasMag()) {
-      if (!getMag()
-          .equals(other.getMag())) return false;
-    }
+    if (java.lang.Double.doubleToLongBits(getMag())
+        != java.lang.Double.doubleToLongBits(
+            other.getMag())) return false;
     if (hasQ() != other.hasQ()) return false;
     if (hasQ()) {
       if (!getQ()
@@ -377,10 +360,9 @@ private static final long serialVersionUID = 0L;
     }
     int hash = 41;
     hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasMag()) {
-      hash = (37 * hash) + MAG_FIELD_NUMBER;
-      hash = (53 * hash) + getMag().hashCode();
-    }
+    hash = (37 * hash) + MAG_FIELD_NUMBER;
+    hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+        java.lang.Double.doubleToLongBits(getMag()));
     if (hasQ()) {
       hash = (37 * hash) + Q_FIELD_NUMBER;
       hash = (53 * hash) + getQ().hashCode();
@@ -530,12 +512,8 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (magBuilder_ == null) {
-        mag_ = null;
-      } else {
-        mag_ = null;
-        magBuilder_ = null;
-      }
+      mag_ = 0D;
+
       if (qBuilder_ == null) {
         q_ = null;
       } else {
@@ -580,11 +558,7 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.MV buildPartial() {
       openfmb.commonmodule.MV result = new openfmb.commonmodule.MV(this);
-      if (magBuilder_ == null) {
-        result.mag_ = mag_;
-      } else {
-        result.mag_ = magBuilder_.build();
-      }
+      result.mag_ = mag_;
       if (qBuilder_ == null) {
         result.q_ = q_;
       } else {
@@ -648,8 +622,8 @@ private static final long serialVersionUID = 0L;
 
     public Builder mergeFrom(openfmb.commonmodule.MV other) {
       if (other == openfmb.commonmodule.MV.getDefaultInstance()) return this;
-      if (other.hasMag()) {
-        mergeMag(other.getMag());
+      if (other.getMag() != 0D) {
+        setMag(other.getMag());
       }
       if (other.hasQ()) {
         mergeQ(other.getQ());
@@ -689,9 +663,7 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private openfmb.commonmodule.AnalogueValue mag_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.AnalogueValue, openfmb.commonmodule.AnalogueValue.Builder, openfmb.commonmodule.AnalogueValueOrBuilder> magBuilder_;
+    private double mag_ ;
     /**
      * <pre>
      * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
@@ -702,10 +674,12 @@ private static final long serialVersionUID = 0L;
      * is not the same as 'mag' of the constructed attribute class 'Vector'.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The mag.
      */
-    public boolean hasMag() {
-      return magBuilder_ != null || mag_ != null;
+    @java.lang.Override
+    public double getMag() {
+      return mag_;
     }
     /**
      * <pre>
@@ -717,38 +691,14 @@ private static final long serialVersionUID = 0L;
      * is not the same as 'mag' of the constructed attribute class 'Vector'.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The mag to set.
+     * @return This builder for chaining.
      */
-    public openfmb.commonmodule.AnalogueValue getMag() {
-      if (magBuilder_ == null) {
-        return mag_ == null ? openfmb.commonmodule.AnalogueValue.getDefaultInstance() : mag_;
-      } else {
-        return magBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-     * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-     * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-     * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-     * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-     * is not the same as 'mag' of the constructed attribute class 'Vector'.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setMag(openfmb.commonmodule.AnalogueValue value) {
-      if (magBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        mag_ = value;
-        onChanged();
-      } else {
-        magBuilder_.setMessage(value);
-      }
-
+    public Builder setMag(double value) {
+      
+      mag_ = value;
+      onChanged();
       return this;
     }
     /**
@@ -761,130 +711,14 @@ private static final long serialVersionUID = 0L;
      * is not the same as 'mag' of the constructed attribute class 'Vector'.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setMag(
-        openfmb.commonmodule.AnalogueValue.Builder builderForValue) {
-      if (magBuilder_ == null) {
-        mag_ = builderForValue.build();
-        onChanged();
-      } else {
-        magBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-     * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-     * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-     * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-     * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-     * is not the same as 'mag' of the constructed attribute class 'Vector'.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeMag(openfmb.commonmodule.AnalogueValue value) {
-      if (magBuilder_ == null) {
-        if (mag_ != null) {
-          mag_ =
-            openfmb.commonmodule.AnalogueValue.newBuilder(mag_).mergeFrom(value).buildPartial();
-        } else {
-          mag_ = value;
-        }
-        onChanged();
-      } else {
-        magBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-     * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-     * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-     * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-     * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-     * is not the same as 'mag' of the constructed attribute class 'Vector'.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearMag() {
-      if (magBuilder_ == null) {
-        mag_ = null;
-        onChanged();
-      } else {
-        mag_ = null;
-        magBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-     * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-     * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-     * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-     * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-     * is not the same as 'mag' of the constructed attribute class 'Vector'.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.AnalogueValue.Builder getMagBuilder() {
       
+      mag_ = 0D;
       onChanged();
-      return getMagFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-     * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-     * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-     * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-     * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-     * is not the same as 'mag' of the constructed attribute class 'Vector'.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.AnalogueValueOrBuilder getMagOrBuilder() {
-      if (magBuilder_ != null) {
-        return magBuilder_.getMessageOrBuilder();
-      } else {
-        return mag_ == null ?
-            openfmb.commonmodule.AnalogueValue.getDefaultInstance() : mag_;
-      }
-    }
-    /**
-     * <pre>
-     * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-     * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-     * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-     * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-     * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-     * is not the same as 'mag' of the constructed attribute class 'Vector'.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.AnalogueValue, openfmb.commonmodule.AnalogueValue.Builder, openfmb.commonmodule.AnalogueValueOrBuilder> 
-        getMagFieldBuilder() {
-      if (magBuilder_ == null) {
-        magBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.AnalogueValue, openfmb.commonmodule.AnalogueValue.Builder, openfmb.commonmodule.AnalogueValueOrBuilder>(
-                getMag(),
-                getParentForChildren(),
-                isClean());
-        mag_ = null;
-      }
-      return magBuilder_;
+      return this;
     }
 
     private openfmb.commonmodule.Quality q_;
@@ -895,7 +729,8 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'instMag', 'mag', 'range'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
+     * @return Whether the q field is set.
      */
     public boolean hasQ() {
       return qBuilder_ != null || q_ != null;
@@ -905,7 +740,8 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'instMag', 'mag', 'range'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
+     * @return The q.
      */
     public openfmb.commonmodule.Quality getQ() {
       if (qBuilder_ == null) {
@@ -919,7 +755,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'instMag', 'mag', 'range'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public Builder setQ(openfmb.commonmodule.Quality value) {
       if (qBuilder_ == null) {
@@ -939,7 +775,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'instMag', 'mag', 'range'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public Builder setQ(
         openfmb.commonmodule.Quality.Builder builderForValue) {
@@ -957,7 +793,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'instMag', 'mag', 'range'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public Builder mergeQ(openfmb.commonmodule.Quality value) {
       if (qBuilder_ == null) {
@@ -979,7 +815,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'instMag', 'mag', 'range'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public Builder clearQ() {
       if (qBuilder_ == null) {
@@ -997,7 +833,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'instMag', 'mag', 'range'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public openfmb.commonmodule.Quality.Builder getQBuilder() {
       
@@ -1009,7 +845,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'instMag', 'mag', 'range'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public openfmb.commonmodule.QualityOrBuilder getQOrBuilder() {
       if (qBuilder_ != null) {
@@ -1024,7 +860,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'instMag', 'mag', 'range'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.Quality, openfmb.commonmodule.Quality.Builder, openfmb.commonmodule.QualityOrBuilder> 
@@ -1049,7 +885,8 @@ private static final long serialVersionUID = 0L;
      * 'range' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
+     * @return Whether the t field is set.
      */
     public boolean hasT() {
       return tBuilder_ != null || t_ != null;
@@ -1060,7 +897,8 @@ private static final long serialVersionUID = 0L;
      * 'range' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
+     * @return The t.
      */
     public openfmb.commonmodule.Timestamp getT() {
       if (tBuilder_ == null) {
@@ -1075,7 +913,7 @@ private static final long serialVersionUID = 0L;
      * 'range' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder setT(openfmb.commonmodule.Timestamp value) {
       if (tBuilder_ == null) {
@@ -1096,7 +934,7 @@ private static final long serialVersionUID = 0L;
      * 'range' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder setT(
         openfmb.commonmodule.Timestamp.Builder builderForValue) {
@@ -1115,7 +953,7 @@ private static final long serialVersionUID = 0L;
      * 'range' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder mergeT(openfmb.commonmodule.Timestamp value) {
       if (tBuilder_ == null) {
@@ -1138,7 +976,7 @@ private static final long serialVersionUID = 0L;
      * 'range' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder clearT() {
       if (tBuilder_ == null) {
@@ -1157,7 +995,7 @@ private static final long serialVersionUID = 0L;
      * 'range' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public openfmb.commonmodule.Timestamp.Builder getTBuilder() {
       
@@ -1170,7 +1008,7 @@ private static final long serialVersionUID = 0L;
      * 'range' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public openfmb.commonmodule.TimestampOrBuilder getTOrBuilder() {
       if (tBuilder_ != null) {
@@ -1186,7 +1024,7 @@ private static final long serialVersionUID = 0L;
      * 'range' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.Timestamp, openfmb.commonmodule.Timestamp.Builder, openfmb.commonmodule.TimestampOrBuilder> 
@@ -1211,6 +1049,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Unit units = 4;</code>
+     * @return Whether the units field is set.
      */
     public boolean hasUnits() {
       return unitsBuilder_ != null || units_ != null;
@@ -1221,6 +1060,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Unit units = 4;</code>
+     * @return The units.
      */
     public openfmb.commonmodule.Unit getUnits() {
       if (unitsBuilder_ == null) {

@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.VoltageDroop}
  */
-public  final class VoltageDroop extends
+public final class VoltageDroop extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.VoltageDroop)
     VoltageDroopOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private VoltageDroop() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new VoltageDroop();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue voltageDroopCtl = 1;</code>
+   * @return Whether the voltageDroopCtl field is set.
    */
+  @java.lang.Override
   public boolean hasVoltageDroopCtl() {
     return voltageDroopCtl_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue voltageDroopCtl = 1;</code>
+   * @return The voltageDroopCtl.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getVoltageDroopCtl() {
     return voltageDroopCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : voltageDroopCtl_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.BoolValue voltageDroopCtl = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getVoltageDroopCtlOrBuilder() {
     return getVoltageDroopCtl();
   }
@@ -145,7 +156,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.VoltageRegulation voltageRegulation = 2;</code>
+   * @return Whether the voltageRegulation field is set.
    */
+  @java.lang.Override
   public boolean hasVoltageRegulation() {
     return voltageRegulation_ != null;
   }
@@ -155,7 +168,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.VoltageRegulation voltageRegulation = 2;</code>
+   * @return The voltageRegulation.
    */
+  @java.lang.Override
   public openfmb.essmodule.VoltageRegulation getVoltageRegulation() {
     return voltageRegulation_ == null ? openfmb.essmodule.VoltageRegulation.getDefaultInstance() : voltageRegulation_;
   }
@@ -166,6 +181,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.VoltageRegulation voltageRegulation = 2;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.VoltageRegulationOrBuilder getVoltageRegulationOrBuilder() {
     return getVoltageRegulation();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue voltageDroopCtl = 1;</code>
+     * @return Whether the voltageDroopCtl field is set.
      */
     public boolean hasVoltageDroopCtl() {
       return voltageDroopCtlBuilder_ != null || voltageDroopCtl_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue voltageDroopCtl = 1;</code>
+     * @return The voltageDroopCtl.
      */
     public com.google.protobuf.BoolValue getVoltageDroopCtl() {
       if (voltageDroopCtlBuilder_ == null) {
@@ -681,6 +699,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.VoltageRegulation voltageRegulation = 2;</code>
+     * @return Whether the voltageRegulation field is set.
      */
     public boolean hasVoltageRegulation() {
       return voltageRegulationBuilder_ != null || voltageRegulation_ != null;
@@ -691,6 +710,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.VoltageRegulation voltageRegulation = 2;</code>
+     * @return The voltageRegulation.
      */
     public openfmb.essmodule.VoltageRegulation getVoltageRegulation() {
       if (voltageRegulationBuilder_ == null) {

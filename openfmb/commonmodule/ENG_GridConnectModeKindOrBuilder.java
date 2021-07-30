@@ -13,6 +13,7 @@ public interface ENG_GridConnectModeKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.GridConnectModeKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for setVal.
    */
   int getSetValValue();
   /**
@@ -21,6 +22,7 @@ public interface ENG_GridConnectModeKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.GridConnectModeKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The setVal.
    */
   openfmb.commonmodule.GridConnectModeKind getSetVal();
 
@@ -30,6 +32,7 @@ public interface ENG_GridConnectModeKindOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue setValExtension = 2;</code>
+   * @return Whether the setValExtension field is set.
    */
   boolean hasSetValExtension();
   /**
@@ -38,6 +41,7 @@ public interface ENG_GridConnectModeKindOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue setValExtension = 2;</code>
+   * @return The setValExtension.
    */
   com.google.protobuf.StringValue getSetValExtension();
   /**

@@ -119,23 +119,15 @@ public final class Uml {
       " \001(\010:3\n\noption_key\022\035.google.protobuf.Fie" +
       "ldOptions\030\325\206\003 \001(\010:A\n\026option_openfmb_prof" +
       "ile\022\037.google.protobuf.MessageOptions\030\270\216\003" +
-      " \001(\010BZ\n\007openfmbP\001ZCgitlab.com/openfmb/ps" +
-      "m/ops/protobuf/go-openfmb-ops-protobuf/o" +
-      "penfmb\252\002\007openfmbb\006proto3"
+      " \001(\010B]\n\007openfmbP\001ZFgitlab.com/openfmb/ps" +
+      "m/ops/protobuf/go-openfmb-ops-protobuf/v" +
+      "2/openfmb\252\002\007openfmbb\006proto3"
     };
-    com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
-        new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
-          public com.google.protobuf.ExtensionRegistry assignDescriptors(
-              com.google.protobuf.Descriptors.FileDescriptor root) {
-            descriptor = root;
-            return null;
-          }
-        };
-    com.google.protobuf.Descriptors.FileDescriptor
+    descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.DescriptorProtos.getDescriptor(),
-        }, assigner);
+        });
     optionParentMessage.internalInit(descriptor.getExtensions().get(0));
     optionRequiredField.internalInit(descriptor.getExtensions().get(1));
     optionMultiplicityMin.internalInit(descriptor.getExtensions().get(2));

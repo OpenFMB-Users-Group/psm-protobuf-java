@@ -13,6 +13,7 @@ public interface MessageInfoOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
   boolean hasIdentifiedObject();
   /**
@@ -21,6 +22,7 @@ public interface MessageInfoOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
   openfmb.commonmodule.IdentifiedObject getIdentifiedObject();
   /**
@@ -38,6 +40,7 @@ public interface MessageInfoOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Timestamp messageTimeStamp = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the messageTimeStamp field is set.
    */
   boolean hasMessageTimeStamp();
   /**
@@ -46,6 +49,7 @@ public interface MessageInfoOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Timestamp messageTimeStamp = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The messageTimeStamp.
    */
   openfmb.commonmodule.Timestamp getMessageTimeStamp();
   /**

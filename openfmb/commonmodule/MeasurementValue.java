@@ -12,7 +12,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.MeasurementValue}
  */
-public  final class MeasurementValue extends
+public final class MeasurementValue extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.MeasurementValue)
     MeasurementValueOrBuilder {
@@ -22,6 +22,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private MeasurementValue() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new MeasurementValue();
   }
 
   @java.lang.Override
@@ -37,7 +44,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -101,7 +107,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
+  @java.lang.Override
   public boolean hasIdentifiedObject() {
     return identifiedObject_ != null;
   }
@@ -111,7 +119,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
+  @java.lang.Override
   public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
     return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
   }
@@ -122,6 +132,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
     return getIdentifiedObject();
   }
@@ -456,6 +467,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the identifiedObject field is set.
      */
     public boolean hasIdentifiedObject() {
       return identifiedObjectBuilder_ != null || identifiedObject_ != null;
@@ -466,6 +478,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The identifiedObject.
      */
     public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
       if (identifiedObjectBuilder_ == null) {

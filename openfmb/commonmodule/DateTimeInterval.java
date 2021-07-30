@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.DateTimeInterval}
  */
-public  final class DateTimeInterval extends
+public final class DateTimeInterval extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.DateTimeInterval)
     DateTimeIntervalOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private DateTimeInterval() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new DateTimeInterval();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.Int64Value end = 1;</code>
+   * @return Whether the end field is set.
    */
+  @java.lang.Override
   public boolean hasEnd() {
     return end_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.Int64Value end = 1;</code>
+   * @return The end.
    */
+  @java.lang.Override
   public com.google.protobuf.Int64Value getEnd() {
     return end_ == null ? com.google.protobuf.Int64Value.getDefaultInstance() : end_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.Int64Value end = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.Int64ValueOrBuilder getEndOrBuilder() {
     return getEnd();
   }
@@ -145,7 +156,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.Int64Value start = 2;</code>
+   * @return Whether the start field is set.
    */
+  @java.lang.Override
   public boolean hasStart() {
     return start_ != null;
   }
@@ -155,7 +168,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.Int64Value start = 2;</code>
+   * @return The start.
    */
+  @java.lang.Override
   public com.google.protobuf.Int64Value getStart() {
     return start_ == null ? com.google.protobuf.Int64Value.getDefaultInstance() : start_;
   }
@@ -166,6 +181,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.Int64Value start = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.Int64ValueOrBuilder getStartOrBuilder() {
     return getStart();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.Int64Value end = 1;</code>
+     * @return Whether the end field is set.
      */
     public boolean hasEnd() {
       return endBuilder_ != null || end_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.Int64Value end = 1;</code>
+     * @return The end.
      */
     public com.google.protobuf.Int64Value getEnd() {
       if (endBuilder_ == null) {
@@ -681,6 +699,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.Int64Value start = 2;</code>
+     * @return Whether the start field is set.
      */
     public boolean hasStart() {
       return startBuilder_ != null || start_ != null;
@@ -691,6 +710,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.Int64Value start = 2;</code>
+     * @return The start.
      */
     public com.google.protobuf.Int64Value getStart() {
       if (startBuilder_ == null) {

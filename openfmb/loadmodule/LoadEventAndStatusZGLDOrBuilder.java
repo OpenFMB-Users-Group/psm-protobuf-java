@@ -13,6 +13,7 @@ public interface LoadEventAndStatusZGLDOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
   boolean hasLogicalNodeForEventAndStatus();
   /**
@@ -21,6 +22,7 @@ public interface LoadEventAndStatusZGLDOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
   openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus();
   /**
@@ -38,6 +40,7 @@ public interface LoadEventAndStatusZGLDOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return Whether the dynamicTest field is set.
    */
   boolean hasDynamicTest();
   /**
@@ -46,6 +49,7 @@ public interface LoadEventAndStatusZGLDOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return The dynamicTest.
    */
   openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest();
   /**
@@ -63,6 +67,7 @@ public interface LoadEventAndStatusZGLDOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS EmgStop = 3;</code>
+   * @return Whether the emgStop field is set.
    */
   boolean hasEmgStop();
   /**
@@ -71,6 +76,7 @@ public interface LoadEventAndStatusZGLDOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS EmgStop = 3;</code>
+   * @return The emgStop.
    */
   openfmb.commonmodule.StatusSPS getEmgStop();
   /**
@@ -88,6 +94,7 @@ public interface LoadEventAndStatusZGLDOrBuilder extends
    * </pre>
    *
    * <code>.loadmodule.LoadPointStatus PointStatus = 4;</code>
+   * @return Whether the pointStatus field is set.
    */
   boolean hasPointStatus();
   /**
@@ -96,6 +103,7 @@ public interface LoadEventAndStatusZGLDOrBuilder extends
    * </pre>
    *
    * <code>.loadmodule.LoadPointStatus PointStatus = 4;</code>
+   * @return The pointStatus.
    */
   openfmb.loadmodule.LoadPointStatus getPointStatus();
   /**

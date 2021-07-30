@@ -10,7 +10,7 @@ package openfmb.resourcemodule;
  *
  * Protobuf type {@code resourcemodule.ResourceStatusProfile}
  */
-public  final class ResourceStatusProfile extends
+public final class ResourceStatusProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:resourcemodule.ResourceStatusProfile)
     ResourceStatusProfileOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ResourceStatusProfile() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ResourceStatusProfile();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -73,19 +79,6 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 26: {
-            openfmb.commonmodule.IED.Builder subBuilder = null;
-            if (ied_ != null) {
-              subBuilder = ied_.toBuilder();
-            }
-            ied_ = input.readMessage(openfmb.commonmodule.IED.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ied_);
-              ied_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
             openfmb.resourcemodule.ResourceStatus.Builder subBuilder = null;
             if (resourceStatus_ != null) {
               subBuilder = resourceStatus_.toBuilder();
@@ -138,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasStatusMessageInfo() {
     return statusMessageInfo_ != null;
   }
@@ -148,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusMessageInfo getStatusMessageInfo() {
     return statusMessageInfo_ == null ? openfmb.commonmodule.StatusMessageInfo.getDefaultInstance() : statusMessageInfo_;
   }
@@ -159,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusMessageInfoOrBuilder getStatusMessageInfoOrBuilder() {
     return getStatusMessageInfo();
   }
@@ -171,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the conductingEquipment field is set.
    */
+  @java.lang.Override
   public boolean hasConductingEquipment() {
     return conductingEquipment_ != null;
   }
@@ -181,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The conductingEquipment.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ConductingEquipment getConductingEquipment() {
     return conductingEquipment_ == null ? openfmb.commonmodule.ConductingEquipment.getDefaultInstance() : conductingEquipment_;
   }
@@ -192,52 +194,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ConductingEquipmentOrBuilder getConductingEquipmentOrBuilder() {
     return getConductingEquipment();
   }
 
-  public static final int IED_FIELD_NUMBER = 3;
-  private openfmb.commonmodule.IED ied_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasIed() {
-    return ied_ != null;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IED getIed() {
-    return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-    return getIed();
-  }
-
-  public static final int RESOURCESTATUS_FIELD_NUMBER = 4;
+  public static final int RESOURCESTATUS_FIELD_NUMBER = 3;
   private openfmb.resourcemodule.ResourceStatus resourceStatus_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the resourceStatus field is set.
    */
+  @java.lang.Override
   public boolean hasResourceStatus() {
     return resourceStatus_ != null;
   }
@@ -246,8 +218,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The resourceStatus.
    */
+  @java.lang.Override
   public openfmb.resourcemodule.ResourceStatus getResourceStatus() {
     return resourceStatus_ == null ? openfmb.resourcemodule.ResourceStatus.getDefaultInstance() : resourceStatus_;
   }
@@ -256,8 +230,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.resourcemodule.ResourceStatusOrBuilder getResourceStatusOrBuilder() {
     return getResourceStatus();
   }
@@ -282,11 +257,8 @@ private static final long serialVersionUID = 0L;
     if (conductingEquipment_ != null) {
       output.writeMessage(2, getConductingEquipment());
     }
-    if (ied_ != null) {
-      output.writeMessage(3, getIed());
-    }
     if (resourceStatus_ != null) {
-      output.writeMessage(4, getResourceStatus());
+      output.writeMessage(3, getResourceStatus());
     }
     unknownFields.writeTo(output);
   }
@@ -305,13 +277,9 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getConductingEquipment());
     }
-    if (ied_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getIed());
-    }
     if (resourceStatus_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getResourceStatus());
+        .computeMessageSize(3, getResourceStatus());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -338,11 +306,6 @@ private static final long serialVersionUID = 0L;
       if (!getConductingEquipment()
           .equals(other.getConductingEquipment())) return false;
     }
-    if (hasIed() != other.hasIed()) return false;
-    if (hasIed()) {
-      if (!getIed()
-          .equals(other.getIed())) return false;
-    }
     if (hasResourceStatus() != other.hasResourceStatus()) return false;
     if (hasResourceStatus()) {
       if (!getResourceStatus()
@@ -366,10 +329,6 @@ private static final long serialVersionUID = 0L;
     if (hasConductingEquipment()) {
       hash = (37 * hash) + CONDUCTINGEQUIPMENT_FIELD_NUMBER;
       hash = (53 * hash) + getConductingEquipment().hashCode();
-    }
-    if (hasIed()) {
-      hash = (37 * hash) + IED_FIELD_NUMBER;
-      hash = (53 * hash) + getIed().hashCode();
     }
     if (hasResourceStatus()) {
       hash = (37 * hash) + RESOURCESTATUS_FIELD_NUMBER;
@@ -524,12 +483,6 @@ private static final long serialVersionUID = 0L;
         conductingEquipment_ = null;
         conductingEquipmentBuilder_ = null;
       }
-      if (iedBuilder_ == null) {
-        ied_ = null;
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
       if (resourceStatusBuilder_ == null) {
         resourceStatus_ = null;
       } else {
@@ -571,11 +524,6 @@ private static final long serialVersionUID = 0L;
         result.conductingEquipment_ = conductingEquipment_;
       } else {
         result.conductingEquipment_ = conductingEquipmentBuilder_.build();
-      }
-      if (iedBuilder_ == null) {
-        result.ied_ = ied_;
-      } else {
-        result.ied_ = iedBuilder_.build();
       }
       if (resourceStatusBuilder_ == null) {
         result.resourceStatus_ = resourceStatus_;
@@ -636,9 +584,6 @@ private static final long serialVersionUID = 0L;
       if (other.hasConductingEquipment()) {
         mergeConductingEquipment(other.getConductingEquipment());
       }
-      if (other.hasIed()) {
-        mergeIed(other.getIed());
-      }
       if (other.hasResourceStatus()) {
         mergeResourceStatus(other.getResourceStatus());
       }
@@ -680,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the statusMessageInfo field is set.
      */
     public boolean hasStatusMessageInfo() {
       return statusMessageInfoBuilder_ != null || statusMessageInfo_ != null;
@@ -690,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The statusMessageInfo.
      */
     public openfmb.commonmodule.StatusMessageInfo getStatusMessageInfo() {
       if (statusMessageInfoBuilder_ == null) {
@@ -833,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the conductingEquipment field is set.
      */
     public boolean hasConductingEquipment() {
       return conductingEquipmentBuilder_ != null || conductingEquipment_ != null;
@@ -843,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ConductingEquipment conductingEquipment = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The conductingEquipment.
      */
     public openfmb.commonmodule.ConductingEquipment getConductingEquipment() {
       if (conductingEquipmentBuilder_ == null) {
@@ -977,159 +926,6 @@ private static final long serialVersionUID = 0L;
       return conductingEquipmentBuilder_;
     }
 
-    private openfmb.commonmodule.IED ied_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> iedBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasIed() {
-      return iedBuilder_ != null || ied_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED getIed() {
-      if (iedBuilder_ == null) {
-        return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      } else {
-        return iedBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ied_ = value;
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(
-        openfmb.commonmodule.IED.Builder builderForValue) {
-      if (iedBuilder_ == null) {
-        ied_ = builderForValue.build();
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (ied_ != null) {
-          ied_ =
-            openfmb.commonmodule.IED.newBuilder(ied_).mergeFrom(value).buildPartial();
-        } else {
-          ied_ = value;
-        }
-        onChanged();
-      } else {
-        iedBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearIed() {
-      if (iedBuilder_ == null) {
-        ied_ = null;
-        onChanged();
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED.Builder getIedBuilder() {
-      
-      onChanged();
-      return getIedFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-      if (iedBuilder_ != null) {
-        return iedBuilder_.getMessageOrBuilder();
-      } else {
-        return ied_ == null ?
-            openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> 
-        getIedFieldBuilder() {
-      if (iedBuilder_ == null) {
-        iedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder>(
-                getIed(),
-                getParentForChildren(),
-                isClean());
-        ied_ = null;
-      }
-      return iedBuilder_;
-    }
-
     private openfmb.resourcemodule.ResourceStatus resourceStatus_;
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.resourcemodule.ResourceStatus, openfmb.resourcemodule.ResourceStatus.Builder, openfmb.resourcemodule.ResourceStatusOrBuilder> resourceStatusBuilder_;
@@ -1138,7 +934,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the resourceStatus field is set.
      */
     public boolean hasResourceStatus() {
       return resourceStatusBuilder_ != null || resourceStatus_ != null;
@@ -1148,7 +945,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The resourceStatus.
      */
     public openfmb.resourcemodule.ResourceStatus getResourceStatus() {
       if (resourceStatusBuilder_ == null) {
@@ -1162,7 +960,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setResourceStatus(openfmb.resourcemodule.ResourceStatus value) {
       if (resourceStatusBuilder_ == null) {
@@ -1182,7 +980,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setResourceStatus(
         openfmb.resourcemodule.ResourceStatus.Builder builderForValue) {
@@ -1200,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder mergeResourceStatus(openfmb.resourcemodule.ResourceStatus value) {
       if (resourceStatusBuilder_ == null) {
@@ -1222,7 +1020,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearResourceStatus() {
       if (resourceStatusBuilder_ == null) {
@@ -1240,7 +1038,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.resourcemodule.ResourceStatus.Builder getResourceStatusBuilder() {
       
@@ -1252,7 +1050,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.resourcemodule.ResourceStatusOrBuilder getResourceStatusOrBuilder() {
       if (resourceStatusBuilder_ != null) {
@@ -1267,7 +1065,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.resourcemodule.ResourceStatus resourceStatus = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.resourcemodule.ResourceStatus resourceStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.resourcemodule.ResourceStatus, openfmb.resourcemodule.ResourceStatus.Builder, openfmb.resourcemodule.ResourceStatusOrBuilder> 

@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.ESSFunction}
  */
-public  final class ESSFunction extends
+public final class ESSFunction extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.ESSFunction)
     ESSFunctionOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ESSFunction() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ESSFunction();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -177,7 +183,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.CapacityFirming capacityFirming = 1;</code>
+   * @return Whether the capacityFirming field is set.
    */
+  @java.lang.Override
   public boolean hasCapacityFirming() {
     return capacityFirming_ != null;
   }
@@ -187,7 +195,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.CapacityFirming capacityFirming = 1;</code>
+   * @return The capacityFirming.
    */
+  @java.lang.Override
   public openfmb.essmodule.CapacityFirming getCapacityFirming() {
     return capacityFirming_ == null ? openfmb.essmodule.CapacityFirming.getDefaultInstance() : capacityFirming_;
   }
@@ -198,6 +208,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.CapacityFirming capacityFirming = 1;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.CapacityFirmingOrBuilder getCapacityFirmingOrBuilder() {
     return getCapacityFirming();
   }
@@ -210,7 +221,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.FrequencyRegulation frequencyRegulation = 2;</code>
+   * @return Whether the frequencyRegulation field is set.
    */
+  @java.lang.Override
   public boolean hasFrequencyRegulation() {
     return frequencyRegulation_ != null;
   }
@@ -220,7 +233,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.FrequencyRegulation frequencyRegulation = 2;</code>
+   * @return The frequencyRegulation.
    */
+  @java.lang.Override
   public openfmb.essmodule.FrequencyRegulation getFrequencyRegulation() {
     return frequencyRegulation_ == null ? openfmb.essmodule.FrequencyRegulation.getDefaultInstance() : frequencyRegulation_;
   }
@@ -231,6 +246,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.FrequencyRegulation frequencyRegulation = 2;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.FrequencyRegulationOrBuilder getFrequencyRegulationOrBuilder() {
     return getFrequencyRegulation();
   }
@@ -243,7 +259,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.PeakShaving peakShaving = 3;</code>
+   * @return Whether the peakShaving field is set.
    */
+  @java.lang.Override
   public boolean hasPeakShaving() {
     return peakShaving_ != null;
   }
@@ -253,7 +271,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.PeakShaving peakShaving = 3;</code>
+   * @return The peakShaving.
    */
+  @java.lang.Override
   public openfmb.essmodule.PeakShaving getPeakShaving() {
     return peakShaving_ == null ? openfmb.essmodule.PeakShaving.getDefaultInstance() : peakShaving_;
   }
@@ -264,6 +284,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.PeakShaving peakShaving = 3;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.PeakShavingOrBuilder getPeakShavingOrBuilder() {
     return getPeakShaving();
   }
@@ -276,7 +297,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.SocLimit socLimit = 4;</code>
+   * @return Whether the socLimit field is set.
    */
+  @java.lang.Override
   public boolean hasSocLimit() {
     return socLimit_ != null;
   }
@@ -286,7 +309,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.SocLimit socLimit = 4;</code>
+   * @return The socLimit.
    */
+  @java.lang.Override
   public openfmb.essmodule.SocLimit getSocLimit() {
     return socLimit_ == null ? openfmb.essmodule.SocLimit.getDefaultInstance() : socLimit_;
   }
@@ -297,6 +322,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.SocLimit socLimit = 4;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.SocLimitOrBuilder getSocLimitOrBuilder() {
     return getSocLimit();
   }
@@ -309,7 +335,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.SOCManagement socManagement = 5;</code>
+   * @return Whether the socManagement field is set.
    */
+  @java.lang.Override
   public boolean hasSocManagement() {
     return socManagement_ != null;
   }
@@ -319,7 +347,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.SOCManagement socManagement = 5;</code>
+   * @return The socManagement.
    */
+  @java.lang.Override
   public openfmb.essmodule.SOCManagement getSocManagement() {
     return socManagement_ == null ? openfmb.essmodule.SOCManagement.getDefaultInstance() : socManagement_;
   }
@@ -330,6 +360,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.SOCManagement socManagement = 5;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.SOCManagementOrBuilder getSocManagementOrBuilder() {
     return getSocManagement();
   }
@@ -342,7 +373,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.VoltageDroop voltageDroop = 6;</code>
+   * @return Whether the voltageDroop field is set.
    */
+  @java.lang.Override
   public boolean hasVoltageDroop() {
     return voltageDroop_ != null;
   }
@@ -352,7 +385,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.VoltageDroop voltageDroop = 6;</code>
+   * @return The voltageDroop.
    */
+  @java.lang.Override
   public openfmb.essmodule.VoltageDroop getVoltageDroop() {
     return voltageDroop_ == null ? openfmb.essmodule.VoltageDroop.getDefaultInstance() : voltageDroop_;
   }
@@ -363,6 +398,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.VoltageDroop voltageDroop = 6;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.VoltageDroopOrBuilder getVoltageDroopOrBuilder() {
     return getVoltageDroop();
   }
@@ -375,7 +411,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.VoltagePI voltagePI = 7;</code>
+   * @return Whether the voltagePI field is set.
    */
+  @java.lang.Override
   public boolean hasVoltagePI() {
     return voltagePI_ != null;
   }
@@ -385,7 +423,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.VoltagePI voltagePI = 7;</code>
+   * @return The voltagePI.
    */
+  @java.lang.Override
   public openfmb.essmodule.VoltagePI getVoltagePI() {
     return voltagePI_ == null ? openfmb.essmodule.VoltagePI.getDefaultInstance() : voltagePI_;
   }
@@ -396,6 +436,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.VoltagePI voltagePI = 7;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.VoltagePIOrBuilder getVoltagePIOrBuilder() {
     return getVoltagePI();
   }
@@ -908,6 +949,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.CapacityFirming capacityFirming = 1;</code>
+     * @return Whether the capacityFirming field is set.
      */
     public boolean hasCapacityFirming() {
       return capacityFirmingBuilder_ != null || capacityFirming_ != null;
@@ -918,6 +960,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.CapacityFirming capacityFirming = 1;</code>
+     * @return The capacityFirming.
      */
     public openfmb.essmodule.CapacityFirming getCapacityFirming() {
       if (capacityFirmingBuilder_ == null) {
@@ -1061,6 +1104,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.FrequencyRegulation frequencyRegulation = 2;</code>
+     * @return Whether the frequencyRegulation field is set.
      */
     public boolean hasFrequencyRegulation() {
       return frequencyRegulationBuilder_ != null || frequencyRegulation_ != null;
@@ -1071,6 +1115,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.FrequencyRegulation frequencyRegulation = 2;</code>
+     * @return The frequencyRegulation.
      */
     public openfmb.essmodule.FrequencyRegulation getFrequencyRegulation() {
       if (frequencyRegulationBuilder_ == null) {
@@ -1214,6 +1259,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.PeakShaving peakShaving = 3;</code>
+     * @return Whether the peakShaving field is set.
      */
     public boolean hasPeakShaving() {
       return peakShavingBuilder_ != null || peakShaving_ != null;
@@ -1224,6 +1270,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.PeakShaving peakShaving = 3;</code>
+     * @return The peakShaving.
      */
     public openfmb.essmodule.PeakShaving getPeakShaving() {
       if (peakShavingBuilder_ == null) {
@@ -1367,6 +1414,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.SocLimit socLimit = 4;</code>
+     * @return Whether the socLimit field is set.
      */
     public boolean hasSocLimit() {
       return socLimitBuilder_ != null || socLimit_ != null;
@@ -1377,6 +1425,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.SocLimit socLimit = 4;</code>
+     * @return The socLimit.
      */
     public openfmb.essmodule.SocLimit getSocLimit() {
       if (socLimitBuilder_ == null) {
@@ -1520,6 +1569,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.SOCManagement socManagement = 5;</code>
+     * @return Whether the socManagement field is set.
      */
     public boolean hasSocManagement() {
       return socManagementBuilder_ != null || socManagement_ != null;
@@ -1530,6 +1580,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.SOCManagement socManagement = 5;</code>
+     * @return The socManagement.
      */
     public openfmb.essmodule.SOCManagement getSocManagement() {
       if (socManagementBuilder_ == null) {
@@ -1673,6 +1724,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.VoltageDroop voltageDroop = 6;</code>
+     * @return Whether the voltageDroop field is set.
      */
     public boolean hasVoltageDroop() {
       return voltageDroopBuilder_ != null || voltageDroop_ != null;
@@ -1683,6 +1735,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.VoltageDroop voltageDroop = 6;</code>
+     * @return The voltageDroop.
      */
     public openfmb.essmodule.VoltageDroop getVoltageDroop() {
       if (voltageDroopBuilder_ == null) {
@@ -1826,6 +1879,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.VoltagePI voltagePI = 7;</code>
+     * @return Whether the voltagePI field is set.
      */
     public boolean hasVoltagePI() {
       return voltagePIBuilder_ != null || voltagePI_ != null;
@@ -1836,6 +1890,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.VoltagePI voltagePI = 7;</code>
+     * @return The voltagePI.
      */
     public openfmb.essmodule.VoltagePI getVoltagePI() {
       if (voltagePIBuilder_ == null) {

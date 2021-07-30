@@ -13,6 +13,7 @@ public interface EventValueOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
   boolean hasIdentifiedObject();
   /**
@@ -21,6 +22,7 @@ public interface EventValueOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
   openfmb.commonmodule.IdentifiedObject getIdentifiedObject();
   /**
@@ -31,4 +33,31 @@ public interface EventValueOrBuilder extends
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
    */
   openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * @return Whether the modBlk field is set.
+   */
+  boolean hasModBlk();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * @return The modBlk.
+   */
+  com.google.protobuf.BoolValue getModBlk();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   */
+  com.google.protobuf.BoolValueOrBuilder getModBlkOrBuilder();
 }

@@ -9,20 +9,21 @@ public interface ControlTimestampOrBuilder extends
 
   /**
    * <pre>
-   * Fractional of the current second when the value of time stamp has been determined. It shall be
-   * calculated as (SUM from i=0 to 31 of bi*2**-(i+1)).
-   * </pre>
-   *
-   * <code>uint32 fraction = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  int getFraction();
-
-  /**
-   * <pre>
    * Second since epoch (1970-01-01T00:00:00Z)
    * </pre>
    *
    * <code>uint64 seconds = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The seconds.
    */
   long getSeconds();
+
+  /**
+   * <pre>
+   * Partial (sub) second expressed in nanoseconds (10&lt;sup&gt;-9&lt;/sup&gt; second).
+   * </pre>
+   *
+   * <code>uint32 nanoseconds = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The nanoseconds.
+   */
+  int getNanoseconds();
 }

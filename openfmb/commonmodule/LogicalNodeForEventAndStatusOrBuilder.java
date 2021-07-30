@@ -13,6 +13,7 @@ public interface LogicalNodeForEventAndStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNode field is set.
    */
   boolean hasLogicalNode();
   /**
@@ -21,6 +22,7 @@ public interface LogicalNodeForEventAndStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNode.
    */
   openfmb.commonmodule.LogicalNode getLogicalNode();
   /**
@@ -38,6 +40,7 @@ public interface LogicalNodeForEventAndStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_BehaviourModeKind Beh = 2;</code>
+   * @return Whether the beh field is set.
    */
   boolean hasBeh();
   /**
@@ -46,6 +49,7 @@ public interface LogicalNodeForEventAndStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_BehaviourModeKind Beh = 2;</code>
+   * @return The beh.
    */
   openfmb.commonmodule.ENS_BehaviourModeKind getBeh();
   /**
@@ -63,6 +67,7 @@ public interface LogicalNodeForEventAndStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_HealthKind EEHealth = 3;</code>
+   * @return Whether the eEHealth field is set.
    */
   boolean hasEEHealth();
   /**
@@ -71,6 +76,7 @@ public interface LogicalNodeForEventAndStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_HealthKind EEHealth = 3;</code>
+   * @return The eEHealth.
    */
   openfmb.commonmodule.ENS_HealthKind getEEHealth();
   /**
@@ -81,4 +87,58 @@ public interface LogicalNodeForEventAndStatusOrBuilder extends
    * <code>.commonmodule.ENS_HealthKind EEHealth = 3;</code>
    */
   openfmb.commonmodule.ENS_HealthKindOrBuilder getEEHealthOrBuilder();
+
+  /**
+   * <pre>
+   * Hot line tag.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS HotLineTag = 4;</code>
+   * @return Whether the hotLineTag field is set.
+   */
+  boolean hasHotLineTag();
+  /**
+   * <pre>
+   * Hot line tag.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS HotLineTag = 4;</code>
+   * @return The hotLineTag.
+   */
+  openfmb.commonmodule.StatusSPS getHotLineTag();
+  /**
+   * <pre>
+   * Hot line tag.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS HotLineTag = 4;</code>
+   */
+  openfmb.commonmodule.StatusSPSOrBuilder getHotLineTagOrBuilder();
+
+  /**
+   * <pre>
+   * Remote control block.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS RemoteBlk = 5;</code>
+   * @return Whether the remoteBlk field is set.
+   */
+  boolean hasRemoteBlk();
+  /**
+   * <pre>
+   * Remote control block.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS RemoteBlk = 5;</code>
+   * @return The remoteBlk.
+   */
+  openfmb.commonmodule.StatusSPS getRemoteBlk();
+  /**
+   * <pre>
+   * Remote control block.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS RemoteBlk = 5;</code>
+   */
+  openfmb.commonmodule.StatusSPSOrBuilder getRemoteBlkOrBuilder();
 }

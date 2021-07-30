@@ -13,6 +13,7 @@ public interface GenerationControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlValue field is set.
    */
   boolean hasControlValue();
   /**
@@ -21,6 +22,7 @@ public interface GenerationControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlValue.
    */
   openfmb.commonmodule.ControlValue getControlValue();
   /**
@@ -38,6 +40,7 @@ public interface GenerationControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return Whether the check field is set.
    */
   boolean hasCheck();
   /**
@@ -46,6 +49,7 @@ public interface GenerationControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return The check.
    */
   openfmb.commonmodule.CheckConditions getCheck();
   /**
@@ -62,7 +66,8 @@ public interface GenerationControlOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.generationmodule.GenerationControlFSCC generationControlFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.generationmodule.GenerationControlFSCC generationControlFSCC = 3;</code>
+   * @return Whether the generationControlFSCC field is set.
    */
   boolean hasGenerationControlFSCC();
   /**
@@ -70,7 +75,8 @@ public interface GenerationControlOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.generationmodule.GenerationControlFSCC generationControlFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.generationmodule.GenerationControlFSCC generationControlFSCC = 3;</code>
+   * @return The generationControlFSCC.
    */
   openfmb.generationmodule.GenerationControlFSCC getGenerationControlFSCC();
   /**
@@ -78,7 +84,7 @@ public interface GenerationControlOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.generationmodule.GenerationControlFSCC generationControlFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.generationmodule.GenerationControlFSCC generationControlFSCC = 3;</code>
    */
   openfmb.generationmodule.GenerationControlFSCCOrBuilder getGenerationControlFSCCOrBuilder();
 }

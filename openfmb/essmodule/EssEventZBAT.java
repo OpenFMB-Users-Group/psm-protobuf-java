@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.EssEventZBAT}
  */
-public  final class EssEventZBAT extends
+public final class EssEventZBAT extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.EssEventZBAT)
     EssEventZBATOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private EssEventZBAT() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new EssEventZBAT();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -164,7 +170,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ != null;
   }
@@ -174,7 +182,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ == null ? openfmb.commonmodule.LogicalNodeForEventAndStatus.getDefaultInstance() : logicalNodeForEventAndStatus_;
   }
@@ -185,6 +195,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatusOrBuilder getLogicalNodeForEventAndStatusOrBuilder() {
     return getLogicalNodeForEventAndStatus();
   }
@@ -197,7 +208,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatHi = 2;</code>
+   * @return Whether the batHi field is set.
    */
+  @java.lang.Override
   public boolean hasBatHi() {
     return batHi_ != null;
   }
@@ -207,7 +220,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatHi = 2;</code>
+   * @return The batHi.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPS getBatHi() {
     return batHi_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : batHi_;
   }
@@ -218,6 +233,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusSPS BatHi = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPSOrBuilder getBatHiOrBuilder() {
     return getBatHi();
   }
@@ -230,7 +246,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatLo = 3;</code>
+   * @return Whether the batLo field is set.
    */
+  @java.lang.Override
   public boolean hasBatLo() {
     return batLo_ != null;
   }
@@ -240,7 +258,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatLo = 3;</code>
+   * @return The batLo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPS getBatLo() {
     return batLo_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : batLo_;
   }
@@ -251,6 +271,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusSPS BatLo = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPSOrBuilder getBatLoOrBuilder() {
     return getBatLo();
   }
@@ -263,7 +284,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatSt = 4;</code>
+   * @return Whether the batSt field is set.
    */
+  @java.lang.Override
   public boolean hasBatSt() {
     return batSt_ != null;
   }
@@ -273,7 +296,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS BatSt = 4;</code>
+   * @return The batSt.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPS getBatSt() {
     return batSt_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : batSt_;
   }
@@ -284,6 +309,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusSPS BatSt = 4;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPSOrBuilder getBatStOrBuilder() {
     return getBatSt();
   }
@@ -296,7 +322,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.MV Soc = 5;</code>
+   * @return Whether the soc field is set.
    */
+  @java.lang.Override
   public boolean hasSoc() {
     return soc_ != null;
   }
@@ -306,7 +334,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.MV Soc = 5;</code>
+   * @return The soc.
    */
+  @java.lang.Override
   public openfmb.commonmodule.MV getSoc() {
     return soc_ == null ? openfmb.commonmodule.MV.getDefaultInstance() : soc_;
   }
@@ -317,6 +347,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.MV Soc = 5;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.MVOrBuilder getSocOrBuilder() {
     return getSoc();
   }
@@ -329,7 +360,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS Stdby = 6;</code>
+   * @return Whether the stdby field is set.
    */
+  @java.lang.Override
   public boolean hasStdby() {
     return stdby_ != null;
   }
@@ -339,7 +372,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS Stdby = 6;</code>
+   * @return The stdby.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPS getStdby() {
     return stdby_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : stdby_;
   }
@@ -350,6 +385,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusSPS Stdby = 6;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPSOrBuilder getStdbyOrBuilder() {
     return getStdby();
   }
@@ -832,6 +868,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNodeForEventAndStatus field is set.
      */
     public boolean hasLogicalNodeForEventAndStatus() {
       return logicalNodeForEventAndStatusBuilder_ != null || logicalNodeForEventAndStatus_ != null;
@@ -842,6 +879,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNodeForEventAndStatus.
      */
     public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
       if (logicalNodeForEventAndStatusBuilder_ == null) {
@@ -985,6 +1023,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS BatHi = 2;</code>
+     * @return Whether the batHi field is set.
      */
     public boolean hasBatHi() {
       return batHiBuilder_ != null || batHi_ != null;
@@ -995,6 +1034,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS BatHi = 2;</code>
+     * @return The batHi.
      */
     public openfmb.commonmodule.StatusSPS getBatHi() {
       if (batHiBuilder_ == null) {
@@ -1138,6 +1178,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS BatLo = 3;</code>
+     * @return Whether the batLo field is set.
      */
     public boolean hasBatLo() {
       return batLoBuilder_ != null || batLo_ != null;
@@ -1148,6 +1189,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS BatLo = 3;</code>
+     * @return The batLo.
      */
     public openfmb.commonmodule.StatusSPS getBatLo() {
       if (batLoBuilder_ == null) {
@@ -1291,6 +1333,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS BatSt = 4;</code>
+     * @return Whether the batSt field is set.
      */
     public boolean hasBatSt() {
       return batStBuilder_ != null || batSt_ != null;
@@ -1301,6 +1344,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS BatSt = 4;</code>
+     * @return The batSt.
      */
     public openfmb.commonmodule.StatusSPS getBatSt() {
       if (batStBuilder_ == null) {
@@ -1444,6 +1488,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.MV Soc = 5;</code>
+     * @return Whether the soc field is set.
      */
     public boolean hasSoc() {
       return socBuilder_ != null || soc_ != null;
@@ -1454,6 +1499,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.MV Soc = 5;</code>
+     * @return The soc.
      */
     public openfmb.commonmodule.MV getSoc() {
       if (socBuilder_ == null) {
@@ -1597,6 +1643,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS Stdby = 6;</code>
+     * @return Whether the stdby field is set.
      */
     public boolean hasStdby() {
       return stdbyBuilder_ != null || stdby_ != null;
@@ -1607,6 +1654,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS Stdby = 6;</code>
+     * @return The stdby.
      */
     public openfmb.commonmodule.StatusSPS getStdby() {
       if (stdbyBuilder_ == null) {

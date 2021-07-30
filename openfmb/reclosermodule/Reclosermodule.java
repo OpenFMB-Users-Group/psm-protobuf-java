@@ -15,26 +15,6 @@ public final class Reclosermodule {
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
   static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_reclosermodule_RecloserControlFSCC_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_reclosermodule_RecloserControlFSCC_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_reclosermodule_RecloserControl_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_reclosermodule_RecloserControl_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_reclosermodule_Recloser_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_reclosermodule_Recloser_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_reclosermodule_RecloserControlProfile_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_reclosermodule_RecloserControlProfile_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_reclosermodule_RecloserDiscreteControlXCBR_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -44,6 +24,11 @@ public final class Reclosermodule {
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_reclosermodule_RecloserDiscreteControl_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_reclosermodule_Recloser_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_reclosermodule_Recloser_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_reclosermodule_RecloserDiscreteControlProfile_descriptor;
   static final 
@@ -91,175 +76,127 @@ public final class Reclosermodule {
       "\n#reclosermodule/reclosermodule.proto\022\016r" +
       "eclosermodule\032\tuml.proto\032\036google/protobu" +
       "f/wrappers.proto\032\037commonmodule/commonmod" +
-      "ule.proto\"\253\001\n\023RecloserControlFSCC\022H\n\025log" +
-      "icalNodeForControl\030\001 \001(\0132#.commonmodule." +
-      "LogicalNodeForControlB\004\200\265\030\001\022J\n\031switchCon" +
-      "trolScheduleFSCH\030\002 \001(\0132\'.commonmodule.Sw" +
-      "itchControlScheduleFSCH\"\303\001\n\017RecloserCont" +
-      "rol\0226\n\014controlValue\030\001 \001(\0132\032.commonmodule" +
-      ".ControlValueB\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.com" +
-      "monmodule.CheckConditions\022J\n\023recloserCon" +
-      "trolFSCC\030\003 \001(\0132#.reclosermodule.Recloser" +
-      "ControlFSCCB\010\210\265\030\001\220\265\030\001\"\200\001\n\010Recloser\022D\n\023co" +
-      "nductingEquipment\030\001 \001(\0132!.commonmodule.C" +
-      "onductingEquipmentB\004\200\265\030\001\022.\n\nnormalOpen\030\002" +
-      " \001(\0132\032.google.protobuf.BoolValue\"\206\002\n\026Rec" +
-      "loserControlProfile\022B\n\022controlMessageInf" +
-      "o\030\001 \001(\0132 .commonmodule.ControlMessageInf" +
-      "oB\004\200\265\030\001\022(\n\003ied\030\002 \001(\0132\021.commonmodule.IEDB" +
-      "\010\210\265\030\001\220\265\030\001\0224\n\010recloser\030\003 \001(\0132\030.reclosermo" +
-      "dule.RecloserB\010\210\265\030\001\220\265\030\001\022B\n\017recloserContr" +
-      "ol\030\004 \001(\0132\037.reclosermodule.RecloserContro" +
-      "lB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\216\001\n\033RecloserDiscreteCo" +
-      "ntrolXCBR\022H\n\025logicalNodeForControl\030\001 \001(\013" +
-      "2#.commonmodule.LogicalNodeForControlB\004\200" +
-      "\265\030\001\022%\n\003Pos\030\002 \001(\0132\030.commonmodule.ControlD" +
-      "PC\"\333\001\n\027RecloserDiscreteControl\0226\n\014contro" +
-      "lValue\030\001 \001(\0132\032.commonmodule.ControlValue" +
-      "B\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.commonmodule.Che" +
-      "ckConditions\022Z\n\033recloserDiscreteControlX" +
-      "CBR\030\003 \001(\0132+.reclosermodule.RecloserDiscr" +
-      "eteControlXCBRB\010\210\265\030\001\220\265\030\001\"\236\002\n\036RecloserDis" +
-      "creteControlProfile\022B\n\022controlMessageInf" +
-      "o\030\001 \001(\0132 .commonmodule.ControlMessageInf" +
-      "oB\004\200\265\030\001\022(\n\003ied\030\002 \001(\0132\021.commonmodule.IEDB" +
-      "\010\210\265\030\001\220\265\030\001\0224\n\010recloser\030\003 \001(\0132\030.reclosermo" +
-      "dule.RecloserB\010\210\265\030\001\220\265\030\001\022R\n\027recloserDiscr" +
-      "eteControl\030\004 \001(\0132\'.reclosermodule.Reclos" +
-      "erDiscreteControlB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\213\001\n\rRe" +
-      "closerEvent\0222\n\neventValue\030\001 \001(\0132\030.common" +
-      "module.EventValueB\004\200\265\030\001\022F\n\022statusAndEven" +
-      "tXCBR\030\002 \001(\0132 .commonmodule.StatusAndEven" +
-      "tXCBRB\010\210\265\030\001\220\265\030\001\"\374\001\n\024RecloserEventProfile" +
-      "\022>\n\020eventMessageInfo\030\001 \001(\0132\036.commonmodul" +
-      "e.EventMessageInfoB\004\200\265\030\001\022(\n\003ied\030\002 \001(\0132\021." +
-      "commonmodule.IEDB\010\210\265\030\001\220\265\030\001\0224\n\010recloser\030\003" +
-      " \001(\0132\030.reclosermodule.RecloserB\010\210\265\030\001\220\265\030\001" +
-      "\022>\n\rrecloserEvent\030\004 \001(\0132\035.reclosermodule" +
-      ".RecloserEventB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\265\002\n\017Reclo" +
-      "serReading\022b\n\"conductingEquipmentTermina" +
-      "lReading\030\001 \001(\01320.commonmodule.Conducting" +
-      "EquipmentTerminalReadingB\004\200\265\030\001\0222\n\017diffRe" +
-      "adingMMXU\030\002 \001(\0132\031.commonmodule.ReadingMM" +
-      "XU\022*\n\tphaseMMTN\030\003 \001(\0132\027.commonmodule.Pha" +
-      "seMMTN\022.\n\013readingMMTR\030\004 \001(\0132\031.commonmodu" +
-      "le.ReadingMMTR\022.\n\013readingMMXU\030\005 \001(\0132\031.co" +
-      "mmonmodule.ReadingMMXU\"\212\002\n\026RecloserReadi" +
-      "ngProfile\022B\n\022readingMessageInfo\030\001 \001(\0132 ." +
-      "commonmodule.ReadingMessageInfoB\004\200\265\030\001\022(\n" +
-      "\003ied\030\002 \001(\0132\021.commonmodule.IEDB\010\210\265\030\001\220\265\030\001\022" +
-      "4\n\010recloser\030\003 \001(\0132\030.reclosermodule.Reclo" +
-      "serB\010\210\265\030\001\220\265\030\001\022F\n\017recloserReading\030\004 \003(\0132\037" +
-      ".reclosermodule.RecloserReadingB\014\210\265\030\001\220\265\030" +
-      "\001\230\265\030\002:\004\300\363\030\001\"\216\001\n\016RecloserStatus\0224\n\013status" +
-      "Value\030\001 \001(\0132\031.commonmodule.StatusValueB\004" +
-      "\200\265\030\001\022F\n\022statusAndEventXCBR\030\002 \001(\0132 .commo" +
-      "nmodule.StatusAndEventXCBRB\010\210\265\030\001\220\265\030\001\"\201\002\n" +
-      "\025RecloserStatusProfile\022@\n\021statusMessageI" +
-      "nfo\030\001 \001(\0132\037.commonmodule.StatusMessageIn" +
-      "foB\004\200\265\030\001\022(\n\003ied\030\002 \001(\0132\021.commonmodule.IED" +
-      "B\010\210\265\030\001\220\265\030\001\0224\n\010recloser\030\003 \001(\0132\030.recloserm" +
-      "odule.RecloserB\010\210\265\030\001\220\265\030\001\022@\n\016recloserStat" +
-      "us\030\004 \001(\0132\036.reclosermodule.RecloserStatus" +
-      "B\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\207\001\n\026openfmb.reclosermod" +
-      "uleP\001ZRgitlab.com/openfmb/psm/ops/protob" +
-      "uf/go-openfmb-ops-protobuf/openfmb/reclo" +
-      "sermodule\252\002\026openfmb.reclosermoduleb\006prot" +
-      "o3"
+      "ule.proto\"c\n\033RecloserDiscreteControlXCBR" +
+      "\022D\n\023discreteControlXCBR\030\001 \001(\0132!.commonmo" +
+      "dule.DiscreteControlXCBRB\004\200\265\030\001\"\321\001\n\027Reclo" +
+      "serDiscreteControl\0226\n\014controlValue\030\001 \001(\013" +
+      "2\032.commonmodule.ControlValueB\004\200\265\030\001\022,\n\005ch" +
+      "eck\030\002 \001(\0132\035.commonmodule.CheckConditions" +
+      "\022P\n\033recloserDiscreteControlXCBR\030\003 \001(\0132+." +
+      "reclosermodule.RecloserDiscreteControlXC" +
+      "BR\"\200\001\n\010Recloser\022D\n\023conductingEquipment\030\001" +
+      " \001(\0132!.commonmodule.ConductingEquipmentB" +
+      "\004\200\265\030\001\022.\n\nnormalOpen\030\002 \001(\0132\032.google.proto" +
+      "buf.BoolValue\"\364\001\n\036RecloserDiscreteContro" +
+      "lProfile\022B\n\022controlMessageInfo\030\001 \001(\0132 .c" +
+      "ommonmodule.ControlMessageInfoB\004\200\265\030\001\0224\n\010" +
+      "recloser\030\002 \001(\0132\030.reclosermodule.Recloser" +
+      "B\010\210\265\030\001\220\265\030\001\022R\n\027recloserDiscreteControl\030\003 " +
+      "\001(\0132\'.reclosermodule.RecloserDiscreteCon" +
+      "trolB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\201\001\n\rRecloserEvent\0222" +
+      "\n\neventValue\030\001 \001(\0132\030.commonmodule.EventV" +
+      "alueB\004\200\265\030\001\022<\n\022statusAndEventXCBR\030\002 \001(\0132 " +
+      ".commonmodule.StatusAndEventXCBR\"\322\001\n\024Rec" +
+      "loserEventProfile\022>\n\020eventMessageInfo\030\001 " +
+      "\001(\0132\036.commonmodule.EventMessageInfoB\004\200\265\030" +
+      "\001\0224\n\010recloser\030\002 \001(\0132\030.reclosermodule.Rec" +
+      "loserB\010\210\265\030\001\220\265\030\001\022>\n\rrecloserEvent\030\003 \001(\0132\035" +
+      ".reclosermodule.RecloserEventB\010\210\265\030\001\220\265\030\001:" +
+      "\004\300\363\030\001\"\265\002\n\017RecloserReading\022b\n\"conductingE" +
+      "quipmentTerminalReading\030\001 \001(\01320.commonmo" +
+      "dule.ConductingEquipmentTerminalReadingB" +
+      "\004\200\265\030\001\0222\n\017diffReadingMMXU\030\002 \001(\0132\031.commonm" +
+      "odule.ReadingMMXU\022*\n\tphaseMMTN\030\003 \001(\0132\027.c" +
+      "ommonmodule.PhaseMMTN\022.\n\013readingMMTR\030\004 \001" +
+      "(\0132\031.commonmodule.ReadingMMTR\022.\n\013reading" +
+      "MMXU\030\005 \001(\0132\031.commonmodule.ReadingMMXU\"\340\001" +
+      "\n\026RecloserReadingProfile\022B\n\022readingMessa" +
+      "geInfo\030\001 \001(\0132 .commonmodule.ReadingMessa" +
+      "geInfoB\004\200\265\030\001\0224\n\010recloser\030\002 \001(\0132\030.reclose" +
+      "rmodule.RecloserB\010\210\265\030\001\220\265\030\001\022F\n\017recloserRe" +
+      "ading\030\003 \003(\0132\037.reclosermodule.RecloserRea" +
+      "dingB\014\210\265\030\001\220\265\030\001\230\265\030\002:\004\300\363\030\001\"\204\001\n\016RecloserSta" +
+      "tus\0224\n\013statusValue\030\001 \001(\0132\031.commonmodule." +
+      "StatusValueB\004\200\265\030\001\022<\n\022statusAndEventXCBR\030" +
+      "\002 \001(\0132 .commonmodule.StatusAndEventXCBR\"" +
+      "\327\001\n\025RecloserStatusProfile\022@\n\021statusMessa" +
+      "geInfo\030\001 \001(\0132\037.commonmodule.StatusMessag" +
+      "eInfoB\004\200\265\030\001\0224\n\010recloser\030\002 \001(\0132\030.recloser" +
+      "module.RecloserB\010\210\265\030\001\220\265\030\001\022@\n\016recloserSta" +
+      "tus\030\003 \001(\0132\036.reclosermodule.RecloserStatu" +
+      "sB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\212\001\n\026openfmb.reclosermo" +
+      "duleP\001ZUgitlab.com/openfmb/psm/ops/proto" +
+      "buf/go-openfmb-ops-protobuf/v2/openfmb/r" +
+      "eclosermodule\252\002\026openfmb.reclosermoduleb\006" +
+      "proto3"
     };
-    com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
-        new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
-          public com.google.protobuf.ExtensionRegistry assignDescriptors(
-              com.google.protobuf.Descriptors.FileDescriptor root) {
-            descriptor = root;
-            return null;
-          }
-        };
-    com.google.protobuf.Descriptors.FileDescriptor
+    descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           openfmb.Uml.getDescriptor(),
           com.google.protobuf.WrappersProto.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
-        }, assigner);
-    internal_static_reclosermodule_RecloserControlFSCC_descriptor =
+        });
+    internal_static_reclosermodule_RecloserDiscreteControlXCBR_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_reclosermodule_RecloserControlFSCC_fieldAccessorTable = new
+    internal_static_reclosermodule_RecloserDiscreteControlXCBR_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_reclosermodule_RecloserControlFSCC_descriptor,
-        new java.lang.String[] { "LogicalNodeForControl", "SwitchControlScheduleFSCH", });
-    internal_static_reclosermodule_RecloserControl_descriptor =
+        internal_static_reclosermodule_RecloserDiscreteControlXCBR_descriptor,
+        new java.lang.String[] { "DiscreteControlXCBR", });
+    internal_static_reclosermodule_RecloserDiscreteControl_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_reclosermodule_RecloserControl_fieldAccessorTable = new
+    internal_static_reclosermodule_RecloserDiscreteControl_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_reclosermodule_RecloserControl_descriptor,
-        new java.lang.String[] { "ControlValue", "Check", "RecloserControlFSCC", });
+        internal_static_reclosermodule_RecloserDiscreteControl_descriptor,
+        new java.lang.String[] { "ControlValue", "Check", "RecloserDiscreteControlXCBR", });
     internal_static_reclosermodule_Recloser_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_reclosermodule_Recloser_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_reclosermodule_Recloser_descriptor,
         new java.lang.String[] { "ConductingEquipment", "NormalOpen", });
-    internal_static_reclosermodule_RecloserControlProfile_descriptor =
-      getDescriptor().getMessageTypes().get(3);
-    internal_static_reclosermodule_RecloserControlProfile_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_reclosermodule_RecloserControlProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "Ied", "Recloser", "RecloserControl", });
-    internal_static_reclosermodule_RecloserDiscreteControlXCBR_descriptor =
-      getDescriptor().getMessageTypes().get(4);
-    internal_static_reclosermodule_RecloserDiscreteControlXCBR_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_reclosermodule_RecloserDiscreteControlXCBR_descriptor,
-        new java.lang.String[] { "LogicalNodeForControl", "Pos", });
-    internal_static_reclosermodule_RecloserDiscreteControl_descriptor =
-      getDescriptor().getMessageTypes().get(5);
-    internal_static_reclosermodule_RecloserDiscreteControl_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_reclosermodule_RecloserDiscreteControl_descriptor,
-        new java.lang.String[] { "ControlValue", "Check", "RecloserDiscreteControlXCBR", });
     internal_static_reclosermodule_RecloserDiscreteControlProfile_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_reclosermodule_RecloserDiscreteControlProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_reclosermodule_RecloserDiscreteControlProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "Ied", "Recloser", "RecloserDiscreteControl", });
+        new java.lang.String[] { "ControlMessageInfo", "Recloser", "RecloserDiscreteControl", });
     internal_static_reclosermodule_RecloserEvent_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_reclosermodule_RecloserEvent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_reclosermodule_RecloserEvent_descriptor,
         new java.lang.String[] { "EventValue", "StatusAndEventXCBR", });
     internal_static_reclosermodule_RecloserEventProfile_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_reclosermodule_RecloserEventProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_reclosermodule_RecloserEventProfile_descriptor,
-        new java.lang.String[] { "EventMessageInfo", "Ied", "Recloser", "RecloserEvent", });
+        new java.lang.String[] { "EventMessageInfo", "Recloser", "RecloserEvent", });
     internal_static_reclosermodule_RecloserReading_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_reclosermodule_RecloserReading_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_reclosermodule_RecloserReading_descriptor,
         new java.lang.String[] { "ConductingEquipmentTerminalReading", "DiffReadingMMXU", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", });
     internal_static_reclosermodule_RecloserReadingProfile_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_reclosermodule_RecloserReadingProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_reclosermodule_RecloserReadingProfile_descriptor,
-        new java.lang.String[] { "ReadingMessageInfo", "Ied", "Recloser", "RecloserReading", });
+        new java.lang.String[] { "ReadingMessageInfo", "Recloser", "RecloserReading", });
     internal_static_reclosermodule_RecloserStatus_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_reclosermodule_RecloserStatus_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_reclosermodule_RecloserStatus_descriptor,
         new java.lang.String[] { "StatusValue", "StatusAndEventXCBR", });
     internal_static_reclosermodule_RecloserStatusProfile_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_reclosermodule_RecloserStatusProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_reclosermodule_RecloserStatusProfile_descriptor,
-        new java.lang.String[] { "StatusMessageInfo", "Ied", "Recloser", "RecloserStatus", });
+        new java.lang.String[] { "StatusMessageInfo", "Recloser", "RecloserStatus", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMax);

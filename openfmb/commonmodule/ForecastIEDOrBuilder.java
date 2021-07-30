@@ -13,6 +13,7 @@ public interface ForecastIEDOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ForecastValueSource forecastValueSource = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the forecastValueSource field is set.
    */
   boolean hasForecastValueSource();
   /**
@@ -21,6 +22,7 @@ public interface ForecastIEDOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ForecastValueSource forecastValueSource = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The forecastValueSource.
    */
   openfmb.commonmodule.ForecastValueSource getForecastValueSource();
   /**
@@ -39,6 +41,7 @@ public interface ForecastIEDOrBuilder extends
    * </pre>
    *
    * <code>string sourceApplicationID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The sourceApplicationID.
    */
   java.lang.String getSourceApplicationID();
   /**
@@ -48,6 +51,7 @@ public interface ForecastIEDOrBuilder extends
    * </pre>
    *
    * <code>string sourceApplicationID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The bytes for sourceApplicationID.
    */
   com.google.protobuf.ByteString
       getSourceApplicationIDBytes();
@@ -58,6 +62,7 @@ public interface ForecastIEDOrBuilder extends
    * </pre>
    *
    * <code>int64 sourceDateTime = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The sourceDateTime.
    */
   long getSourceDateTime();
 }

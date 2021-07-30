@@ -14,7 +14,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.Quality}
  */
-public  final class Quality extends
+public final class Quality extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.Quality)
     QualityOrBuilder {
@@ -26,6 +26,13 @@ private static final long serialVersionUID = 0L;
   private Quality() {
     source_ = 0;
     validity_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new Quality();
   }
 
   @java.lang.Override
@@ -41,7 +48,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -127,7 +133,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.DetailQual detailQual = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the detailQual field is set.
    */
+  @java.lang.Override
   public boolean hasDetailQual() {
     return detailQual_ != null;
   }
@@ -137,7 +145,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.DetailQual detailQual = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The detailQual.
    */
+  @java.lang.Override
   public openfmb.commonmodule.DetailQual getDetailQual() {
     return detailQual_ == null ? openfmb.commonmodule.DetailQual.getDefaultInstance() : detailQual_;
   }
@@ -148,6 +158,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.DetailQual detailQual = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.DetailQualOrBuilder getDetailQualOrBuilder() {
     return getDetailQual();
   }
@@ -166,7 +177,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool operatorBlocked = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The operatorBlocked.
    */
+  @java.lang.Override
   public boolean getOperatorBlocked() {
     return operatorBlocked_;
   }
@@ -183,8 +196,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.SourceKind source = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for source.
    */
-  public int getSourceValue() {
+  @java.lang.Override public int getSourceValue() {
     return source_;
   }
   /**
@@ -197,8 +211,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.SourceKind source = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The source.
    */
-  public openfmb.commonmodule.SourceKind getSource() {
+  @java.lang.Override public openfmb.commonmodule.SourceKind getSource() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.SourceKind result = openfmb.commonmodule.SourceKind.valueOf(source_);
     return result == null ? openfmb.commonmodule.SourceKind.UNRECOGNIZED : result;
@@ -214,7 +229,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool test = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The test.
    */
+  @java.lang.Override
   public boolean getTest() {
     return test_;
   }
@@ -228,8 +245,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ValidityKind validity = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for validity.
    */
-  public int getValidityValue() {
+  @java.lang.Override public int getValidityValue() {
     return validity_;
   }
   /**
@@ -239,8 +257,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ValidityKind validity = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The validity.
    */
-  public openfmb.commonmodule.ValidityKind getValidity() {
+  @java.lang.Override public openfmb.commonmodule.ValidityKind getValidity() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.ValidityKind result = openfmb.commonmodule.ValidityKind.valueOf(validity_);
     return result == null ? openfmb.commonmodule.ValidityKind.UNRECOGNIZED : result;
@@ -266,13 +285,13 @@ private static final long serialVersionUID = 0L;
     if (operatorBlocked_ != false) {
       output.writeBool(2, operatorBlocked_);
     }
-    if (source_ != openfmb.commonmodule.SourceKind.SourceKind_process.getNumber()) {
+    if (source_ != openfmb.commonmodule.SourceKind.SourceKind_UNDEFINED.getNumber()) {
       output.writeEnum(3, source_);
     }
     if (test_ != false) {
       output.writeBool(4, test_);
     }
-    if (validity_ != openfmb.commonmodule.ValidityKind.ValidityKind_good.getNumber()) {
+    if (validity_ != openfmb.commonmodule.ValidityKind.ValidityKind_UNDEFINED.getNumber()) {
       output.writeEnum(5, validity_);
     }
     unknownFields.writeTo(output);
@@ -292,7 +311,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeBoolSize(2, operatorBlocked_);
     }
-    if (source_ != openfmb.commonmodule.SourceKind.SourceKind_process.getNumber()) {
+    if (source_ != openfmb.commonmodule.SourceKind.SourceKind_UNDEFINED.getNumber()) {
       size += com.google.protobuf.CodedOutputStream
         .computeEnumSize(3, source_);
     }
@@ -300,7 +319,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeBoolSize(4, test_);
     }
-    if (validity_ != openfmb.commonmodule.ValidityKind.ValidityKind_good.getNumber()) {
+    if (validity_ != openfmb.commonmodule.ValidityKind.ValidityKind_UNDEFINED.getNumber()) {
       size += com.google.protobuf.CodedOutputStream
         .computeEnumSize(5, validity_);
     }
@@ -646,6 +665,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.DetailQual detailQual = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the detailQual field is set.
      */
     public boolean hasDetailQual() {
       return detailQualBuilder_ != null || detailQual_ != null;
@@ -656,6 +676,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.DetailQual detailQual = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The detailQual.
      */
     public openfmb.commonmodule.DetailQual getDetailQual() {
       if (detailQualBuilder_ == null) {
@@ -803,7 +824,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool operatorBlocked = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The operatorBlocked.
      */
+    @java.lang.Override
     public boolean getOperatorBlocked() {
       return operatorBlocked_;
     }
@@ -819,6 +842,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool operatorBlocked = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The operatorBlocked to set.
+     * @return This builder for chaining.
      */
     public Builder setOperatorBlocked(boolean value) {
       
@@ -838,6 +863,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool operatorBlocked = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearOperatorBlocked() {
       
@@ -857,8 +883,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.SourceKind source = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The enum numeric value on the wire for source.
      */
-    public int getSourceValue() {
+    @java.lang.Override public int getSourceValue() {
       return source_;
     }
     /**
@@ -871,8 +898,11 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.SourceKind source = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The enum numeric value on the wire for source to set.
+     * @return This builder for chaining.
      */
     public Builder setSourceValue(int value) {
+      
       source_ = value;
       onChanged();
       return this;
@@ -887,7 +917,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.SourceKind source = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The source.
      */
+    @java.lang.Override
     public openfmb.commonmodule.SourceKind getSource() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.SourceKind result = openfmb.commonmodule.SourceKind.valueOf(source_);
@@ -903,6 +935,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.SourceKind source = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The source to set.
+     * @return This builder for chaining.
      */
     public Builder setSource(openfmb.commonmodule.SourceKind value) {
       if (value == null) {
@@ -923,6 +957,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.SourceKind source = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearSource() {
       
@@ -940,7 +975,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool test = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The test.
      */
+    @java.lang.Override
     public boolean getTest() {
       return test_;
     }
@@ -952,6 +989,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool test = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The test to set.
+     * @return This builder for chaining.
      */
     public Builder setTest(boolean value) {
       
@@ -967,6 +1006,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool test = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearTest() {
       
@@ -983,8 +1023,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ValidityKind validity = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The enum numeric value on the wire for validity.
      */
-    public int getValidityValue() {
+    @java.lang.Override public int getValidityValue() {
       return validity_;
     }
     /**
@@ -994,8 +1035,11 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ValidityKind validity = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The enum numeric value on the wire for validity to set.
+     * @return This builder for chaining.
      */
     public Builder setValidityValue(int value) {
+      
       validity_ = value;
       onChanged();
       return this;
@@ -1007,7 +1051,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ValidityKind validity = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The validity.
      */
+    @java.lang.Override
     public openfmb.commonmodule.ValidityKind getValidity() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.ValidityKind result = openfmb.commonmodule.ValidityKind.valueOf(validity_);
@@ -1020,6 +1066,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ValidityKind validity = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The validity to set.
+     * @return This builder for chaining.
      */
     public Builder setValidity(openfmb.commonmodule.ValidityKind value) {
       if (value == null) {
@@ -1037,6 +1085,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ValidityKind validity = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearValidity() {
       

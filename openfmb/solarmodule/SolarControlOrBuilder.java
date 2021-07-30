@@ -13,6 +13,7 @@ public interface SolarControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlValue field is set.
    */
   boolean hasControlValue();
   /**
@@ -21,6 +22,7 @@ public interface SolarControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlValue.
    */
   openfmb.commonmodule.ControlValue getControlValue();
   /**
@@ -38,6 +40,7 @@ public interface SolarControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return Whether the check field is set.
    */
   boolean hasCheck();
   /**
@@ -46,6 +49,7 @@ public interface SolarControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return The check.
    */
   openfmb.commonmodule.CheckConditions getCheck();
   /**
@@ -63,6 +67,7 @@ public interface SolarControlOrBuilder extends
    * </pre>
    *
    * <code>.solarmodule.SolarControlFSCC solarControlFSCC = 3;</code>
+   * @return Whether the solarControlFSCC field is set.
    */
   boolean hasSolarControlFSCC();
   /**
@@ -71,6 +76,7 @@ public interface SolarControlOrBuilder extends
    * </pre>
    *
    * <code>.solarmodule.SolarControlFSCC solarControlFSCC = 3;</code>
+   * @return The solarControlFSCC.
    */
   openfmb.solarmodule.SolarControlFSCC getSolarControlFSCC();
   /**

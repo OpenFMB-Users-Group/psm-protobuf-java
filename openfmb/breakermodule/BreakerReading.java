@@ -10,7 +10,7 @@ package openfmb.breakermodule;
  *
  * Protobuf type {@code breakermodule.BreakerReading}
  */
-public  final class BreakerReading extends
+public final class BreakerReading extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:breakermodule.BreakerReading)
     BreakerReadingOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private BreakerReading() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new BreakerReading();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -151,7 +157,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the conductingEquipmentTerminalReading field is set.
    */
+  @java.lang.Override
   public boolean hasConductingEquipmentTerminalReading() {
     return conductingEquipmentTerminalReading_ != null;
   }
@@ -161,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The conductingEquipmentTerminalReading.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ConductingEquipmentTerminalReading getConductingEquipmentTerminalReading() {
     return conductingEquipmentTerminalReading_ == null ? openfmb.commonmodule.ConductingEquipmentTerminalReading.getDefaultInstance() : conductingEquipmentTerminalReading_;
   }
@@ -172,6 +182,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ConductingEquipmentTerminalReadingOrBuilder getConductingEquipmentTerminalReadingOrBuilder() {
     return getConductingEquipmentTerminalReading();
   }
@@ -184,7 +195,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMXU diffReadingMMXU = 2;</code>
+   * @return Whether the diffReadingMMXU field is set.
    */
+  @java.lang.Override
   public boolean hasDiffReadingMMXU() {
     return diffReadingMMXU_ != null;
   }
@@ -194,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMXU diffReadingMMXU = 2;</code>
+   * @return The diffReadingMMXU.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMXU getDiffReadingMMXU() {
     return diffReadingMMXU_ == null ? openfmb.commonmodule.ReadingMMXU.getDefaultInstance() : diffReadingMMXU_;
   }
@@ -205,6 +220,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMMXU diffReadingMMXU = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMXUOrBuilder getDiffReadingMMXUOrBuilder() {
     return getDiffReadingMMXU();
   }
@@ -217,7 +233,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.PhaseMMTN phaseMMTN = 3;</code>
+   * @return Whether the phaseMMTN field is set.
    */
+  @java.lang.Override
   public boolean hasPhaseMMTN() {
     return phaseMMTN_ != null;
   }
@@ -227,7 +245,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.PhaseMMTN phaseMMTN = 3;</code>
+   * @return The phaseMMTN.
    */
+  @java.lang.Override
   public openfmb.commonmodule.PhaseMMTN getPhaseMMTN() {
     return phaseMMTN_ == null ? openfmb.commonmodule.PhaseMMTN.getDefaultInstance() : phaseMMTN_;
   }
@@ -238,6 +258,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.PhaseMMTN phaseMMTN = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.PhaseMMTNOrBuilder getPhaseMMTNOrBuilder() {
     return getPhaseMMTN();
   }
@@ -250,7 +271,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTR readingMMTR = 4;</code>
+   * @return Whether the readingMMTR field is set.
    */
+  @java.lang.Override
   public boolean hasReadingMMTR() {
     return readingMMTR_ != null;
   }
@@ -260,7 +283,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTR readingMMTR = 4;</code>
+   * @return The readingMMTR.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTR getReadingMMTR() {
     return readingMMTR_ == null ? openfmb.commonmodule.ReadingMMTR.getDefaultInstance() : readingMMTR_;
   }
@@ -271,6 +296,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMMTR readingMMTR = 4;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTROrBuilder getReadingMMTROrBuilder() {
     return getReadingMMTR();
   }
@@ -283,7 +309,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMXU readingMMXU = 5;</code>
+   * @return Whether the readingMMXU field is set.
    */
+  @java.lang.Override
   public boolean hasReadingMMXU() {
     return readingMMXU_ != null;
   }
@@ -293,7 +321,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMXU readingMMXU = 5;</code>
+   * @return The readingMMXU.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMXU getReadingMMXU() {
     return readingMMXU_ == null ? openfmb.commonmodule.ReadingMMXU.getDefaultInstance() : readingMMXU_;
   }
@@ -304,6 +334,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMMXU readingMMXU = 5;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMXUOrBuilder getReadingMMXUOrBuilder() {
     return getReadingMMXU();
   }
@@ -756,6 +787,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the conductingEquipmentTerminalReading field is set.
      */
     public boolean hasConductingEquipmentTerminalReading() {
       return conductingEquipmentTerminalReadingBuilder_ != null || conductingEquipmentTerminalReading_ != null;
@@ -766,6 +798,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The conductingEquipmentTerminalReading.
      */
     public openfmb.commonmodule.ConductingEquipmentTerminalReading getConductingEquipmentTerminalReading() {
       if (conductingEquipmentTerminalReadingBuilder_ == null) {
@@ -909,6 +942,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMXU diffReadingMMXU = 2;</code>
+     * @return Whether the diffReadingMMXU field is set.
      */
     public boolean hasDiffReadingMMXU() {
       return diffReadingMMXUBuilder_ != null || diffReadingMMXU_ != null;
@@ -919,6 +953,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMXU diffReadingMMXU = 2;</code>
+     * @return The diffReadingMMXU.
      */
     public openfmb.commonmodule.ReadingMMXU getDiffReadingMMXU() {
       if (diffReadingMMXUBuilder_ == null) {
@@ -1062,6 +1097,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.PhaseMMTN phaseMMTN = 3;</code>
+     * @return Whether the phaseMMTN field is set.
      */
     public boolean hasPhaseMMTN() {
       return phaseMMTNBuilder_ != null || phaseMMTN_ != null;
@@ -1072,6 +1108,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.PhaseMMTN phaseMMTN = 3;</code>
+     * @return The phaseMMTN.
      */
     public openfmb.commonmodule.PhaseMMTN getPhaseMMTN() {
       if (phaseMMTNBuilder_ == null) {
@@ -1215,6 +1252,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTR readingMMTR = 4;</code>
+     * @return Whether the readingMMTR field is set.
      */
     public boolean hasReadingMMTR() {
       return readingMMTRBuilder_ != null || readingMMTR_ != null;
@@ -1225,6 +1263,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTR readingMMTR = 4;</code>
+     * @return The readingMMTR.
      */
     public openfmb.commonmodule.ReadingMMTR getReadingMMTR() {
       if (readingMMTRBuilder_ == null) {
@@ -1368,6 +1407,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMXU readingMMXU = 5;</code>
+     * @return Whether the readingMMXU field is set.
      */
     public boolean hasReadingMMXU() {
       return readingMMXUBuilder_ != null || readingMMXU_ != null;
@@ -1378,6 +1418,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMXU readingMMXU = 5;</code>
+     * @return The readingMMXU.
      */
     public openfmb.commonmodule.ReadingMMXU getReadingMMXU() {
       if (readingMMXUBuilder_ == null) {

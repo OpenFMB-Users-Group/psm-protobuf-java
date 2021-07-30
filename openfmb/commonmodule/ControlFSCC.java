@@ -11,7 +11,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ControlFSCC}
  */
-public  final class ControlFSCC extends
+public final class ControlFSCC extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ControlFSCC)
     ControlFSCCOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ControlFSCC() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ControlFSCC();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -126,7 +132,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForControl field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNodeForControl() {
     return logicalNodeForControl_ != null;
   }
@@ -136,7 +144,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForControl.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl() {
     return logicalNodeForControl_ == null ? openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
   }
@@ -147,6 +157,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder() {
     return getLogicalNodeForControl();
   }
@@ -159,7 +170,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlScheduleFSCH controlScheduleFSCH = 2;</code>
+   * @return Whether the controlScheduleFSCH field is set.
    */
+  @java.lang.Override
   public boolean hasControlScheduleFSCH() {
     return controlScheduleFSCH_ != null;
   }
@@ -169,7 +182,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlScheduleFSCH controlScheduleFSCH = 2;</code>
+   * @return The controlScheduleFSCH.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlScheduleFSCH getControlScheduleFSCH() {
     return controlScheduleFSCH_ == null ? openfmb.commonmodule.ControlScheduleFSCH.getDefaultInstance() : controlScheduleFSCH_;
   }
@@ -180,6 +195,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ControlScheduleFSCH controlScheduleFSCH = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlScheduleFSCHOrBuilder getControlScheduleFSCHOrBuilder() {
     return getControlScheduleFSCH();
   }
@@ -192,7 +208,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlScheduleFSCH islandControlScheduleFSCH = 3;</code>
+   * @return Whether the islandControlScheduleFSCH field is set.
    */
+  @java.lang.Override
   public boolean hasIslandControlScheduleFSCH() {
     return islandControlScheduleFSCH_ != null;
   }
@@ -202,7 +220,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlScheduleFSCH islandControlScheduleFSCH = 3;</code>
+   * @return The islandControlScheduleFSCH.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlScheduleFSCH getIslandControlScheduleFSCH() {
     return islandControlScheduleFSCH_ == null ? openfmb.commonmodule.ControlScheduleFSCH.getDefaultInstance() : islandControlScheduleFSCH_;
   }
@@ -213,6 +233,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ControlScheduleFSCH islandControlScheduleFSCH = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlScheduleFSCHOrBuilder getIslandControlScheduleFSCHOrBuilder() {
     return getIslandControlScheduleFSCH();
   }
@@ -606,6 +627,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNodeForControl field is set.
      */
     public boolean hasLogicalNodeForControl() {
       return logicalNodeForControlBuilder_ != null || logicalNodeForControl_ != null;
@@ -616,6 +638,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNodeForControl.
      */
     public openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl() {
       if (logicalNodeForControlBuilder_ == null) {
@@ -759,6 +782,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlScheduleFSCH controlScheduleFSCH = 2;</code>
+     * @return Whether the controlScheduleFSCH field is set.
      */
     public boolean hasControlScheduleFSCH() {
       return controlScheduleFSCHBuilder_ != null || controlScheduleFSCH_ != null;
@@ -769,6 +793,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlScheduleFSCH controlScheduleFSCH = 2;</code>
+     * @return The controlScheduleFSCH.
      */
     public openfmb.commonmodule.ControlScheduleFSCH getControlScheduleFSCH() {
       if (controlScheduleFSCHBuilder_ == null) {
@@ -912,6 +937,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlScheduleFSCH islandControlScheduleFSCH = 3;</code>
+     * @return Whether the islandControlScheduleFSCH field is set.
      */
     public boolean hasIslandControlScheduleFSCH() {
       return islandControlScheduleFSCHBuilder_ != null || islandControlScheduleFSCH_ != null;
@@ -922,6 +948,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlScheduleFSCH islandControlScheduleFSCH = 3;</code>
+     * @return The islandControlScheduleFSCH.
      */
     public openfmb.commonmodule.ControlScheduleFSCH getIslandControlScheduleFSCH() {
       if (islandControlScheduleFSCHBuilder_ == null) {

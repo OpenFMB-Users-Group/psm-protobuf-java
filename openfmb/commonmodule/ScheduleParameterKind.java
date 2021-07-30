@@ -14,711 +14,727 @@ public enum ScheduleParameterKind
     implements com.google.protobuf.ProtocolMessageEnum {
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>ScheduleParameterKind_UNDEFINED = 0;</code>
+   */
+  ScheduleParameterKind_UNDEFINED(0),
+  /**
+   * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_none = 0;</code>
+   * <code>ScheduleParameterKind_none = 1;</code>
    */
-  ScheduleParameterKind_none(0),
+  ScheduleParameterKind_none(1),
   /**
    * <pre>
    * Other enum not listed
    * </pre>
    *
-   * <code>ScheduleParameterKind_other = 1;</code>
+   * <code>ScheduleParameterKind_other = 2;</code>
    */
-  ScheduleParameterKind_other(1),
+  ScheduleParameterKind_other(2),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_net_mag = 2;</code>
+   * <code>ScheduleParameterKind_A_net_mag = 3;</code>
    */
-  ScheduleParameterKind_A_net_mag(2),
+  ScheduleParameterKind_A_net_mag(3),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_neut_mag = 3;</code>
+   * <code>ScheduleParameterKind_A_neut_mag = 4;</code>
    */
-  ScheduleParameterKind_A_neut_mag(3),
+  ScheduleParameterKind_A_neut_mag(4),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_phsA_mag = 4;</code>
+   * <code>ScheduleParameterKind_A_phsA_mag = 5;</code>
    */
-  ScheduleParameterKind_A_phsA_mag(4),
+  ScheduleParameterKind_A_phsA_mag(5),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_phsB_mag = 5;</code>
+   * <code>ScheduleParameterKind_A_phsB_mag = 6;</code>
    */
-  ScheduleParameterKind_A_phsB_mag(5),
+  ScheduleParameterKind_A_phsB_mag(6),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_phsC_mag = 6;</code>
+   * <code>ScheduleParameterKind_A_phsC_mag = 7;</code>
    */
-  ScheduleParameterKind_A_phsC_mag(6),
+  ScheduleParameterKind_A_phsC_mag(7),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_Hz_mag = 7;</code>
+   * <code>ScheduleParameterKind_Hz_mag = 8;</code>
    */
-  ScheduleParameterKind_Hz_mag(7),
+  ScheduleParameterKind_Hz_mag(8),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_net_mag = 8;</code>
+   * <code>ScheduleParameterKind_PF_net_mag = 9;</code>
    */
-  ScheduleParameterKind_PF_net_mag(8),
+  ScheduleParameterKind_PF_net_mag(9),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_neut_mag = 9;</code>
+   * <code>ScheduleParameterKind_PF_neut_mag = 10;</code>
    */
-  ScheduleParameterKind_PF_neut_mag(9),
+  ScheduleParameterKind_PF_neut_mag(10),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_phsA_mag = 10;</code>
+   * <code>ScheduleParameterKind_PF_phsA_mag = 11;</code>
    */
-  ScheduleParameterKind_PF_phsA_mag(10),
+  ScheduleParameterKind_PF_phsA_mag(11),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_phsB_mag = 11;</code>
+   * <code>ScheduleParameterKind_PF_phsB_mag = 12;</code>
    */
-  ScheduleParameterKind_PF_phsB_mag(11),
+  ScheduleParameterKind_PF_phsB_mag(12),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_phsC_mag = 12;</code>
+   * <code>ScheduleParameterKind_PF_phsC_mag = 13;</code>
    */
-  ScheduleParameterKind_PF_phsC_mag(12),
+  ScheduleParameterKind_PF_phsC_mag(13),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_net_ang = 13;</code>
+   * <code>ScheduleParameterKind_PhV_net_ang = 14;</code>
    */
-  ScheduleParameterKind_PhV_net_ang(13),
+  ScheduleParameterKind_PhV_net_ang(14),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_net_mag = 14;</code>
+   * <code>ScheduleParameterKind_PhV_net_mag = 15;</code>
    */
-  ScheduleParameterKind_PhV_net_mag(14),
+  ScheduleParameterKind_PhV_net_mag(15),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_neut_ang = 15;</code>
+   * <code>ScheduleParameterKind_PhV_neut_ang = 16;</code>
    */
-  ScheduleParameterKind_PhV_neut_ang(15),
+  ScheduleParameterKind_PhV_neut_ang(16),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_neut_mag = 16;</code>
+   * <code>ScheduleParameterKind_PhV_neut_mag = 17;</code>
    */
-  ScheduleParameterKind_PhV_neut_mag(16),
+  ScheduleParameterKind_PhV_neut_mag(17),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsA_ang = 17;</code>
+   * <code>ScheduleParameterKind_PhV_phsA_ang = 18;</code>
    */
-  ScheduleParameterKind_PhV_phsA_ang(17),
+  ScheduleParameterKind_PhV_phsA_ang(18),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsA_mag = 18;</code>
+   * <code>ScheduleParameterKind_PhV_phsA_mag = 19;</code>
    */
-  ScheduleParameterKind_PhV_phsA_mag(18),
+  ScheduleParameterKind_PhV_phsA_mag(19),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsB_ang = 19;</code>
+   * <code>ScheduleParameterKind_PhV_phsB_ang = 20;</code>
    */
-  ScheduleParameterKind_PhV_phsB_ang(19),
+  ScheduleParameterKind_PhV_phsB_ang(20),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsB_mag = 20;</code>
+   * <code>ScheduleParameterKind_PhV_phsB_mag = 21;</code>
    */
-  ScheduleParameterKind_PhV_phsB_mag(20),
+  ScheduleParameterKind_PhV_phsB_mag(21),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsC_ang = 21;</code>
+   * <code>ScheduleParameterKind_PhV_phsC_ang = 22;</code>
    */
-  ScheduleParameterKind_PhV_phsC_ang(21),
+  ScheduleParameterKind_PhV_phsC_ang(22),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsC_mag = 22;</code>
+   * <code>ScheduleParameterKind_PhV_phsC_mag = 23;</code>
    */
-  ScheduleParameterKind_PhV_phsC_mag(22),
+  ScheduleParameterKind_PhV_phsC_mag(23),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsAB_ang = 23;</code>
+   * <code>ScheduleParameterKind_PPV_phsAB_ang = 24;</code>
    */
-  ScheduleParameterKind_PPV_phsAB_ang(23),
+  ScheduleParameterKind_PPV_phsAB_ang(24),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsAB_mag = 24;</code>
+   * <code>ScheduleParameterKind_PPV_phsAB_mag = 25;</code>
    */
-  ScheduleParameterKind_PPV_phsAB_mag(24),
+  ScheduleParameterKind_PPV_phsAB_mag(25),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsBC_ang = 25;</code>
+   * <code>ScheduleParameterKind_PPV_phsBC_ang = 26;</code>
    */
-  ScheduleParameterKind_PPV_phsBC_ang(25),
+  ScheduleParameterKind_PPV_phsBC_ang(26),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsBC_mag = 26;</code>
+   * <code>ScheduleParameterKind_PPV_phsBC_mag = 27;</code>
    */
-  ScheduleParameterKind_PPV_phsBC_mag(26),
+  ScheduleParameterKind_PPV_phsBC_mag(27),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsCA_ang = 27;</code>
+   * <code>ScheduleParameterKind_PPV_phsCA_ang = 28;</code>
    */
-  ScheduleParameterKind_PPV_phsCA_ang(27),
+  ScheduleParameterKind_PPV_phsCA_ang(28),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsCA_mag = 28;</code>
+   * <code>ScheduleParameterKind_PPV_phsCA_mag = 29;</code>
    */
-  ScheduleParameterKind_PPV_phsCA_mag(28),
+  ScheduleParameterKind_PPV_phsCA_mag(29),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_net_mag = 29;</code>
+   * <code>ScheduleParameterKind_VA_net_mag = 30;</code>
    */
-  ScheduleParameterKind_VA_net_mag(29),
+  ScheduleParameterKind_VA_net_mag(30),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_neut_mag = 30;</code>
+   * <code>ScheduleParameterKind_VA_neut_mag = 31;</code>
    */
-  ScheduleParameterKind_VA_neut_mag(30),
+  ScheduleParameterKind_VA_neut_mag(31),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_phsA_mag = 31;</code>
+   * <code>ScheduleParameterKind_VA_phsA_mag = 32;</code>
    */
-  ScheduleParameterKind_VA_phsA_mag(31),
+  ScheduleParameterKind_VA_phsA_mag(32),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_phsB_mag = 32;</code>
+   * <code>ScheduleParameterKind_VA_phsB_mag = 33;</code>
    */
-  ScheduleParameterKind_VA_phsB_mag(32),
+  ScheduleParameterKind_VA_phsB_mag(33),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_phsC_mag = 33;</code>
+   * <code>ScheduleParameterKind_VA_phsC_mag = 34;</code>
    */
-  ScheduleParameterKind_VA_phsC_mag(33),
+  ScheduleParameterKind_VA_phsC_mag(34),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_net_mag = 34;</code>
+   * <code>ScheduleParameterKind_VAr_net_mag = 35;</code>
    */
-  ScheduleParameterKind_VAr_net_mag(34),
+  ScheduleParameterKind_VAr_net_mag(35),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_neut_mag = 35;</code>
+   * <code>ScheduleParameterKind_VAr_neut_mag = 36;</code>
    */
-  ScheduleParameterKind_VAr_neut_mag(35),
+  ScheduleParameterKind_VAr_neut_mag(36),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_phsA_mag = 36;</code>
+   * <code>ScheduleParameterKind_VAr_phsA_mag = 37;</code>
    */
-  ScheduleParameterKind_VAr_phsA_mag(36),
+  ScheduleParameterKind_VAr_phsA_mag(37),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_phsB_mag = 37;</code>
+   * <code>ScheduleParameterKind_VAr_phsB_mag = 38;</code>
    */
-  ScheduleParameterKind_VAr_phsB_mag(37),
+  ScheduleParameterKind_VAr_phsB_mag(38),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_phsC_mag = 38;</code>
+   * <code>ScheduleParameterKind_VAr_phsC_mag = 39;</code>
    */
-  ScheduleParameterKind_VAr_phsC_mag(38),
+  ScheduleParameterKind_VAr_phsC_mag(39),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_net_mag = 39;</code>
+   * <code>ScheduleParameterKind_W_net_mag = 40;</code>
    */
-  ScheduleParameterKind_W_net_mag(39),
+  ScheduleParameterKind_W_net_mag(40),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_neut_mag = 40;</code>
+   * <code>ScheduleParameterKind_W_neut_mag = 41;</code>
    */
-  ScheduleParameterKind_W_neut_mag(40),
+  ScheduleParameterKind_W_neut_mag(41),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_phsA_mag = 41;</code>
+   * <code>ScheduleParameterKind_W_phsA_mag = 42;</code>
    */
-  ScheduleParameterKind_W_phsA_mag(41),
+  ScheduleParameterKind_W_phsA_mag(42),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_phsB_mag = 42;</code>
+   * <code>ScheduleParameterKind_W_phsB_mag = 43;</code>
    */
-  ScheduleParameterKind_W_phsB_mag(42),
+  ScheduleParameterKind_W_phsB_mag(43),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_phsC_mag = 43;</code>
+   * <code>ScheduleParameterKind_W_phsC_mag = 44;</code>
    */
-  ScheduleParameterKind_W_phsC_mag(43),
+  ScheduleParameterKind_W_phsC_mag(44),
   UNRECOGNIZED(-1),
   ;
 
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>ScheduleParameterKind_UNDEFINED = 0;</code>
+   */
+  public static final int ScheduleParameterKind_UNDEFINED_VALUE = 0;
+  /**
+   * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_none = 0;</code>
+   * <code>ScheduleParameterKind_none = 1;</code>
    */
-  public static final int ScheduleParameterKind_none_VALUE = 0;
+  public static final int ScheduleParameterKind_none_VALUE = 1;
   /**
    * <pre>
    * Other enum not listed
    * </pre>
    *
-   * <code>ScheduleParameterKind_other = 1;</code>
+   * <code>ScheduleParameterKind_other = 2;</code>
    */
-  public static final int ScheduleParameterKind_other_VALUE = 1;
+  public static final int ScheduleParameterKind_other_VALUE = 2;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_net_mag = 2;</code>
+   * <code>ScheduleParameterKind_A_net_mag = 3;</code>
    */
-  public static final int ScheduleParameterKind_A_net_mag_VALUE = 2;
+  public static final int ScheduleParameterKind_A_net_mag_VALUE = 3;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_neut_mag = 3;</code>
+   * <code>ScheduleParameterKind_A_neut_mag = 4;</code>
    */
-  public static final int ScheduleParameterKind_A_neut_mag_VALUE = 3;
+  public static final int ScheduleParameterKind_A_neut_mag_VALUE = 4;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_phsA_mag = 4;</code>
+   * <code>ScheduleParameterKind_A_phsA_mag = 5;</code>
    */
-  public static final int ScheduleParameterKind_A_phsA_mag_VALUE = 4;
+  public static final int ScheduleParameterKind_A_phsA_mag_VALUE = 5;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_phsB_mag = 5;</code>
+   * <code>ScheduleParameterKind_A_phsB_mag = 6;</code>
    */
-  public static final int ScheduleParameterKind_A_phsB_mag_VALUE = 5;
+  public static final int ScheduleParameterKind_A_phsB_mag_VALUE = 6;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_A_phsC_mag = 6;</code>
+   * <code>ScheduleParameterKind_A_phsC_mag = 7;</code>
    */
-  public static final int ScheduleParameterKind_A_phsC_mag_VALUE = 6;
+  public static final int ScheduleParameterKind_A_phsC_mag_VALUE = 7;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_Hz_mag = 7;</code>
+   * <code>ScheduleParameterKind_Hz_mag = 8;</code>
    */
-  public static final int ScheduleParameterKind_Hz_mag_VALUE = 7;
+  public static final int ScheduleParameterKind_Hz_mag_VALUE = 8;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_net_mag = 8;</code>
+   * <code>ScheduleParameterKind_PF_net_mag = 9;</code>
    */
-  public static final int ScheduleParameterKind_PF_net_mag_VALUE = 8;
+  public static final int ScheduleParameterKind_PF_net_mag_VALUE = 9;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_neut_mag = 9;</code>
+   * <code>ScheduleParameterKind_PF_neut_mag = 10;</code>
    */
-  public static final int ScheduleParameterKind_PF_neut_mag_VALUE = 9;
+  public static final int ScheduleParameterKind_PF_neut_mag_VALUE = 10;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_phsA_mag = 10;</code>
+   * <code>ScheduleParameterKind_PF_phsA_mag = 11;</code>
    */
-  public static final int ScheduleParameterKind_PF_phsA_mag_VALUE = 10;
+  public static final int ScheduleParameterKind_PF_phsA_mag_VALUE = 11;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_phsB_mag = 11;</code>
+   * <code>ScheduleParameterKind_PF_phsB_mag = 12;</code>
    */
-  public static final int ScheduleParameterKind_PF_phsB_mag_VALUE = 11;
+  public static final int ScheduleParameterKind_PF_phsB_mag_VALUE = 12;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PF_phsC_mag = 12;</code>
+   * <code>ScheduleParameterKind_PF_phsC_mag = 13;</code>
    */
-  public static final int ScheduleParameterKind_PF_phsC_mag_VALUE = 12;
+  public static final int ScheduleParameterKind_PF_phsC_mag_VALUE = 13;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_net_ang = 13;</code>
+   * <code>ScheduleParameterKind_PhV_net_ang = 14;</code>
    */
-  public static final int ScheduleParameterKind_PhV_net_ang_VALUE = 13;
+  public static final int ScheduleParameterKind_PhV_net_ang_VALUE = 14;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_net_mag = 14;</code>
+   * <code>ScheduleParameterKind_PhV_net_mag = 15;</code>
    */
-  public static final int ScheduleParameterKind_PhV_net_mag_VALUE = 14;
+  public static final int ScheduleParameterKind_PhV_net_mag_VALUE = 15;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_neut_ang = 15;</code>
+   * <code>ScheduleParameterKind_PhV_neut_ang = 16;</code>
    */
-  public static final int ScheduleParameterKind_PhV_neut_ang_VALUE = 15;
+  public static final int ScheduleParameterKind_PhV_neut_ang_VALUE = 16;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_neut_mag = 16;</code>
+   * <code>ScheduleParameterKind_PhV_neut_mag = 17;</code>
    */
-  public static final int ScheduleParameterKind_PhV_neut_mag_VALUE = 16;
+  public static final int ScheduleParameterKind_PhV_neut_mag_VALUE = 17;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsA_ang = 17;</code>
+   * <code>ScheduleParameterKind_PhV_phsA_ang = 18;</code>
    */
-  public static final int ScheduleParameterKind_PhV_phsA_ang_VALUE = 17;
+  public static final int ScheduleParameterKind_PhV_phsA_ang_VALUE = 18;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsA_mag = 18;</code>
+   * <code>ScheduleParameterKind_PhV_phsA_mag = 19;</code>
    */
-  public static final int ScheduleParameterKind_PhV_phsA_mag_VALUE = 18;
+  public static final int ScheduleParameterKind_PhV_phsA_mag_VALUE = 19;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsB_ang = 19;</code>
+   * <code>ScheduleParameterKind_PhV_phsB_ang = 20;</code>
    */
-  public static final int ScheduleParameterKind_PhV_phsB_ang_VALUE = 19;
+  public static final int ScheduleParameterKind_PhV_phsB_ang_VALUE = 20;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsB_mag = 20;</code>
+   * <code>ScheduleParameterKind_PhV_phsB_mag = 21;</code>
    */
-  public static final int ScheduleParameterKind_PhV_phsB_mag_VALUE = 20;
+  public static final int ScheduleParameterKind_PhV_phsB_mag_VALUE = 21;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsC_ang = 21;</code>
+   * <code>ScheduleParameterKind_PhV_phsC_ang = 22;</code>
    */
-  public static final int ScheduleParameterKind_PhV_phsC_ang_VALUE = 21;
+  public static final int ScheduleParameterKind_PhV_phsC_ang_VALUE = 22;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PhV_phsC_mag = 22;</code>
+   * <code>ScheduleParameterKind_PhV_phsC_mag = 23;</code>
    */
-  public static final int ScheduleParameterKind_PhV_phsC_mag_VALUE = 22;
+  public static final int ScheduleParameterKind_PhV_phsC_mag_VALUE = 23;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsAB_ang = 23;</code>
+   * <code>ScheduleParameterKind_PPV_phsAB_ang = 24;</code>
    */
-  public static final int ScheduleParameterKind_PPV_phsAB_ang_VALUE = 23;
+  public static final int ScheduleParameterKind_PPV_phsAB_ang_VALUE = 24;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsAB_mag = 24;</code>
+   * <code>ScheduleParameterKind_PPV_phsAB_mag = 25;</code>
    */
-  public static final int ScheduleParameterKind_PPV_phsAB_mag_VALUE = 24;
+  public static final int ScheduleParameterKind_PPV_phsAB_mag_VALUE = 25;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsBC_ang = 25;</code>
+   * <code>ScheduleParameterKind_PPV_phsBC_ang = 26;</code>
    */
-  public static final int ScheduleParameterKind_PPV_phsBC_ang_VALUE = 25;
+  public static final int ScheduleParameterKind_PPV_phsBC_ang_VALUE = 26;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsBC_mag = 26;</code>
+   * <code>ScheduleParameterKind_PPV_phsBC_mag = 27;</code>
    */
-  public static final int ScheduleParameterKind_PPV_phsBC_mag_VALUE = 26;
+  public static final int ScheduleParameterKind_PPV_phsBC_mag_VALUE = 27;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsCA_ang = 27;</code>
+   * <code>ScheduleParameterKind_PPV_phsCA_ang = 28;</code>
    */
-  public static final int ScheduleParameterKind_PPV_phsCA_ang_VALUE = 27;
+  public static final int ScheduleParameterKind_PPV_phsCA_ang_VALUE = 28;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_PPV_phsCA_mag = 28;</code>
+   * <code>ScheduleParameterKind_PPV_phsCA_mag = 29;</code>
    */
-  public static final int ScheduleParameterKind_PPV_phsCA_mag_VALUE = 28;
+  public static final int ScheduleParameterKind_PPV_phsCA_mag_VALUE = 29;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_net_mag = 29;</code>
+   * <code>ScheduleParameterKind_VA_net_mag = 30;</code>
    */
-  public static final int ScheduleParameterKind_VA_net_mag_VALUE = 29;
+  public static final int ScheduleParameterKind_VA_net_mag_VALUE = 30;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_neut_mag = 30;</code>
+   * <code>ScheduleParameterKind_VA_neut_mag = 31;</code>
    */
-  public static final int ScheduleParameterKind_VA_neut_mag_VALUE = 30;
+  public static final int ScheduleParameterKind_VA_neut_mag_VALUE = 31;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_phsA_mag = 31;</code>
+   * <code>ScheduleParameterKind_VA_phsA_mag = 32;</code>
    */
-  public static final int ScheduleParameterKind_VA_phsA_mag_VALUE = 31;
+  public static final int ScheduleParameterKind_VA_phsA_mag_VALUE = 32;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_phsB_mag = 32;</code>
+   * <code>ScheduleParameterKind_VA_phsB_mag = 33;</code>
    */
-  public static final int ScheduleParameterKind_VA_phsB_mag_VALUE = 32;
+  public static final int ScheduleParameterKind_VA_phsB_mag_VALUE = 33;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VA_phsC_mag = 33;</code>
+   * <code>ScheduleParameterKind_VA_phsC_mag = 34;</code>
    */
-  public static final int ScheduleParameterKind_VA_phsC_mag_VALUE = 33;
+  public static final int ScheduleParameterKind_VA_phsC_mag_VALUE = 34;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_net_mag = 34;</code>
+   * <code>ScheduleParameterKind_VAr_net_mag = 35;</code>
    */
-  public static final int ScheduleParameterKind_VAr_net_mag_VALUE = 34;
+  public static final int ScheduleParameterKind_VAr_net_mag_VALUE = 35;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_neut_mag = 35;</code>
+   * <code>ScheduleParameterKind_VAr_neut_mag = 36;</code>
    */
-  public static final int ScheduleParameterKind_VAr_neut_mag_VALUE = 35;
+  public static final int ScheduleParameterKind_VAr_neut_mag_VALUE = 36;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_phsA_mag = 36;</code>
+   * <code>ScheduleParameterKind_VAr_phsA_mag = 37;</code>
    */
-  public static final int ScheduleParameterKind_VAr_phsA_mag_VALUE = 36;
+  public static final int ScheduleParameterKind_VAr_phsA_mag_VALUE = 37;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_phsB_mag = 37;</code>
+   * <code>ScheduleParameterKind_VAr_phsB_mag = 38;</code>
    */
-  public static final int ScheduleParameterKind_VAr_phsB_mag_VALUE = 37;
+  public static final int ScheduleParameterKind_VAr_phsB_mag_VALUE = 38;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_VAr_phsC_mag = 38;</code>
+   * <code>ScheduleParameterKind_VAr_phsC_mag = 39;</code>
    */
-  public static final int ScheduleParameterKind_VAr_phsC_mag_VALUE = 38;
+  public static final int ScheduleParameterKind_VAr_phsC_mag_VALUE = 39;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_net_mag = 39;</code>
+   * <code>ScheduleParameterKind_W_net_mag = 40;</code>
    */
-  public static final int ScheduleParameterKind_W_net_mag_VALUE = 39;
+  public static final int ScheduleParameterKind_W_net_mag_VALUE = 40;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_neut_mag = 40;</code>
+   * <code>ScheduleParameterKind_W_neut_mag = 41;</code>
    */
-  public static final int ScheduleParameterKind_W_neut_mag_VALUE = 40;
+  public static final int ScheduleParameterKind_W_neut_mag_VALUE = 41;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_phsA_mag = 41;</code>
+   * <code>ScheduleParameterKind_W_phsA_mag = 42;</code>
    */
-  public static final int ScheduleParameterKind_W_phsA_mag_VALUE = 41;
+  public static final int ScheduleParameterKind_W_phsA_mag_VALUE = 42;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_phsB_mag = 42;</code>
+   * <code>ScheduleParameterKind_W_phsB_mag = 43;</code>
    */
-  public static final int ScheduleParameterKind_W_phsB_mag_VALUE = 42;
+  public static final int ScheduleParameterKind_W_phsB_mag_VALUE = 43;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>ScheduleParameterKind_W_phsC_mag = 43;</code>
+   * <code>ScheduleParameterKind_W_phsC_mag = 44;</code>
    */
-  public static final int ScheduleParameterKind_W_phsC_mag_VALUE = 43;
+  public static final int ScheduleParameterKind_W_phsC_mag_VALUE = 44;
 
 
   public final int getNumber() {
@@ -730,6 +746,8 @@ public enum ScheduleParameterKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -737,52 +755,57 @@ public enum ScheduleParameterKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static ScheduleParameterKind forNumber(int value) {
     switch (value) {
-      case 0: return ScheduleParameterKind_none;
-      case 1: return ScheduleParameterKind_other;
-      case 2: return ScheduleParameterKind_A_net_mag;
-      case 3: return ScheduleParameterKind_A_neut_mag;
-      case 4: return ScheduleParameterKind_A_phsA_mag;
-      case 5: return ScheduleParameterKind_A_phsB_mag;
-      case 6: return ScheduleParameterKind_A_phsC_mag;
-      case 7: return ScheduleParameterKind_Hz_mag;
-      case 8: return ScheduleParameterKind_PF_net_mag;
-      case 9: return ScheduleParameterKind_PF_neut_mag;
-      case 10: return ScheduleParameterKind_PF_phsA_mag;
-      case 11: return ScheduleParameterKind_PF_phsB_mag;
-      case 12: return ScheduleParameterKind_PF_phsC_mag;
-      case 13: return ScheduleParameterKind_PhV_net_ang;
-      case 14: return ScheduleParameterKind_PhV_net_mag;
-      case 15: return ScheduleParameterKind_PhV_neut_ang;
-      case 16: return ScheduleParameterKind_PhV_neut_mag;
-      case 17: return ScheduleParameterKind_PhV_phsA_ang;
-      case 18: return ScheduleParameterKind_PhV_phsA_mag;
-      case 19: return ScheduleParameterKind_PhV_phsB_ang;
-      case 20: return ScheduleParameterKind_PhV_phsB_mag;
-      case 21: return ScheduleParameterKind_PhV_phsC_ang;
-      case 22: return ScheduleParameterKind_PhV_phsC_mag;
-      case 23: return ScheduleParameterKind_PPV_phsAB_ang;
-      case 24: return ScheduleParameterKind_PPV_phsAB_mag;
-      case 25: return ScheduleParameterKind_PPV_phsBC_ang;
-      case 26: return ScheduleParameterKind_PPV_phsBC_mag;
-      case 27: return ScheduleParameterKind_PPV_phsCA_ang;
-      case 28: return ScheduleParameterKind_PPV_phsCA_mag;
-      case 29: return ScheduleParameterKind_VA_net_mag;
-      case 30: return ScheduleParameterKind_VA_neut_mag;
-      case 31: return ScheduleParameterKind_VA_phsA_mag;
-      case 32: return ScheduleParameterKind_VA_phsB_mag;
-      case 33: return ScheduleParameterKind_VA_phsC_mag;
-      case 34: return ScheduleParameterKind_VAr_net_mag;
-      case 35: return ScheduleParameterKind_VAr_neut_mag;
-      case 36: return ScheduleParameterKind_VAr_phsA_mag;
-      case 37: return ScheduleParameterKind_VAr_phsB_mag;
-      case 38: return ScheduleParameterKind_VAr_phsC_mag;
-      case 39: return ScheduleParameterKind_W_net_mag;
-      case 40: return ScheduleParameterKind_W_neut_mag;
-      case 41: return ScheduleParameterKind_W_phsA_mag;
-      case 42: return ScheduleParameterKind_W_phsB_mag;
-      case 43: return ScheduleParameterKind_W_phsC_mag;
+      case 0: return ScheduleParameterKind_UNDEFINED;
+      case 1: return ScheduleParameterKind_none;
+      case 2: return ScheduleParameterKind_other;
+      case 3: return ScheduleParameterKind_A_net_mag;
+      case 4: return ScheduleParameterKind_A_neut_mag;
+      case 5: return ScheduleParameterKind_A_phsA_mag;
+      case 6: return ScheduleParameterKind_A_phsB_mag;
+      case 7: return ScheduleParameterKind_A_phsC_mag;
+      case 8: return ScheduleParameterKind_Hz_mag;
+      case 9: return ScheduleParameterKind_PF_net_mag;
+      case 10: return ScheduleParameterKind_PF_neut_mag;
+      case 11: return ScheduleParameterKind_PF_phsA_mag;
+      case 12: return ScheduleParameterKind_PF_phsB_mag;
+      case 13: return ScheduleParameterKind_PF_phsC_mag;
+      case 14: return ScheduleParameterKind_PhV_net_ang;
+      case 15: return ScheduleParameterKind_PhV_net_mag;
+      case 16: return ScheduleParameterKind_PhV_neut_ang;
+      case 17: return ScheduleParameterKind_PhV_neut_mag;
+      case 18: return ScheduleParameterKind_PhV_phsA_ang;
+      case 19: return ScheduleParameterKind_PhV_phsA_mag;
+      case 20: return ScheduleParameterKind_PhV_phsB_ang;
+      case 21: return ScheduleParameterKind_PhV_phsB_mag;
+      case 22: return ScheduleParameterKind_PhV_phsC_ang;
+      case 23: return ScheduleParameterKind_PhV_phsC_mag;
+      case 24: return ScheduleParameterKind_PPV_phsAB_ang;
+      case 25: return ScheduleParameterKind_PPV_phsAB_mag;
+      case 26: return ScheduleParameterKind_PPV_phsBC_ang;
+      case 27: return ScheduleParameterKind_PPV_phsBC_mag;
+      case 28: return ScheduleParameterKind_PPV_phsCA_ang;
+      case 29: return ScheduleParameterKind_PPV_phsCA_mag;
+      case 30: return ScheduleParameterKind_VA_net_mag;
+      case 31: return ScheduleParameterKind_VA_neut_mag;
+      case 32: return ScheduleParameterKind_VA_phsA_mag;
+      case 33: return ScheduleParameterKind_VA_phsB_mag;
+      case 34: return ScheduleParameterKind_VA_phsC_mag;
+      case 35: return ScheduleParameterKind_VAr_net_mag;
+      case 36: return ScheduleParameterKind_VAr_neut_mag;
+      case 37: return ScheduleParameterKind_VAr_phsA_mag;
+      case 38: return ScheduleParameterKind_VAr_phsB_mag;
+      case 39: return ScheduleParameterKind_VAr_phsC_mag;
+      case 40: return ScheduleParameterKind_W_net_mag;
+      case 41: return ScheduleParameterKind_W_neut_mag;
+      case 42: return ScheduleParameterKind_W_phsA_mag;
+      case 43: return ScheduleParameterKind_W_phsB_mag;
+      case 44: return ScheduleParameterKind_W_phsC_mag;
       default: return null;
     }
   }
@@ -801,6 +824,10 @@ public enum ScheduleParameterKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -809,7 +836,7 @@ public enum ScheduleParameterKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(6);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(8);
   }
 
   private static final ScheduleParameterKind[] VALUES = values();

@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.SchedulePoint}
  */
-public  final class SchedulePoint extends
+public final class SchedulePoint extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.SchedulePoint)
     SchedulePointOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private SchedulePoint() {
     scheduleParameter_ = java.util.Collections.emptyList();
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SchedulePoint();
   }
 
   @java.lang.Override
@@ -104,7 +111,6 @@ private static final long serialVersionUID = 0L;
             openfmb.commonmodule.SchedulePoint.class, openfmb.commonmodule.SchedulePoint.Builder.class);
   }
 
-  private int bitField0_;
   public static final int SCHEDULEPARAMETER_FIELD_NUMBER = 1;
   private java.util.List<openfmb.commonmodule.ENG_ScheduleParameter> scheduleParameter_;
   /**
@@ -114,6 +120,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .commonmodule.ENG_ScheduleParameter scheduleParameter = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public java.util.List<openfmb.commonmodule.ENG_ScheduleParameter> getScheduleParameterList() {
     return scheduleParameter_;
   }
@@ -124,6 +131,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .commonmodule.ENG_ScheduleParameter scheduleParameter = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public java.util.List<? extends openfmb.commonmodule.ENG_ScheduleParameterOrBuilder> 
       getScheduleParameterOrBuilderList() {
     return scheduleParameter_;
@@ -135,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .commonmodule.ENG_ScheduleParameter scheduleParameter = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public int getScheduleParameterCount() {
     return scheduleParameter_.size();
   }
@@ -145,6 +154,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .commonmodule.ENG_ScheduleParameter scheduleParameter = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_ScheduleParameter getScheduleParameter(int index) {
     return scheduleParameter_.get(index);
   }
@@ -155,6 +165,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .commonmodule.ENG_ScheduleParameter scheduleParameter = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_ScheduleParameterOrBuilder getScheduleParameterOrBuilder(
       int index) {
     return scheduleParameter_.get(index);
@@ -168,7 +179,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the startTime field is set.
    */
+  @java.lang.Override
   public boolean hasStartTime() {
     return startTime_ != null;
   }
@@ -178,7 +191,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The startTime.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlTimestamp getStartTime() {
     return startTime_ == null ? openfmb.commonmodule.ControlTimestamp.getDefaultInstance() : startTime_;
   }
@@ -189,6 +204,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ControlTimestamp startTime = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlTimestampOrBuilder getStartTimeOrBuilder() {
     return getStartTime();
   }
@@ -448,7 +464,6 @@ private static final long serialVersionUID = 0L;
     public openfmb.commonmodule.SchedulePoint buildPartial() {
       openfmb.commonmodule.SchedulePoint result = new openfmb.commonmodule.SchedulePoint(this);
       int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
       if (scheduleParameterBuilder_ == null) {
         if (((bitField0_ & 0x00000001) != 0)) {
           scheduleParameter_ = java.util.Collections.unmodifiableList(scheduleParameter_);
@@ -463,7 +478,6 @@ private static final long serialVersionUID = 0L;
       } else {
         result.startTime_ = startTimeBuilder_.build();
       }
-      result.bitField0_ = to_bitField0_;
       onBuilt();
       return result;
     }
@@ -892,6 +906,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlTimestamp startTime = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the startTime field is set.
      */
     public boolean hasStartTime() {
       return startTimeBuilder_ != null || startTime_ != null;
@@ -902,6 +917,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlTimestamp startTime = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The startTime.
      */
     public openfmb.commonmodule.ControlTimestamp getStartTime() {
       if (startTimeBuilder_ == null) {

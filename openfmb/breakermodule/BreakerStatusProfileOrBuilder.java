@@ -13,6 +13,7 @@ public interface BreakerStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusMessageInfo field is set.
    */
   boolean hasStatusMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface BreakerStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusMessageInfo.
    */
   openfmb.commonmodule.StatusMessageInfo getStatusMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface BreakerStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the breaker field is set.
    */
   boolean hasBreaker();
   /**
@@ -46,6 +49,7 @@ public interface BreakerStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The breaker.
    */
   openfmb.breakermodule.Breaker getBreaker();
   /**
@@ -63,6 +67,7 @@ public interface BreakerStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.breakermodule.BreakerStatus breakerStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the breakerStatus field is set.
    */
   boolean hasBreakerStatus();
   /**
@@ -71,6 +76,7 @@ public interface BreakerStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.breakermodule.BreakerStatus breakerStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The breakerStatus.
    */
   openfmb.breakermodule.BreakerStatus getBreakerStatus();
   /**
@@ -81,29 +87,4 @@ public interface BreakerStatusProfileOrBuilder extends
    * <code>.breakermodule.BreakerStatus breakerStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.breakermodule.BreakerStatusOrBuilder getBreakerStatusOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
 }

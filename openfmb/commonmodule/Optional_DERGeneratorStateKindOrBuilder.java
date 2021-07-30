@@ -9,10 +9,12 @@ public interface Optional_DERGeneratorStateKindOrBuilder extends
 
   /**
    * <code>.commonmodule.DERGeneratorStateKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
   int getValueValue();
   /**
    * <code>.commonmodule.DERGeneratorStateKind value = 1;</code>
+   * @return The value.
    */
   openfmb.commonmodule.DERGeneratorStateKind getValue();
 }

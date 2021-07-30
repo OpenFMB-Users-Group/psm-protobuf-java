@@ -15,6 +15,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandMinus = 1;</code>
+   * @return Whether the frequencyDeadBandMinus field is set.
    */
   boolean hasFrequencyDeadBandMinus();
   /**
@@ -25,6 +26,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandMinus = 1;</code>
+   * @return The frequencyDeadBandMinus.
    */
   com.google.protobuf.FloatValue getFrequencyDeadBandMinus();
   /**
@@ -46,6 +48,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandPlus = 2;</code>
+   * @return Whether the frequencyDeadBandPlus field is set.
    */
   boolean hasFrequencyDeadBandPlus();
   /**
@@ -56,6 +59,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandPlus = 2;</code>
+   * @return The frequencyDeadBandPlus.
    */
   com.google.protobuf.FloatValue getFrequencyDeadBandPlus();
   /**
@@ -75,6 +79,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue frequencyRegulationCtl = 3;</code>
+   * @return Whether the frequencyRegulationCtl field is set.
    */
   boolean hasFrequencyRegulationCtl();
   /**
@@ -83,6 +88,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue frequencyRegulationCtl = 3;</code>
+   * @return The frequencyRegulationCtl.
    */
   com.google.protobuf.BoolValue getFrequencyRegulationCtl();
   /**
@@ -100,6 +106,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencySetPoint = 4;</code>
+   * @return Whether the frequencySetPoint field is set.
    */
   boolean hasFrequencySetPoint();
   /**
@@ -108,6 +115,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencySetPoint = 4;</code>
+   * @return The frequencySetPoint.
    */
   com.google.protobuf.FloatValue getFrequencySetPoint();
   /**
@@ -127,6 +135,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandMinus = 5;</code>
+   * @return Whether the gridFrequencyStableBandMinus field is set.
    */
   boolean hasGridFrequencyStableBandMinus();
   /**
@@ -137,6 +146,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandMinus = 5;</code>
+   * @return The gridFrequencyStableBandMinus.
    */
   com.google.protobuf.FloatValue getGridFrequencyStableBandMinus();
   /**
@@ -158,6 +168,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandPlus = 6;</code>
+   * @return Whether the gridFrequencyStableBandPlus field is set.
    */
   boolean hasGridFrequencyStableBandPlus();
   /**
@@ -168,6 +179,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandPlus = 6;</code>
+   * @return The gridFrequencyStableBandPlus.
    */
   com.google.protobuf.FloatValue getGridFrequencyStableBandPlus();
   /**
@@ -189,6 +201,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue overFrequencyDroop = 7;</code>
+   * @return Whether the overFrequencyDroop field is set.
    */
   boolean hasOverFrequencyDroop();
   /**
@@ -199,6 +212,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue overFrequencyDroop = 7;</code>
+   * @return The overFrequencyDroop.
    */
   com.google.protobuf.FloatValue getOverFrequencyDroop();
   /**
@@ -220,6 +234,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue underFrequencyDroop = 8;</code>
+   * @return Whether the underFrequencyDroop field is set.
    */
   boolean hasUnderFrequencyDroop();
   /**
@@ -230,6 +245,7 @@ public interface FrequencyRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue underFrequencyDroop = 8;</code>
+   * @return The underFrequencyDroop.
    */
   com.google.protobuf.FloatValue getUnderFrequencyDroop();
   /**

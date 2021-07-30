@@ -155,6 +155,8 @@ public enum TimeAccuracyKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -162,6 +164,10 @@ public enum TimeAccuracyKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static TimeAccuracyKind forNumber(int value) {
     switch (value) {
       case 0: return TimeAccuracyKind_UNDEFINED;
@@ -190,6 +196,10 @@ public enum TimeAccuracyKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -198,7 +208,7 @@ public enum TimeAccuracyKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(5);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(7);
   }
 
   private static final TimeAccuracyKind[] VALUES = values();

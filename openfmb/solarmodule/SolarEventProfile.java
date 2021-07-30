@@ -10,7 +10,7 @@ package openfmb.solarmodule;
  *
  * Protobuf type {@code solarmodule.SolarEventProfile}
  */
-public  final class SolarEventProfile extends
+public final class SolarEventProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:solarmodule.SolarEventProfile)
     SolarEventProfileOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private SolarEventProfile() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SolarEventProfile();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -60,19 +66,6 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 18: {
-            openfmb.commonmodule.IED.Builder subBuilder = null;
-            if (ied_ != null) {
-              subBuilder = ied_.toBuilder();
-            }
-            ied_ = input.readMessage(openfmb.commonmodule.IED.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ied_);
-              ied_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
             openfmb.solarmodule.SolarEvent.Builder subBuilder = null;
             if (solarEvent_ != null) {
               subBuilder = solarEvent_.toBuilder();
@@ -85,7 +78,7 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
-          case 34: {
+          case 26: {
             openfmb.solarmodule.SolarInverter.Builder subBuilder = null;
             if (solarInverter_ != null) {
               subBuilder = solarInverter_.toBuilder();
@@ -138,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasEventMessageInfo() {
     return eventMessageInfo_ != null;
   }
@@ -148,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventMessageInfo getEventMessageInfo() {
     return eventMessageInfo_ == null ? openfmb.commonmodule.EventMessageInfo.getDefaultInstance() : eventMessageInfo_;
   }
@@ -159,52 +156,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventMessageInfoOrBuilder getEventMessageInfoOrBuilder() {
     return getEventMessageInfo();
   }
 
-  public static final int IED_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.IED ied_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasIed() {
-    return ied_ != null;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IED getIed() {
-    return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-    return getIed();
-  }
-
-  public static final int SOLAREVENT_FIELD_NUMBER = 3;
+  public static final int SOLAREVENT_FIELD_NUMBER = 2;
   private openfmb.solarmodule.SolarEvent solarEvent_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the solarEvent field is set.
    */
+  @java.lang.Override
   public boolean hasSolarEvent() {
     return solarEvent_ != null;
   }
@@ -213,8 +180,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The solarEvent.
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarEvent getSolarEvent() {
     return solarEvent_ == null ? openfmb.solarmodule.SolarEvent.getDefaultInstance() : solarEvent_;
   }
@@ -223,21 +192,24 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarEventOrBuilder getSolarEventOrBuilder() {
     return getSolarEvent();
   }
 
-  public static final int SOLARINVERTER_FIELD_NUMBER = 4;
+  public static final int SOLARINVERTER_FIELD_NUMBER = 3;
   private openfmb.solarmodule.SolarInverter solarInverter_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the solarInverter field is set.
    */
+  @java.lang.Override
   public boolean hasSolarInverter() {
     return solarInverter_ != null;
   }
@@ -246,8 +218,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The solarInverter.
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarInverter getSolarInverter() {
     return solarInverter_ == null ? openfmb.solarmodule.SolarInverter.getDefaultInstance() : solarInverter_;
   }
@@ -256,8 +230,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarInverterOrBuilder getSolarInverterOrBuilder() {
     return getSolarInverter();
   }
@@ -279,14 +254,11 @@ private static final long serialVersionUID = 0L;
     if (eventMessageInfo_ != null) {
       output.writeMessage(1, getEventMessageInfo());
     }
-    if (ied_ != null) {
-      output.writeMessage(2, getIed());
-    }
     if (solarEvent_ != null) {
-      output.writeMessage(3, getSolarEvent());
+      output.writeMessage(2, getSolarEvent());
     }
     if (solarInverter_ != null) {
-      output.writeMessage(4, getSolarInverter());
+      output.writeMessage(3, getSolarInverter());
     }
     unknownFields.writeTo(output);
   }
@@ -301,17 +273,13 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getEventMessageInfo());
     }
-    if (ied_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getIed());
-    }
     if (solarEvent_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getSolarEvent());
+        .computeMessageSize(2, getSolarEvent());
     }
     if (solarInverter_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getSolarInverter());
+        .computeMessageSize(3, getSolarInverter());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -332,11 +300,6 @@ private static final long serialVersionUID = 0L;
     if (hasEventMessageInfo()) {
       if (!getEventMessageInfo()
           .equals(other.getEventMessageInfo())) return false;
-    }
-    if (hasIed() != other.hasIed()) return false;
-    if (hasIed()) {
-      if (!getIed()
-          .equals(other.getIed())) return false;
     }
     if (hasSolarEvent() != other.hasSolarEvent()) return false;
     if (hasSolarEvent()) {
@@ -362,10 +325,6 @@ private static final long serialVersionUID = 0L;
     if (hasEventMessageInfo()) {
       hash = (37 * hash) + EVENTMESSAGEINFO_FIELD_NUMBER;
       hash = (53 * hash) + getEventMessageInfo().hashCode();
-    }
-    if (hasIed()) {
-      hash = (37 * hash) + IED_FIELD_NUMBER;
-      hash = (53 * hash) + getIed().hashCode();
     }
     if (hasSolarEvent()) {
       hash = (37 * hash) + SOLAREVENT_FIELD_NUMBER;
@@ -518,12 +477,6 @@ private static final long serialVersionUID = 0L;
         eventMessageInfo_ = null;
         eventMessageInfoBuilder_ = null;
       }
-      if (iedBuilder_ == null) {
-        ied_ = null;
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
       if (solarEventBuilder_ == null) {
         solarEvent_ = null;
       } else {
@@ -566,11 +519,6 @@ private static final long serialVersionUID = 0L;
         result.eventMessageInfo_ = eventMessageInfo_;
       } else {
         result.eventMessageInfo_ = eventMessageInfoBuilder_.build();
-      }
-      if (iedBuilder_ == null) {
-        result.ied_ = ied_;
-      } else {
-        result.ied_ = iedBuilder_.build();
       }
       if (solarEventBuilder_ == null) {
         result.solarEvent_ = solarEvent_;
@@ -633,9 +581,6 @@ private static final long serialVersionUID = 0L;
       if (other.hasEventMessageInfo()) {
         mergeEventMessageInfo(other.getEventMessageInfo());
       }
-      if (other.hasIed()) {
-        mergeIed(other.getIed());
-      }
       if (other.hasSolarEvent()) {
         mergeSolarEvent(other.getSolarEvent());
       }
@@ -680,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the eventMessageInfo field is set.
      */
     public boolean hasEventMessageInfo() {
       return eventMessageInfoBuilder_ != null || eventMessageInfo_ != null;
@@ -690,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The eventMessageInfo.
      */
     public openfmb.commonmodule.EventMessageInfo getEventMessageInfo() {
       if (eventMessageInfoBuilder_ == null) {
@@ -824,159 +771,6 @@ private static final long serialVersionUID = 0L;
       return eventMessageInfoBuilder_;
     }
 
-    private openfmb.commonmodule.IED ied_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> iedBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasIed() {
-      return iedBuilder_ != null || ied_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED getIed() {
-      if (iedBuilder_ == null) {
-        return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      } else {
-        return iedBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ied_ = value;
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(
-        openfmb.commonmodule.IED.Builder builderForValue) {
-      if (iedBuilder_ == null) {
-        ied_ = builderForValue.build();
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (ied_ != null) {
-          ied_ =
-            openfmb.commonmodule.IED.newBuilder(ied_).mergeFrom(value).buildPartial();
-        } else {
-          ied_ = value;
-        }
-        onChanged();
-      } else {
-        iedBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearIed() {
-      if (iedBuilder_ == null) {
-        ied_ = null;
-        onChanged();
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED.Builder getIedBuilder() {
-      
-      onChanged();
-      return getIedFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-      if (iedBuilder_ != null) {
-        return iedBuilder_.getMessageOrBuilder();
-      } else {
-        return ied_ == null ?
-            openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> 
-        getIedFieldBuilder() {
-      if (iedBuilder_ == null) {
-        iedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder>(
-                getIed(),
-                getParentForChildren(),
-                isClean());
-        ied_ = null;
-      }
-      return iedBuilder_;
-    }
-
     private openfmb.solarmodule.SolarEvent solarEvent_;
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.solarmodule.SolarEvent, openfmb.solarmodule.SolarEvent.Builder, openfmb.solarmodule.SolarEventOrBuilder> solarEventBuilder_;
@@ -985,7 +779,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the solarEvent field is set.
      */
     public boolean hasSolarEvent() {
       return solarEventBuilder_ != null || solarEvent_ != null;
@@ -995,7 +790,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The solarEvent.
      */
     public openfmb.solarmodule.SolarEvent getSolarEvent() {
       if (solarEventBuilder_ == null) {
@@ -1009,7 +805,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setSolarEvent(openfmb.solarmodule.SolarEvent value) {
       if (solarEventBuilder_ == null) {
@@ -1029,7 +825,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setSolarEvent(
         openfmb.solarmodule.SolarEvent.Builder builderForValue) {
@@ -1047,7 +843,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder mergeSolarEvent(openfmb.solarmodule.SolarEvent value) {
       if (solarEventBuilder_ == null) {
@@ -1069,7 +865,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearSolarEvent() {
       if (solarEventBuilder_ == null) {
@@ -1087,7 +883,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.solarmodule.SolarEvent.Builder getSolarEventBuilder() {
       
@@ -1099,7 +895,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.solarmodule.SolarEventOrBuilder getSolarEventOrBuilder() {
       if (solarEventBuilder_ != null) {
@@ -1114,7 +910,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.solarmodule.SolarEvent, openfmb.solarmodule.SolarEvent.Builder, openfmb.solarmodule.SolarEventOrBuilder> 
@@ -1138,7 +934,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the solarInverter field is set.
      */
     public boolean hasSolarInverter() {
       return solarInverterBuilder_ != null || solarInverter_ != null;
@@ -1148,7 +945,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The solarInverter.
      */
     public openfmb.solarmodule.SolarInverter getSolarInverter() {
       if (solarInverterBuilder_ == null) {
@@ -1162,7 +960,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setSolarInverter(openfmb.solarmodule.SolarInverter value) {
       if (solarInverterBuilder_ == null) {
@@ -1182,7 +980,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setSolarInverter(
         openfmb.solarmodule.SolarInverter.Builder builderForValue) {
@@ -1200,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder mergeSolarInverter(openfmb.solarmodule.SolarInverter value) {
       if (solarInverterBuilder_ == null) {
@@ -1222,7 +1020,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearSolarInverter() {
       if (solarInverterBuilder_ == null) {
@@ -1240,7 +1038,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.solarmodule.SolarInverter.Builder getSolarInverterBuilder() {
       
@@ -1252,7 +1050,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.solarmodule.SolarInverterOrBuilder getSolarInverterOrBuilder() {
       if (solarInverterBuilder_ != null) {
@@ -1267,7 +1065,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.solarmodule.SolarInverter, openfmb.solarmodule.SolarInverter.Builder, openfmb.solarmodule.SolarInverterOrBuilder> 

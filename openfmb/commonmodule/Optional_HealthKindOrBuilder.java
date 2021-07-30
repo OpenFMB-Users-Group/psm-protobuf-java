@@ -9,10 +9,12 @@ public interface Optional_HealthKindOrBuilder extends
 
   /**
    * <code>.commonmodule.HealthKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
   int getValueValue();
   /**
    * <code>.commonmodule.HealthKind value = 1;</code>
+   * @return The value.
    */
   openfmb.commonmodule.HealthKind getValue();
 }

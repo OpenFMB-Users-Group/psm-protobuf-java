@@ -9,10 +9,12 @@ public interface Optional_PhaseCodeKindOrBuilder extends
 
   /**
    * <code>.commonmodule.PhaseCodeKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
   int getValueValue();
   /**
    * <code>.commonmodule.PhaseCodeKind value = 1;</code>
+   * @return The value.
    */
   openfmb.commonmodule.PhaseCodeKind getValue();
 }

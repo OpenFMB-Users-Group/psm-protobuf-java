@@ -10,7 +10,7 @@ package openfmb.solarmodule;
  *
  * Protobuf type {@code solarmodule.SolarEvent}
  */
-public  final class SolarEvent extends
+public final class SolarEvent extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:solarmodule.SolarEvent)
     SolarEventOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private SolarEvent() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SolarEvent();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventValue field is set.
    */
+  @java.lang.Override
   public boolean hasEventValue() {
     return eventValue_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventValue.
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventValue getEventValue() {
     return eventValue_ == null ? openfmb.commonmodule.EventValue.getDefaultInstance() : eventValue_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventValueOrBuilder getEventValueOrBuilder() {
     return getEventValue();
   }
@@ -144,8 +155,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
+   * @return Whether the solarEventZGEN field is set.
    */
+  @java.lang.Override
   public boolean hasSolarEventZGEN() {
     return solarEventZGEN_ != null;
   }
@@ -154,8 +167,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
+   * @return The solarEventZGEN.
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarEventZGEN getSolarEventZGEN() {
     return solarEventZGEN_ == null ? openfmb.solarmodule.SolarEventZGEN.getDefaultInstance() : solarEventZGEN_;
   }
@@ -164,8 +179,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarEventZGENOrBuilder getSolarEventZGENOrBuilder() {
     return getSolarEventZGEN();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the eventValue field is set.
      */
     public boolean hasEventValue() {
       return eventValueBuilder_ != null || eventValue_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The eventValue.
      */
     public openfmb.commonmodule.EventValue getEventValue() {
       if (eventValueBuilder_ == null) {
@@ -680,7 +698,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
+     * @return Whether the solarEventZGEN field is set.
      */
     public boolean hasSolarEventZGEN() {
       return solarEventZGENBuilder_ != null || solarEventZGEN_ != null;
@@ -690,7 +709,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
+     * @return The solarEventZGEN.
      */
     public openfmb.solarmodule.SolarEventZGEN getSolarEventZGEN() {
       if (solarEventZGENBuilder_ == null) {
@@ -704,7 +724,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
      */
     public Builder setSolarEventZGEN(openfmb.solarmodule.SolarEventZGEN value) {
       if (solarEventZGENBuilder_ == null) {
@@ -724,7 +744,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
      */
     public Builder setSolarEventZGEN(
         openfmb.solarmodule.SolarEventZGEN.Builder builderForValue) {
@@ -742,7 +762,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
      */
     public Builder mergeSolarEventZGEN(openfmb.solarmodule.SolarEventZGEN value) {
       if (solarEventZGENBuilder_ == null) {
@@ -764,7 +784,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
      */
     public Builder clearSolarEventZGEN() {
       if (solarEventZGENBuilder_ == null) {
@@ -782,7 +802,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
      */
     public openfmb.solarmodule.SolarEventZGEN.Builder getSolarEventZGENBuilder() {
       
@@ -794,7 +814,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
      */
     public openfmb.solarmodule.SolarEventZGENOrBuilder getSolarEventZGENOrBuilder() {
       if (solarEventZGENBuilder_ != null) {
@@ -809,7 +829,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.solarmodule.SolarEventZGEN solarEventZGEN = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.solarmodule.SolarEventZGEN, openfmb.solarmodule.SolarEventZGEN.Builder, openfmb.solarmodule.SolarEventZGENOrBuilder> 

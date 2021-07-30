@@ -14,6 +14,7 @@ public interface ENS_HealthKindOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue d = 1;</code>
+   * @return Whether the d field is set.
    */
   boolean hasD();
   /**
@@ -23,6 +24,7 @@ public interface ENS_HealthKindOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue d = 1;</code>
+   * @return The d.
    */
   com.google.protobuf.StringValue getD();
   /**
@@ -41,6 +43,7 @@ public interface ENS_HealthKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.HealthKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for stVal.
    */
   int getStValValue();
   /**
@@ -49,6 +52,7 @@ public interface ENS_HealthKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.HealthKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
   openfmb.commonmodule.HealthKind getStVal();
 }

@@ -6,7 +6,7 @@ package openfmb.commonmodule;
 /**
  * Protobuf type {@code commonmodule.Optional_ValidityKind}
  */
-public  final class Optional_ValidityKind extends
+public final class Optional_ValidityKind extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.Optional_ValidityKind)
     Optional_ValidityKindOrBuilder {
@@ -17,6 +17,13 @@ private static final long serialVersionUID = 0L;
   }
   private Optional_ValidityKind() {
     value_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new Optional_ValidityKind();
   }
 
   @java.lang.Override
@@ -32,7 +39,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -85,14 +91,16 @@ private static final long serialVersionUID = 0L;
   private int value_;
   /**
    * <code>.commonmodule.ValidityKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
-  public int getValueValue() {
+  @java.lang.Override public int getValueValue() {
     return value_;
   }
   /**
    * <code>.commonmodule.ValidityKind value = 1;</code>
+   * @return The value.
    */
-  public openfmb.commonmodule.ValidityKind getValue() {
+  @java.lang.Override public openfmb.commonmodule.ValidityKind getValue() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.ValidityKind result = openfmb.commonmodule.ValidityKind.valueOf(value_);
     return result == null ? openfmb.commonmodule.ValidityKind.UNRECOGNIZED : result;
@@ -112,7 +120,7 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (value_ != openfmb.commonmodule.ValidityKind.ValidityKind_good.getNumber()) {
+    if (value_ != openfmb.commonmodule.ValidityKind.ValidityKind_UNDEFINED.getNumber()) {
       output.writeEnum(1, value_);
     }
     unknownFields.writeTo(output);
@@ -124,7 +132,7 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (value_ != openfmb.commonmodule.ValidityKind.ValidityKind_good.getNumber()) {
+    if (value_ != openfmb.commonmodule.ValidityKind.ValidityKind_UNDEFINED.getNumber()) {
       size += com.google.protobuf.CodedOutputStream
         .computeEnumSize(1, value_);
     }
@@ -402,21 +410,27 @@ private static final long serialVersionUID = 0L;
     private int value_ = 0;
     /**
      * <code>.commonmodule.ValidityKind value = 1;</code>
+     * @return The enum numeric value on the wire for value.
      */
-    public int getValueValue() {
+    @java.lang.Override public int getValueValue() {
       return value_;
     }
     /**
      * <code>.commonmodule.ValidityKind value = 1;</code>
+     * @param value The enum numeric value on the wire for value to set.
+     * @return This builder for chaining.
      */
     public Builder setValueValue(int value) {
+      
       value_ = value;
       onChanged();
       return this;
     }
     /**
      * <code>.commonmodule.ValidityKind value = 1;</code>
+     * @return The value.
      */
+    @java.lang.Override
     public openfmb.commonmodule.ValidityKind getValue() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.ValidityKind result = openfmb.commonmodule.ValidityKind.valueOf(value_);
@@ -424,6 +438,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <code>.commonmodule.ValidityKind value = 1;</code>
+     * @param value The value to set.
+     * @return This builder for chaining.
      */
     public Builder setValue(openfmb.commonmodule.ValidityKind value) {
       if (value == null) {
@@ -436,6 +452,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <code>.commonmodule.ValidityKind value = 1;</code>
+     * @return This builder for chaining.
      */
     public Builder clearValue() {
       

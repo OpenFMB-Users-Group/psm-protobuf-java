@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.FrequencyRegulation}
  */
-public  final class FrequencyRegulation extends
+public final class FrequencyRegulation extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.FrequencyRegulation)
     FrequencyRegulationOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private FrequencyRegulation() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new FrequencyRegulation();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -192,7 +198,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandMinus = 1;</code>
+   * @return Whether the frequencyDeadBandMinus field is set.
    */
+  @java.lang.Override
   public boolean hasFrequencyDeadBandMinus() {
     return frequencyDeadBandMinus_ != null;
   }
@@ -204,7 +212,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandMinus = 1;</code>
+   * @return The frequencyDeadBandMinus.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getFrequencyDeadBandMinus() {
     return frequencyDeadBandMinus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : frequencyDeadBandMinus_;
   }
@@ -217,6 +227,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandMinus = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getFrequencyDeadBandMinusOrBuilder() {
     return getFrequencyDeadBandMinus();
   }
@@ -231,7 +242,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandPlus = 2;</code>
+   * @return Whether the frequencyDeadBandPlus field is set.
    */
+  @java.lang.Override
   public boolean hasFrequencyDeadBandPlus() {
     return frequencyDeadBandPlus_ != null;
   }
@@ -243,7 +256,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandPlus = 2;</code>
+   * @return The frequencyDeadBandPlus.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getFrequencyDeadBandPlus() {
     return frequencyDeadBandPlus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : frequencyDeadBandPlus_;
   }
@@ -256,6 +271,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue frequencyDeadBandPlus = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getFrequencyDeadBandPlusOrBuilder() {
     return getFrequencyDeadBandPlus();
   }
@@ -268,7 +284,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue frequencyRegulationCtl = 3;</code>
+   * @return Whether the frequencyRegulationCtl field is set.
    */
+  @java.lang.Override
   public boolean hasFrequencyRegulationCtl() {
     return frequencyRegulationCtl_ != null;
   }
@@ -278,7 +296,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue frequencyRegulationCtl = 3;</code>
+   * @return The frequencyRegulationCtl.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getFrequencyRegulationCtl() {
     return frequencyRegulationCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : frequencyRegulationCtl_;
   }
@@ -289,6 +309,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.BoolValue frequencyRegulationCtl = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getFrequencyRegulationCtlOrBuilder() {
     return getFrequencyRegulationCtl();
   }
@@ -301,7 +322,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencySetPoint = 4;</code>
+   * @return Whether the frequencySetPoint field is set.
    */
+  @java.lang.Override
   public boolean hasFrequencySetPoint() {
     return frequencySetPoint_ != null;
   }
@@ -311,7 +334,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue frequencySetPoint = 4;</code>
+   * @return The frequencySetPoint.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getFrequencySetPoint() {
     return frequencySetPoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : frequencySetPoint_;
   }
@@ -322,6 +347,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue frequencySetPoint = 4;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getFrequencySetPointOrBuilder() {
     return getFrequencySetPoint();
   }
@@ -336,7 +362,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandMinus = 5;</code>
+   * @return Whether the gridFrequencyStableBandMinus field is set.
    */
+  @java.lang.Override
   public boolean hasGridFrequencyStableBandMinus() {
     return gridFrequencyStableBandMinus_ != null;
   }
@@ -348,7 +376,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandMinus = 5;</code>
+   * @return The gridFrequencyStableBandMinus.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getGridFrequencyStableBandMinus() {
     return gridFrequencyStableBandMinus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : gridFrequencyStableBandMinus_;
   }
@@ -361,6 +391,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandMinus = 5;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getGridFrequencyStableBandMinusOrBuilder() {
     return getGridFrequencyStableBandMinus();
   }
@@ -375,7 +406,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandPlus = 6;</code>
+   * @return Whether the gridFrequencyStableBandPlus field is set.
    */
+  @java.lang.Override
   public boolean hasGridFrequencyStableBandPlus() {
     return gridFrequencyStableBandPlus_ != null;
   }
@@ -387,7 +420,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandPlus = 6;</code>
+   * @return The gridFrequencyStableBandPlus.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getGridFrequencyStableBandPlus() {
     return gridFrequencyStableBandPlus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : gridFrequencyStableBandPlus_;
   }
@@ -400,6 +435,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue gridFrequencyStableBandPlus = 6;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getGridFrequencyStableBandPlusOrBuilder() {
     return getGridFrequencyStableBandPlus();
   }
@@ -414,7 +450,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue overFrequencyDroop = 7;</code>
+   * @return Whether the overFrequencyDroop field is set.
    */
+  @java.lang.Override
   public boolean hasOverFrequencyDroop() {
     return overFrequencyDroop_ != null;
   }
@@ -426,7 +464,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue overFrequencyDroop = 7;</code>
+   * @return The overFrequencyDroop.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getOverFrequencyDroop() {
     return overFrequencyDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : overFrequencyDroop_;
   }
@@ -439,6 +479,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue overFrequencyDroop = 7;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getOverFrequencyDroopOrBuilder() {
     return getOverFrequencyDroop();
   }
@@ -453,7 +494,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue underFrequencyDroop = 8;</code>
+   * @return Whether the underFrequencyDroop field is set.
    */
+  @java.lang.Override
   public boolean hasUnderFrequencyDroop() {
     return underFrequencyDroop_ != null;
   }
@@ -465,7 +508,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue underFrequencyDroop = 8;</code>
+   * @return The underFrequencyDroop.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getUnderFrequencyDroop() {
     return underFrequencyDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : underFrequencyDroop_;
   }
@@ -478,6 +523,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue underFrequencyDroop = 8;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getUnderFrequencyDroopOrBuilder() {
     return getUnderFrequencyDroop();
   }
@@ -1022,6 +1068,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue frequencyDeadBandMinus = 1;</code>
+     * @return Whether the frequencyDeadBandMinus field is set.
      */
     public boolean hasFrequencyDeadBandMinus() {
       return frequencyDeadBandMinusBuilder_ != null || frequencyDeadBandMinus_ != null;
@@ -1034,6 +1081,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue frequencyDeadBandMinus = 1;</code>
+     * @return The frequencyDeadBandMinus.
      */
     public com.google.protobuf.FloatValue getFrequencyDeadBandMinus() {
       if (frequencyDeadBandMinusBuilder_ == null) {
@@ -1193,6 +1241,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue frequencyDeadBandPlus = 2;</code>
+     * @return Whether the frequencyDeadBandPlus field is set.
      */
     public boolean hasFrequencyDeadBandPlus() {
       return frequencyDeadBandPlusBuilder_ != null || frequencyDeadBandPlus_ != null;
@@ -1205,6 +1254,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue frequencyDeadBandPlus = 2;</code>
+     * @return The frequencyDeadBandPlus.
      */
     public com.google.protobuf.FloatValue getFrequencyDeadBandPlus() {
       if (frequencyDeadBandPlusBuilder_ == null) {
@@ -1362,6 +1412,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue frequencyRegulationCtl = 3;</code>
+     * @return Whether the frequencyRegulationCtl field is set.
      */
     public boolean hasFrequencyRegulationCtl() {
       return frequencyRegulationCtlBuilder_ != null || frequencyRegulationCtl_ != null;
@@ -1372,6 +1423,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue frequencyRegulationCtl = 3;</code>
+     * @return The frequencyRegulationCtl.
      */
     public com.google.protobuf.BoolValue getFrequencyRegulationCtl() {
       if (frequencyRegulationCtlBuilder_ == null) {
@@ -1515,6 +1567,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue frequencySetPoint = 4;</code>
+     * @return Whether the frequencySetPoint field is set.
      */
     public boolean hasFrequencySetPoint() {
       return frequencySetPointBuilder_ != null || frequencySetPoint_ != null;
@@ -1525,6 +1578,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue frequencySetPoint = 4;</code>
+     * @return The frequencySetPoint.
      */
     public com.google.protobuf.FloatValue getFrequencySetPoint() {
       if (frequencySetPointBuilder_ == null) {
@@ -1670,6 +1724,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue gridFrequencyStableBandMinus = 5;</code>
+     * @return Whether the gridFrequencyStableBandMinus field is set.
      */
     public boolean hasGridFrequencyStableBandMinus() {
       return gridFrequencyStableBandMinusBuilder_ != null || gridFrequencyStableBandMinus_ != null;
@@ -1682,6 +1737,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue gridFrequencyStableBandMinus = 5;</code>
+     * @return The gridFrequencyStableBandMinus.
      */
     public com.google.protobuf.FloatValue getGridFrequencyStableBandMinus() {
       if (gridFrequencyStableBandMinusBuilder_ == null) {
@@ -1841,6 +1897,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue gridFrequencyStableBandPlus = 6;</code>
+     * @return Whether the gridFrequencyStableBandPlus field is set.
      */
     public boolean hasGridFrequencyStableBandPlus() {
       return gridFrequencyStableBandPlusBuilder_ != null || gridFrequencyStableBandPlus_ != null;
@@ -1853,6 +1910,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue gridFrequencyStableBandPlus = 6;</code>
+     * @return The gridFrequencyStableBandPlus.
      */
     public com.google.protobuf.FloatValue getGridFrequencyStableBandPlus() {
       if (gridFrequencyStableBandPlusBuilder_ == null) {
@@ -2012,6 +2070,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue overFrequencyDroop = 7;</code>
+     * @return Whether the overFrequencyDroop field is set.
      */
     public boolean hasOverFrequencyDroop() {
       return overFrequencyDroopBuilder_ != null || overFrequencyDroop_ != null;
@@ -2024,6 +2083,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue overFrequencyDroop = 7;</code>
+     * @return The overFrequencyDroop.
      */
     public com.google.protobuf.FloatValue getOverFrequencyDroop() {
       if (overFrequencyDroopBuilder_ == null) {
@@ -2183,6 +2243,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue underFrequencyDroop = 8;</code>
+     * @return Whether the underFrequencyDroop field is set.
      */
     public boolean hasUnderFrequencyDroop() {
       return underFrequencyDroopBuilder_ != null || underFrequencyDroop_ != null;
@@ -2195,6 +2256,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue underFrequencyDroop = 8;</code>
+     * @return The underFrequencyDroop.
      */
     public com.google.protobuf.FloatValue getUnderFrequencyDroop() {
       if (underFrequencyDroopBuilder_ == null) {

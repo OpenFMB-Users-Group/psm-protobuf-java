@@ -13,6 +13,7 @@ public interface GeneratingUnitOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the conductingEquipment field is set.
    */
   boolean hasConductingEquipment();
   /**
@@ -21,6 +22,7 @@ public interface GeneratingUnitOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The conductingEquipment.
    */
   openfmb.commonmodule.ConductingEquipment getConductingEquipment();
   /**
@@ -38,6 +40,7 @@ public interface GeneratingUnitOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ActivePower maxOperatingP = 2;</code>
+   * @return Whether the maxOperatingP field is set.
    */
   boolean hasMaxOperatingP();
   /**
@@ -46,6 +49,7 @@ public interface GeneratingUnitOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ActivePower maxOperatingP = 2;</code>
+   * @return The maxOperatingP.
    */
   openfmb.commonmodule.ActivePower getMaxOperatingP();
   /**

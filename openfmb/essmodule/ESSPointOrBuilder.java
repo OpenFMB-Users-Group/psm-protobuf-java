@@ -12,7 +12,8 @@ public interface ESSPointOrBuilder extends
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 1;</code>
+   * @return Whether the blackStartEnabled field is set.
    */
   boolean hasBlackStartEnabled();
   /**
@@ -20,24 +21,26 @@ public interface ESSPointOrBuilder extends
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 1;</code>
+   * @return The blackStartEnabled.
    */
-  openfmb.commonmodule.ControlDPC getBlackStartEnabled();
+  openfmb.commonmodule.ControlSPC getBlackStartEnabled();
   /**
    * <pre>
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 1;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getBlackStartEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getBlackStartEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
+   * @return Whether the frequencySetPointEnabled field is set.
    */
   boolean hasFrequencySetPointEnabled();
   /**
@@ -45,17 +48,18 @@ public interface ESSPointOrBuilder extends
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
+   * @return The frequencySetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getFrequencySetPointEnabled();
+  openfmb.commonmodule.ControlSPC getFrequencySetPointEnabled();
   /**
    * <pre>
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getFrequencySetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getFrequencySetPointEnabledOrBuilder();
 
   /**
    * <pre>
@@ -63,6 +67,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSFunction function = 3;</code>
+   * @return Whether the function field is set.
    */
   boolean hasFunction();
   /**
@@ -71,6 +76,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSFunction function = 3;</code>
+   * @return The function.
    */
   openfmb.essmodule.ESSFunction getFunction();
   /**
@@ -88,6 +94,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind mode = 4;</code>
+   * @return Whether the mode field is set.
    */
   boolean hasMode();
   /**
@@ -96,6 +103,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind mode = 4;</code>
+   * @return The mode.
    */
   openfmb.commonmodule.ENG_GridConnectModeKind getMode();
   /**
@@ -113,6 +121,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 5;</code>
+   * @return Whether the pctHzDroop field is set.
    */
   boolean hasPctHzDroop();
   /**
@@ -121,6 +130,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 5;</code>
+   * @return The pctHzDroop.
    */
   com.google.protobuf.FloatValue getPctHzDroop();
   /**
@@ -138,6 +148,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 6;</code>
+   * @return Whether the pctVDroop field is set.
    */
   boolean hasPctVDroop();
   /**
@@ -146,6 +157,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 6;</code>
+   * @return The pctVDroop.
    */
   com.google.protobuf.FloatValue getPctVDroop();
   /**
@@ -163,6 +175,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 7;</code>
+   * @return Whether the rampRates field is set.
    */
   boolean hasRampRates();
   /**
@@ -171,6 +184,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 7;</code>
+   * @return The rampRates.
    */
   openfmb.commonmodule.RampRate getRampRates();
   /**
@@ -187,7 +201,8 @@ public interface ESSPointOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 8;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 8;</code>
+   * @return Whether the reactivePwrSetPointEnabled field is set.
    */
   boolean hasReactivePwrSetPointEnabled();
   /**
@@ -195,24 +210,26 @@ public interface ESSPointOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 8;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 8;</code>
+   * @return The reactivePwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled();
+  openfmb.commonmodule.ControlSPC getReactivePwrSetPointEnabled();
   /**
    * <pre>
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 8;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 8;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 9;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 9;</code>
+   * @return Whether the realPwrSetPointEnabled field is set.
    */
   boolean hasRealPwrSetPointEnabled();
   /**
@@ -220,24 +237,26 @@ public interface ESSPointOrBuilder extends
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 9;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 9;</code>
+   * @return The realPwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getRealPwrSetPointEnabled();
+  openfmb.commonmodule.ControlSPC getRealPwrSetPointEnabled();
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 9;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 9;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 10;</code>
+   * <code>.commonmodule.ControlSPC reset = 10;</code>
+   * @return Whether the reset field is set.
    */
   boolean hasReset();
   /**
@@ -245,17 +264,18 @@ public interface ESSPointOrBuilder extends
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 10;</code>
+   * <code>.commonmodule.ControlSPC reset = 10;</code>
+   * @return The reset.
    */
-  openfmb.commonmodule.ControlDPC getReset();
+  openfmb.commonmodule.ControlSPC getReset();
   /**
    * <pre>
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 10;</code>
+   * <code>.commonmodule.ControlSPC reset = 10;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getResetOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getResetOrBuilder();
 
   /**
    * <pre>
@@ -263,6 +283,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 11;</code>
+   * @return Whether the state field is set.
    */
   boolean hasState();
   /**
@@ -271,6 +292,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 11;</code>
+   * @return The state.
    */
   openfmb.commonmodule.Optional_StateKind getState();
   /**
@@ -287,7 +309,8 @@ public interface ESSPointOrBuilder extends
    * Synchronize back to grid
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC syncBackToGrid = 12;</code>
+   * <code>.commonmodule.ControlSPC syncBackToGrid = 12;</code>
+   * @return Whether the syncBackToGrid field is set.
    */
   boolean hasSyncBackToGrid();
   /**
@@ -295,24 +318,26 @@ public interface ESSPointOrBuilder extends
    * Synchronize back to grid
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC syncBackToGrid = 12;</code>
+   * <code>.commonmodule.ControlSPC syncBackToGrid = 12;</code>
+   * @return The syncBackToGrid.
    */
-  openfmb.commonmodule.ControlDPC getSyncBackToGrid();
+  openfmb.commonmodule.ControlSPC getSyncBackToGrid();
   /**
    * <pre>
    * Synchronize back to grid
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC syncBackToGrid = 12;</code>
+   * <code>.commonmodule.ControlSPC syncBackToGrid = 12;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getSyncBackToGridOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getSyncBackToGridOrBuilder();
 
   /**
    * <pre>
    * Transition to island on grid loss enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 13;</code>
+   * <code>.commonmodule.ControlSPC transToIslndOnGridLossEnabled = 13;</code>
+   * @return Whether the transToIslndOnGridLossEnabled field is set.
    */
   boolean hasTransToIslndOnGridLossEnabled();
   /**
@@ -320,24 +345,26 @@ public interface ESSPointOrBuilder extends
    * Transition to island on grid loss enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 13;</code>
+   * <code>.commonmodule.ControlSPC transToIslndOnGridLossEnabled = 13;</code>
+   * @return The transToIslndOnGridLossEnabled.
    */
-  openfmb.commonmodule.ControlDPC getTransToIslndOnGridLossEnabled();
+  openfmb.commonmodule.ControlSPC getTransToIslndOnGridLossEnabled();
   /**
    * <pre>
    * Transition to island on grid loss enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 13;</code>
+   * <code>.commonmodule.ControlSPC transToIslndOnGridLossEnabled = 13;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getTransToIslndOnGridLossEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getTransToIslndOnGridLossEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 14;</code>
+   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 14;</code>
+   * @return Whether the voltageSetPointEnabled field is set.
    */
   boolean hasVoltageSetPointEnabled();
   /**
@@ -345,17 +372,18 @@ public interface ESSPointOrBuilder extends
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 14;</code>
+   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 14;</code>
+   * @return The voltageSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getVoltageSetPointEnabled();
+  openfmb.commonmodule.ControlSPC getVoltageSetPointEnabled();
   /**
    * <pre>
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 14;</code>
+   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 14;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getVoltageSetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getVoltageSetPointEnabledOrBuilder();
 
   /**
    * <pre>
@@ -363,6 +391,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 15 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the startTime field is set.
    */
   boolean hasStartTime();
   /**
@@ -371,6 +400,7 @@ public interface ESSPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 15 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The startTime.
    */
   openfmb.commonmodule.ControlTimestamp getStartTime();
   /**

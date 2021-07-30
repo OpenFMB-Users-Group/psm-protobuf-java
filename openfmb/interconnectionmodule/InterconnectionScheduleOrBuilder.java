@@ -12,25 +12,27 @@ public interface InterconnectionScheduleOrBuilder extends
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
-  boolean hasControlValue();
+  boolean hasIdentifiedObject();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
-  openfmb.commonmodule.ControlValue getControlValue();
+  openfmb.commonmodule.IdentifiedObject getIdentifiedObject();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
    */
-  openfmb.commonmodule.ControlValueOrBuilder getControlValueOrBuilder();
+  openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder();
 
   /**
    * <pre>
@@ -38,6 +40,7 @@ public interface InterconnectionScheduleOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return Whether the check field is set.
    */
   boolean hasCheck();
   /**
@@ -46,6 +49,7 @@ public interface InterconnectionScheduleOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return The check.
    */
   openfmb.commonmodule.CheckConditions getCheck();
   /**
@@ -63,6 +67,7 @@ public interface InterconnectionScheduleOrBuilder extends
    * </pre>
    *
    * <code>.interconnectionmodule.InterconnectionScheduleFSCC interconnectionScheduleFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the interconnectionScheduleFSCC field is set.
    */
   boolean hasInterconnectionScheduleFSCC();
   /**
@@ -71,6 +76,7 @@ public interface InterconnectionScheduleOrBuilder extends
    * </pre>
    *
    * <code>.interconnectionmodule.InterconnectionScheduleFSCC interconnectionScheduleFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The interconnectionScheduleFSCC.
    */
   openfmb.interconnectionmodule.InterconnectionScheduleFSCC getInterconnectionScheduleFSCC();
   /**

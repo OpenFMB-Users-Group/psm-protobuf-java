@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ReadingMMXU}
  */
-public  final class ReadingMMXU extends
+public final class ReadingMMXU extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ReadingMMXU)
     ReadingMMXUOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ReadingMMXU() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ReadingMMXU();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -229,7 +235,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNode field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNode() {
     return logicalNode_ != null;
   }
@@ -239,7 +247,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNode.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNode getLogicalNode() {
     return logicalNode_ == null ? openfmb.commonmodule.LogicalNode.getDefaultInstance() : logicalNode_;
   }
@@ -250,6 +260,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeOrBuilder getLogicalNodeOrBuilder() {
     return getLogicalNode();
   }
@@ -262,7 +273,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE A = 2;</code>
+   * @return Whether the a field is set.
    */
+  @java.lang.Override
   public boolean hasA() {
     return a_ != null;
   }
@@ -272,7 +285,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE A = 2;</code>
+   * @return The a.
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYE getA() {
     return a_ == null ? openfmb.commonmodule.WYE.getDefaultInstance() : a_;
   }
@@ -283,6 +298,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.WYE A = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYEOrBuilder getAOrBuilder() {
     return getA();
   }
@@ -300,7 +316,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENG_CalcMethodKind ClcMth = 3;</code>
+   * @return Whether the clcMth field is set.
    */
+  @java.lang.Override
   public boolean hasClcMth() {
     return clcMth_ != null;
   }
@@ -315,7 +333,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENG_CalcMethodKind ClcMth = 3;</code>
+   * @return The clcMth.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_CalcMethodKind getClcMth() {
     return clcMth_ == null ? openfmb.commonmodule.ENG_CalcMethodKind.getDefaultInstance() : clcMth_;
   }
@@ -331,6 +351,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ENG_CalcMethodKind ClcMth = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_CalcMethodKindOrBuilder getClcMthOrBuilder() {
     return getClcMth();
   }
@@ -343,7 +364,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.MV Hz = 4;</code>
+   * @return Whether the hz field is set.
    */
+  @java.lang.Override
   public boolean hasHz() {
     return hz_ != null;
   }
@@ -353,7 +376,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.MV Hz = 4;</code>
+   * @return The hz.
    */
+  @java.lang.Override
   public openfmb.commonmodule.MV getHz() {
     return hz_ == null ? openfmb.commonmodule.MV.getDefaultInstance() : hz_;
   }
@@ -364,6 +389,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.MV Hz = 4;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.MVOrBuilder getHzOrBuilder() {
     return getHz();
   }
@@ -379,7 +405,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE PF = 5;</code>
+   * @return Whether the pF field is set.
    */
+  @java.lang.Override
   public boolean hasPF() {
     return pF_ != null;
   }
@@ -392,7 +420,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE PF = 5;</code>
+   * @return The pF.
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYE getPF() {
     return pF_ == null ? openfmb.commonmodule.WYE.getDefaultInstance() : pF_;
   }
@@ -406,6 +436,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.WYE PF = 5;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYEOrBuilder getPFOrBuilder() {
     return getPF();
   }
@@ -418,7 +449,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENG_PFSignKind PFSign = 6;</code>
+   * @return Whether the pFSign field is set.
    */
+  @java.lang.Override
   public boolean hasPFSign() {
     return pFSign_ != null;
   }
@@ -428,7 +461,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENG_PFSignKind PFSign = 6;</code>
+   * @return The pFSign.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_PFSignKind getPFSign() {
     return pFSign_ == null ? openfmb.commonmodule.ENG_PFSignKind.getDefaultInstance() : pFSign_;
   }
@@ -439,6 +474,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ENG_PFSignKind PFSign = 6;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_PFSignKindOrBuilder getPFSignOrBuilder() {
     return getPFSign();
   }
@@ -451,7 +487,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE PhV = 7;</code>
+   * @return Whether the phV field is set.
    */
+  @java.lang.Override
   public boolean hasPhV() {
     return phV_ != null;
   }
@@ -461,7 +499,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE PhV = 7;</code>
+   * @return The phV.
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYE getPhV() {
     return phV_ == null ? openfmb.commonmodule.WYE.getDefaultInstance() : phV_;
   }
@@ -472,6 +512,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.WYE PhV = 7;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYEOrBuilder getPhVOrBuilder() {
     return getPhV();
   }
@@ -484,7 +525,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.DEL PPV = 8;</code>
+   * @return Whether the pPV field is set.
    */
+  @java.lang.Override
   public boolean hasPPV() {
     return pPV_ != null;
   }
@@ -494,7 +537,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.DEL PPV = 8;</code>
+   * @return The pPV.
    */
+  @java.lang.Override
   public openfmb.commonmodule.DEL getPPV() {
     return pPV_ == null ? openfmb.commonmodule.DEL.getDefaultInstance() : pPV_;
   }
@@ -505,6 +550,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.DEL PPV = 8;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.DELOrBuilder getPPVOrBuilder() {
     return getPPV();
   }
@@ -517,7 +563,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE VA = 9;</code>
+   * @return Whether the vA field is set.
    */
+  @java.lang.Override
   public boolean hasVA() {
     return vA_ != null;
   }
@@ -527,7 +575,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE VA = 9;</code>
+   * @return The vA.
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYE getVA() {
     return vA_ == null ? openfmb.commonmodule.WYE.getDefaultInstance() : vA_;
   }
@@ -538,6 +588,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.WYE VA = 9;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYEOrBuilder getVAOrBuilder() {
     return getVA();
   }
@@ -550,7 +601,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE VAr = 10;</code>
+   * @return Whether the vAr field is set.
    */
+  @java.lang.Override
   public boolean hasVAr() {
     return vAr_ != null;
   }
@@ -560,7 +613,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE VAr = 10;</code>
+   * @return The vAr.
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYE getVAr() {
     return vAr_ == null ? openfmb.commonmodule.WYE.getDefaultInstance() : vAr_;
   }
@@ -571,6 +626,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.WYE VAr = 10;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYEOrBuilder getVArOrBuilder() {
     return getVAr();
   }
@@ -583,7 +639,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE W = 11;</code>
+   * @return Whether the w field is set.
    */
+  @java.lang.Override
   public boolean hasW() {
     return w_ != null;
   }
@@ -593,7 +651,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.WYE W = 11;</code>
+   * @return The w.
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYE getW() {
     return w_ == null ? openfmb.commonmodule.WYE.getDefaultInstance() : w_;
   }
@@ -604,6 +664,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.WYE W = 11;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.WYEOrBuilder getWOrBuilder() {
     return getW();
   }
@@ -1236,6 +1297,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNode field is set.
      */
     public boolean hasLogicalNode() {
       return logicalNodeBuilder_ != null || logicalNode_ != null;
@@ -1246,6 +1308,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNode.
      */
     public openfmb.commonmodule.LogicalNode getLogicalNode() {
       if (logicalNodeBuilder_ == null) {
@@ -1389,6 +1452,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE A = 2;</code>
+     * @return Whether the a field is set.
      */
     public boolean hasA() {
       return aBuilder_ != null || a_ != null;
@@ -1399,6 +1463,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE A = 2;</code>
+     * @return The a.
      */
     public openfmb.commonmodule.WYE getA() {
       if (aBuilder_ == null) {
@@ -1547,6 +1612,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENG_CalcMethodKind ClcMth = 3;</code>
+     * @return Whether the clcMth field is set.
      */
     public boolean hasClcMth() {
       return clcMthBuilder_ != null || clcMth_ != null;
@@ -1562,6 +1628,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENG_CalcMethodKind ClcMth = 3;</code>
+     * @return The clcMth.
      */
     public openfmb.commonmodule.ENG_CalcMethodKind getClcMth() {
       if (clcMthBuilder_ == null) {
@@ -1740,6 +1807,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.MV Hz = 4;</code>
+     * @return Whether the hz field is set.
      */
     public boolean hasHz() {
       return hzBuilder_ != null || hz_ != null;
@@ -1750,6 +1818,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.MV Hz = 4;</code>
+     * @return The hz.
      */
     public openfmb.commonmodule.MV getHz() {
       if (hzBuilder_ == null) {
@@ -1896,6 +1965,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE PF = 5;</code>
+     * @return Whether the pF field is set.
      */
     public boolean hasPF() {
       return pFBuilder_ != null || pF_ != null;
@@ -1909,6 +1979,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE PF = 5;</code>
+     * @return The pF.
      */
     public openfmb.commonmodule.WYE getPF() {
       if (pFBuilder_ == null) {
@@ -2073,6 +2144,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENG_PFSignKind PFSign = 6;</code>
+     * @return Whether the pFSign field is set.
      */
     public boolean hasPFSign() {
       return pFSignBuilder_ != null || pFSign_ != null;
@@ -2083,6 +2155,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENG_PFSignKind PFSign = 6;</code>
+     * @return The pFSign.
      */
     public openfmb.commonmodule.ENG_PFSignKind getPFSign() {
       if (pFSignBuilder_ == null) {
@@ -2226,6 +2299,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE PhV = 7;</code>
+     * @return Whether the phV field is set.
      */
     public boolean hasPhV() {
       return phVBuilder_ != null || phV_ != null;
@@ -2236,6 +2310,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE PhV = 7;</code>
+     * @return The phV.
      */
     public openfmb.commonmodule.WYE getPhV() {
       if (phVBuilder_ == null) {
@@ -2379,6 +2454,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.DEL PPV = 8;</code>
+     * @return Whether the pPV field is set.
      */
     public boolean hasPPV() {
       return pPVBuilder_ != null || pPV_ != null;
@@ -2389,6 +2465,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.DEL PPV = 8;</code>
+     * @return The pPV.
      */
     public openfmb.commonmodule.DEL getPPV() {
       if (pPVBuilder_ == null) {
@@ -2532,6 +2609,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE VA = 9;</code>
+     * @return Whether the vA field is set.
      */
     public boolean hasVA() {
       return vABuilder_ != null || vA_ != null;
@@ -2542,6 +2620,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE VA = 9;</code>
+     * @return The vA.
      */
     public openfmb.commonmodule.WYE getVA() {
       if (vABuilder_ == null) {
@@ -2685,6 +2764,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE VAr = 10;</code>
+     * @return Whether the vAr field is set.
      */
     public boolean hasVAr() {
       return vArBuilder_ != null || vAr_ != null;
@@ -2695,6 +2775,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE VAr = 10;</code>
+     * @return The vAr.
      */
     public openfmb.commonmodule.WYE getVAr() {
       if (vArBuilder_ == null) {
@@ -2838,6 +2919,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE W = 11;</code>
+     * @return Whether the w field is set.
      */
     public boolean hasW() {
       return wBuilder_ != null || w_ != null;
@@ -2848,6 +2930,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.WYE W = 11;</code>
+     * @return The w.
      */
     public openfmb.commonmodule.WYE getW() {
       if (wBuilder_ == null) {

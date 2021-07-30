@@ -13,6 +13,7 @@ public interface GenerationControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlMessageInfo field is set.
    */
   boolean hasControlMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface GenerationControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlMessageInfo.
    */
   openfmb.commonmodule.ControlMessageInfo getControlMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface GenerationControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generatingUnit field is set.
    */
   boolean hasGeneratingUnit();
   /**
@@ -46,6 +49,7 @@ public interface GenerationControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generatingUnit.
    */
   openfmb.generationmodule.GeneratingUnit getGeneratingUnit();
   /**
@@ -63,6 +67,7 @@ public interface GenerationControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationControl generationControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generationControl field is set.
    */
   boolean hasGenerationControl();
   /**
@@ -71,6 +76,7 @@ public interface GenerationControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationControl generationControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generationControl.
    */
   openfmb.generationmodule.GenerationControl getGenerationControl();
   /**
@@ -81,29 +87,4 @@ public interface GenerationControlProfileOrBuilder extends
    * <code>.generationmodule.GenerationControl generationControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.generationmodule.GenerationControlOrBuilder getGenerationControlOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
 }

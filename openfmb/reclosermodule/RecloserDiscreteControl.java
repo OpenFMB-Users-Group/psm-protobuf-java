@@ -10,7 +10,7 @@ package openfmb.reclosermodule;
  *
  * Protobuf type {@code reclosermodule.RecloserDiscreteControl}
  */
-public  final class RecloserDiscreteControl extends
+public final class RecloserDiscreteControl extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:reclosermodule.RecloserDiscreteControl)
     RecloserDiscreteControlOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private RecloserDiscreteControl() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new RecloserDiscreteControl();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -125,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlValue field is set.
    */
+  @java.lang.Override
   public boolean hasControlValue() {
     return controlValue_ != null;
   }
@@ -135,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlValue.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlValue getControlValue() {
     return controlValue_ == null ? openfmb.commonmodule.ControlValue.getDefaultInstance() : controlValue_;
   }
@@ -146,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlValueOrBuilder getControlValueOrBuilder() {
     return getControlValue();
   }
@@ -158,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return Whether the check field is set.
    */
+  @java.lang.Override
   public boolean hasCheck() {
     return check_ != null;
   }
@@ -168,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return The check.
    */
+  @java.lang.Override
   public openfmb.commonmodule.CheckConditions getCheck() {
     return check_ == null ? openfmb.commonmodule.CheckConditions.getDefaultInstance() : check_;
   }
@@ -179,6 +194,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.CheckConditionsOrBuilder getCheckOrBuilder() {
     return getCheck();
   }
@@ -190,8 +206,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
+   * @return Whether the recloserDiscreteControlXCBR field is set.
    */
+  @java.lang.Override
   public boolean hasRecloserDiscreteControlXCBR() {
     return recloserDiscreteControlXCBR_ != null;
   }
@@ -200,8 +218,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
+   * @return The recloserDiscreteControlXCBR.
    */
+  @java.lang.Override
   public openfmb.reclosermodule.RecloserDiscreteControlXCBR getRecloserDiscreteControlXCBR() {
     return recloserDiscreteControlXCBR_ == null ? openfmb.reclosermodule.RecloserDiscreteControlXCBR.getDefaultInstance() : recloserDiscreteControlXCBR_;
   }
@@ -210,8 +230,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
    */
+  @java.lang.Override
   public openfmb.reclosermodule.RecloserDiscreteControlXCBROrBuilder getRecloserDiscreteControlXCBROrBuilder() {
     return getRecloserDiscreteControlXCBR();
   }
@@ -604,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the controlValue field is set.
      */
     public boolean hasControlValue() {
       return controlValueBuilder_ != null || controlValue_ != null;
@@ -614,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The controlValue.
      */
     public openfmb.commonmodule.ControlValue getControlValue() {
       if (controlValueBuilder_ == null) {
@@ -757,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CheckConditions check = 2;</code>
+     * @return Whether the check field is set.
      */
     public boolean hasCheck() {
       return checkBuilder_ != null || check_ != null;
@@ -767,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CheckConditions check = 2;</code>
+     * @return The check.
      */
     public openfmb.commonmodule.CheckConditions getCheck() {
       if (checkBuilder_ == null) {
@@ -909,7 +934,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
+     * @return Whether the recloserDiscreteControlXCBR field is set.
      */
     public boolean hasRecloserDiscreteControlXCBR() {
       return recloserDiscreteControlXCBRBuilder_ != null || recloserDiscreteControlXCBR_ != null;
@@ -919,7 +945,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
+     * @return The recloserDiscreteControlXCBR.
      */
     public openfmb.reclosermodule.RecloserDiscreteControlXCBR getRecloserDiscreteControlXCBR() {
       if (recloserDiscreteControlXCBRBuilder_ == null) {
@@ -933,7 +960,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
      */
     public Builder setRecloserDiscreteControlXCBR(openfmb.reclosermodule.RecloserDiscreteControlXCBR value) {
       if (recloserDiscreteControlXCBRBuilder_ == null) {
@@ -953,7 +980,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
      */
     public Builder setRecloserDiscreteControlXCBR(
         openfmb.reclosermodule.RecloserDiscreteControlXCBR.Builder builderForValue) {
@@ -971,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
      */
     public Builder mergeRecloserDiscreteControlXCBR(openfmb.reclosermodule.RecloserDiscreteControlXCBR value) {
       if (recloserDiscreteControlXCBRBuilder_ == null) {
@@ -993,7 +1020,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
      */
     public Builder clearRecloserDiscreteControlXCBR() {
       if (recloserDiscreteControlXCBRBuilder_ == null) {
@@ -1011,7 +1038,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
      */
     public openfmb.reclosermodule.RecloserDiscreteControlXCBR.Builder getRecloserDiscreteControlXCBRBuilder() {
       
@@ -1023,7 +1050,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
      */
     public openfmb.reclosermodule.RecloserDiscreteControlXCBROrBuilder getRecloserDiscreteControlXCBROrBuilder() {
       if (recloserDiscreteControlXCBRBuilder_ != null) {
@@ -1038,7 +1065,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.reclosermodule.RecloserDiscreteControlXCBR recloserDiscreteControlXCBR = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.reclosermodule.RecloserDiscreteControlXCBR, openfmb.reclosermodule.RecloserDiscreteControlXCBR.Builder, openfmb.reclosermodule.RecloserDiscreteControlXCBROrBuilder> 

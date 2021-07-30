@@ -9,163 +9,149 @@ public interface RegulatorControlATCCOrBuilder extends
 
   /**
    * <pre>
-   * Centre of voltage control bandwidth (forward power flow presumed).
+   * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ASG BndCtr = 1;</code>
+   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForControl field is set.
    */
-  boolean hasBndCtr();
+  boolean hasLogicalNodeForControl();
   /**
    * <pre>
-   * Centre of voltage control bandwidth (forward power flow presumed).
+   * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ASG BndCtr = 1;</code>
+   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForControl.
    */
-  openfmb.commonmodule.ASG getBndCtr();
+  openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl();
   /**
    * <pre>
-   * Centre of voltage control bandwidth (forward power flow presumed).
+   * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ASG BndCtr = 1;</code>
+   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
    */
-  openfmb.commonmodule.ASGOrBuilder getBndCtrOrBuilder();
+  openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder();
 
   /**
    * <pre>
-   * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-   * of the nominal voltage (forward power flow presumed).
+   * Forward voltage regulation
    * </pre>
    *
-   * <code>.commonmodule.ASG BndWid = 2;</code>
+   * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
+   * @return Whether the dirFwd field is set.
    */
-  boolean hasBndWid();
+  boolean hasDirFwd();
   /**
    * <pre>
-   * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-   * of the nominal voltage (forward power flow presumed).
+   * Forward voltage regulation
    * </pre>
    *
-   * <code>.commonmodule.ASG BndWid = 2;</code>
+   * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
+   * @return The dirFwd.
    */
-  openfmb.commonmodule.ASG getBndWid();
+  openfmb.regulatormodule.DirectionalATCC getDirFwd();
   /**
    * <pre>
-   * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-   * of the nominal voltage (forward power flow presumed).
+   * Forward voltage regulation
    * </pre>
    *
-   * <code>.commonmodule.ASG BndWid = 2;</code>
+   * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
    */
-  openfmb.commonmodule.ASGOrBuilder getBndWidOrBuilder();
+  openfmb.regulatormodule.DirectionalATCCOrBuilder getDirFwdOrBuilder();
 
   /**
    * <pre>
-   * Time to wait before operating, after reaching the control point (forward power flow presumed).
+   * The control characteristics for power flow operation
    * </pre>
    *
-   * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+   * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
+   * @return Whether the dirMode field is set.
    */
-  boolean hasCtlDlTmms();
+  boolean hasDirMode();
   /**
    * <pre>
-   * Time to wait before operating, after reaching the control point (forward power flow presumed).
+   * The control characteristics for power flow operation
    * </pre>
    *
-   * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+   * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
+   * @return The dirMode.
    */
-  openfmb.commonmodule.ControlING getCtlDlTmms();
+  openfmb.commonmodule.Optional_DirectionModeKind getDirMode();
   /**
    * <pre>
-   * Time to wait before operating, after reaching the control point (forward power flow presumed).
+   * The control characteristics for power flow operation
    * </pre>
    *
-   * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+   * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
    */
-  openfmb.commonmodule.ControlINGOrBuilder getCtlDlTmmsOrBuilder();
+  openfmb.commonmodule.Optional_DirectionModeKindOrBuilder getDirModeOrBuilder();
 
   /**
    * <pre>
-   * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+   * Reverse voltage regulation
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCR = 4;</code>
+   * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
+   * @return Whether the dirRev field is set.
    */
-  boolean hasLDCR();
+  boolean hasDirRev();
   /**
    * <pre>
-   * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+   * Reverse voltage regulation
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCR = 4;</code>
+   * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
+   * @return The dirRev.
    */
-  openfmb.commonmodule.ASG getLDCR();
+  openfmb.regulatormodule.DirectionalATCC getDirRev();
   /**
    * <pre>
-   * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+   * Reverse voltage regulation
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCR = 4;</code>
+   * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
    */
-  openfmb.commonmodule.ASGOrBuilder getLDCROrBuilder();
+  openfmb.regulatormodule.DirectionalATCCOrBuilder getDirRevOrBuilder();
 
   /**
    * <pre>
-   * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+   * This is the percentage used to determine the current threshold at which the control recognizes
+   * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCX = 5;</code>
+   * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
+   * @return Whether the dirThd field is set.
    */
-  boolean hasLDCX();
+  boolean hasDirThd();
   /**
    * <pre>
-   * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+   * This is the percentage used to determine the current threshold at which the control recognizes
+   * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCX = 5;</code>
+   * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
+   * @return The dirThd.
    */
-  openfmb.commonmodule.ASG getLDCX();
+  openfmb.commonmodule.PhaseAPC getDirThd();
   /**
    * <pre>
-   * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+   * This is the percentage used to determine the current threshold at which the control recognizes
+   * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCX = 5;</code>
+   * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
    */
-  openfmb.commonmodule.ASGOrBuilder getLDCXOrBuilder();
-
-  /**
-   * <pre>
-   * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCZ = 6;</code>
-   */
-  boolean hasLDCZ();
-  /**
-   * <pre>
-   * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCZ = 6;</code>
-   */
-  openfmb.commonmodule.ASG getLDCZ();
-  /**
-   * <pre>
-   * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCZ = 6;</code>
-   */
-  openfmb.commonmodule.ASGOrBuilder getLDCZOrBuilder();
+  openfmb.commonmodule.PhaseAPCOrBuilder getDirThdOrBuilder();
 
   /**
    * <pre>
    * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
    * </pre>
    *
-   * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+   * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
+   * @return Whether the parOp field is set.
    */
   boolean hasParOp();
   /**
@@ -173,40 +159,205 @@ public interface RegulatorControlATCCOrBuilder extends
    * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
    * </pre>
    *
-   * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+   * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
+   * @return The parOp.
    */
-  openfmb.commonmodule.ControlSPC getParOp();
+  openfmb.commonmodule.PhaseSPC getParOp();
   /**
    * <pre>
    * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
    * </pre>
    *
-   * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+   * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
    */
-  openfmb.commonmodule.ControlSPCOrBuilder getParOpOrBuilder();
+  openfmb.commonmodule.PhaseSPCOrBuilder getParOpOrBuilder();
+
+  /**
+   * <pre>
+   * Ramp rates
+   * </pre>
+   *
+   * <code>.commonmodule.RampRate rampRates = 7;</code>
+   * @return Whether the rampRates field is set.
+   */
+  boolean hasRampRates();
+  /**
+   * <pre>
+   * Ramp rates
+   * </pre>
+   *
+   * <code>.commonmodule.RampRate rampRates = 7;</code>
+   * @return The rampRates.
+   */
+  openfmb.commonmodule.RampRate getRampRates();
+  /**
+   * <pre>
+   * Ramp rates
+   * </pre>
+   *
+   * <code>.commonmodule.RampRate rampRates = 7;</code>
+   */
+  openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder();
 
   /**
    * <pre>
    * (controllable) Tap position change to the specified value.
    * </pre>
    *
-   * <code>.commonmodule.ControlISC TapPos = 8;</code>
+   * <code>.commonmodule.Optional_StateKind state = 8;</code>
+   * @return Whether the state field is set.
    */
-  boolean hasTapPos();
+  boolean hasState();
   /**
    * <pre>
    * (controllable) Tap position change to the specified value.
    * </pre>
    *
-   * <code>.commonmodule.ControlISC TapPos = 8;</code>
+   * <code>.commonmodule.Optional_StateKind state = 8;</code>
+   * @return The state.
    */
-  openfmb.commonmodule.ControlISC getTapPos();
+  openfmb.commonmodule.Optional_StateKind getState();
   /**
    * <pre>
    * (controllable) Tap position change to the specified value.
    * </pre>
    *
-   * <code>.commonmodule.ControlISC TapPos = 8;</code>
+   * <code>.commonmodule.Optional_StateKind state = 8;</code>
    */
-  openfmb.commonmodule.ControlISCOrBuilder getTapPosOrBuilder();
+  openfmb.commonmodule.Optional_StateKindOrBuilder getStateOrBuilder();
+
+  /**
+   * <pre>
+   * If true, tap position shall be lowered.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+   * @return Whether the tapOpL field is set.
+   */
+  boolean hasTapOpL();
+  /**
+   * <pre>
+   * If true, tap position shall be lowered.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+   * @return The tapOpL.
+   */
+  openfmb.commonmodule.PhaseSPC getTapOpL();
+  /**
+   * <pre>
+   * If true, tap position shall be lowered.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+   */
+  openfmb.commonmodule.PhaseSPCOrBuilder getTapOpLOrBuilder();
+
+  /**
+   * <pre>
+   * If true, tap position shall be raised.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+   * @return Whether the tapOpR field is set.
+   */
+  boolean hasTapOpR();
+  /**
+   * <pre>
+   * If true, tap position shall be raised.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+   * @return The tapOpR.
+   */
+  openfmb.commonmodule.PhaseSPC getTapOpR();
+  /**
+   * <pre>
+   * If true, tap position shall be raised.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+   */
+  openfmb.commonmodule.PhaseSPCOrBuilder getTapOpROrBuilder();
+
+  /**
+   * <pre>
+   * High voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+   * @return Whether the volLmtHi field is set.
+   */
+  boolean hasVolLmtHi();
+  /**
+   * <pre>
+   * High voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+   * @return The volLmtHi.
+   */
+  openfmb.commonmodule.PhaseAPC getVolLmtHi();
+  /**
+   * <pre>
+   * High voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+   */
+  openfmb.commonmodule.PhaseAPCOrBuilder getVolLmtHiOrBuilder();
+
+  /**
+   * <pre>
+   * Low voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+   * @return Whether the volLmtLo field is set.
+   */
+  boolean hasVolLmtLo();
+  /**
+   * <pre>
+   * Low voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+   * @return The volLmtLo.
+   */
+  openfmb.commonmodule.PhaseAPC getVolLmtLo();
+  /**
+   * <pre>
+   * Low voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+   */
+  openfmb.commonmodule.PhaseAPCOrBuilder getVolLmtLoOrBuilder();
+
+  /**
+   * <pre>
+   * Voltage-limiting types
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+   * @return Whether the volLmtMode field is set.
+   */
+  boolean hasVolLmtMode();
+  /**
+   * <pre>
+   * Voltage-limiting types
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+   * @return The volLmtMode.
+   */
+  openfmb.commonmodule.Optional_VoltLimitModeKind getVolLmtMode();
+  /**
+   * <pre>
+   * Voltage-limiting types
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+   */
+  openfmb.commonmodule.Optional_VoltLimitModeKindOrBuilder getVolLmtModeOrBuilder();
 }

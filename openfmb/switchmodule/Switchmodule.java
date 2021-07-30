@@ -74,21 +74,6 @@ public final class Switchmodule {
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_switchmodule_SwitchStatusProfile_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_switchmodule_SwitchControlFSCC_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_switchmodule_SwitchControlFSCC_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_switchmodule_SwitchControl_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_switchmodule_SwitchControl_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_switchmodule_SwitchControlProfile_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_switchmodule_SwitchControlProfile_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -100,111 +85,84 @@ public final class Switchmodule {
     java.lang.String[] descriptorData = {
       "\n\037switchmodule/switchmodule.proto\022\014switc" +
       "hmodule\032\tuml.proto\032\037commonmodule/commonm" +
-      "odule.proto\"\214\001\n\031SwitchDiscreteControlXSW" +
+      "odule.proto\"\303\001\n\031SwitchDiscreteControlXSW" +
       "I\022H\n\025logicalNodeForControl\030\001 \001(\0132#.commo" +
-      "nmodule.LogicalNodeForControlB\004\200\265\030\001\022%\n\003P" +
-      "os\030\002 \001(\0132\030.commonmodule.ControlDPC\"\323\001\n\025S" +
-      "witchDiscreteControl\0226\n\014controlValue\030\001 \001" +
-      "(\0132\032.commonmodule.ControlValueB\004\200\265\030\001\022,\n\005" +
-      "check\030\002 \001(\0132\035.commonmodule.CheckConditio" +
-      "ns\022T\n\031switchDiscreteControlXSWI\030\003 \001(\0132\'." +
-      "switchmodule.SwitchDiscreteControlXSWIB\010" +
-      "\210\265\030\001\220\265\030\001\"W\n\017ProtectedSwitch\022D\n\023conductin" +
-      "gEquipment\030\001 \001(\0132!.commonmodule.Conducti" +
-      "ngEquipmentB\004\200\265\030\001\"\242\002\n\034SwitchDiscreteCont" +
-      "rolProfile\022B\n\022controlMessageInfo\030\001 \001(\0132 " +
-      ".commonmodule.ControlMessageInfoB\004\200\265\030\001\022(" +
-      "\n\003ied\030\002 \001(\0132\021.commonmodule.IEDB\010\210\265\030\001\220\265\030\001" +
-      "\022@\n\017protectedSwitch\030\003 \001(\0132\035.switchmodule" +
-      ".ProtectedSwitchB\010\210\265\030\001\220\265\030\001\022L\n\025switchDisc" +
-      "reteControl\030\004 \001(\0132#.switchmodule.SwitchD" +
-      "iscreteControlB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\321\001\n\017Switc" +
-      "hEventXSWI\022V\n\034logicalNodeForEventAndStat" +
-      "us\030\001 \001(\0132*.commonmodule.LogicalNodeForEv" +
-      "entAndStatusB\004\200\265\030\001\0226\n\013DynamicTest\030\002 \001(\0132" +
-      "!.commonmodule.ENS_DynamicTestKind\022.\n\003Po" +
-      "s\030\003 \001(\0132\027.commonmodule.StatusDPSB\010\210\265\030\001\220\265" +
-      "\030\001\"\203\001\n\013SwitchEvent\0222\n\neventValue\030\001 \001(\0132\030" +
-      ".commonmodule.EventValueB\004\200\265\030\001\022@\n\017switch" +
-      "EventXSWI\030\002 \001(\0132\035.switchmodule.SwitchEve" +
-      "ntXSWIB\010\210\265\030\001\220\265\030\001\"\200\002\n\022SwitchEventProfile\022" +
-      ">\n\020eventMessageInfo\030\001 \001(\0132\036.commonmodule" +
-      ".EventMessageInfoB\004\200\265\030\001\022(\n\003ied\030\002 \001(\0132\021.c" +
-      "ommonmodule.IEDB\010\210\265\030\001\220\265\030\001\022@\n\017protectedSw" +
-      "itch\030\003 \001(\0132\035.switchmodule.ProtectedSwitc" +
-      "hB\010\210\265\030\001\220\265\030\001\0228\n\013switchEvent\030\004 \001(\0132\031.switc" +
-      "hmodule.SwitchEventB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\263\002\n\r" +
-      "SwitchReading\022b\n\"conductingEquipmentTerm" +
-      "inalReading\030\001 \001(\01320.commonmodule.Conduct" +
-      "ingEquipmentTerminalReadingB\004\200\265\030\001\0222\n\017dif" +
-      "fReadingMMXU\030\002 \001(\0132\031.commonmodule.Readin" +
-      "gMMXU\022*\n\tphaseMMTN\030\003 \001(\0132\027.commonmodule." +
-      "PhaseMMTN\022.\n\013readingMMTR\030\004 \001(\0132\031.commonm" +
-      "odule.ReadingMMTR\022.\n\013readingMMXU\030\005 \001(\0132\031" +
-      ".commonmodule.ReadingMMXU\"\216\002\n\024SwitchRead" +
-      "ingProfile\022B\n\022readingMessageInfo\030\001 \001(\0132 " +
-      ".commonmodule.ReadingMessageInfoB\004\200\265\030\001\022(" +
-      "\n\003ied\030\002 \001(\0132\021.commonmodule.IEDB\010\210\265\030\001\220\265\030\001" +
-      "\022@\n\017protectedSwitch\030\003 \001(\0132\035.switchmodule" +
-      ".ProtectedSwitchB\010\210\265\030\001\220\265\030\001\022@\n\rswitchRead" +
-      "ing\030\004 \003(\0132\033.switchmodule.SwitchReadingB\014" +
-      "\210\265\030\001\220\265\030\001\230\265\030\002:\004\300\363\030\001\"\322\001\n\020SwitchStatusXSWI\022" +
-      "V\n\034logicalNodeForEventAndStatus\030\001 \001(\0132*." +
-      "commonmodule.LogicalNodeForEventAndStatu" +
-      "sB\004\200\265\030\001\0226\n\013DynamicTest\030\002 \001(\0132!.commonmod" +
-      "ule.ENS_DynamicTestKind\022.\n\003Pos\030\003 \001(\0132\027.c" +
-      "ommonmodule.StatusDPSB\010\210\265\030\001\220\265\030\001\"\210\001\n\014Swit" +
-      "chStatus\0224\n\013statusValue\030\001 \001(\0132\031.commonmo" +
-      "dule.StatusValueB\004\200\265\030\001\022B\n\020switchStatusXS" +
-      "WI\030\002 \001(\0132\036.switchmodule.SwitchStatusXSWI" +
-      "B\010\210\265\030\001\220\265\030\001\"\205\002\n\023SwitchStatusProfile\022@\n\021st" +
-      "atusMessageInfo\030\001 \001(\0132\037.commonmodule.Sta" +
-      "tusMessageInfoB\004\200\265\030\001\022(\n\003ied\030\002 \001(\0132\021.comm" +
-      "onmodule.IEDB\010\210\265\030\001\220\265\030\001\022@\n\017protectedSwitc" +
-      "h\030\003 \001(\0132\035.switchmodule.ProtectedSwitchB\010" +
-      "\210\265\030\001\220\265\030\001\022:\n\014switchStatus\030\004 \001(\0132\032.switchm" +
-      "odule.SwitchStatusB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\251\001\n\021S" +
-      "witchControlFSCC\022H\n\025logicalNodeForContro" +
-      "l\030\001 \001(\0132#.commonmodule.LogicalNodeForCon" +
-      "trolB\004\200\265\030\001\022J\n\031switchControlScheduleFSCH\030" +
-      "\002 \001(\0132\'.commonmodule.SwitchControlSchedu" +
-      "leFSCH\"\273\001\n\rSwitchControl\0226\n\014controlValue" +
-      "\030\001 \001(\0132\032.commonmodule.ControlValueB\004\200\265\030\001" +
-      "\022,\n\005check\030\002 \001(\0132\035.commonmodule.CheckCond" +
-      "itions\022D\n\021SwitchControlFSCC\030\003 \001(\0132\037.swit" +
-      "chmodule.SwitchControlFSCCB\010\210\265\030\001\220\265\030\001\"\212\002\n" +
-      "\024SwitchControlProfile\022B\n\022controlMessageI" +
-      "nfo\030\001 \001(\0132 .commonmodule.ControlMessageI" +
-      "nfoB\004\200\265\030\001\022(\n\003ied\030\002 \001(\0132\021.commonmodule.IE" +
-      "DB\010\210\265\030\001\220\265\030\001\022@\n\017protectedSwitch\030\003 \001(\0132\035.s" +
-      "witchmodule.ProtectedSwitchB\010\210\265\030\001\220\265\030\001\022<\n" +
-      "\rswitchControl\030\004 \001(\0132\033.switchmodule.Swit" +
-      "chControlB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\201\001\n\024openfmb.sw" +
-      "itchmoduleP\001ZPgitlab.com/openfmb/psm/ops" +
-      "/protobuf/go-openfmb-ops-protobuf/openfm" +
-      "b/switchmodule\252\002\024openfmb.switchmoduleb\006p" +
-      "roto3"
+      "nmodule.LogicalNodeForControlB\004\200\265\030\001\022#\n\003P" +
+      "os\030\002 \001(\0132\026.commonmodule.PhaseDPC\0227\n\025Rese" +
+      "tProtectionPickup\030\003 \001(\0132\030.commonmodule.C" +
+      "ontrolSPC\"\311\001\n\025SwitchDiscreteControl\0226\n\014c" +
+      "ontrolValue\030\001 \001(\0132\032.commonmodule.Control" +
+      "ValueB\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.commonmodul" +
+      "e.CheckConditions\022J\n\031switchDiscreteContr" +
+      "olXSWI\030\003 \001(\0132\'.switchmodule.SwitchDiscre" +
+      "teControlXSWI\"W\n\017ProtectedSwitch\022D\n\023cond" +
+      "uctingEquipment\030\001 \001(\0132!.commonmodule.Con" +
+      "ductingEquipmentB\004\200\265\030\001\"\370\001\n\034SwitchDiscret" +
+      "eControlProfile\022B\n\022controlMessageInfo\030\001 " +
+      "\001(\0132 .commonmodule.ControlMessageInfoB\004\200" +
+      "\265\030\001\022@\n\017protectedSwitch\030\002 \001(\0132\035.switchmod" +
+      "ule.ProtectedSwitchB\010\210\265\030\001\220\265\030\001\022L\n\025switchD" +
+      "iscreteControl\030\003 \001(\0132#.switchmodule.Swit" +
+      "chDiscreteControlB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\306\001\n\017Sw" +
+      "itchEventXSWI\022V\n\034logicalNodeForEventAndS" +
+      "tatus\030\001 \001(\0132*.commonmodule.LogicalNodeFo" +
+      "rEventAndStatusB\004\200\265\030\001\0226\n\013DynamicTest\030\002 \001" +
+      "(\0132!.commonmodule.ENS_DynamicTestKind\022#\n" +
+      "\003Pos\030\003 \001(\0132\026.commonmodule.PhaseDPS\"y\n\013Sw" +
+      "itchEvent\0222\n\neventValue\030\001 \001(\0132\030.commonmo" +
+      "dule.EventValueB\004\200\265\030\001\0226\n\017switchEventXSWI" +
+      "\030\002 \001(\0132\035.switchmodule.SwitchEventXSWI\"\326\001" +
+      "\n\022SwitchEventProfile\022>\n\020eventMessageInfo" +
+      "\030\001 \001(\0132\036.commonmodule.EventMessageInfoB\004" +
+      "\200\265\030\001\022@\n\017protectedSwitch\030\002 \001(\0132\035.switchmo" +
+      "dule.ProtectedSwitchB\010\210\265\030\001\220\265\030\001\0228\n\013switch" +
+      "Event\030\003 \001(\0132\031.switchmodule.SwitchEventB\010" +
+      "\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\263\002\n\rSwitchReading\022b\n\"cond" +
+      "uctingEquipmentTerminalReading\030\001 \001(\01320.c" +
+      "ommonmodule.ConductingEquipmentTerminalR" +
+      "eadingB\004\200\265\030\001\0222\n\017diffReadingMMXU\030\002 \001(\0132\031." +
+      "commonmodule.ReadingMMXU\022*\n\tphaseMMTN\030\003 " +
+      "\001(\0132\027.commonmodule.PhaseMMTN\022.\n\013readingM" +
+      "MTR\030\004 \001(\0132\031.commonmodule.ReadingMMTR\022.\n\013" +
+      "readingMMXU\030\005 \001(\0132\031.commonmodule.Reading" +
+      "MMXU\"\344\001\n\024SwitchReadingProfile\022B\n\022reading" +
+      "MessageInfo\030\001 \001(\0132 .commonmodule.Reading" +
+      "MessageInfoB\004\200\265\030\001\022@\n\017protectedSwitch\030\002 \001" +
+      "(\0132\035.switchmodule.ProtectedSwitchB\010\210\265\030\001\220" +
+      "\265\030\001\022@\n\rswitchReading\030\003 \003(\0132\033.switchmodul" +
+      "e.SwitchReadingB\014\210\265\030\001\220\265\030\001\230\265\030\002:\004\300\363\030\001\"\203\002\n\020" +
+      "SwitchStatusXSWI\022V\n\034logicalNodeForEventA" +
+      "ndStatus\030\001 \001(\0132*.commonmodule.LogicalNod" +
+      "eForEventAndStatusB\004\200\265\030\001\0226\n\013DynamicTest\030" +
+      "\002 \001(\0132!.commonmodule.ENS_DynamicTestKind" +
+      "\022#\n\003Pos\030\004 \001(\0132\026.commonmodule.PhaseDPS\022:\n" +
+      "\020ProtectionPickup\030\005 \001(\0132\026.commonmodule.P" +
+      "haseSPSB\010\210\265\030\001\220\265\030\001\"~\n\014SwitchStatus\0224\n\013sta" +
+      "tusValue\030\001 \001(\0132\031.commonmodule.StatusValu" +
+      "eB\004\200\265\030\001\0228\n\020switchStatusXSWI\030\002 \001(\0132\036.swit" +
+      "chmodule.SwitchStatusXSWI\"\333\001\n\023SwitchStat" +
+      "usProfile\022@\n\021statusMessageInfo\030\001 \001(\0132\037.c" +
+      "ommonmodule.StatusMessageInfoB\004\200\265\030\001\022@\n\017p" +
+      "rotectedSwitch\030\002 \001(\0132\035.switchmodule.Prot" +
+      "ectedSwitchB\010\210\265\030\001\220\265\030\001\022:\n\014switchStatus\030\003 " +
+      "\001(\0132\032.switchmodule.SwitchStatusB\010\210\265\030\001\220\265\030" +
+      "\001:\004\300\363\030\001B\204\001\n\024openfmb.switchmoduleP\001ZSgitl" +
+      "ab.com/openfmb/psm/ops/protobuf/go-openf" +
+      "mb-ops-protobuf/v2/openfmb/switchmodule\252" +
+      "\002\024openfmb.switchmoduleb\006proto3"
     };
-    com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
-        new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
-          public com.google.protobuf.ExtensionRegistry assignDescriptors(
-              com.google.protobuf.Descriptors.FileDescriptor root) {
-            descriptor = root;
-            return null;
-          }
-        };
-    com.google.protobuf.Descriptors.FileDescriptor
+    descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           openfmb.Uml.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
-        }, assigner);
+        });
     internal_static_switchmodule_SwitchDiscreteControlXSWI_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_switchmodule_SwitchDiscreteControlXSWI_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_switchmodule_SwitchDiscreteControlXSWI_descriptor,
-        new java.lang.String[] { "LogicalNodeForControl", "Pos", });
+        new java.lang.String[] { "LogicalNodeForControl", "Pos", "ResetProtectionPickup", });
     internal_static_switchmodule_SwitchDiscreteControl_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_switchmodule_SwitchDiscreteControl_fieldAccessorTable = new
@@ -222,7 +180,7 @@ public final class Switchmodule {
     internal_static_switchmodule_SwitchDiscreteControlProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_switchmodule_SwitchDiscreteControlProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "Ied", "ProtectedSwitch", "SwitchDiscreteControl", });
+        new java.lang.String[] { "ControlMessageInfo", "ProtectedSwitch", "SwitchDiscreteControl", });
     internal_static_switchmodule_SwitchEventXSWI_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_switchmodule_SwitchEventXSWI_fieldAccessorTable = new
@@ -240,7 +198,7 @@ public final class Switchmodule {
     internal_static_switchmodule_SwitchEventProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_switchmodule_SwitchEventProfile_descriptor,
-        new java.lang.String[] { "EventMessageInfo", "Ied", "ProtectedSwitch", "SwitchEvent", });
+        new java.lang.String[] { "EventMessageInfo", "ProtectedSwitch", "SwitchEvent", });
     internal_static_switchmodule_SwitchReading_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_switchmodule_SwitchReading_fieldAccessorTable = new
@@ -252,13 +210,13 @@ public final class Switchmodule {
     internal_static_switchmodule_SwitchReadingProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_switchmodule_SwitchReadingProfile_descriptor,
-        new java.lang.String[] { "ReadingMessageInfo", "Ied", "ProtectedSwitch", "SwitchReading", });
+        new java.lang.String[] { "ReadingMessageInfo", "ProtectedSwitch", "SwitchReading", });
     internal_static_switchmodule_SwitchStatusXSWI_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_switchmodule_SwitchStatusXSWI_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_switchmodule_SwitchStatusXSWI_descriptor,
-        new java.lang.String[] { "LogicalNodeForEventAndStatus", "DynamicTest", "Pos", });
+        new java.lang.String[] { "LogicalNodeForEventAndStatus", "DynamicTest", "Pos", "ProtectionPickup", });
     internal_static_switchmodule_SwitchStatus_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_switchmodule_SwitchStatus_fieldAccessorTable = new
@@ -270,25 +228,7 @@ public final class Switchmodule {
     internal_static_switchmodule_SwitchStatusProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_switchmodule_SwitchStatusProfile_descriptor,
-        new java.lang.String[] { "StatusMessageInfo", "Ied", "ProtectedSwitch", "SwitchStatus", });
-    internal_static_switchmodule_SwitchControlFSCC_descriptor =
-      getDescriptor().getMessageTypes().get(12);
-    internal_static_switchmodule_SwitchControlFSCC_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_switchmodule_SwitchControlFSCC_descriptor,
-        new java.lang.String[] { "LogicalNodeForControl", "SwitchControlScheduleFSCH", });
-    internal_static_switchmodule_SwitchControl_descriptor =
-      getDescriptor().getMessageTypes().get(13);
-    internal_static_switchmodule_SwitchControl_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_switchmodule_SwitchControl_descriptor,
-        new java.lang.String[] { "ControlValue", "Check", "SwitchControlFSCC", });
-    internal_static_switchmodule_SwitchControlProfile_descriptor =
-      getDescriptor().getMessageTypes().get(14);
-    internal_static_switchmodule_SwitchControlProfile_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_switchmodule_SwitchControlProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "Ied", "ProtectedSwitch", "SwitchControl", });
+        new java.lang.String[] { "StatusMessageInfo", "ProtectedSwitch", "SwitchStatus", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMax);

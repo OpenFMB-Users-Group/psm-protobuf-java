@@ -104,102 +104,92 @@ public final class Loadmodule {
   static {
     java.lang.String[] descriptorData = {
       "\n\033loadmodule/loadmodule.proto\022\nloadmodul" +
-      "e\032\tuml.proto\032\037commonmodule/commonmodule." +
-      "proto\"\305\002\n\tLoadPoint\022)\n\trampRates\030\001 \001(\0132\026" +
-      ".commonmodule.RampRate\022<\n\032reactivePwrSet" +
-      "PointEnabled\030\002 \001(\0132\030.commonmodule.Contro" +
-      "lDPC\0228\n\026realPwrSetPointEnabled\030\003 \001(\0132\030.c" +
-      "ommonmodule.ControlDPC\022\'\n\005reset\030\004 \001(\0132\030." +
-      "commonmodule.ControlDPC\022/\n\005state\030\005 \001(\0132 " +
-      ".commonmodule.Optional_StateKind\022;\n\tstar" +
-      "tTime\030\006 \001(\0132\036.commonmodule.ControlTimest" +
-      "ampB\010\210\265\030\001\220\265\030\001\":\n\007LoadCSG\022/\n\006crvPts\030\001 \003(\013" +
-      "2\025.loadmodule.LoadPointB\010\210\265\030\001\220\265\030\001\"I\n\027Loa" +
-      "dControlScheduleFSCH\022.\n\007ValDCSG\030\001 \001(\0132\023." +
-      "loadmodule.LoadCSGB\010\210\265\030\001\220\265\030\001\"\215\001\n\017LoadCon" +
-      "trolFSCC\0224\n\013controlFSCC\030\001 \001(\0132\031.commonmo" +
-      "dule.ControlFSCCB\004\200\265\030\001\022D\n\027loadControlSch" +
-      "eduleFSCH\030\002 \001(\0132#.loadmodule.LoadControl" +
-      "ScheduleFSCH\"\263\001\n\013LoadControl\0226\n\014controlV" +
-      "alue\030\001 \001(\0132\032.commonmodule.ControlValueB\004" +
-      "\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.commonmodule.Check" +
-      "Conditions\022>\n\017loadControlFSCC\030\003 \001(\0132\033.lo" +
-      "admodule.LoadControlFSCCB\010\210\265\030\001\220\265\030\001\"\200\002\n\022L" +
-      "oadControlProfile\022B\n\022controlMessageInfo\030" +
-      "\001 \001(\0132 .commonmodule.ControlMessageInfoB" +
-      "\004\200\265\030\001\022>\n\016energyConsumer\030\002 \001(\0132\034.commonmo" +
-      "dule.EnergyConsumerB\010\210\265\030\001\220\265\030\001\022(\n\003ied\030\003 \001" +
-      "(\0132\021.commonmodule.IEDB\010\210\265\030\001\220\265\030\001\0226\n\013loadC" +
-      "ontrol\030\004 \001(\0132\027.loadmodule.LoadControlB\010\210" +
-      "\265\030\001\220\265\030\001:\004\300\363\030\001\"\216\002\n\017LoadPointStatus\022)\n\tram" +
-      "pRates\030\001 \001(\0132\026.commonmodule.RampRate\022<\n\032" +
-      "reactivePwrSetPointEnabled\030\002 \001(\0132\030.commo" +
-      "nmodule.ControlDPC\0228\n\026realPwrSetPointEna" +
-      "bled\030\003 \001(\0132\030.commonmodule.ControlDPC\022\'\n\005" +
-      "reset\030\004 \001(\0132\030.commonmodule.ControlDPC\022/\n" +
-      "\005state\030\005 \001(\0132 .commonmodule.Optional_Sta" +
-      "teKind\"\204\002\n\026LoadEventAndStatusZGLD\022V\n\034log" +
-      "icalNodeForEventAndStatus\030\001 \001(\0132*.common" +
-      "module.LogicalNodeForEventAndStatusB\004\200\265\030" +
-      "\001\0226\n\013DynamicTest\030\002 \001(\0132!.commonmodule.EN" +
-      "S_DynamicTestKind\022(\n\007EmgStop\030\003 \001(\0132\027.com" +
-      "monmodule.StatusSPS\0220\n\013PointStatus\030\004 \001(\013" +
-      "2\033.loadmodule.LoadPointStatus\"Y\n\rLoadEve" +
-      "ntZGLD\022H\n\026loadEventAndStatusZGLD\030\001 \001(\0132\"" +
-      ".loadmodule.LoadEventAndStatusZGLDB\004\200\265\030\001" +
-      "\"{\n\tLoadEvent\0222\n\neventValue\030\001 \001(\0132\030.comm" +
-      "onmodule.EventValueB\004\200\265\030\001\022:\n\rloadEventZG" +
-      "LD\030\002 \001(\0132\031.loadmodule.LoadEventZGLDB\010\210\265\030" +
-      "\001\220\265\030\001\"\366\001\n\020LoadEventProfile\022>\n\020eventMessa" +
-      "geInfo\030\001 \001(\0132\036.commonmodule.EventMessage" +
-      "InfoB\004\200\265\030\001\022>\n\016energyConsumer\030\002 \001(\0132\034.com" +
-      "monmodule.EnergyConsumerB\010\210\265\030\001\220\265\030\001\022(\n\003ie" +
-      "d\030\003 \001(\0132\021.commonmodule.IEDB\010\210\265\030\001\220\265\030\001\0222\n\t" +
-      "loadEvent\030\004 \001(\0132\025.loadmodule.LoadEventB\010" +
-      "\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\375\001\n\013LoadReading\022b\n\"conduc" +
-      "tingEquipmentTerminalReading\030\001 \001(\01320.com" +
-      "monmodule.ConductingEquipmentTerminalRea" +
-      "dingB\004\200\265\030\001\022*\n\tphaseMMTN\030\002 \001(\0132\027.commonmo" +
-      "dule.PhaseMMTN\022.\n\013readingMMTR\030\003 \001(\0132\031.co" +
-      "mmonmodule.ReadingMMTR\022.\n\013readingMMXU\030\004 " +
-      "\001(\0132\031.commonmodule.ReadingMMXU\"\200\002\n\022LoadR" +
-      "eadingProfile\022B\n\022readingMessageInfo\030\001 \001(" +
-      "\0132 .commonmodule.ReadingMessageInfoB\004\200\265\030" +
-      "\001\022>\n\016energyConsumer\030\002 \001(\0132\034.commonmodule" +
-      ".EnergyConsumerB\010\210\265\030\001\220\265\030\001\022(\n\003ied\030\003 \001(\0132\021" +
-      ".commonmodule.IEDB\010\210\265\030\001\220\265\030\001\0226\n\013loadReadi" +
-      "ng\030\004 \001(\0132\027.loadmodule.LoadReadingB\010\210\265\030\001\220" +
-      "\265\030\001:\004\300\363\030\001\"Z\n\016LoadStatusZGLD\022H\n\026loadEvent" +
-      "AndStatusZGLD\030\001 \001(\0132\".loadmodule.LoadEve" +
-      "ntAndStatusZGLDB\004\200\265\030\001\"\200\001\n\nLoadStatus\0224\n\013" +
-      "statusValue\030\001 \001(\0132\031.commonmodule.StatusV" +
-      "alueB\004\200\265\030\001\022<\n\016loadStatusZGLD\030\002 \001(\0132\032.loa" +
-      "dmodule.LoadStatusZGLDB\010\210\265\030\001\220\265\030\001\"\373\001\n\021Loa" +
-      "dStatusProfile\022@\n\021statusMessageInfo\030\001 \001(" +
-      "\0132\037.commonmodule.StatusMessageInfoB\004\200\265\030\001" +
-      "\022>\n\016energyConsumer\030\002 \001(\0132\034.commonmodule." +
-      "EnergyConsumerB\010\210\265\030\001\220\265\030\001\022(\n\003ied\030\003 \001(\0132\021." +
-      "commonmodule.IEDB\010\210\265\030\001\220\265\030\001\0224\n\nloadStatus" +
-      "\030\004 \001(\0132\026.loadmodule.LoadStatusB\010\210\265\030\001\220\265\030\001" +
-      ":\004\300\363\030\001B{\n\022openfmb.loadmoduleP\001ZNgitlab.c" +
-      "om/openfmb/psm/ops/protobuf/go-openfmb-o" +
-      "ps-protobuf/openfmb/loadmodule\252\002\022openfmb" +
-      ".loadmoduleb\006proto3"
+      "e\032\tuml.proto\032\036google/protobuf/wrappers.p" +
+      "roto\032\037commonmodule/commonmodule.proto\"\305\002" +
+      "\n\tLoadPoint\022)\n\trampRates\030\001 \001(\0132\026.commonm" +
+      "odule.RampRate\022<\n\032reactivePwrSetPointEna" +
+      "bled\030\002 \001(\0132\030.commonmodule.ControlSPC\0228\n\026" +
+      "realPwrSetPointEnabled\030\003 \001(\0132\030.commonmod" +
+      "ule.ControlSPC\022\'\n\005reset\030\004 \001(\0132\030.commonmo" +
+      "dule.ControlSPC\022/\n\005state\030\005 \001(\0132 .commonm" +
+      "odule.Optional_StateKind\022;\n\tstartTime\030\006 " +
+      "\001(\0132\036.commonmodule.ControlTimestampB\010\210\265\030" +
+      "\001\220\265\030\001\":\n\007LoadCSG\022/\n\006crvPts\030\001 \003(\0132\025.loadm" +
+      "odule.LoadPointB\010\210\265\030\001\220\265\030\001\"I\n\027LoadControl" +
+      "ScheduleFSCH\022.\n\007ValDCSG\030\001 \001(\0132\023.loadmodu" +
+      "le.LoadCSGB\010\210\265\030\001\220\265\030\001\"\215\001\n\017LoadControlFSCC" +
+      "\0224\n\013controlFSCC\030\001 \001(\0132\031.commonmodule.Con" +
+      "trolFSCCB\004\200\265\030\001\022D\n\027loadControlScheduleFSC" +
+      "H\030\002 \001(\0132#.loadmodule.LoadControlSchedule" +
+      "FSCH\"\251\001\n\013LoadControl\0226\n\014controlValue\030\001 \001" +
+      "(\0132\032.commonmodule.ControlValueB\004\200\265\030\001\022,\n\005" +
+      "check\030\002 \001(\0132\035.commonmodule.CheckConditio" +
+      "ns\0224\n\017loadControlFSCC\030\003 \001(\0132\033.loadmodule" +
+      ".LoadControlFSCC\"\326\001\n\022LoadControlProfile\022" +
+      "B\n\022controlMessageInfo\030\001 \001(\0132 .commonmodu" +
+      "le.ControlMessageInfoB\004\200\265\030\001\022>\n\016energyCon" +
+      "sumer\030\002 \001(\0132\034.commonmodule.EnergyConsume" +
+      "rB\010\210\265\030\001\220\265\030\001\0226\n\013loadControl\030\003 \001(\0132\027.loadm" +
+      "odule.LoadControlB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\213\002\n\017Lo" +
+      "adPointStatus\022)\n\trampRates\030\001 \001(\0132\026.commo" +
+      "nmodule.RampRate\022;\n\032reactivePwrSetPointE" +
+      "nabled\030\002 \001(\0132\027.commonmodule.StatusSPS\0227\n" +
+      "\026realPwrSetPointEnabled\030\003 \001(\0132\027.commonmo" +
+      "dule.StatusSPS\022&\n\005reset\030\004 \001(\0132\027.commonmo" +
+      "dule.StatusSPS\022/\n\005state\030\005 \001(\0132 .commonmo" +
+      "dule.Optional_StateKind\"\204\002\n\026LoadEventAnd" +
+      "StatusZGLD\022V\n\034logicalNodeForEventAndStat" +
+      "us\030\001 \001(\0132*.commonmodule.LogicalNodeForEv" +
+      "entAndStatusB\004\200\265\030\001\0226\n\013DynamicTest\030\002 \001(\0132" +
+      "!.commonmodule.ENS_DynamicTestKind\022(\n\007Em" +
+      "gStop\030\003 \001(\0132\027.commonmodule.StatusSPS\0220\n\013" +
+      "PointStatus\030\004 \001(\0132\033.loadmodule.LoadPoint" +
+      "Status\"Y\n\rLoadEventZGLD\022H\n\026loadEventAndS" +
+      "tatusZGLD\030\001 \001(\0132\".loadmodule.LoadEventAn" +
+      "dStatusZGLDB\004\200\265\030\001\"q\n\tLoadEvent\0222\n\neventV" +
+      "alue\030\001 \001(\0132\030.commonmodule.EventValueB\004\200\265" +
+      "\030\001\0220\n\rloadEventZGLD\030\002 \001(\0132\031.loadmodule.L" +
+      "oadEventZGLD\"\314\001\n\020LoadEventProfile\022>\n\020eve" +
+      "ntMessageInfo\030\001 \001(\0132\036.commonmodule.Event" +
+      "MessageInfoB\004\200\265\030\001\022>\n\016energyConsumer\030\002 \001(" +
+      "\0132\034.commonmodule.EnergyConsumerB\010\210\265\030\001\220\265\030" +
+      "\001\0222\n\tloadEvent\030\003 \001(\0132\025.loadmodule.LoadEv" +
+      "entB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\375\001\n\013LoadReading\022b\n\"c" +
+      "onductingEquipmentTerminalReading\030\001 \001(\0132" +
+      "0.commonmodule.ConductingEquipmentTermin" +
+      "alReadingB\004\200\265\030\001\022*\n\tphaseMMTN\030\002 \001(\0132\027.com" +
+      "monmodule.PhaseMMTN\022.\n\013readingMMTR\030\003 \001(\013" +
+      "2\031.commonmodule.ReadingMMTR\022.\n\013readingMM" +
+      "XU\030\004 \001(\0132\031.commonmodule.ReadingMMXU\"\326\001\n\022" +
+      "LoadReadingProfile\022B\n\022readingMessageInfo" +
+      "\030\001 \001(\0132 .commonmodule.ReadingMessageInfo" +
+      "B\004\200\265\030\001\022>\n\016energyConsumer\030\002 \001(\0132\034.commonm" +
+      "odule.EnergyConsumerB\010\210\265\030\001\220\265\030\001\0226\n\013loadRe" +
+      "ading\030\003 \001(\0132\027.loadmodule.LoadReadingB\010\210\265" +
+      "\030\001\220\265\030\001:\004\300\363\030\001\"Z\n\016LoadStatusZGLD\022H\n\026loadEv" +
+      "entAndStatusZGLD\030\001 \001(\0132\".loadmodule.Load" +
+      "EventAndStatusZGLDB\004\200\265\030\001\"\254\001\n\nLoadStatus\022" +
+      "4\n\013statusValue\030\001 \001(\0132\031.commonmodule.Stat" +
+      "usValueB\004\200\265\030\001\0224\n\020isUncontrollable\030\002 \001(\0132" +
+      "\032.google.protobuf.BoolValue\0222\n\016loadStatu" +
+      "sZGLD\030\003 \001(\0132\032.loadmodule.LoadStatusZGLD\"" +
+      "\321\001\n\021LoadStatusProfile\022@\n\021statusMessageIn" +
+      "fo\030\001 \001(\0132\037.commonmodule.StatusMessageInf" +
+      "oB\004\200\265\030\001\022>\n\016energyConsumer\030\002 \001(\0132\034.common" +
+      "module.EnergyConsumerB\010\210\265\030\001\220\265\030\001\0224\n\nloadS" +
+      "tatus\030\003 \001(\0132\026.loadmodule.LoadStatusB\010\210\265\030" +
+      "\001\220\265\030\001:\004\300\363\030\001B~\n\022openfmb.loadmoduleP\001ZQgit" +
+      "lab.com/openfmb/psm/ops/protobuf/go-open" +
+      "fmb-ops-protobuf/v2/openfmb/loadmodule\252\002" +
+      "\022openfmb.loadmoduleb\006proto3"
     };
-    com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
-        new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
-          public com.google.protobuf.ExtensionRegistry assignDescriptors(
-              com.google.protobuf.Descriptors.FileDescriptor root) {
-            descriptor = root;
-            return null;
-          }
-        };
-    com.google.protobuf.Descriptors.FileDescriptor
+    descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           openfmb.Uml.getDescriptor(),
+          com.google.protobuf.WrappersProto.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
-        }, assigner);
+        });
     internal_static_loadmodule_LoadPoint_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_loadmodule_LoadPoint_fieldAccessorTable = new
@@ -235,7 +225,7 @@ public final class Loadmodule {
     internal_static_loadmodule_LoadControlProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_loadmodule_LoadControlProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "EnergyConsumer", "Ied", "LoadControl", });
+        new java.lang.String[] { "ControlMessageInfo", "EnergyConsumer", "LoadControl", });
     internal_static_loadmodule_LoadPointStatus_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_loadmodule_LoadPointStatus_fieldAccessorTable = new
@@ -265,7 +255,7 @@ public final class Loadmodule {
     internal_static_loadmodule_LoadEventProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_loadmodule_LoadEventProfile_descriptor,
-        new java.lang.String[] { "EventMessageInfo", "EnergyConsumer", "Ied", "LoadEvent", });
+        new java.lang.String[] { "EventMessageInfo", "EnergyConsumer", "LoadEvent", });
     internal_static_loadmodule_LoadReading_descriptor =
       getDescriptor().getMessageTypes().get(11);
     internal_static_loadmodule_LoadReading_fieldAccessorTable = new
@@ -277,7 +267,7 @@ public final class Loadmodule {
     internal_static_loadmodule_LoadReadingProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_loadmodule_LoadReadingProfile_descriptor,
-        new java.lang.String[] { "ReadingMessageInfo", "EnergyConsumer", "Ied", "LoadReading", });
+        new java.lang.String[] { "ReadingMessageInfo", "EnergyConsumer", "LoadReading", });
     internal_static_loadmodule_LoadStatusZGLD_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_loadmodule_LoadStatusZGLD_fieldAccessorTable = new
@@ -289,13 +279,13 @@ public final class Loadmodule {
     internal_static_loadmodule_LoadStatus_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_loadmodule_LoadStatus_descriptor,
-        new java.lang.String[] { "StatusValue", "LoadStatusZGLD", });
+        new java.lang.String[] { "StatusValue", "IsUncontrollable", "LoadStatusZGLD", });
     internal_static_loadmodule_LoadStatusProfile_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_loadmodule_LoadStatusProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_loadmodule_LoadStatusProfile_descriptor,
-        new java.lang.String[] { "StatusMessageInfo", "EnergyConsumer", "Ied", "LoadStatus", });
+        new java.lang.String[] { "StatusMessageInfo", "EnergyConsumer", "LoadStatus", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMin);
@@ -305,6 +295,7 @@ public final class Loadmodule {
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     openfmb.Uml.getDescriptor();
+    com.google.protobuf.WrappersProto.getDescriptor();
     openfmb.commonmodule.Commonmodule.getDescriptor();
   }
 

@@ -6,7 +6,7 @@ package openfmb.commonmodule;
 /**
  * Protobuf type {@code commonmodule.Optional_PFSignKind}
  */
-public  final class Optional_PFSignKind extends
+public final class Optional_PFSignKind extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.Optional_PFSignKind)
     Optional_PFSignKindOrBuilder {
@@ -17,6 +17,13 @@ private static final long serialVersionUID = 0L;
   }
   private Optional_PFSignKind() {
     value_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new Optional_PFSignKind();
   }
 
   @java.lang.Override
@@ -32,7 +39,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -85,14 +91,16 @@ private static final long serialVersionUID = 0L;
   private int value_;
   /**
    * <code>.commonmodule.PFSignKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
-  public int getValueValue() {
+  @java.lang.Override public int getValueValue() {
     return value_;
   }
   /**
    * <code>.commonmodule.PFSignKind value = 1;</code>
+   * @return The value.
    */
-  public openfmb.commonmodule.PFSignKind getValue() {
+  @java.lang.Override public openfmb.commonmodule.PFSignKind getValue() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.PFSignKind result = openfmb.commonmodule.PFSignKind.valueOf(value_);
     return result == null ? openfmb.commonmodule.PFSignKind.UNRECOGNIZED : result;
@@ -402,21 +410,27 @@ private static final long serialVersionUID = 0L;
     private int value_ = 0;
     /**
      * <code>.commonmodule.PFSignKind value = 1;</code>
+     * @return The enum numeric value on the wire for value.
      */
-    public int getValueValue() {
+    @java.lang.Override public int getValueValue() {
       return value_;
     }
     /**
      * <code>.commonmodule.PFSignKind value = 1;</code>
+     * @param value The enum numeric value on the wire for value to set.
+     * @return This builder for chaining.
      */
     public Builder setValueValue(int value) {
+      
       value_ = value;
       onChanged();
       return this;
     }
     /**
      * <code>.commonmodule.PFSignKind value = 1;</code>
+     * @return The value.
      */
+    @java.lang.Override
     public openfmb.commonmodule.PFSignKind getValue() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.PFSignKind result = openfmb.commonmodule.PFSignKind.valueOf(value_);
@@ -424,6 +438,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <code>.commonmodule.PFSignKind value = 1;</code>
+     * @param value The value to set.
+     * @return This builder for chaining.
      */
     public Builder setValue(openfmb.commonmodule.PFSignKind value) {
       if (value == null) {
@@ -436,6 +452,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <code>.commonmodule.PFSignKind value = 1;</code>
+     * @return This builder for chaining.
      */
     public Builder clearValue() {
       

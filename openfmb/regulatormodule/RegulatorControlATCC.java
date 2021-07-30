@@ -10,7 +10,7 @@ package openfmb.regulatormodule;
  *
  * Protobuf type {@code regulatormodule.RegulatorControlATCC}
  */
-public  final class RegulatorControlATCC extends
+public final class RegulatorControlATCC extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:regulatormodule.RegulatorControlATCC)
     RegulatorControlATCCOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private RegulatorControlATCC() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new RegulatorControlATCC();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -47,89 +53,76 @@ private static final long serialVersionUID = 0L;
             done = true;
             break;
           case 10: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (bndCtr_ != null) {
-              subBuilder = bndCtr_.toBuilder();
+            openfmb.commonmodule.LogicalNodeForControl.Builder subBuilder = null;
+            if (logicalNodeForControl_ != null) {
+              subBuilder = logicalNodeForControl_.toBuilder();
             }
-            bndCtr_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
+            logicalNodeForControl_ = input.readMessage(openfmb.commonmodule.LogicalNodeForControl.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(bndCtr_);
-              bndCtr_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(logicalNodeForControl_);
+              logicalNodeForControl_ = subBuilder.buildPartial();
             }
 
             break;
           }
           case 18: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (bndWid_ != null) {
-              subBuilder = bndWid_.toBuilder();
+            openfmb.regulatormodule.DirectionalATCC.Builder subBuilder = null;
+            if (dirFwd_ != null) {
+              subBuilder = dirFwd_.toBuilder();
             }
-            bndWid_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
+            dirFwd_ = input.readMessage(openfmb.regulatormodule.DirectionalATCC.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(bndWid_);
-              bndWid_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(dirFwd_);
+              dirFwd_ = subBuilder.buildPartial();
             }
 
             break;
           }
           case 26: {
-            openfmb.commonmodule.ControlING.Builder subBuilder = null;
-            if (ctlDlTmms_ != null) {
-              subBuilder = ctlDlTmms_.toBuilder();
+            openfmb.commonmodule.Optional_DirectionModeKind.Builder subBuilder = null;
+            if (dirMode_ != null) {
+              subBuilder = dirMode_.toBuilder();
             }
-            ctlDlTmms_ = input.readMessage(openfmb.commonmodule.ControlING.parser(), extensionRegistry);
+            dirMode_ = input.readMessage(openfmb.commonmodule.Optional_DirectionModeKind.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(ctlDlTmms_);
-              ctlDlTmms_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(dirMode_);
+              dirMode_ = subBuilder.buildPartial();
             }
 
             break;
           }
           case 34: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (lDCR_ != null) {
-              subBuilder = lDCR_.toBuilder();
+            openfmb.regulatormodule.DirectionalATCC.Builder subBuilder = null;
+            if (dirRev_ != null) {
+              subBuilder = dirRev_.toBuilder();
             }
-            lDCR_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
+            dirRev_ = input.readMessage(openfmb.regulatormodule.DirectionalATCC.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(lDCR_);
-              lDCR_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(dirRev_);
+              dirRev_ = subBuilder.buildPartial();
             }
 
             break;
           }
           case 42: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (lDCX_ != null) {
-              subBuilder = lDCX_.toBuilder();
+            openfmb.commonmodule.PhaseAPC.Builder subBuilder = null;
+            if (dirThd_ != null) {
+              subBuilder = dirThd_.toBuilder();
             }
-            lDCX_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
+            dirThd_ = input.readMessage(openfmb.commonmodule.PhaseAPC.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(lDCX_);
-              lDCX_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(dirThd_);
+              dirThd_ = subBuilder.buildPartial();
             }
 
             break;
           }
           case 50: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (lDCZ_ != null) {
-              subBuilder = lDCZ_.toBuilder();
-            }
-            lDCZ_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(lDCZ_);
-              lDCZ_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 58: {
-            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
+            openfmb.commonmodule.PhaseSPC.Builder subBuilder = null;
             if (parOp_ != null) {
               subBuilder = parOp_.toBuilder();
             }
-            parOp_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
+            parOp_ = input.readMessage(openfmb.commonmodule.PhaseSPC.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(parOp_);
               parOp_ = subBuilder.buildPartial();
@@ -137,15 +130,93 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
-          case 66: {
-            openfmb.commonmodule.ControlISC.Builder subBuilder = null;
-            if (tapPos_ != null) {
-              subBuilder = tapPos_.toBuilder();
+          case 58: {
+            openfmb.commonmodule.RampRate.Builder subBuilder = null;
+            if (rampRates_ != null) {
+              subBuilder = rampRates_.toBuilder();
             }
-            tapPos_ = input.readMessage(openfmb.commonmodule.ControlISC.parser(), extensionRegistry);
+            rampRates_ = input.readMessage(openfmb.commonmodule.RampRate.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(tapPos_);
-              tapPos_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(rampRates_);
+              rampRates_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 66: {
+            openfmb.commonmodule.Optional_StateKind.Builder subBuilder = null;
+            if (state_ != null) {
+              subBuilder = state_.toBuilder();
+            }
+            state_ = input.readMessage(openfmb.commonmodule.Optional_StateKind.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(state_);
+              state_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 74: {
+            openfmb.commonmodule.PhaseSPC.Builder subBuilder = null;
+            if (tapOpL_ != null) {
+              subBuilder = tapOpL_.toBuilder();
+            }
+            tapOpL_ = input.readMessage(openfmb.commonmodule.PhaseSPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(tapOpL_);
+              tapOpL_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 82: {
+            openfmb.commonmodule.PhaseSPC.Builder subBuilder = null;
+            if (tapOpR_ != null) {
+              subBuilder = tapOpR_.toBuilder();
+            }
+            tapOpR_ = input.readMessage(openfmb.commonmodule.PhaseSPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(tapOpR_);
+              tapOpR_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 90: {
+            openfmb.commonmodule.PhaseAPC.Builder subBuilder = null;
+            if (volLmtHi_ != null) {
+              subBuilder = volLmtHi_.toBuilder();
+            }
+            volLmtHi_ = input.readMessage(openfmb.commonmodule.PhaseAPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(volLmtHi_);
+              volLmtHi_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 98: {
+            openfmb.commonmodule.PhaseAPC.Builder subBuilder = null;
+            if (volLmtLo_ != null) {
+              subBuilder = volLmtLo_.toBuilder();
+            }
+            volLmtLo_ = input.readMessage(openfmb.commonmodule.PhaseAPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(volLmtLo_);
+              volLmtLo_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 106: {
+            openfmb.commonmodule.Optional_VoltLimitModeKind.Builder subBuilder = null;
+            if (volLmtMode_ != null) {
+              subBuilder = volLmtMode_.toBuilder();
+            }
+            volLmtMode_ = input.readMessage(openfmb.commonmodule.Optional_VoltLimitModeKind.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(volLmtMode_);
+              volLmtMode_ = subBuilder.buildPartial();
             }
 
             break;
@@ -182,216 +253,210 @@ private static final long serialVersionUID = 0L;
             openfmb.regulatormodule.RegulatorControlATCC.class, openfmb.regulatormodule.RegulatorControlATCC.Builder.class);
   }
 
-  public static final int BNDCTR_FIELD_NUMBER = 1;
-  private openfmb.commonmodule.ASG bndCtr_;
+  public static final int LOGICALNODEFORCONTROL_FIELD_NUMBER = 1;
+  private openfmb.commonmodule.LogicalNodeForControl logicalNodeForControl_;
   /**
    * <pre>
-   * Centre of voltage control bandwidth (forward power flow presumed).
+   * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ASG BndCtr = 1;</code>
+   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForControl field is set.
    */
-  public boolean hasBndCtr() {
-    return bndCtr_ != null;
+  @java.lang.Override
+  public boolean hasLogicalNodeForControl() {
+    return logicalNodeForControl_ != null;
   }
   /**
    * <pre>
-   * Centre of voltage control bandwidth (forward power flow presumed).
+   * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ASG BndCtr = 1;</code>
+   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForControl.
    */
-  public openfmb.commonmodule.ASG getBndCtr() {
-    return bndCtr_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : bndCtr_;
+  @java.lang.Override
+  public openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl() {
+    return logicalNodeForControl_ == null ? openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
   }
   /**
    * <pre>
-   * Centre of voltage control bandwidth (forward power flow presumed).
+   * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ASG BndCtr = 1;</code>
+   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
    */
-  public openfmb.commonmodule.ASGOrBuilder getBndCtrOrBuilder() {
-    return getBndCtr();
-  }
-
-  public static final int BNDWID_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.ASG bndWid_;
-  /**
-   * <pre>
-   * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-   * of the nominal voltage (forward power flow presumed).
-   * </pre>
-   *
-   * <code>.commonmodule.ASG BndWid = 2;</code>
-   */
-  public boolean hasBndWid() {
-    return bndWid_ != null;
-  }
-  /**
-   * <pre>
-   * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-   * of the nominal voltage (forward power flow presumed).
-   * </pre>
-   *
-   * <code>.commonmodule.ASG BndWid = 2;</code>
-   */
-  public openfmb.commonmodule.ASG getBndWid() {
-    return bndWid_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : bndWid_;
-  }
-  /**
-   * <pre>
-   * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-   * of the nominal voltage (forward power flow presumed).
-   * </pre>
-   *
-   * <code>.commonmodule.ASG BndWid = 2;</code>
-   */
-  public openfmb.commonmodule.ASGOrBuilder getBndWidOrBuilder() {
-    return getBndWid();
+  @java.lang.Override
+  public openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder() {
+    return getLogicalNodeForControl();
   }
 
-  public static final int CTLDLTMMS_FIELD_NUMBER = 3;
-  private openfmb.commonmodule.ControlING ctlDlTmms_;
+  public static final int DIRFWD_FIELD_NUMBER = 2;
+  private openfmb.regulatormodule.DirectionalATCC dirFwd_;
   /**
    * <pre>
-   * Time to wait before operating, after reaching the control point (forward power flow presumed).
+   * Forward voltage regulation
    * </pre>
    *
-   * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+   * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
+   * @return Whether the dirFwd field is set.
    */
-  public boolean hasCtlDlTmms() {
-    return ctlDlTmms_ != null;
+  @java.lang.Override
+  public boolean hasDirFwd() {
+    return dirFwd_ != null;
   }
   /**
    * <pre>
-   * Time to wait before operating, after reaching the control point (forward power flow presumed).
+   * Forward voltage regulation
    * </pre>
    *
-   * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+   * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
+   * @return The dirFwd.
    */
-  public openfmb.commonmodule.ControlING getCtlDlTmms() {
-    return ctlDlTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : ctlDlTmms_;
+  @java.lang.Override
+  public openfmb.regulatormodule.DirectionalATCC getDirFwd() {
+    return dirFwd_ == null ? openfmb.regulatormodule.DirectionalATCC.getDefaultInstance() : dirFwd_;
   }
   /**
    * <pre>
-   * Time to wait before operating, after reaching the control point (forward power flow presumed).
+   * Forward voltage regulation
    * </pre>
    *
-   * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+   * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
    */
-  public openfmb.commonmodule.ControlINGOrBuilder getCtlDlTmmsOrBuilder() {
-    return getCtlDlTmms();
-  }
-
-  public static final int LDCR_FIELD_NUMBER = 4;
-  private openfmb.commonmodule.ASG lDCR_;
-  /**
-   * <pre>
-   * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCR = 4;</code>
-   */
-  public boolean hasLDCR() {
-    return lDCR_ != null;
-  }
-  /**
-   * <pre>
-   * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCR = 4;</code>
-   */
-  public openfmb.commonmodule.ASG getLDCR() {
-    return lDCR_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : lDCR_;
-  }
-  /**
-   * <pre>
-   * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCR = 4;</code>
-   */
-  public openfmb.commonmodule.ASGOrBuilder getLDCROrBuilder() {
-    return getLDCR();
+  @java.lang.Override
+  public openfmb.regulatormodule.DirectionalATCCOrBuilder getDirFwdOrBuilder() {
+    return getDirFwd();
   }
 
-  public static final int LDCX_FIELD_NUMBER = 5;
-  private openfmb.commonmodule.ASG lDCX_;
+  public static final int DIRMODE_FIELD_NUMBER = 3;
+  private openfmb.commonmodule.Optional_DirectionModeKind dirMode_;
   /**
    * <pre>
-   * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+   * The control characteristics for power flow operation
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCX = 5;</code>
+   * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
+   * @return Whether the dirMode field is set.
    */
-  public boolean hasLDCX() {
-    return lDCX_ != null;
+  @java.lang.Override
+  public boolean hasDirMode() {
+    return dirMode_ != null;
   }
   /**
    * <pre>
-   * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+   * The control characteristics for power flow operation
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCX = 5;</code>
+   * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
+   * @return The dirMode.
    */
-  public openfmb.commonmodule.ASG getLDCX() {
-    return lDCX_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : lDCX_;
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_DirectionModeKind getDirMode() {
+    return dirMode_ == null ? openfmb.commonmodule.Optional_DirectionModeKind.getDefaultInstance() : dirMode_;
   }
   /**
    * <pre>
-   * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+   * The control characteristics for power flow operation
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCX = 5;</code>
+   * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
    */
-  public openfmb.commonmodule.ASGOrBuilder getLDCXOrBuilder() {
-    return getLDCX();
-  }
-
-  public static final int LDCZ_FIELD_NUMBER = 6;
-  private openfmb.commonmodule.ASG lDCZ_;
-  /**
-   * <pre>
-   * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCZ = 6;</code>
-   */
-  public boolean hasLDCZ() {
-    return lDCZ_ != null;
-  }
-  /**
-   * <pre>
-   * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCZ = 6;</code>
-   */
-  public openfmb.commonmodule.ASG getLDCZ() {
-    return lDCZ_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : lDCZ_;
-  }
-  /**
-   * <pre>
-   * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCZ = 6;</code>
-   */
-  public openfmb.commonmodule.ASGOrBuilder getLDCZOrBuilder() {
-    return getLDCZ();
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_DirectionModeKindOrBuilder getDirModeOrBuilder() {
+    return getDirMode();
   }
 
-  public static final int PAROP_FIELD_NUMBER = 7;
-  private openfmb.commonmodule.ControlSPC parOp_;
+  public static final int DIRREV_FIELD_NUMBER = 4;
+  private openfmb.regulatormodule.DirectionalATCC dirRev_;
+  /**
+   * <pre>
+   * Reverse voltage regulation
+   * </pre>
+   *
+   * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
+   * @return Whether the dirRev field is set.
+   */
+  @java.lang.Override
+  public boolean hasDirRev() {
+    return dirRev_ != null;
+  }
+  /**
+   * <pre>
+   * Reverse voltage regulation
+   * </pre>
+   *
+   * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
+   * @return The dirRev.
+   */
+  @java.lang.Override
+  public openfmb.regulatormodule.DirectionalATCC getDirRev() {
+    return dirRev_ == null ? openfmb.regulatormodule.DirectionalATCC.getDefaultInstance() : dirRev_;
+  }
+  /**
+   * <pre>
+   * Reverse voltage regulation
+   * </pre>
+   *
+   * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
+   */
+  @java.lang.Override
+  public openfmb.regulatormodule.DirectionalATCCOrBuilder getDirRevOrBuilder() {
+    return getDirRev();
+  }
+
+  public static final int DIRTHD_FIELD_NUMBER = 5;
+  private openfmb.commonmodule.PhaseAPC dirThd_;
+  /**
+   * <pre>
+   * This is the percentage used to determine the current threshold at which the control recognizes
+   * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
+   * @return Whether the dirThd field is set.
+   */
+  @java.lang.Override
+  public boolean hasDirThd() {
+    return dirThd_ != null;
+  }
+  /**
+   * <pre>
+   * This is the percentage used to determine the current threshold at which the control recognizes
+   * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
+   * @return The dirThd.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseAPC getDirThd() {
+    return dirThd_ == null ? openfmb.commonmodule.PhaseAPC.getDefaultInstance() : dirThd_;
+  }
+  /**
+   * <pre>
+   * This is the percentage used to determine the current threshold at which the control recognizes
+   * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseAPCOrBuilder getDirThdOrBuilder() {
+    return getDirThd();
+  }
+
+  public static final int PAROP_FIELD_NUMBER = 6;
+  private openfmb.commonmodule.PhaseSPC parOp_;
   /**
    * <pre>
    * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
    * </pre>
    *
-   * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+   * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
+   * @return Whether the parOp field is set.
    */
+  @java.lang.Override
   public boolean hasParOp() {
     return parOp_ != null;
   }
@@ -400,53 +465,289 @@ private static final long serialVersionUID = 0L;
    * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
    * </pre>
    *
-   * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+   * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
+   * @return The parOp.
    */
-  public openfmb.commonmodule.ControlSPC getParOp() {
-    return parOp_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : parOp_;
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPC getParOp() {
+    return parOp_ == null ? openfmb.commonmodule.PhaseSPC.getDefaultInstance() : parOp_;
   }
   /**
    * <pre>
    * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
    * </pre>
    *
-   * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+   * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
    */
-  public openfmb.commonmodule.ControlSPCOrBuilder getParOpOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPCOrBuilder getParOpOrBuilder() {
     return getParOp();
   }
 
-  public static final int TAPPOS_FIELD_NUMBER = 8;
-  private openfmb.commonmodule.ControlISC tapPos_;
+  public static final int RAMPRATES_FIELD_NUMBER = 7;
+  private openfmb.commonmodule.RampRate rampRates_;
+  /**
+   * <pre>
+   * Ramp rates
+   * </pre>
+   *
+   * <code>.commonmodule.RampRate rampRates = 7;</code>
+   * @return Whether the rampRates field is set.
+   */
+  @java.lang.Override
+  public boolean hasRampRates() {
+    return rampRates_ != null;
+  }
+  /**
+   * <pre>
+   * Ramp rates
+   * </pre>
+   *
+   * <code>.commonmodule.RampRate rampRates = 7;</code>
+   * @return The rampRates.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.RampRate getRampRates() {
+    return rampRates_ == null ? openfmb.commonmodule.RampRate.getDefaultInstance() : rampRates_;
+  }
+  /**
+   * <pre>
+   * Ramp rates
+   * </pre>
+   *
+   * <code>.commonmodule.RampRate rampRates = 7;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder() {
+    return getRampRates();
+  }
+
+  public static final int STATE_FIELD_NUMBER = 8;
+  private openfmb.commonmodule.Optional_StateKind state_;
   /**
    * <pre>
    * (controllable) Tap position change to the specified value.
    * </pre>
    *
-   * <code>.commonmodule.ControlISC TapPos = 8;</code>
+   * <code>.commonmodule.Optional_StateKind state = 8;</code>
+   * @return Whether the state field is set.
    */
-  public boolean hasTapPos() {
-    return tapPos_ != null;
+  @java.lang.Override
+  public boolean hasState() {
+    return state_ != null;
   }
   /**
    * <pre>
    * (controllable) Tap position change to the specified value.
    * </pre>
    *
-   * <code>.commonmodule.ControlISC TapPos = 8;</code>
+   * <code>.commonmodule.Optional_StateKind state = 8;</code>
+   * @return The state.
    */
-  public openfmb.commonmodule.ControlISC getTapPos() {
-    return tapPos_ == null ? openfmb.commonmodule.ControlISC.getDefaultInstance() : tapPos_;
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_StateKind getState() {
+    return state_ == null ? openfmb.commonmodule.Optional_StateKind.getDefaultInstance() : state_;
   }
   /**
    * <pre>
    * (controllable) Tap position change to the specified value.
    * </pre>
    *
-   * <code>.commonmodule.ControlISC TapPos = 8;</code>
+   * <code>.commonmodule.Optional_StateKind state = 8;</code>
    */
-  public openfmb.commonmodule.ControlISCOrBuilder getTapPosOrBuilder() {
-    return getTapPos();
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_StateKindOrBuilder getStateOrBuilder() {
+    return getState();
+  }
+
+  public static final int TAPOPL_FIELD_NUMBER = 9;
+  private openfmb.commonmodule.PhaseSPC tapOpL_;
+  /**
+   * <pre>
+   * If true, tap position shall be lowered.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+   * @return Whether the tapOpL field is set.
+   */
+  @java.lang.Override
+  public boolean hasTapOpL() {
+    return tapOpL_ != null;
+  }
+  /**
+   * <pre>
+   * If true, tap position shall be lowered.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+   * @return The tapOpL.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPC getTapOpL() {
+    return tapOpL_ == null ? openfmb.commonmodule.PhaseSPC.getDefaultInstance() : tapOpL_;
+  }
+  /**
+   * <pre>
+   * If true, tap position shall be lowered.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPCOrBuilder getTapOpLOrBuilder() {
+    return getTapOpL();
+  }
+
+  public static final int TAPOPR_FIELD_NUMBER = 10;
+  private openfmb.commonmodule.PhaseSPC tapOpR_;
+  /**
+   * <pre>
+   * If true, tap position shall be raised.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+   * @return Whether the tapOpR field is set.
+   */
+  @java.lang.Override
+  public boolean hasTapOpR() {
+    return tapOpR_ != null;
+  }
+  /**
+   * <pre>
+   * If true, tap position shall be raised.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+   * @return The tapOpR.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPC getTapOpR() {
+    return tapOpR_ == null ? openfmb.commonmodule.PhaseSPC.getDefaultInstance() : tapOpR_;
+  }
+  /**
+   * <pre>
+   * If true, tap position shall be raised.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPCOrBuilder getTapOpROrBuilder() {
+    return getTapOpR();
+  }
+
+  public static final int VOLLMTHI_FIELD_NUMBER = 11;
+  private openfmb.commonmodule.PhaseAPC volLmtHi_;
+  /**
+   * <pre>
+   * High voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+   * @return Whether the volLmtHi field is set.
+   */
+  @java.lang.Override
+  public boolean hasVolLmtHi() {
+    return volLmtHi_ != null;
+  }
+  /**
+   * <pre>
+   * High voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+   * @return The volLmtHi.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseAPC getVolLmtHi() {
+    return volLmtHi_ == null ? openfmb.commonmodule.PhaseAPC.getDefaultInstance() : volLmtHi_;
+  }
+  /**
+   * <pre>
+   * High voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseAPCOrBuilder getVolLmtHiOrBuilder() {
+    return getVolLmtHi();
+  }
+
+  public static final int VOLLMTLO_FIELD_NUMBER = 12;
+  private openfmb.commonmodule.PhaseAPC volLmtLo_;
+  /**
+   * <pre>
+   * Low voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+   * @return Whether the volLmtLo field is set.
+   */
+  @java.lang.Override
+  public boolean hasVolLmtLo() {
+    return volLmtLo_ != null;
+  }
+  /**
+   * <pre>
+   * Low voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+   * @return The volLmtLo.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseAPC getVolLmtLo() {
+    return volLmtLo_ == null ? openfmb.commonmodule.PhaseAPC.getDefaultInstance() : volLmtLo_;
+  }
+  /**
+   * <pre>
+   * Low voltage limit for Voltage Limiter
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseAPCOrBuilder getVolLmtLoOrBuilder() {
+    return getVolLmtLo();
+  }
+
+  public static final int VOLLMTMODE_FIELD_NUMBER = 13;
+  private openfmb.commonmodule.Optional_VoltLimitModeKind volLmtMode_;
+  /**
+   * <pre>
+   * Voltage-limiting types
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+   * @return Whether the volLmtMode field is set.
+   */
+  @java.lang.Override
+  public boolean hasVolLmtMode() {
+    return volLmtMode_ != null;
+  }
+  /**
+   * <pre>
+   * Voltage-limiting types
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+   * @return The volLmtMode.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_VoltLimitModeKind getVolLmtMode() {
+    return volLmtMode_ == null ? openfmb.commonmodule.Optional_VoltLimitModeKind.getDefaultInstance() : volLmtMode_;
+  }
+  /**
+   * <pre>
+   * Voltage-limiting types
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_VoltLimitModeKindOrBuilder getVolLmtModeOrBuilder() {
+    return getVolLmtMode();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -463,29 +764,44 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (bndCtr_ != null) {
-      output.writeMessage(1, getBndCtr());
+    if (logicalNodeForControl_ != null) {
+      output.writeMessage(1, getLogicalNodeForControl());
     }
-    if (bndWid_ != null) {
-      output.writeMessage(2, getBndWid());
+    if (dirFwd_ != null) {
+      output.writeMessage(2, getDirFwd());
     }
-    if (ctlDlTmms_ != null) {
-      output.writeMessage(3, getCtlDlTmms());
+    if (dirMode_ != null) {
+      output.writeMessage(3, getDirMode());
     }
-    if (lDCR_ != null) {
-      output.writeMessage(4, getLDCR());
+    if (dirRev_ != null) {
+      output.writeMessage(4, getDirRev());
     }
-    if (lDCX_ != null) {
-      output.writeMessage(5, getLDCX());
-    }
-    if (lDCZ_ != null) {
-      output.writeMessage(6, getLDCZ());
+    if (dirThd_ != null) {
+      output.writeMessage(5, getDirThd());
     }
     if (parOp_ != null) {
-      output.writeMessage(7, getParOp());
+      output.writeMessage(6, getParOp());
     }
-    if (tapPos_ != null) {
-      output.writeMessage(8, getTapPos());
+    if (rampRates_ != null) {
+      output.writeMessage(7, getRampRates());
+    }
+    if (state_ != null) {
+      output.writeMessage(8, getState());
+    }
+    if (tapOpL_ != null) {
+      output.writeMessage(9, getTapOpL());
+    }
+    if (tapOpR_ != null) {
+      output.writeMessage(10, getTapOpR());
+    }
+    if (volLmtHi_ != null) {
+      output.writeMessage(11, getVolLmtHi());
+    }
+    if (volLmtLo_ != null) {
+      output.writeMessage(12, getVolLmtLo());
+    }
+    if (volLmtMode_ != null) {
+      output.writeMessage(13, getVolLmtMode());
     }
     unknownFields.writeTo(output);
   }
@@ -496,37 +812,57 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (bndCtr_ != null) {
+    if (logicalNodeForControl_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getBndCtr());
+        .computeMessageSize(1, getLogicalNodeForControl());
     }
-    if (bndWid_ != null) {
+    if (dirFwd_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getBndWid());
+        .computeMessageSize(2, getDirFwd());
     }
-    if (ctlDlTmms_ != null) {
+    if (dirMode_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getCtlDlTmms());
+        .computeMessageSize(3, getDirMode());
     }
-    if (lDCR_ != null) {
+    if (dirRev_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getLDCR());
+        .computeMessageSize(4, getDirRev());
     }
-    if (lDCX_ != null) {
+    if (dirThd_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(5, getLDCX());
-    }
-    if (lDCZ_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(6, getLDCZ());
+        .computeMessageSize(5, getDirThd());
     }
     if (parOp_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(7, getParOp());
+        .computeMessageSize(6, getParOp());
     }
-    if (tapPos_ != null) {
+    if (rampRates_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(8, getTapPos());
+        .computeMessageSize(7, getRampRates());
+    }
+    if (state_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(8, getState());
+    }
+    if (tapOpL_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(9, getTapOpL());
+    }
+    if (tapOpR_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(10, getTapOpR());
+    }
+    if (volLmtHi_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(11, getVolLmtHi());
+    }
+    if (volLmtLo_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(12, getVolLmtLo());
+    }
+    if (volLmtMode_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(13, getVolLmtMode());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -543,45 +879,70 @@ private static final long serialVersionUID = 0L;
     }
     openfmb.regulatormodule.RegulatorControlATCC other = (openfmb.regulatormodule.RegulatorControlATCC) obj;
 
-    if (hasBndCtr() != other.hasBndCtr()) return false;
-    if (hasBndCtr()) {
-      if (!getBndCtr()
-          .equals(other.getBndCtr())) return false;
+    if (hasLogicalNodeForControl() != other.hasLogicalNodeForControl()) return false;
+    if (hasLogicalNodeForControl()) {
+      if (!getLogicalNodeForControl()
+          .equals(other.getLogicalNodeForControl())) return false;
     }
-    if (hasBndWid() != other.hasBndWid()) return false;
-    if (hasBndWid()) {
-      if (!getBndWid()
-          .equals(other.getBndWid())) return false;
+    if (hasDirFwd() != other.hasDirFwd()) return false;
+    if (hasDirFwd()) {
+      if (!getDirFwd()
+          .equals(other.getDirFwd())) return false;
     }
-    if (hasCtlDlTmms() != other.hasCtlDlTmms()) return false;
-    if (hasCtlDlTmms()) {
-      if (!getCtlDlTmms()
-          .equals(other.getCtlDlTmms())) return false;
+    if (hasDirMode() != other.hasDirMode()) return false;
+    if (hasDirMode()) {
+      if (!getDirMode()
+          .equals(other.getDirMode())) return false;
     }
-    if (hasLDCR() != other.hasLDCR()) return false;
-    if (hasLDCR()) {
-      if (!getLDCR()
-          .equals(other.getLDCR())) return false;
+    if (hasDirRev() != other.hasDirRev()) return false;
+    if (hasDirRev()) {
+      if (!getDirRev()
+          .equals(other.getDirRev())) return false;
     }
-    if (hasLDCX() != other.hasLDCX()) return false;
-    if (hasLDCX()) {
-      if (!getLDCX()
-          .equals(other.getLDCX())) return false;
-    }
-    if (hasLDCZ() != other.hasLDCZ()) return false;
-    if (hasLDCZ()) {
-      if (!getLDCZ()
-          .equals(other.getLDCZ())) return false;
+    if (hasDirThd() != other.hasDirThd()) return false;
+    if (hasDirThd()) {
+      if (!getDirThd()
+          .equals(other.getDirThd())) return false;
     }
     if (hasParOp() != other.hasParOp()) return false;
     if (hasParOp()) {
       if (!getParOp()
           .equals(other.getParOp())) return false;
     }
-    if (hasTapPos() != other.hasTapPos()) return false;
-    if (hasTapPos()) {
-      if (!getTapPos()
-          .equals(other.getTapPos())) return false;
+    if (hasRampRates() != other.hasRampRates()) return false;
+    if (hasRampRates()) {
+      if (!getRampRates()
+          .equals(other.getRampRates())) return false;
+    }
+    if (hasState() != other.hasState()) return false;
+    if (hasState()) {
+      if (!getState()
+          .equals(other.getState())) return false;
+    }
+    if (hasTapOpL() != other.hasTapOpL()) return false;
+    if (hasTapOpL()) {
+      if (!getTapOpL()
+          .equals(other.getTapOpL())) return false;
+    }
+    if (hasTapOpR() != other.hasTapOpR()) return false;
+    if (hasTapOpR()) {
+      if (!getTapOpR()
+          .equals(other.getTapOpR())) return false;
+    }
+    if (hasVolLmtHi() != other.hasVolLmtHi()) return false;
+    if (hasVolLmtHi()) {
+      if (!getVolLmtHi()
+          .equals(other.getVolLmtHi())) return false;
+    }
+    if (hasVolLmtLo() != other.hasVolLmtLo()) return false;
+    if (hasVolLmtLo()) {
+      if (!getVolLmtLo()
+          .equals(other.getVolLmtLo())) return false;
+    }
+    if (hasVolLmtMode() != other.hasVolLmtMode()) return false;
+    if (hasVolLmtMode()) {
+      if (!getVolLmtMode()
+          .equals(other.getVolLmtMode())) return false;
     }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
@@ -594,37 +955,57 @@ private static final long serialVersionUID = 0L;
     }
     int hash = 41;
     hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasBndCtr()) {
-      hash = (37 * hash) + BNDCTR_FIELD_NUMBER;
-      hash = (53 * hash) + getBndCtr().hashCode();
+    if (hasLogicalNodeForControl()) {
+      hash = (37 * hash) + LOGICALNODEFORCONTROL_FIELD_NUMBER;
+      hash = (53 * hash) + getLogicalNodeForControl().hashCode();
     }
-    if (hasBndWid()) {
-      hash = (37 * hash) + BNDWID_FIELD_NUMBER;
-      hash = (53 * hash) + getBndWid().hashCode();
+    if (hasDirFwd()) {
+      hash = (37 * hash) + DIRFWD_FIELD_NUMBER;
+      hash = (53 * hash) + getDirFwd().hashCode();
     }
-    if (hasCtlDlTmms()) {
-      hash = (37 * hash) + CTLDLTMMS_FIELD_NUMBER;
-      hash = (53 * hash) + getCtlDlTmms().hashCode();
+    if (hasDirMode()) {
+      hash = (37 * hash) + DIRMODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDirMode().hashCode();
     }
-    if (hasLDCR()) {
-      hash = (37 * hash) + LDCR_FIELD_NUMBER;
-      hash = (53 * hash) + getLDCR().hashCode();
+    if (hasDirRev()) {
+      hash = (37 * hash) + DIRREV_FIELD_NUMBER;
+      hash = (53 * hash) + getDirRev().hashCode();
     }
-    if (hasLDCX()) {
-      hash = (37 * hash) + LDCX_FIELD_NUMBER;
-      hash = (53 * hash) + getLDCX().hashCode();
-    }
-    if (hasLDCZ()) {
-      hash = (37 * hash) + LDCZ_FIELD_NUMBER;
-      hash = (53 * hash) + getLDCZ().hashCode();
+    if (hasDirThd()) {
+      hash = (37 * hash) + DIRTHD_FIELD_NUMBER;
+      hash = (53 * hash) + getDirThd().hashCode();
     }
     if (hasParOp()) {
       hash = (37 * hash) + PAROP_FIELD_NUMBER;
       hash = (53 * hash) + getParOp().hashCode();
     }
-    if (hasTapPos()) {
-      hash = (37 * hash) + TAPPOS_FIELD_NUMBER;
-      hash = (53 * hash) + getTapPos().hashCode();
+    if (hasRampRates()) {
+      hash = (37 * hash) + RAMPRATES_FIELD_NUMBER;
+      hash = (53 * hash) + getRampRates().hashCode();
+    }
+    if (hasState()) {
+      hash = (37 * hash) + STATE_FIELD_NUMBER;
+      hash = (53 * hash) + getState().hashCode();
+    }
+    if (hasTapOpL()) {
+      hash = (37 * hash) + TAPOPL_FIELD_NUMBER;
+      hash = (53 * hash) + getTapOpL().hashCode();
+    }
+    if (hasTapOpR()) {
+      hash = (37 * hash) + TAPOPR_FIELD_NUMBER;
+      hash = (53 * hash) + getTapOpR().hashCode();
+    }
+    if (hasVolLmtHi()) {
+      hash = (37 * hash) + VOLLMTHI_FIELD_NUMBER;
+      hash = (53 * hash) + getVolLmtHi().hashCode();
+    }
+    if (hasVolLmtLo()) {
+      hash = (37 * hash) + VOLLMTLO_FIELD_NUMBER;
+      hash = (53 * hash) + getVolLmtLo().hashCode();
+    }
+    if (hasVolLmtMode()) {
+      hash = (37 * hash) + VOLLMTMODE_FIELD_NUMBER;
+      hash = (53 * hash) + getVolLmtMode().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -763,41 +1144,35 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (bndCtrBuilder_ == null) {
-        bndCtr_ = null;
+      if (logicalNodeForControlBuilder_ == null) {
+        logicalNodeForControl_ = null;
       } else {
-        bndCtr_ = null;
-        bndCtrBuilder_ = null;
+        logicalNodeForControl_ = null;
+        logicalNodeForControlBuilder_ = null;
       }
-      if (bndWidBuilder_ == null) {
-        bndWid_ = null;
+      if (dirFwdBuilder_ == null) {
+        dirFwd_ = null;
       } else {
-        bndWid_ = null;
-        bndWidBuilder_ = null;
+        dirFwd_ = null;
+        dirFwdBuilder_ = null;
       }
-      if (ctlDlTmmsBuilder_ == null) {
-        ctlDlTmms_ = null;
+      if (dirModeBuilder_ == null) {
+        dirMode_ = null;
       } else {
-        ctlDlTmms_ = null;
-        ctlDlTmmsBuilder_ = null;
+        dirMode_ = null;
+        dirModeBuilder_ = null;
       }
-      if (lDCRBuilder_ == null) {
-        lDCR_ = null;
+      if (dirRevBuilder_ == null) {
+        dirRev_ = null;
       } else {
-        lDCR_ = null;
-        lDCRBuilder_ = null;
+        dirRev_ = null;
+        dirRevBuilder_ = null;
       }
-      if (lDCXBuilder_ == null) {
-        lDCX_ = null;
+      if (dirThdBuilder_ == null) {
+        dirThd_ = null;
       } else {
-        lDCX_ = null;
-        lDCXBuilder_ = null;
-      }
-      if (lDCZBuilder_ == null) {
-        lDCZ_ = null;
-      } else {
-        lDCZ_ = null;
-        lDCZBuilder_ = null;
+        dirThd_ = null;
+        dirThdBuilder_ = null;
       }
       if (parOpBuilder_ == null) {
         parOp_ = null;
@@ -805,11 +1180,47 @@ private static final long serialVersionUID = 0L;
         parOp_ = null;
         parOpBuilder_ = null;
       }
-      if (tapPosBuilder_ == null) {
-        tapPos_ = null;
+      if (rampRatesBuilder_ == null) {
+        rampRates_ = null;
       } else {
-        tapPos_ = null;
-        tapPosBuilder_ = null;
+        rampRates_ = null;
+        rampRatesBuilder_ = null;
+      }
+      if (stateBuilder_ == null) {
+        state_ = null;
+      } else {
+        state_ = null;
+        stateBuilder_ = null;
+      }
+      if (tapOpLBuilder_ == null) {
+        tapOpL_ = null;
+      } else {
+        tapOpL_ = null;
+        tapOpLBuilder_ = null;
+      }
+      if (tapOpRBuilder_ == null) {
+        tapOpR_ = null;
+      } else {
+        tapOpR_ = null;
+        tapOpRBuilder_ = null;
+      }
+      if (volLmtHiBuilder_ == null) {
+        volLmtHi_ = null;
+      } else {
+        volLmtHi_ = null;
+        volLmtHiBuilder_ = null;
+      }
+      if (volLmtLoBuilder_ == null) {
+        volLmtLo_ = null;
+      } else {
+        volLmtLo_ = null;
+        volLmtLoBuilder_ = null;
+      }
+      if (volLmtModeBuilder_ == null) {
+        volLmtMode_ = null;
+      } else {
+        volLmtMode_ = null;
+        volLmtModeBuilder_ = null;
       }
       return this;
     }
@@ -837,45 +1248,70 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.regulatormodule.RegulatorControlATCC buildPartial() {
       openfmb.regulatormodule.RegulatorControlATCC result = new openfmb.regulatormodule.RegulatorControlATCC(this);
-      if (bndCtrBuilder_ == null) {
-        result.bndCtr_ = bndCtr_;
+      if (logicalNodeForControlBuilder_ == null) {
+        result.logicalNodeForControl_ = logicalNodeForControl_;
       } else {
-        result.bndCtr_ = bndCtrBuilder_.build();
+        result.logicalNodeForControl_ = logicalNodeForControlBuilder_.build();
       }
-      if (bndWidBuilder_ == null) {
-        result.bndWid_ = bndWid_;
+      if (dirFwdBuilder_ == null) {
+        result.dirFwd_ = dirFwd_;
       } else {
-        result.bndWid_ = bndWidBuilder_.build();
+        result.dirFwd_ = dirFwdBuilder_.build();
       }
-      if (ctlDlTmmsBuilder_ == null) {
-        result.ctlDlTmms_ = ctlDlTmms_;
+      if (dirModeBuilder_ == null) {
+        result.dirMode_ = dirMode_;
       } else {
-        result.ctlDlTmms_ = ctlDlTmmsBuilder_.build();
+        result.dirMode_ = dirModeBuilder_.build();
       }
-      if (lDCRBuilder_ == null) {
-        result.lDCR_ = lDCR_;
+      if (dirRevBuilder_ == null) {
+        result.dirRev_ = dirRev_;
       } else {
-        result.lDCR_ = lDCRBuilder_.build();
+        result.dirRev_ = dirRevBuilder_.build();
       }
-      if (lDCXBuilder_ == null) {
-        result.lDCX_ = lDCX_;
+      if (dirThdBuilder_ == null) {
+        result.dirThd_ = dirThd_;
       } else {
-        result.lDCX_ = lDCXBuilder_.build();
-      }
-      if (lDCZBuilder_ == null) {
-        result.lDCZ_ = lDCZ_;
-      } else {
-        result.lDCZ_ = lDCZBuilder_.build();
+        result.dirThd_ = dirThdBuilder_.build();
       }
       if (parOpBuilder_ == null) {
         result.parOp_ = parOp_;
       } else {
         result.parOp_ = parOpBuilder_.build();
       }
-      if (tapPosBuilder_ == null) {
-        result.tapPos_ = tapPos_;
+      if (rampRatesBuilder_ == null) {
+        result.rampRates_ = rampRates_;
       } else {
-        result.tapPos_ = tapPosBuilder_.build();
+        result.rampRates_ = rampRatesBuilder_.build();
+      }
+      if (stateBuilder_ == null) {
+        result.state_ = state_;
+      } else {
+        result.state_ = stateBuilder_.build();
+      }
+      if (tapOpLBuilder_ == null) {
+        result.tapOpL_ = tapOpL_;
+      } else {
+        result.tapOpL_ = tapOpLBuilder_.build();
+      }
+      if (tapOpRBuilder_ == null) {
+        result.tapOpR_ = tapOpR_;
+      } else {
+        result.tapOpR_ = tapOpRBuilder_.build();
+      }
+      if (volLmtHiBuilder_ == null) {
+        result.volLmtHi_ = volLmtHi_;
+      } else {
+        result.volLmtHi_ = volLmtHiBuilder_.build();
+      }
+      if (volLmtLoBuilder_ == null) {
+        result.volLmtLo_ = volLmtLo_;
+      } else {
+        result.volLmtLo_ = volLmtLoBuilder_.build();
+      }
+      if (volLmtModeBuilder_ == null) {
+        result.volLmtMode_ = volLmtMode_;
+      } else {
+        result.volLmtMode_ = volLmtModeBuilder_.build();
       }
       onBuilt();
       return result;
@@ -925,29 +1361,44 @@ private static final long serialVersionUID = 0L;
 
     public Builder mergeFrom(openfmb.regulatormodule.RegulatorControlATCC other) {
       if (other == openfmb.regulatormodule.RegulatorControlATCC.getDefaultInstance()) return this;
-      if (other.hasBndCtr()) {
-        mergeBndCtr(other.getBndCtr());
+      if (other.hasLogicalNodeForControl()) {
+        mergeLogicalNodeForControl(other.getLogicalNodeForControl());
       }
-      if (other.hasBndWid()) {
-        mergeBndWid(other.getBndWid());
+      if (other.hasDirFwd()) {
+        mergeDirFwd(other.getDirFwd());
       }
-      if (other.hasCtlDlTmms()) {
-        mergeCtlDlTmms(other.getCtlDlTmms());
+      if (other.hasDirMode()) {
+        mergeDirMode(other.getDirMode());
       }
-      if (other.hasLDCR()) {
-        mergeLDCR(other.getLDCR());
+      if (other.hasDirRev()) {
+        mergeDirRev(other.getDirRev());
       }
-      if (other.hasLDCX()) {
-        mergeLDCX(other.getLDCX());
-      }
-      if (other.hasLDCZ()) {
-        mergeLDCZ(other.getLDCZ());
+      if (other.hasDirThd()) {
+        mergeDirThd(other.getDirThd());
       }
       if (other.hasParOp()) {
         mergeParOp(other.getParOp());
       }
-      if (other.hasTapPos()) {
-        mergeTapPos(other.getTapPos());
+      if (other.hasRampRates()) {
+        mergeRampRates(other.getRampRates());
+      }
+      if (other.hasState()) {
+        mergeState(other.getState());
+      }
+      if (other.hasTapOpL()) {
+        mergeTapOpL(other.getTapOpL());
+      }
+      if (other.hasTapOpR()) {
+        mergeTapOpR(other.getTapOpR());
+      }
+      if (other.hasVolLmtHi()) {
+        mergeVolLmtHi(other.getVolLmtHi());
+      }
+      if (other.hasVolLmtLo()) {
+        mergeVolLmtLo(other.getVolLmtLo());
+      }
+      if (other.hasVolLmtMode()) {
+        mergeVolLmtMode(other.getVolLmtMode());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -978,942 +1429,800 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private openfmb.commonmodule.ASG bndCtr_;
+    private openfmb.commonmodule.LogicalNodeForControl logicalNodeForControl_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> bndCtrBuilder_;
+        openfmb.commonmodule.LogicalNodeForControl, openfmb.commonmodule.LogicalNodeForControl.Builder, openfmb.commonmodule.LogicalNodeForControlOrBuilder> logicalNodeForControlBuilder_;
     /**
      * <pre>
-     * Centre of voltage control bandwidth (forward power flow presumed).
+     * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ASG BndCtr = 1;</code>
+     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNodeForControl field is set.
      */
-    public boolean hasBndCtr() {
-      return bndCtrBuilder_ != null || bndCtr_ != null;
+    public boolean hasLogicalNodeForControl() {
+      return logicalNodeForControlBuilder_ != null || logicalNodeForControl_ != null;
     }
     /**
      * <pre>
-     * Centre of voltage control bandwidth (forward power flow presumed).
+     * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ASG BndCtr = 1;</code>
+     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNodeForControl.
      */
-    public openfmb.commonmodule.ASG getBndCtr() {
-      if (bndCtrBuilder_ == null) {
-        return bndCtr_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : bndCtr_;
+    public openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl() {
+      if (logicalNodeForControlBuilder_ == null) {
+        return logicalNodeForControl_ == null ? openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
       } else {
-        return bndCtrBuilder_.getMessage();
+        return logicalNodeForControlBuilder_.getMessage();
       }
     }
     /**
      * <pre>
-     * Centre of voltage control bandwidth (forward power flow presumed).
+     * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ASG BndCtr = 1;</code>
+     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setBndCtr(openfmb.commonmodule.ASG value) {
-      if (bndCtrBuilder_ == null) {
+    public Builder setLogicalNodeForControl(openfmb.commonmodule.LogicalNodeForControl value) {
+      if (logicalNodeForControlBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        bndCtr_ = value;
+        logicalNodeForControl_ = value;
         onChanged();
       } else {
-        bndCtrBuilder_.setMessage(value);
+        logicalNodeForControlBuilder_.setMessage(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Centre of voltage control bandwidth (forward power flow presumed).
+     * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ASG BndCtr = 1;</code>
+     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setBndCtr(
-        openfmb.commonmodule.ASG.Builder builderForValue) {
-      if (bndCtrBuilder_ == null) {
-        bndCtr_ = builderForValue.build();
+    public Builder setLogicalNodeForControl(
+        openfmb.commonmodule.LogicalNodeForControl.Builder builderForValue) {
+      if (logicalNodeForControlBuilder_ == null) {
+        logicalNodeForControl_ = builderForValue.build();
         onChanged();
       } else {
-        bndCtrBuilder_.setMessage(builderForValue.build());
+        logicalNodeForControlBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
     }
     /**
      * <pre>
-     * Centre of voltage control bandwidth (forward power flow presumed).
+     * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ASG BndCtr = 1;</code>
+     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder mergeBndCtr(openfmb.commonmodule.ASG value) {
-      if (bndCtrBuilder_ == null) {
-        if (bndCtr_ != null) {
-          bndCtr_ =
-            openfmb.commonmodule.ASG.newBuilder(bndCtr_).mergeFrom(value).buildPartial();
+    public Builder mergeLogicalNodeForControl(openfmb.commonmodule.LogicalNodeForControl value) {
+      if (logicalNodeForControlBuilder_ == null) {
+        if (logicalNodeForControl_ != null) {
+          logicalNodeForControl_ =
+            openfmb.commonmodule.LogicalNodeForControl.newBuilder(logicalNodeForControl_).mergeFrom(value).buildPartial();
         } else {
-          bndCtr_ = value;
+          logicalNodeForControl_ = value;
         }
         onChanged();
       } else {
-        bndCtrBuilder_.mergeFrom(value);
+        logicalNodeForControlBuilder_.mergeFrom(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Centre of voltage control bandwidth (forward power flow presumed).
+     * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ASG BndCtr = 1;</code>
+     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder clearBndCtr() {
-      if (bndCtrBuilder_ == null) {
-        bndCtr_ = null;
+    public Builder clearLogicalNodeForControl() {
+      if (logicalNodeForControlBuilder_ == null) {
+        logicalNodeForControl_ = null;
         onChanged();
       } else {
-        bndCtr_ = null;
-        bndCtrBuilder_ = null;
+        logicalNodeForControl_ = null;
+        logicalNodeForControlBuilder_ = null;
       }
 
       return this;
     }
     /**
      * <pre>
-     * Centre of voltage control bandwidth (forward power flow presumed).
+     * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ASG BndCtr = 1;</code>
+     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.ASG.Builder getBndCtrBuilder() {
+    public openfmb.commonmodule.LogicalNodeForControl.Builder getLogicalNodeForControlBuilder() {
       
       onChanged();
-      return getBndCtrFieldBuilder().getBuilder();
+      return getLogicalNodeForControlFieldBuilder().getBuilder();
     }
     /**
      * <pre>
-     * Centre of voltage control bandwidth (forward power flow presumed).
+     * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ASG BndCtr = 1;</code>
+     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.ASGOrBuilder getBndCtrOrBuilder() {
-      if (bndCtrBuilder_ != null) {
-        return bndCtrBuilder_.getMessageOrBuilder();
+    public openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder() {
+      if (logicalNodeForControlBuilder_ != null) {
+        return logicalNodeForControlBuilder_.getMessageOrBuilder();
       } else {
-        return bndCtr_ == null ?
-            openfmb.commonmodule.ASG.getDefaultInstance() : bndCtr_;
+        return logicalNodeForControl_ == null ?
+            openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
       }
     }
     /**
      * <pre>
-     * Centre of voltage control bandwidth (forward power flow presumed).
+     * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ASG BndCtr = 1;</code>
+     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> 
-        getBndCtrFieldBuilder() {
-      if (bndCtrBuilder_ == null) {
-        bndCtrBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder>(
-                getBndCtr(),
+        openfmb.commonmodule.LogicalNodeForControl, openfmb.commonmodule.LogicalNodeForControl.Builder, openfmb.commonmodule.LogicalNodeForControlOrBuilder> 
+        getLogicalNodeForControlFieldBuilder() {
+      if (logicalNodeForControlBuilder_ == null) {
+        logicalNodeForControlBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.LogicalNodeForControl, openfmb.commonmodule.LogicalNodeForControl.Builder, openfmb.commonmodule.LogicalNodeForControlOrBuilder>(
+                getLogicalNodeForControl(),
                 getParentForChildren(),
                 isClean());
-        bndCtr_ = null;
+        logicalNodeForControl_ = null;
       }
-      return bndCtrBuilder_;
+      return logicalNodeForControlBuilder_;
     }
 
-    private openfmb.commonmodule.ASG bndWid_;
+    private openfmb.regulatormodule.DirectionalATCC dirFwd_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> bndWidBuilder_;
+        openfmb.regulatormodule.DirectionalATCC, openfmb.regulatormodule.DirectionalATCC.Builder, openfmb.regulatormodule.DirectionalATCCOrBuilder> dirFwdBuilder_;
     /**
      * <pre>
-     * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-     * of the nominal voltage (forward power flow presumed).
+     * Forward voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG BndWid = 2;</code>
+     * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
+     * @return Whether the dirFwd field is set.
      */
-    public boolean hasBndWid() {
-      return bndWidBuilder_ != null || bndWid_ != null;
+    public boolean hasDirFwd() {
+      return dirFwdBuilder_ != null || dirFwd_ != null;
     }
     /**
      * <pre>
-     * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-     * of the nominal voltage (forward power flow presumed).
+     * Forward voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG BndWid = 2;</code>
+     * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
+     * @return The dirFwd.
      */
-    public openfmb.commonmodule.ASG getBndWid() {
-      if (bndWidBuilder_ == null) {
-        return bndWid_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : bndWid_;
+    public openfmb.regulatormodule.DirectionalATCC getDirFwd() {
+      if (dirFwdBuilder_ == null) {
+        return dirFwd_ == null ? openfmb.regulatormodule.DirectionalATCC.getDefaultInstance() : dirFwd_;
       } else {
-        return bndWidBuilder_.getMessage();
+        return dirFwdBuilder_.getMessage();
       }
     }
     /**
      * <pre>
-     * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-     * of the nominal voltage (forward power flow presumed).
+     * Forward voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG BndWid = 2;</code>
+     * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
      */
-    public Builder setBndWid(openfmb.commonmodule.ASG value) {
-      if (bndWidBuilder_ == null) {
+    public Builder setDirFwd(openfmb.regulatormodule.DirectionalATCC value) {
+      if (dirFwdBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        bndWid_ = value;
+        dirFwd_ = value;
         onChanged();
       } else {
-        bndWidBuilder_.setMessage(value);
+        dirFwdBuilder_.setMessage(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-     * of the nominal voltage (forward power flow presumed).
+     * Forward voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG BndWid = 2;</code>
+     * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
      */
-    public Builder setBndWid(
-        openfmb.commonmodule.ASG.Builder builderForValue) {
-      if (bndWidBuilder_ == null) {
-        bndWid_ = builderForValue.build();
+    public Builder setDirFwd(
+        openfmb.regulatormodule.DirectionalATCC.Builder builderForValue) {
+      if (dirFwdBuilder_ == null) {
+        dirFwd_ = builderForValue.build();
         onChanged();
       } else {
-        bndWidBuilder_.setMessage(builderForValue.build());
+        dirFwdBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
     }
     /**
      * <pre>
-     * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-     * of the nominal voltage (forward power flow presumed).
+     * Forward voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG BndWid = 2;</code>
+     * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
      */
-    public Builder mergeBndWid(openfmb.commonmodule.ASG value) {
-      if (bndWidBuilder_ == null) {
-        if (bndWid_ != null) {
-          bndWid_ =
-            openfmb.commonmodule.ASG.newBuilder(bndWid_).mergeFrom(value).buildPartial();
+    public Builder mergeDirFwd(openfmb.regulatormodule.DirectionalATCC value) {
+      if (dirFwdBuilder_ == null) {
+        if (dirFwd_ != null) {
+          dirFwd_ =
+            openfmb.regulatormodule.DirectionalATCC.newBuilder(dirFwd_).mergeFrom(value).buildPartial();
         } else {
-          bndWid_ = value;
+          dirFwd_ = value;
         }
         onChanged();
       } else {
-        bndWidBuilder_.mergeFrom(value);
+        dirFwdBuilder_.mergeFrom(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-     * of the nominal voltage (forward power flow presumed).
+     * Forward voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG BndWid = 2;</code>
+     * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
      */
-    public Builder clearBndWid() {
-      if (bndWidBuilder_ == null) {
-        bndWid_ = null;
+    public Builder clearDirFwd() {
+      if (dirFwdBuilder_ == null) {
+        dirFwd_ = null;
         onChanged();
       } else {
-        bndWid_ = null;
-        bndWidBuilder_ = null;
+        dirFwd_ = null;
+        dirFwdBuilder_ = null;
       }
 
       return this;
     }
     /**
      * <pre>
-     * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-     * of the nominal voltage (forward power flow presumed).
+     * Forward voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG BndWid = 2;</code>
+     * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
      */
-    public openfmb.commonmodule.ASG.Builder getBndWidBuilder() {
+    public openfmb.regulatormodule.DirectionalATCC.Builder getDirFwdBuilder() {
       
       onChanged();
-      return getBndWidFieldBuilder().getBuilder();
+      return getDirFwdFieldBuilder().getBuilder();
     }
     /**
      * <pre>
-     * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-     * of the nominal voltage (forward power flow presumed).
+     * Forward voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG BndWid = 2;</code>
+     * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
      */
-    public openfmb.commonmodule.ASGOrBuilder getBndWidOrBuilder() {
-      if (bndWidBuilder_ != null) {
-        return bndWidBuilder_.getMessageOrBuilder();
+    public openfmb.regulatormodule.DirectionalATCCOrBuilder getDirFwdOrBuilder() {
+      if (dirFwdBuilder_ != null) {
+        return dirFwdBuilder_.getMessageOrBuilder();
       } else {
-        return bndWid_ == null ?
-            openfmb.commonmodule.ASG.getDefaultInstance() : bndWid_;
+        return dirFwd_ == null ?
+            openfmb.regulatormodule.DirectionalATCC.getDefaultInstance() : dirFwd_;
       }
     }
     /**
      * <pre>
-     * Control (secondary) voltage bandwidth (i.e., range), given either as voltage value or percentage
-     * of the nominal voltage (forward power flow presumed).
+     * Forward voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG BndWid = 2;</code>
+     * <code>.regulatormodule.DirectionalATCC DirFwd = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> 
-        getBndWidFieldBuilder() {
-      if (bndWidBuilder_ == null) {
-        bndWidBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder>(
-                getBndWid(),
+        openfmb.regulatormodule.DirectionalATCC, openfmb.regulatormodule.DirectionalATCC.Builder, openfmb.regulatormodule.DirectionalATCCOrBuilder> 
+        getDirFwdFieldBuilder() {
+      if (dirFwdBuilder_ == null) {
+        dirFwdBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.regulatormodule.DirectionalATCC, openfmb.regulatormodule.DirectionalATCC.Builder, openfmb.regulatormodule.DirectionalATCCOrBuilder>(
+                getDirFwd(),
                 getParentForChildren(),
                 isClean());
-        bndWid_ = null;
+        dirFwd_ = null;
       }
-      return bndWidBuilder_;
+      return dirFwdBuilder_;
     }
 
-    private openfmb.commonmodule.ControlING ctlDlTmms_;
+    private openfmb.commonmodule.Optional_DirectionModeKind dirMode_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> ctlDlTmmsBuilder_;
+        openfmb.commonmodule.Optional_DirectionModeKind, openfmb.commonmodule.Optional_DirectionModeKind.Builder, openfmb.commonmodule.Optional_DirectionModeKindOrBuilder> dirModeBuilder_;
     /**
      * <pre>
-     * Time to wait before operating, after reaching the control point (forward power flow presumed).
+     * The control characteristics for power flow operation
      * </pre>
      *
-     * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+     * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
+     * @return Whether the dirMode field is set.
      */
-    public boolean hasCtlDlTmms() {
-      return ctlDlTmmsBuilder_ != null || ctlDlTmms_ != null;
+    public boolean hasDirMode() {
+      return dirModeBuilder_ != null || dirMode_ != null;
     }
     /**
      * <pre>
-     * Time to wait before operating, after reaching the control point (forward power flow presumed).
+     * The control characteristics for power flow operation
      * </pre>
      *
-     * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+     * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
+     * @return The dirMode.
      */
-    public openfmb.commonmodule.ControlING getCtlDlTmms() {
-      if (ctlDlTmmsBuilder_ == null) {
-        return ctlDlTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : ctlDlTmms_;
+    public openfmb.commonmodule.Optional_DirectionModeKind getDirMode() {
+      if (dirModeBuilder_ == null) {
+        return dirMode_ == null ? openfmb.commonmodule.Optional_DirectionModeKind.getDefaultInstance() : dirMode_;
       } else {
-        return ctlDlTmmsBuilder_.getMessage();
+        return dirModeBuilder_.getMessage();
       }
     }
     /**
      * <pre>
-     * Time to wait before operating, after reaching the control point (forward power flow presumed).
+     * The control characteristics for power flow operation
      * </pre>
      *
-     * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+     * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
      */
-    public Builder setCtlDlTmms(openfmb.commonmodule.ControlING value) {
-      if (ctlDlTmmsBuilder_ == null) {
+    public Builder setDirMode(openfmb.commonmodule.Optional_DirectionModeKind value) {
+      if (dirModeBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ctlDlTmms_ = value;
+        dirMode_ = value;
         onChanged();
       } else {
-        ctlDlTmmsBuilder_.setMessage(value);
+        dirModeBuilder_.setMessage(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Time to wait before operating, after reaching the control point (forward power flow presumed).
+     * The control characteristics for power flow operation
      * </pre>
      *
-     * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+     * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
      */
-    public Builder setCtlDlTmms(
-        openfmb.commonmodule.ControlING.Builder builderForValue) {
-      if (ctlDlTmmsBuilder_ == null) {
-        ctlDlTmms_ = builderForValue.build();
+    public Builder setDirMode(
+        openfmb.commonmodule.Optional_DirectionModeKind.Builder builderForValue) {
+      if (dirModeBuilder_ == null) {
+        dirMode_ = builderForValue.build();
         onChanged();
       } else {
-        ctlDlTmmsBuilder_.setMessage(builderForValue.build());
+        dirModeBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
     }
     /**
      * <pre>
-     * Time to wait before operating, after reaching the control point (forward power flow presumed).
+     * The control characteristics for power flow operation
      * </pre>
      *
-     * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+     * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
      */
-    public Builder mergeCtlDlTmms(openfmb.commonmodule.ControlING value) {
-      if (ctlDlTmmsBuilder_ == null) {
-        if (ctlDlTmms_ != null) {
-          ctlDlTmms_ =
-            openfmb.commonmodule.ControlING.newBuilder(ctlDlTmms_).mergeFrom(value).buildPartial();
+    public Builder mergeDirMode(openfmb.commonmodule.Optional_DirectionModeKind value) {
+      if (dirModeBuilder_ == null) {
+        if (dirMode_ != null) {
+          dirMode_ =
+            openfmb.commonmodule.Optional_DirectionModeKind.newBuilder(dirMode_).mergeFrom(value).buildPartial();
         } else {
-          ctlDlTmms_ = value;
+          dirMode_ = value;
         }
         onChanged();
       } else {
-        ctlDlTmmsBuilder_.mergeFrom(value);
+        dirModeBuilder_.mergeFrom(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Time to wait before operating, after reaching the control point (forward power flow presumed).
+     * The control characteristics for power flow operation
      * </pre>
      *
-     * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+     * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
      */
-    public Builder clearCtlDlTmms() {
-      if (ctlDlTmmsBuilder_ == null) {
-        ctlDlTmms_ = null;
+    public Builder clearDirMode() {
+      if (dirModeBuilder_ == null) {
+        dirMode_ = null;
         onChanged();
       } else {
-        ctlDlTmms_ = null;
-        ctlDlTmmsBuilder_ = null;
+        dirMode_ = null;
+        dirModeBuilder_ = null;
       }
 
       return this;
     }
     /**
      * <pre>
-     * Time to wait before operating, after reaching the control point (forward power flow presumed).
+     * The control characteristics for power flow operation
      * </pre>
      *
-     * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+     * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
      */
-    public openfmb.commonmodule.ControlING.Builder getCtlDlTmmsBuilder() {
+    public openfmb.commonmodule.Optional_DirectionModeKind.Builder getDirModeBuilder() {
       
       onChanged();
-      return getCtlDlTmmsFieldBuilder().getBuilder();
+      return getDirModeFieldBuilder().getBuilder();
     }
     /**
      * <pre>
-     * Time to wait before operating, after reaching the control point (forward power flow presumed).
+     * The control characteristics for power flow operation
      * </pre>
      *
-     * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+     * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
      */
-    public openfmb.commonmodule.ControlINGOrBuilder getCtlDlTmmsOrBuilder() {
-      if (ctlDlTmmsBuilder_ != null) {
-        return ctlDlTmmsBuilder_.getMessageOrBuilder();
+    public openfmb.commonmodule.Optional_DirectionModeKindOrBuilder getDirModeOrBuilder() {
+      if (dirModeBuilder_ != null) {
+        return dirModeBuilder_.getMessageOrBuilder();
       } else {
-        return ctlDlTmms_ == null ?
-            openfmb.commonmodule.ControlING.getDefaultInstance() : ctlDlTmms_;
+        return dirMode_ == null ?
+            openfmb.commonmodule.Optional_DirectionModeKind.getDefaultInstance() : dirMode_;
       }
     }
     /**
      * <pre>
-     * Time to wait before operating, after reaching the control point (forward power flow presumed).
+     * The control characteristics for power flow operation
      * </pre>
      *
-     * <code>.commonmodule.ControlING CtlDlTmms = 3;</code>
+     * <code>.commonmodule.Optional_DirectionModeKind DirMode = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> 
-        getCtlDlTmmsFieldBuilder() {
-      if (ctlDlTmmsBuilder_ == null) {
-        ctlDlTmmsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder>(
-                getCtlDlTmms(),
+        openfmb.commonmodule.Optional_DirectionModeKind, openfmb.commonmodule.Optional_DirectionModeKind.Builder, openfmb.commonmodule.Optional_DirectionModeKindOrBuilder> 
+        getDirModeFieldBuilder() {
+      if (dirModeBuilder_ == null) {
+        dirModeBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.Optional_DirectionModeKind, openfmb.commonmodule.Optional_DirectionModeKind.Builder, openfmb.commonmodule.Optional_DirectionModeKindOrBuilder>(
+                getDirMode(),
                 getParentForChildren(),
                 isClean());
-        ctlDlTmms_ = null;
+        dirMode_ = null;
       }
-      return ctlDlTmmsBuilder_;
+      return dirModeBuilder_;
     }
 
-    private openfmb.commonmodule.ASG lDCR_;
+    private openfmb.regulatormodule.DirectionalATCC dirRev_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> lDCRBuilder_;
+        openfmb.regulatormodule.DirectionalATCC, openfmb.regulatormodule.DirectionalATCC.Builder, openfmb.regulatormodule.DirectionalATCCOrBuilder> dirRevBuilder_;
     /**
      * <pre>
-     * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+     * Reverse voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCR = 4;</code>
+     * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
+     * @return Whether the dirRev field is set.
      */
-    public boolean hasLDCR() {
-      return lDCRBuilder_ != null || lDCR_ != null;
+    public boolean hasDirRev() {
+      return dirRevBuilder_ != null || dirRev_ != null;
     }
     /**
      * <pre>
-     * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+     * Reverse voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCR = 4;</code>
+     * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
+     * @return The dirRev.
      */
-    public openfmb.commonmodule.ASG getLDCR() {
-      if (lDCRBuilder_ == null) {
-        return lDCR_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : lDCR_;
+    public openfmb.regulatormodule.DirectionalATCC getDirRev() {
+      if (dirRevBuilder_ == null) {
+        return dirRev_ == null ? openfmb.regulatormodule.DirectionalATCC.getDefaultInstance() : dirRev_;
       } else {
-        return lDCRBuilder_.getMessage();
+        return dirRevBuilder_.getMessage();
       }
     }
     /**
      * <pre>
-     * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+     * Reverse voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCR = 4;</code>
+     * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
      */
-    public Builder setLDCR(openfmb.commonmodule.ASG value) {
-      if (lDCRBuilder_ == null) {
+    public Builder setDirRev(openfmb.regulatormodule.DirectionalATCC value) {
+      if (dirRevBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        lDCR_ = value;
+        dirRev_ = value;
         onChanged();
       } else {
-        lDCRBuilder_.setMessage(value);
+        dirRevBuilder_.setMessage(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+     * Reverse voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCR = 4;</code>
+     * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
      */
-    public Builder setLDCR(
-        openfmb.commonmodule.ASG.Builder builderForValue) {
-      if (lDCRBuilder_ == null) {
-        lDCR_ = builderForValue.build();
+    public Builder setDirRev(
+        openfmb.regulatormodule.DirectionalATCC.Builder builderForValue) {
+      if (dirRevBuilder_ == null) {
+        dirRev_ = builderForValue.build();
         onChanged();
       } else {
-        lDCRBuilder_.setMessage(builderForValue.build());
+        dirRevBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
     }
     /**
      * <pre>
-     * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+     * Reverse voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCR = 4;</code>
+     * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
      */
-    public Builder mergeLDCR(openfmb.commonmodule.ASG value) {
-      if (lDCRBuilder_ == null) {
-        if (lDCR_ != null) {
-          lDCR_ =
-            openfmb.commonmodule.ASG.newBuilder(lDCR_).mergeFrom(value).buildPartial();
+    public Builder mergeDirRev(openfmb.regulatormodule.DirectionalATCC value) {
+      if (dirRevBuilder_ == null) {
+        if (dirRev_ != null) {
+          dirRev_ =
+            openfmb.regulatormodule.DirectionalATCC.newBuilder(dirRev_).mergeFrom(value).buildPartial();
         } else {
-          lDCR_ = value;
+          dirRev_ = value;
         }
         onChanged();
       } else {
-        lDCRBuilder_.mergeFrom(value);
+        dirRevBuilder_.mergeFrom(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+     * Reverse voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCR = 4;</code>
+     * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
      */
-    public Builder clearLDCR() {
-      if (lDCRBuilder_ == null) {
-        lDCR_ = null;
+    public Builder clearDirRev() {
+      if (dirRevBuilder_ == null) {
+        dirRev_ = null;
         onChanged();
       } else {
-        lDCR_ = null;
-        lDCRBuilder_ = null;
+        dirRev_ = null;
+        dirRevBuilder_ = null;
       }
 
       return this;
     }
     /**
      * <pre>
-     * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+     * Reverse voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCR = 4;</code>
+     * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
      */
-    public openfmb.commonmodule.ASG.Builder getLDCRBuilder() {
+    public openfmb.regulatormodule.DirectionalATCC.Builder getDirRevBuilder() {
       
       onChanged();
-      return getLDCRFieldBuilder().getBuilder();
+      return getDirRevFieldBuilder().getBuilder();
     }
     /**
      * <pre>
-     * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+     * Reverse voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCR = 4;</code>
+     * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
      */
-    public openfmb.commonmodule.ASGOrBuilder getLDCROrBuilder() {
-      if (lDCRBuilder_ != null) {
-        return lDCRBuilder_.getMessageOrBuilder();
+    public openfmb.regulatormodule.DirectionalATCCOrBuilder getDirRevOrBuilder() {
+      if (dirRevBuilder_ != null) {
+        return dirRevBuilder_.getMessageOrBuilder();
       } else {
-        return lDCR_ == null ?
-            openfmb.commonmodule.ASG.getDefaultInstance() : lDCR_;
+        return dirRev_ == null ?
+            openfmb.regulatormodule.DirectionalATCC.getDefaultInstance() : dirRev_;
       }
     }
     /**
      * <pre>
-     * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
+     * Reverse voltage regulation
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCR = 4;</code>
+     * <code>.regulatormodule.DirectionalATCC DirRev = 4;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> 
-        getLDCRFieldBuilder() {
-      if (lDCRBuilder_ == null) {
-        lDCRBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder>(
-                getLDCR(),
+        openfmb.regulatormodule.DirectionalATCC, openfmb.regulatormodule.DirectionalATCC.Builder, openfmb.regulatormodule.DirectionalATCCOrBuilder> 
+        getDirRevFieldBuilder() {
+      if (dirRevBuilder_ == null) {
+        dirRevBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.regulatormodule.DirectionalATCC, openfmb.regulatormodule.DirectionalATCC.Builder, openfmb.regulatormodule.DirectionalATCCOrBuilder>(
+                getDirRev(),
                 getParentForChildren(),
                 isClean());
-        lDCR_ = null;
+        dirRev_ = null;
       }
-      return lDCRBuilder_;
+      return dirRevBuilder_;
     }
 
-    private openfmb.commonmodule.ASG lDCX_;
+    private openfmb.commonmodule.PhaseAPC dirThd_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> lDCXBuilder_;
+        openfmb.commonmodule.PhaseAPC, openfmb.commonmodule.PhaseAPC.Builder, openfmb.commonmodule.PhaseAPCOrBuilder> dirThdBuilder_;
     /**
      * <pre>
-     * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+     * This is the percentage used to determine the current threshold at which the control recognizes
+     * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCX = 5;</code>
+     * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
+     * @return Whether the dirThd field is set.
      */
-    public boolean hasLDCX() {
-      return lDCXBuilder_ != null || lDCX_ != null;
+    public boolean hasDirThd() {
+      return dirThdBuilder_ != null || dirThd_ != null;
     }
     /**
      * <pre>
-     * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+     * This is the percentage used to determine the current threshold at which the control recognizes
+     * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCX = 5;</code>
+     * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
+     * @return The dirThd.
      */
-    public openfmb.commonmodule.ASG getLDCX() {
-      if (lDCXBuilder_ == null) {
-        return lDCX_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : lDCX_;
+    public openfmb.commonmodule.PhaseAPC getDirThd() {
+      if (dirThdBuilder_ == null) {
+        return dirThd_ == null ? openfmb.commonmodule.PhaseAPC.getDefaultInstance() : dirThd_;
       } else {
-        return lDCXBuilder_.getMessage();
+        return dirThdBuilder_.getMessage();
       }
     }
     /**
      * <pre>
-     * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+     * This is the percentage used to determine the current threshold at which the control recognizes
+     * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCX = 5;</code>
+     * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
      */
-    public Builder setLDCX(openfmb.commonmodule.ASG value) {
-      if (lDCXBuilder_ == null) {
+    public Builder setDirThd(openfmb.commonmodule.PhaseAPC value) {
+      if (dirThdBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        lDCX_ = value;
+        dirThd_ = value;
         onChanged();
       } else {
-        lDCXBuilder_.setMessage(value);
+        dirThdBuilder_.setMessage(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+     * This is the percentage used to determine the current threshold at which the control recognizes
+     * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCX = 5;</code>
+     * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
      */
-    public Builder setLDCX(
-        openfmb.commonmodule.ASG.Builder builderForValue) {
-      if (lDCXBuilder_ == null) {
-        lDCX_ = builderForValue.build();
+    public Builder setDirThd(
+        openfmb.commonmodule.PhaseAPC.Builder builderForValue) {
+      if (dirThdBuilder_ == null) {
+        dirThd_ = builderForValue.build();
         onChanged();
       } else {
-        lDCXBuilder_.setMessage(builderForValue.build());
+        dirThdBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
     }
     /**
      * <pre>
-     * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+     * This is the percentage used to determine the current threshold at which the control recognizes
+     * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCX = 5;</code>
+     * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
      */
-    public Builder mergeLDCX(openfmb.commonmodule.ASG value) {
-      if (lDCXBuilder_ == null) {
-        if (lDCX_ != null) {
-          lDCX_ =
-            openfmb.commonmodule.ASG.newBuilder(lDCX_).mergeFrom(value).buildPartial();
+    public Builder mergeDirThd(openfmb.commonmodule.PhaseAPC value) {
+      if (dirThdBuilder_ == null) {
+        if (dirThd_ != null) {
+          dirThd_ =
+            openfmb.commonmodule.PhaseAPC.newBuilder(dirThd_).mergeFrom(value).buildPartial();
         } else {
-          lDCX_ = value;
+          dirThd_ = value;
         }
         onChanged();
       } else {
-        lDCXBuilder_.mergeFrom(value);
+        dirThdBuilder_.mergeFrom(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+     * This is the percentage used to determine the current threshold at which the control recognizes
+     * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCX = 5;</code>
+     * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
      */
-    public Builder clearLDCX() {
-      if (lDCXBuilder_ == null) {
-        lDCX_ = null;
+    public Builder clearDirThd() {
+      if (dirThdBuilder_ == null) {
+        dirThd_ = null;
         onChanged();
       } else {
-        lDCX_ = null;
-        lDCXBuilder_ = null;
+        dirThd_ = null;
+        dirThdBuilder_ = null;
       }
 
       return this;
     }
     /**
      * <pre>
-     * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+     * This is the percentage used to determine the current threshold at which the control recognizes
+     * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCX = 5;</code>
+     * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
      */
-    public openfmb.commonmodule.ASG.Builder getLDCXBuilder() {
+    public openfmb.commonmodule.PhaseAPC.Builder getDirThdBuilder() {
       
       onChanged();
-      return getLDCXFieldBuilder().getBuilder();
+      return getDirThdFieldBuilder().getBuilder();
     }
     /**
      * <pre>
-     * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+     * This is the percentage used to determine the current threshold at which the control recognizes
+     * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCX = 5;</code>
+     * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
      */
-    public openfmb.commonmodule.ASGOrBuilder getLDCXOrBuilder() {
-      if (lDCXBuilder_ != null) {
-        return lDCXBuilder_.getMessageOrBuilder();
+    public openfmb.commonmodule.PhaseAPCOrBuilder getDirThdOrBuilder() {
+      if (dirThdBuilder_ != null) {
+        return dirThdBuilder_.getMessageOrBuilder();
       } else {
-        return lDCX_ == null ?
-            openfmb.commonmodule.ASG.getDefaultInstance() : lDCX_;
+        return dirThd_ == null ?
+            openfmb.commonmodule.PhaseAPC.getDefaultInstance() : dirThd_;
       }
     }
     /**
      * <pre>
-     * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
+     * This is the percentage used to determine the current threshold at which the control recognizes
+     * current flow direction. Below the threshold, the current flow is considered to be indeterminate.
      * </pre>
      *
-     * <code>.commonmodule.ASG LDCX = 5;</code>
+     * <code>.commonmodule.PhaseAPC DirThd = 5;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> 
-        getLDCXFieldBuilder() {
-      if (lDCXBuilder_ == null) {
-        lDCXBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder>(
-                getLDCX(),
+        openfmb.commonmodule.PhaseAPC, openfmb.commonmodule.PhaseAPC.Builder, openfmb.commonmodule.PhaseAPCOrBuilder> 
+        getDirThdFieldBuilder() {
+      if (dirThdBuilder_ == null) {
+        dirThdBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.PhaseAPC, openfmb.commonmodule.PhaseAPC.Builder, openfmb.commonmodule.PhaseAPCOrBuilder>(
+                getDirThd(),
                 getParentForChildren(),
                 isClean());
-        lDCX_ = null;
+        dirThd_ = null;
       }
-      return lDCXBuilder_;
+      return dirThdBuilder_;
     }
 
-    private openfmb.commonmodule.ASG lDCZ_;
+    private openfmb.commonmodule.PhaseSPC parOp_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> lDCZBuilder_;
-    /**
-     * <pre>
-     * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-     * </pre>
-     *
-     * <code>.commonmodule.ASG LDCZ = 6;</code>
-     */
-    public boolean hasLDCZ() {
-      return lDCZBuilder_ != null || lDCZ_ != null;
-    }
-    /**
-     * <pre>
-     * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-     * </pre>
-     *
-     * <code>.commonmodule.ASG LDCZ = 6;</code>
-     */
-    public openfmb.commonmodule.ASG getLDCZ() {
-      if (lDCZBuilder_ == null) {
-        return lDCZ_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : lDCZ_;
-      } else {
-        return lDCZBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-     * </pre>
-     *
-     * <code>.commonmodule.ASG LDCZ = 6;</code>
-     */
-    public Builder setLDCZ(openfmb.commonmodule.ASG value) {
-      if (lDCZBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        lDCZ_ = value;
-        onChanged();
-      } else {
-        lDCZBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-     * </pre>
-     *
-     * <code>.commonmodule.ASG LDCZ = 6;</code>
-     */
-    public Builder setLDCZ(
-        openfmb.commonmodule.ASG.Builder builderForValue) {
-      if (lDCZBuilder_ == null) {
-        lDCZ_ = builderForValue.build();
-        onChanged();
-      } else {
-        lDCZBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-     * </pre>
-     *
-     * <code>.commonmodule.ASG LDCZ = 6;</code>
-     */
-    public Builder mergeLDCZ(openfmb.commonmodule.ASG value) {
-      if (lDCZBuilder_ == null) {
-        if (lDCZ_ != null) {
-          lDCZ_ =
-            openfmb.commonmodule.ASG.newBuilder(lDCZ_).mergeFrom(value).buildPartial();
-        } else {
-          lDCZ_ = value;
-        }
-        onChanged();
-      } else {
-        lDCZBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-     * </pre>
-     *
-     * <code>.commonmodule.ASG LDCZ = 6;</code>
-     */
-    public Builder clearLDCZ() {
-      if (lDCZBuilder_ == null) {
-        lDCZ_ = null;
-        onChanged();
-      } else {
-        lDCZ_ = null;
-        lDCZBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-     * </pre>
-     *
-     * <code>.commonmodule.ASG LDCZ = 6;</code>
-     */
-    public openfmb.commonmodule.ASG.Builder getLDCZBuilder() {
-      
-      onChanged();
-      return getLDCZFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-     * </pre>
-     *
-     * <code>.commonmodule.ASG LDCZ = 6;</code>
-     */
-    public openfmb.commonmodule.ASGOrBuilder getLDCZOrBuilder() {
-      if (lDCZBuilder_ != null) {
-        return lDCZBuilder_.getMessageOrBuilder();
-      } else {
-        return lDCZ_ == null ?
-            openfmb.commonmodule.ASG.getDefaultInstance() : lDCZ_;
-      }
-    }
-    /**
-     * <pre>
-     * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-     * </pre>
-     *
-     * <code>.commonmodule.ASG LDCZ = 6;</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder> 
-        getLDCZFieldBuilder() {
-      if (lDCZBuilder_ == null) {
-        lDCZBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ASG, openfmb.commonmodule.ASG.Builder, openfmb.commonmodule.ASGOrBuilder>(
-                getLDCZ(),
-                getParentForChildren(),
-                isClean());
-        lDCZ_ = null;
-      }
-      return lDCZBuilder_;
-    }
-
-    private openfmb.commonmodule.ControlSPC parOp_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> parOpBuilder_;
+        openfmb.commonmodule.PhaseSPC, openfmb.commonmodule.PhaseSPC.Builder, openfmb.commonmodule.PhaseSPCOrBuilder> parOpBuilder_;
     /**
      * <pre>
      * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
      * </pre>
      *
-     * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+     * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
+     * @return Whether the parOp field is set.
      */
     public boolean hasParOp() {
       return parOpBuilder_ != null || parOp_ != null;
@@ -1923,11 +2232,12 @@ private static final long serialVersionUID = 0L;
      * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
      * </pre>
      *
-     * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+     * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
+     * @return The parOp.
      */
-    public openfmb.commonmodule.ControlSPC getParOp() {
+    public openfmb.commonmodule.PhaseSPC getParOp() {
       if (parOpBuilder_ == null) {
-        return parOp_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : parOp_;
+        return parOp_ == null ? openfmb.commonmodule.PhaseSPC.getDefaultInstance() : parOp_;
       } else {
         return parOpBuilder_.getMessage();
       }
@@ -1937,9 +2247,9 @@ private static final long serialVersionUID = 0L;
      * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
      * </pre>
      *
-     * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+     * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
      */
-    public Builder setParOp(openfmb.commonmodule.ControlSPC value) {
+    public Builder setParOp(openfmb.commonmodule.PhaseSPC value) {
       if (parOpBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -1957,10 +2267,10 @@ private static final long serialVersionUID = 0L;
      * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
      * </pre>
      *
-     * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+     * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
      */
     public Builder setParOp(
-        openfmb.commonmodule.ControlSPC.Builder builderForValue) {
+        openfmb.commonmodule.PhaseSPC.Builder builderForValue) {
       if (parOpBuilder_ == null) {
         parOp_ = builderForValue.build();
         onChanged();
@@ -1975,13 +2285,13 @@ private static final long serialVersionUID = 0L;
      * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
      * </pre>
      *
-     * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+     * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
      */
-    public Builder mergeParOp(openfmb.commonmodule.ControlSPC value) {
+    public Builder mergeParOp(openfmb.commonmodule.PhaseSPC value) {
       if (parOpBuilder_ == null) {
         if (parOp_ != null) {
           parOp_ =
-            openfmb.commonmodule.ControlSPC.newBuilder(parOp_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.PhaseSPC.newBuilder(parOp_).mergeFrom(value).buildPartial();
         } else {
           parOp_ = value;
         }
@@ -1997,7 +2307,7 @@ private static final long serialVersionUID = 0L;
      * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
      * </pre>
      *
-     * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+     * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
      */
     public Builder clearParOp() {
       if (parOpBuilder_ == null) {
@@ -2015,9 +2325,9 @@ private static final long serialVersionUID = 0L;
      * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
      * </pre>
      *
-     * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+     * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
      */
-    public openfmb.commonmodule.ControlSPC.Builder getParOpBuilder() {
+    public openfmb.commonmodule.PhaseSPC.Builder getParOpBuilder() {
       
       onChanged();
       return getParOpFieldBuilder().getBuilder();
@@ -2027,14 +2337,14 @@ private static final long serialVersionUID = 0L;
      * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
      * </pre>
      *
-     * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+     * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
      */
-    public openfmb.commonmodule.ControlSPCOrBuilder getParOpOrBuilder() {
+    public openfmb.commonmodule.PhaseSPCOrBuilder getParOpOrBuilder() {
       if (parOpBuilder_ != null) {
         return parOpBuilder_.getMessageOrBuilder();
       } else {
         return parOp_ == null ?
-            openfmb.commonmodule.ControlSPC.getDefaultInstance() : parOp_;
+            openfmb.commonmodule.PhaseSPC.getDefaultInstance() : parOp_;
       }
     }
     /**
@@ -2042,14 +2352,14 @@ private static final long serialVersionUID = 0L;
      * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
      * </pre>
      *
-     * <code>.commonmodule.ControlSPC ParOp = 7;</code>
+     * <code>.commonmodule.PhaseSPC ParOp = 6;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> 
+        openfmb.commonmodule.PhaseSPC, openfmb.commonmodule.PhaseSPC.Builder, openfmb.commonmodule.PhaseSPCOrBuilder> 
         getParOpFieldBuilder() {
       if (parOpBuilder_ == null) {
         parOpBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder>(
+            openfmb.commonmodule.PhaseSPC, openfmb.commonmodule.PhaseSPC.Builder, openfmb.commonmodule.PhaseSPCOrBuilder>(
                 getParOp(),
                 getParentForChildren(),
                 isClean());
@@ -2058,107 +2368,206 @@ private static final long serialVersionUID = 0L;
       return parOpBuilder_;
     }
 
-    private openfmb.commonmodule.ControlISC tapPos_;
+    private openfmb.commonmodule.RampRate rampRates_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlISC, openfmb.commonmodule.ControlISC.Builder, openfmb.commonmodule.ControlISCOrBuilder> tapPosBuilder_;
+        openfmb.commonmodule.RampRate, openfmb.commonmodule.RampRate.Builder, openfmb.commonmodule.RampRateOrBuilder> rampRatesBuilder_;
     /**
      * <pre>
-     * (controllable) Tap position change to the specified value.
+     * Ramp rates
      * </pre>
      *
-     * <code>.commonmodule.ControlISC TapPos = 8;</code>
+     * <code>.commonmodule.RampRate rampRates = 7;</code>
+     * @return Whether the rampRates field is set.
      */
-    public boolean hasTapPos() {
-      return tapPosBuilder_ != null || tapPos_ != null;
+    public boolean hasRampRates() {
+      return rampRatesBuilder_ != null || rampRates_ != null;
     }
     /**
      * <pre>
-     * (controllable) Tap position change to the specified value.
+     * Ramp rates
      * </pre>
      *
-     * <code>.commonmodule.ControlISC TapPos = 8;</code>
+     * <code>.commonmodule.RampRate rampRates = 7;</code>
+     * @return The rampRates.
      */
-    public openfmb.commonmodule.ControlISC getTapPos() {
-      if (tapPosBuilder_ == null) {
-        return tapPos_ == null ? openfmb.commonmodule.ControlISC.getDefaultInstance() : tapPos_;
+    public openfmb.commonmodule.RampRate getRampRates() {
+      if (rampRatesBuilder_ == null) {
+        return rampRates_ == null ? openfmb.commonmodule.RampRate.getDefaultInstance() : rampRates_;
       } else {
-        return tapPosBuilder_.getMessage();
+        return rampRatesBuilder_.getMessage();
       }
     }
     /**
      * <pre>
-     * (controllable) Tap position change to the specified value.
+     * Ramp rates
      * </pre>
      *
-     * <code>.commonmodule.ControlISC TapPos = 8;</code>
+     * <code>.commonmodule.RampRate rampRates = 7;</code>
      */
-    public Builder setTapPos(openfmb.commonmodule.ControlISC value) {
-      if (tapPosBuilder_ == null) {
+    public Builder setRampRates(openfmb.commonmodule.RampRate value) {
+      if (rampRatesBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        tapPos_ = value;
+        rampRates_ = value;
         onChanged();
       } else {
-        tapPosBuilder_.setMessage(value);
+        rampRatesBuilder_.setMessage(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * (controllable) Tap position change to the specified value.
+     * Ramp rates
      * </pre>
      *
-     * <code>.commonmodule.ControlISC TapPos = 8;</code>
+     * <code>.commonmodule.RampRate rampRates = 7;</code>
      */
-    public Builder setTapPos(
-        openfmb.commonmodule.ControlISC.Builder builderForValue) {
-      if (tapPosBuilder_ == null) {
-        tapPos_ = builderForValue.build();
+    public Builder setRampRates(
+        openfmb.commonmodule.RampRate.Builder builderForValue) {
+      if (rampRatesBuilder_ == null) {
+        rampRates_ = builderForValue.build();
         onChanged();
       } else {
-        tapPosBuilder_.setMessage(builderForValue.build());
+        rampRatesBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
     }
     /**
      * <pre>
-     * (controllable) Tap position change to the specified value.
+     * Ramp rates
      * </pre>
      *
-     * <code>.commonmodule.ControlISC TapPos = 8;</code>
+     * <code>.commonmodule.RampRate rampRates = 7;</code>
      */
-    public Builder mergeTapPos(openfmb.commonmodule.ControlISC value) {
-      if (tapPosBuilder_ == null) {
-        if (tapPos_ != null) {
-          tapPos_ =
-            openfmb.commonmodule.ControlISC.newBuilder(tapPos_).mergeFrom(value).buildPartial();
+    public Builder mergeRampRates(openfmb.commonmodule.RampRate value) {
+      if (rampRatesBuilder_ == null) {
+        if (rampRates_ != null) {
+          rampRates_ =
+            openfmb.commonmodule.RampRate.newBuilder(rampRates_).mergeFrom(value).buildPartial();
         } else {
-          tapPos_ = value;
+          rampRates_ = value;
         }
         onChanged();
       } else {
-        tapPosBuilder_.mergeFrom(value);
+        rampRatesBuilder_.mergeFrom(value);
       }
 
       return this;
     }
     /**
      * <pre>
-     * (controllable) Tap position change to the specified value.
+     * Ramp rates
      * </pre>
      *
-     * <code>.commonmodule.ControlISC TapPos = 8;</code>
+     * <code>.commonmodule.RampRate rampRates = 7;</code>
      */
-    public Builder clearTapPos() {
-      if (tapPosBuilder_ == null) {
-        tapPos_ = null;
+    public Builder clearRampRates() {
+      if (rampRatesBuilder_ == null) {
+        rampRates_ = null;
         onChanged();
       } else {
-        tapPos_ = null;
-        tapPosBuilder_ = null;
+        rampRates_ = null;
+        rampRatesBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Ramp rates
+     * </pre>
+     *
+     * <code>.commonmodule.RampRate rampRates = 7;</code>
+     */
+    public openfmb.commonmodule.RampRate.Builder getRampRatesBuilder() {
+      
+      onChanged();
+      return getRampRatesFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Ramp rates
+     * </pre>
+     *
+     * <code>.commonmodule.RampRate rampRates = 7;</code>
+     */
+    public openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder() {
+      if (rampRatesBuilder_ != null) {
+        return rampRatesBuilder_.getMessageOrBuilder();
+      } else {
+        return rampRates_ == null ?
+            openfmb.commonmodule.RampRate.getDefaultInstance() : rampRates_;
+      }
+    }
+    /**
+     * <pre>
+     * Ramp rates
+     * </pre>
+     *
+     * <code>.commonmodule.RampRate rampRates = 7;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.RampRate, openfmb.commonmodule.RampRate.Builder, openfmb.commonmodule.RampRateOrBuilder> 
+        getRampRatesFieldBuilder() {
+      if (rampRatesBuilder_ == null) {
+        rampRatesBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.RampRate, openfmb.commonmodule.RampRate.Builder, openfmb.commonmodule.RampRateOrBuilder>(
+                getRampRates(),
+                getParentForChildren(),
+                isClean());
+        rampRates_ = null;
+      }
+      return rampRatesBuilder_;
+    }
+
+    private openfmb.commonmodule.Optional_StateKind state_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.Optional_StateKind, openfmb.commonmodule.Optional_StateKind.Builder, openfmb.commonmodule.Optional_StateKindOrBuilder> stateBuilder_;
+    /**
+     * <pre>
+     * (controllable) Tap position change to the specified value.
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_StateKind state = 8;</code>
+     * @return Whether the state field is set.
+     */
+    public boolean hasState() {
+      return stateBuilder_ != null || state_ != null;
+    }
+    /**
+     * <pre>
+     * (controllable) Tap position change to the specified value.
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_StateKind state = 8;</code>
+     * @return The state.
+     */
+    public openfmb.commonmodule.Optional_StateKind getState() {
+      if (stateBuilder_ == null) {
+        return state_ == null ? openfmb.commonmodule.Optional_StateKind.getDefaultInstance() : state_;
+      } else {
+        return stateBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * (controllable) Tap position change to the specified value.
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_StateKind state = 8;</code>
+     */
+    public Builder setState(openfmb.commonmodule.Optional_StateKind value) {
+      if (stateBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        state_ = value;
+        onChanged();
+      } else {
+        stateBuilder_.setMessage(value);
       }
 
       return this;
@@ -2168,26 +2577,84 @@ private static final long serialVersionUID = 0L;
      * (controllable) Tap position change to the specified value.
      * </pre>
      *
-     * <code>.commonmodule.ControlISC TapPos = 8;</code>
+     * <code>.commonmodule.Optional_StateKind state = 8;</code>
      */
-    public openfmb.commonmodule.ControlISC.Builder getTapPosBuilder() {
+    public Builder setState(
+        openfmb.commonmodule.Optional_StateKind.Builder builderForValue) {
+      if (stateBuilder_ == null) {
+        state_ = builderForValue.build();
+        onChanged();
+      } else {
+        stateBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * (controllable) Tap position change to the specified value.
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_StateKind state = 8;</code>
+     */
+    public Builder mergeState(openfmb.commonmodule.Optional_StateKind value) {
+      if (stateBuilder_ == null) {
+        if (state_ != null) {
+          state_ =
+            openfmb.commonmodule.Optional_StateKind.newBuilder(state_).mergeFrom(value).buildPartial();
+        } else {
+          state_ = value;
+        }
+        onChanged();
+      } else {
+        stateBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * (controllable) Tap position change to the specified value.
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_StateKind state = 8;</code>
+     */
+    public Builder clearState() {
+      if (stateBuilder_ == null) {
+        state_ = null;
+        onChanged();
+      } else {
+        state_ = null;
+        stateBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * (controllable) Tap position change to the specified value.
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_StateKind state = 8;</code>
+     */
+    public openfmb.commonmodule.Optional_StateKind.Builder getStateBuilder() {
       
       onChanged();
-      return getTapPosFieldBuilder().getBuilder();
+      return getStateFieldBuilder().getBuilder();
     }
     /**
      * <pre>
      * (controllable) Tap position change to the specified value.
      * </pre>
      *
-     * <code>.commonmodule.ControlISC TapPos = 8;</code>
+     * <code>.commonmodule.Optional_StateKind state = 8;</code>
      */
-    public openfmb.commonmodule.ControlISCOrBuilder getTapPosOrBuilder() {
-      if (tapPosBuilder_ != null) {
-        return tapPosBuilder_.getMessageOrBuilder();
+    public openfmb.commonmodule.Optional_StateKindOrBuilder getStateOrBuilder() {
+      if (stateBuilder_ != null) {
+        return stateBuilder_.getMessageOrBuilder();
       } else {
-        return tapPos_ == null ?
-            openfmb.commonmodule.ControlISC.getDefaultInstance() : tapPos_;
+        return state_ == null ?
+            openfmb.commonmodule.Optional_StateKind.getDefaultInstance() : state_;
       }
     }
     /**
@@ -2195,20 +2662,795 @@ private static final long serialVersionUID = 0L;
      * (controllable) Tap position change to the specified value.
      * </pre>
      *
-     * <code>.commonmodule.ControlISC TapPos = 8;</code>
+     * <code>.commonmodule.Optional_StateKind state = 8;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlISC, openfmb.commonmodule.ControlISC.Builder, openfmb.commonmodule.ControlISCOrBuilder> 
-        getTapPosFieldBuilder() {
-      if (tapPosBuilder_ == null) {
-        tapPosBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlISC, openfmb.commonmodule.ControlISC.Builder, openfmb.commonmodule.ControlISCOrBuilder>(
-                getTapPos(),
+        openfmb.commonmodule.Optional_StateKind, openfmb.commonmodule.Optional_StateKind.Builder, openfmb.commonmodule.Optional_StateKindOrBuilder> 
+        getStateFieldBuilder() {
+      if (stateBuilder_ == null) {
+        stateBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.Optional_StateKind, openfmb.commonmodule.Optional_StateKind.Builder, openfmb.commonmodule.Optional_StateKindOrBuilder>(
+                getState(),
                 getParentForChildren(),
                 isClean());
-        tapPos_ = null;
+        state_ = null;
       }
-      return tapPosBuilder_;
+      return stateBuilder_;
+    }
+
+    private openfmb.commonmodule.PhaseSPC tapOpL_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseSPC, openfmb.commonmodule.PhaseSPC.Builder, openfmb.commonmodule.PhaseSPCOrBuilder> tapOpLBuilder_;
+    /**
+     * <pre>
+     * If true, tap position shall be lowered.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+     * @return Whether the tapOpL field is set.
+     */
+    public boolean hasTapOpL() {
+      return tapOpLBuilder_ != null || tapOpL_ != null;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be lowered.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+     * @return The tapOpL.
+     */
+    public openfmb.commonmodule.PhaseSPC getTapOpL() {
+      if (tapOpLBuilder_ == null) {
+        return tapOpL_ == null ? openfmb.commonmodule.PhaseSPC.getDefaultInstance() : tapOpL_;
+      } else {
+        return tapOpLBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be lowered.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+     */
+    public Builder setTapOpL(openfmb.commonmodule.PhaseSPC value) {
+      if (tapOpLBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        tapOpL_ = value;
+        onChanged();
+      } else {
+        tapOpLBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be lowered.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+     */
+    public Builder setTapOpL(
+        openfmb.commonmodule.PhaseSPC.Builder builderForValue) {
+      if (tapOpLBuilder_ == null) {
+        tapOpL_ = builderForValue.build();
+        onChanged();
+      } else {
+        tapOpLBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be lowered.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+     */
+    public Builder mergeTapOpL(openfmb.commonmodule.PhaseSPC value) {
+      if (tapOpLBuilder_ == null) {
+        if (tapOpL_ != null) {
+          tapOpL_ =
+            openfmb.commonmodule.PhaseSPC.newBuilder(tapOpL_).mergeFrom(value).buildPartial();
+        } else {
+          tapOpL_ = value;
+        }
+        onChanged();
+      } else {
+        tapOpLBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be lowered.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+     */
+    public Builder clearTapOpL() {
+      if (tapOpLBuilder_ == null) {
+        tapOpL_ = null;
+        onChanged();
+      } else {
+        tapOpL_ = null;
+        tapOpLBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be lowered.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+     */
+    public openfmb.commonmodule.PhaseSPC.Builder getTapOpLBuilder() {
+      
+      onChanged();
+      return getTapOpLFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be lowered.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+     */
+    public openfmb.commonmodule.PhaseSPCOrBuilder getTapOpLOrBuilder() {
+      if (tapOpLBuilder_ != null) {
+        return tapOpLBuilder_.getMessageOrBuilder();
+      } else {
+        return tapOpL_ == null ?
+            openfmb.commonmodule.PhaseSPC.getDefaultInstance() : tapOpL_;
+      }
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be lowered.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpL = 9;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseSPC, openfmb.commonmodule.PhaseSPC.Builder, openfmb.commonmodule.PhaseSPCOrBuilder> 
+        getTapOpLFieldBuilder() {
+      if (tapOpLBuilder_ == null) {
+        tapOpLBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.PhaseSPC, openfmb.commonmodule.PhaseSPC.Builder, openfmb.commonmodule.PhaseSPCOrBuilder>(
+                getTapOpL(),
+                getParentForChildren(),
+                isClean());
+        tapOpL_ = null;
+      }
+      return tapOpLBuilder_;
+    }
+
+    private openfmb.commonmodule.PhaseSPC tapOpR_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseSPC, openfmb.commonmodule.PhaseSPC.Builder, openfmb.commonmodule.PhaseSPCOrBuilder> tapOpRBuilder_;
+    /**
+     * <pre>
+     * If true, tap position shall be raised.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+     * @return Whether the tapOpR field is set.
+     */
+    public boolean hasTapOpR() {
+      return tapOpRBuilder_ != null || tapOpR_ != null;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be raised.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+     * @return The tapOpR.
+     */
+    public openfmb.commonmodule.PhaseSPC getTapOpR() {
+      if (tapOpRBuilder_ == null) {
+        return tapOpR_ == null ? openfmb.commonmodule.PhaseSPC.getDefaultInstance() : tapOpR_;
+      } else {
+        return tapOpRBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be raised.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+     */
+    public Builder setTapOpR(openfmb.commonmodule.PhaseSPC value) {
+      if (tapOpRBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        tapOpR_ = value;
+        onChanged();
+      } else {
+        tapOpRBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be raised.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+     */
+    public Builder setTapOpR(
+        openfmb.commonmodule.PhaseSPC.Builder builderForValue) {
+      if (tapOpRBuilder_ == null) {
+        tapOpR_ = builderForValue.build();
+        onChanged();
+      } else {
+        tapOpRBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be raised.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+     */
+    public Builder mergeTapOpR(openfmb.commonmodule.PhaseSPC value) {
+      if (tapOpRBuilder_ == null) {
+        if (tapOpR_ != null) {
+          tapOpR_ =
+            openfmb.commonmodule.PhaseSPC.newBuilder(tapOpR_).mergeFrom(value).buildPartial();
+        } else {
+          tapOpR_ = value;
+        }
+        onChanged();
+      } else {
+        tapOpRBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be raised.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+     */
+    public Builder clearTapOpR() {
+      if (tapOpRBuilder_ == null) {
+        tapOpR_ = null;
+        onChanged();
+      } else {
+        tapOpR_ = null;
+        tapOpRBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be raised.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+     */
+    public openfmb.commonmodule.PhaseSPC.Builder getTapOpRBuilder() {
+      
+      onChanged();
+      return getTapOpRFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be raised.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+     */
+    public openfmb.commonmodule.PhaseSPCOrBuilder getTapOpROrBuilder() {
+      if (tapOpRBuilder_ != null) {
+        return tapOpRBuilder_.getMessageOrBuilder();
+      } else {
+        return tapOpR_ == null ?
+            openfmb.commonmodule.PhaseSPC.getDefaultInstance() : tapOpR_;
+      }
+    }
+    /**
+     * <pre>
+     * If true, tap position shall be raised.
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPC TapOpR = 10;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseSPC, openfmb.commonmodule.PhaseSPC.Builder, openfmb.commonmodule.PhaseSPCOrBuilder> 
+        getTapOpRFieldBuilder() {
+      if (tapOpRBuilder_ == null) {
+        tapOpRBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.PhaseSPC, openfmb.commonmodule.PhaseSPC.Builder, openfmb.commonmodule.PhaseSPCOrBuilder>(
+                getTapOpR(),
+                getParentForChildren(),
+                isClean());
+        tapOpR_ = null;
+      }
+      return tapOpRBuilder_;
+    }
+
+    private openfmb.commonmodule.PhaseAPC volLmtHi_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseAPC, openfmb.commonmodule.PhaseAPC.Builder, openfmb.commonmodule.PhaseAPCOrBuilder> volLmtHiBuilder_;
+    /**
+     * <pre>
+     * High voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+     * @return Whether the volLmtHi field is set.
+     */
+    public boolean hasVolLmtHi() {
+      return volLmtHiBuilder_ != null || volLmtHi_ != null;
+    }
+    /**
+     * <pre>
+     * High voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+     * @return The volLmtHi.
+     */
+    public openfmb.commonmodule.PhaseAPC getVolLmtHi() {
+      if (volLmtHiBuilder_ == null) {
+        return volLmtHi_ == null ? openfmb.commonmodule.PhaseAPC.getDefaultInstance() : volLmtHi_;
+      } else {
+        return volLmtHiBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * High voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+     */
+    public Builder setVolLmtHi(openfmb.commonmodule.PhaseAPC value) {
+      if (volLmtHiBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        volLmtHi_ = value;
+        onChanged();
+      } else {
+        volLmtHiBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * High voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+     */
+    public Builder setVolLmtHi(
+        openfmb.commonmodule.PhaseAPC.Builder builderForValue) {
+      if (volLmtHiBuilder_ == null) {
+        volLmtHi_ = builderForValue.build();
+        onChanged();
+      } else {
+        volLmtHiBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * High voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+     */
+    public Builder mergeVolLmtHi(openfmb.commonmodule.PhaseAPC value) {
+      if (volLmtHiBuilder_ == null) {
+        if (volLmtHi_ != null) {
+          volLmtHi_ =
+            openfmb.commonmodule.PhaseAPC.newBuilder(volLmtHi_).mergeFrom(value).buildPartial();
+        } else {
+          volLmtHi_ = value;
+        }
+        onChanged();
+      } else {
+        volLmtHiBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * High voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+     */
+    public Builder clearVolLmtHi() {
+      if (volLmtHiBuilder_ == null) {
+        volLmtHi_ = null;
+        onChanged();
+      } else {
+        volLmtHi_ = null;
+        volLmtHiBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * High voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+     */
+    public openfmb.commonmodule.PhaseAPC.Builder getVolLmtHiBuilder() {
+      
+      onChanged();
+      return getVolLmtHiFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * High voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+     */
+    public openfmb.commonmodule.PhaseAPCOrBuilder getVolLmtHiOrBuilder() {
+      if (volLmtHiBuilder_ != null) {
+        return volLmtHiBuilder_.getMessageOrBuilder();
+      } else {
+        return volLmtHi_ == null ?
+            openfmb.commonmodule.PhaseAPC.getDefaultInstance() : volLmtHi_;
+      }
+    }
+    /**
+     * <pre>
+     * High voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtHi = 11;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseAPC, openfmb.commonmodule.PhaseAPC.Builder, openfmb.commonmodule.PhaseAPCOrBuilder> 
+        getVolLmtHiFieldBuilder() {
+      if (volLmtHiBuilder_ == null) {
+        volLmtHiBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.PhaseAPC, openfmb.commonmodule.PhaseAPC.Builder, openfmb.commonmodule.PhaseAPCOrBuilder>(
+                getVolLmtHi(),
+                getParentForChildren(),
+                isClean());
+        volLmtHi_ = null;
+      }
+      return volLmtHiBuilder_;
+    }
+
+    private openfmb.commonmodule.PhaseAPC volLmtLo_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseAPC, openfmb.commonmodule.PhaseAPC.Builder, openfmb.commonmodule.PhaseAPCOrBuilder> volLmtLoBuilder_;
+    /**
+     * <pre>
+     * Low voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+     * @return Whether the volLmtLo field is set.
+     */
+    public boolean hasVolLmtLo() {
+      return volLmtLoBuilder_ != null || volLmtLo_ != null;
+    }
+    /**
+     * <pre>
+     * Low voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+     * @return The volLmtLo.
+     */
+    public openfmb.commonmodule.PhaseAPC getVolLmtLo() {
+      if (volLmtLoBuilder_ == null) {
+        return volLmtLo_ == null ? openfmb.commonmodule.PhaseAPC.getDefaultInstance() : volLmtLo_;
+      } else {
+        return volLmtLoBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Low voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+     */
+    public Builder setVolLmtLo(openfmb.commonmodule.PhaseAPC value) {
+      if (volLmtLoBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        volLmtLo_ = value;
+        onChanged();
+      } else {
+        volLmtLoBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Low voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+     */
+    public Builder setVolLmtLo(
+        openfmb.commonmodule.PhaseAPC.Builder builderForValue) {
+      if (volLmtLoBuilder_ == null) {
+        volLmtLo_ = builderForValue.build();
+        onChanged();
+      } else {
+        volLmtLoBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Low voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+     */
+    public Builder mergeVolLmtLo(openfmb.commonmodule.PhaseAPC value) {
+      if (volLmtLoBuilder_ == null) {
+        if (volLmtLo_ != null) {
+          volLmtLo_ =
+            openfmb.commonmodule.PhaseAPC.newBuilder(volLmtLo_).mergeFrom(value).buildPartial();
+        } else {
+          volLmtLo_ = value;
+        }
+        onChanged();
+      } else {
+        volLmtLoBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Low voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+     */
+    public Builder clearVolLmtLo() {
+      if (volLmtLoBuilder_ == null) {
+        volLmtLo_ = null;
+        onChanged();
+      } else {
+        volLmtLo_ = null;
+        volLmtLoBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Low voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+     */
+    public openfmb.commonmodule.PhaseAPC.Builder getVolLmtLoBuilder() {
+      
+      onChanged();
+      return getVolLmtLoFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Low voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+     */
+    public openfmb.commonmodule.PhaseAPCOrBuilder getVolLmtLoOrBuilder() {
+      if (volLmtLoBuilder_ != null) {
+        return volLmtLoBuilder_.getMessageOrBuilder();
+      } else {
+        return volLmtLo_ == null ?
+            openfmb.commonmodule.PhaseAPC.getDefaultInstance() : volLmtLo_;
+      }
+    }
+    /**
+     * <pre>
+     * Low voltage limit for Voltage Limiter
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseAPC VolLmtLo = 12;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseAPC, openfmb.commonmodule.PhaseAPC.Builder, openfmb.commonmodule.PhaseAPCOrBuilder> 
+        getVolLmtLoFieldBuilder() {
+      if (volLmtLoBuilder_ == null) {
+        volLmtLoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.PhaseAPC, openfmb.commonmodule.PhaseAPC.Builder, openfmb.commonmodule.PhaseAPCOrBuilder>(
+                getVolLmtLo(),
+                getParentForChildren(),
+                isClean());
+        volLmtLo_ = null;
+      }
+      return volLmtLoBuilder_;
+    }
+
+    private openfmb.commonmodule.Optional_VoltLimitModeKind volLmtMode_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.Optional_VoltLimitModeKind, openfmb.commonmodule.Optional_VoltLimitModeKind.Builder, openfmb.commonmodule.Optional_VoltLimitModeKindOrBuilder> volLmtModeBuilder_;
+    /**
+     * <pre>
+     * Voltage-limiting types
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+     * @return Whether the volLmtMode field is set.
+     */
+    public boolean hasVolLmtMode() {
+      return volLmtModeBuilder_ != null || volLmtMode_ != null;
+    }
+    /**
+     * <pre>
+     * Voltage-limiting types
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+     * @return The volLmtMode.
+     */
+    public openfmb.commonmodule.Optional_VoltLimitModeKind getVolLmtMode() {
+      if (volLmtModeBuilder_ == null) {
+        return volLmtMode_ == null ? openfmb.commonmodule.Optional_VoltLimitModeKind.getDefaultInstance() : volLmtMode_;
+      } else {
+        return volLmtModeBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Voltage-limiting types
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+     */
+    public Builder setVolLmtMode(openfmb.commonmodule.Optional_VoltLimitModeKind value) {
+      if (volLmtModeBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        volLmtMode_ = value;
+        onChanged();
+      } else {
+        volLmtModeBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Voltage-limiting types
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+     */
+    public Builder setVolLmtMode(
+        openfmb.commonmodule.Optional_VoltLimitModeKind.Builder builderForValue) {
+      if (volLmtModeBuilder_ == null) {
+        volLmtMode_ = builderForValue.build();
+        onChanged();
+      } else {
+        volLmtModeBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Voltage-limiting types
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+     */
+    public Builder mergeVolLmtMode(openfmb.commonmodule.Optional_VoltLimitModeKind value) {
+      if (volLmtModeBuilder_ == null) {
+        if (volLmtMode_ != null) {
+          volLmtMode_ =
+            openfmb.commonmodule.Optional_VoltLimitModeKind.newBuilder(volLmtMode_).mergeFrom(value).buildPartial();
+        } else {
+          volLmtMode_ = value;
+        }
+        onChanged();
+      } else {
+        volLmtModeBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Voltage-limiting types
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+     */
+    public Builder clearVolLmtMode() {
+      if (volLmtModeBuilder_ == null) {
+        volLmtMode_ = null;
+        onChanged();
+      } else {
+        volLmtMode_ = null;
+        volLmtModeBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Voltage-limiting types
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+     */
+    public openfmb.commonmodule.Optional_VoltLimitModeKind.Builder getVolLmtModeBuilder() {
+      
+      onChanged();
+      return getVolLmtModeFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Voltage-limiting types
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+     */
+    public openfmb.commonmodule.Optional_VoltLimitModeKindOrBuilder getVolLmtModeOrBuilder() {
+      if (volLmtModeBuilder_ != null) {
+        return volLmtModeBuilder_.getMessageOrBuilder();
+      } else {
+        return volLmtMode_ == null ?
+            openfmb.commonmodule.Optional_VoltLimitModeKind.getDefaultInstance() : volLmtMode_;
+      }
+    }
+    /**
+     * <pre>
+     * Voltage-limiting types
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_VoltLimitModeKind VolLmtMode = 13;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.Optional_VoltLimitModeKind, openfmb.commonmodule.Optional_VoltLimitModeKind.Builder, openfmb.commonmodule.Optional_VoltLimitModeKindOrBuilder> 
+        getVolLmtModeFieldBuilder() {
+      if (volLmtModeBuilder_ == null) {
+        volLmtModeBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.Optional_VoltLimitModeKind, openfmb.commonmodule.Optional_VoltLimitModeKind.Builder, openfmb.commonmodule.Optional_VoltLimitModeKindOrBuilder>(
+                getVolLmtMode(),
+                getParentForChildren(),
+                isClean());
+        volLmtMode_ = null;
+      }
+      return volLmtModeBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

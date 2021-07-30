@@ -10,7 +10,7 @@ package openfmb.generationmodule;
  *
  * Protobuf type {@code generationmodule.GenerationControlScheduleFSCH}
  */
-public  final class GenerationControlScheduleFSCH extends
+public final class GenerationControlScheduleFSCH extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:generationmodule.GenerationControlScheduleFSCH)
     GenerationControlScheduleFSCHOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private GenerationControlScheduleFSCH() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new GenerationControlScheduleFSCH();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -99,7 +105,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GenerationCSG ValDCSG = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the valDCSG field is set.
    */
+  @java.lang.Override
   public boolean hasValDCSG() {
     return valDCSG_ != null;
   }
@@ -109,7 +117,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GenerationCSG ValDCSG = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The valDCSG.
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationCSG getValDCSG() {
     return valDCSG_ == null ? openfmb.generationmodule.GenerationCSG.getDefaultInstance() : valDCSG_;
   }
@@ -120,6 +130,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.generationmodule.GenerationCSG ValDCSG = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationCSGOrBuilder getValDCSGOrBuilder() {
     return getValDCSG();
   }
@@ -452,6 +463,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GenerationCSG ValDCSG = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the valDCSG field is set.
      */
     public boolean hasValDCSG() {
       return valDCSGBuilder_ != null || valDCSG_ != null;
@@ -462,6 +474,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GenerationCSG ValDCSG = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The valDCSG.
      */
     public openfmb.generationmodule.GenerationCSG getValDCSG() {
       if (valDCSGBuilder_ == null) {

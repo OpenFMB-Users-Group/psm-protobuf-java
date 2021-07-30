@@ -13,6 +13,7 @@ public interface GenerationReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the readingMessageInfo field is set.
    */
   boolean hasReadingMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface GenerationReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The readingMessageInfo.
    */
   openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface GenerationReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generatingUnit field is set.
    */
   boolean hasGeneratingUnit();
   /**
@@ -46,6 +49,7 @@ public interface GenerationReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generatingUnit.
    */
   openfmb.generationmodule.GeneratingUnit getGeneratingUnit();
   /**
@@ -63,6 +67,7 @@ public interface GenerationReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationReading generationReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generationReading field is set.
    */
   boolean hasGenerationReading();
   /**
@@ -71,6 +76,7 @@ public interface GenerationReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationReading generationReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generationReading.
    */
   openfmb.generationmodule.GenerationReading getGenerationReading();
   /**
@@ -81,29 +87,4 @@ public interface GenerationReadingProfileOrBuilder extends
    * <code>.generationmodule.GenerationReading generationReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.generationmodule.GenerationReadingOrBuilder getGenerationReadingOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
 }

@@ -12,7 +12,8 @@ public interface GenerationPointStatusOrBuilder extends
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
+   * @return Whether the blackStartEnabled field is set.
    */
   boolean hasBlackStartEnabled();
   /**
@@ -20,24 +21,26 @@ public interface GenerationPointStatusOrBuilder extends
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
+   * @return The blackStartEnabled.
    */
-  openfmb.commonmodule.ControlDPC getBlackStartEnabled();
+  openfmb.commonmodule.StatusSPS getBlackStartEnabled();
   /**
    * <pre>
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getBlackStartEnabledOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getBlackStartEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
+   * @return Whether the frequencySetPointEnabled field is set.
    */
   boolean hasFrequencySetPointEnabled();
   /**
@@ -45,17 +48,18 @@ public interface GenerationPointStatusOrBuilder extends
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
+   * @return The frequencySetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getFrequencySetPointEnabled();
+  openfmb.commonmodule.StatusSPS getFrequencySetPointEnabled();
   /**
    * <pre>
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getFrequencySetPointEnabledOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getFrequencySetPointEnabledOrBuilder();
 
   /**
    * <pre>
@@ -63,6 +67,7 @@ public interface GenerationPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
+   * @return Whether the pctHzDroop field is set.
    */
   boolean hasPctHzDroop();
   /**
@@ -71,6 +76,7 @@ public interface GenerationPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
+   * @return The pctHzDroop.
    */
   com.google.protobuf.FloatValue getPctHzDroop();
   /**
@@ -88,6 +94,7 @@ public interface GenerationPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
+   * @return Whether the pctVDroop field is set.
    */
   boolean hasPctVDroop();
   /**
@@ -96,6 +103,7 @@ public interface GenerationPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
+   * @return The pctVDroop.
    */
   com.google.protobuf.FloatValue getPctVDroop();
   /**
@@ -113,6 +121,7 @@ public interface GenerationPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 5;</code>
+   * @return Whether the rampRates field is set.
    */
   boolean hasRampRates();
   /**
@@ -121,6 +130,7 @@ public interface GenerationPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 5;</code>
+   * @return The rampRates.
    */
   openfmb.commonmodule.RampRate getRampRates();
   /**
@@ -137,7 +147,8 @@ public interface GenerationPointStatusOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+   * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
+   * @return Whether the reactivePwrSetPointEnabled field is set.
    */
   boolean hasReactivePwrSetPointEnabled();
   /**
@@ -145,24 +156,26 @@ public interface GenerationPointStatusOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+   * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
+   * @return The reactivePwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled();
+  openfmb.commonmodule.StatusSPS getReactivePwrSetPointEnabled();
   /**
    * <pre>
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+   * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getReactivePwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
+   * @return Whether the realPwrSetPointEnabled field is set.
    */
   boolean hasRealPwrSetPointEnabled();
   /**
@@ -170,17 +183,18 @@ public interface GenerationPointStatusOrBuilder extends
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
+   * @return The realPwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getRealPwrSetPointEnabled();
+  openfmb.commonmodule.StatusSPS getRealPwrSetPointEnabled();
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getRealPwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
@@ -188,6 +202,7 @@ public interface GenerationPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 8;</code>
+   * @return Whether the state field is set.
    */
   boolean hasState();
   /**
@@ -196,6 +211,7 @@ public interface GenerationPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 8;</code>
+   * @return The state.
    */
   openfmb.commonmodule.Optional_StateKind getState();
   /**
@@ -212,7 +228,8 @@ public interface GenerationPointStatusOrBuilder extends
    * Synchronize back to grid
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+   * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
+   * @return Whether the syncBackToGrid field is set.
    */
   boolean hasSyncBackToGrid();
   /**
@@ -220,24 +237,26 @@ public interface GenerationPointStatusOrBuilder extends
    * Synchronize back to grid
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+   * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
+   * @return The syncBackToGrid.
    */
-  openfmb.commonmodule.ControlDPC getSyncBackToGrid();
+  openfmb.commonmodule.StatusSPS getSyncBackToGrid();
   /**
    * <pre>
    * Synchronize back to grid
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+   * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getSyncBackToGridOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getSyncBackToGridOrBuilder();
 
   /**
    * <pre>
    * Transition to island on grid loss enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+   * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
+   * @return Whether the transToIslndOnGridLossEnabled field is set.
    */
   boolean hasTransToIslndOnGridLossEnabled();
   /**
@@ -245,24 +264,26 @@ public interface GenerationPointStatusOrBuilder extends
    * Transition to island on grid loss enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+   * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
+   * @return The transToIslndOnGridLossEnabled.
    */
-  openfmb.commonmodule.ControlDPC getTransToIslndOnGridLossEnabled();
+  openfmb.commonmodule.StatusSPS getTransToIslndOnGridLossEnabled();
   /**
    * <pre>
    * Transition to island on grid loss enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+   * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getTransToIslndOnGridLossEnabledOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getTransToIslndOnGridLossEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+   * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
+   * @return Whether the voltageSetPointEnabled field is set.
    */
   boolean hasVoltageSetPointEnabled();
   /**
@@ -270,15 +291,16 @@ public interface GenerationPointStatusOrBuilder extends
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+   * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
+   * @return The voltageSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getVoltageSetPointEnabled();
+  openfmb.commonmodule.StatusSPS getVoltageSetPointEnabled();
   /**
    * <pre>
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+   * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getVoltageSetPointEnabledOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getVoltageSetPointEnabledOrBuilder();
 }

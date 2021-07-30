@@ -10,7 +10,7 @@ package openfmb.regulatormodule;
  *
  * Protobuf type {@code regulatormodule.RegulatorReadingProfile}
  */
-public  final class RegulatorReadingProfile extends
+public final class RegulatorReadingProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:regulatormodule.RegulatorReadingProfile)
     RegulatorReadingProfileOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private RegulatorReadingProfile() {
     regulatorReading_ = java.util.Collections.emptyList();
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new RegulatorReadingProfile();
   }
 
   @java.lang.Override
@@ -61,28 +68,15 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 18: {
-            openfmb.commonmodule.IED.Builder subBuilder = null;
-            if (ied_ != null) {
-              subBuilder = ied_.toBuilder();
-            }
-            ied_ = input.readMessage(openfmb.commonmodule.IED.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ied_);
-              ied_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            if (!((mutable_bitField0_ & 0x00000004) != 0)) {
+            if (!((mutable_bitField0_ & 0x00000001) != 0)) {
               regulatorReading_ = new java.util.ArrayList<openfmb.regulatormodule.RegulatorReading>();
-              mutable_bitField0_ |= 0x00000004;
+              mutable_bitField0_ |= 0x00000001;
             }
             regulatorReading_.add(
                 input.readMessage(openfmb.regulatormodule.RegulatorReading.parser(), extensionRegistry));
             break;
           }
-          case 34: {
+          case 26: {
             openfmb.regulatormodule.RegulatorSystem.Builder subBuilder = null;
             if (regulatorSystem_ != null) {
               subBuilder = regulatorSystem_.toBuilder();
@@ -110,7 +104,7 @@ private static final long serialVersionUID = 0L;
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
     } finally {
-      if (((mutable_bitField0_ & 0x00000004) != 0)) {
+      if (((mutable_bitField0_ & 0x00000001) != 0)) {
         regulatorReading_ = java.util.Collections.unmodifiableList(regulatorReading_);
       }
       this.unknownFields = unknownFields.build();
@@ -130,7 +124,6 @@ private static final long serialVersionUID = 0L;
             openfmb.regulatormodule.RegulatorReadingProfile.class, openfmb.regulatormodule.RegulatorReadingProfile.Builder.class);
   }
 
-  private int bitField0_;
   public static final int READINGMESSAGEINFO_FIELD_NUMBER = 1;
   private openfmb.commonmodule.ReadingMessageInfo readingMessageInfo_;
   /**
@@ -139,7 +132,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the readingMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasReadingMessageInfo() {
     return readingMessageInfo_ != null;
   }
@@ -149,7 +144,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The readingMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
     return readingMessageInfo_ == null ? openfmb.commonmodule.ReadingMessageInfo.getDefaultInstance() : readingMessageInfo_;
   }
@@ -160,52 +157,21 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfoOrBuilder getReadingMessageInfoOrBuilder() {
     return getReadingMessageInfo();
   }
 
-  public static final int IED_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.IED ied_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasIed() {
-    return ied_ != null;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IED getIed() {
-    return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-    return getIed();
-  }
-
-  public static final int REGULATORREADING_FIELD_NUMBER = 3;
+  public static final int REGULATORREADING_FIELD_NUMBER = 2;
   private java.util.List<openfmb.regulatormodule.RegulatorReading> regulatorReading_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public java.util.List<openfmb.regulatormodule.RegulatorReading> getRegulatorReadingList() {
     return regulatorReading_;
   }
@@ -214,8 +180,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public java.util.List<? extends openfmb.regulatormodule.RegulatorReadingOrBuilder> 
       getRegulatorReadingOrBuilderList() {
     return regulatorReading_;
@@ -225,8 +192,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public int getRegulatorReadingCount() {
     return regulatorReading_.size();
   }
@@ -235,8 +203,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorReading getRegulatorReading(int index) {
     return regulatorReading_.get(index);
   }
@@ -245,22 +214,25 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorReadingOrBuilder getRegulatorReadingOrBuilder(
       int index) {
     return regulatorReading_.get(index);
   }
 
-  public static final int REGULATORSYSTEM_FIELD_NUMBER = 4;
+  public static final int REGULATORSYSTEM_FIELD_NUMBER = 3;
   private openfmb.regulatormodule.RegulatorSystem regulatorSystem_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the regulatorSystem field is set.
    */
+  @java.lang.Override
   public boolean hasRegulatorSystem() {
     return regulatorSystem_ != null;
   }
@@ -269,8 +241,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The regulatorSystem.
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorSystem getRegulatorSystem() {
     return regulatorSystem_ == null ? openfmb.regulatormodule.RegulatorSystem.getDefaultInstance() : regulatorSystem_;
   }
@@ -279,8 +253,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorSystemOrBuilder getRegulatorSystemOrBuilder() {
     return getRegulatorSystem();
   }
@@ -302,14 +277,11 @@ private static final long serialVersionUID = 0L;
     if (readingMessageInfo_ != null) {
       output.writeMessage(1, getReadingMessageInfo());
     }
-    if (ied_ != null) {
-      output.writeMessage(2, getIed());
-    }
     for (int i = 0; i < regulatorReading_.size(); i++) {
-      output.writeMessage(3, regulatorReading_.get(i));
+      output.writeMessage(2, regulatorReading_.get(i));
     }
     if (regulatorSystem_ != null) {
-      output.writeMessage(4, getRegulatorSystem());
+      output.writeMessage(3, getRegulatorSystem());
     }
     unknownFields.writeTo(output);
   }
@@ -324,17 +296,13 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getReadingMessageInfo());
     }
-    if (ied_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getIed());
-    }
     for (int i = 0; i < regulatorReading_.size(); i++) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, regulatorReading_.get(i));
+        .computeMessageSize(2, regulatorReading_.get(i));
     }
     if (regulatorSystem_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getRegulatorSystem());
+        .computeMessageSize(3, getRegulatorSystem());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -355,11 +323,6 @@ private static final long serialVersionUID = 0L;
     if (hasReadingMessageInfo()) {
       if (!getReadingMessageInfo()
           .equals(other.getReadingMessageInfo())) return false;
-    }
-    if (hasIed() != other.hasIed()) return false;
-    if (hasIed()) {
-      if (!getIed()
-          .equals(other.getIed())) return false;
     }
     if (!getRegulatorReadingList()
         .equals(other.getRegulatorReadingList())) return false;
@@ -382,10 +345,6 @@ private static final long serialVersionUID = 0L;
     if (hasReadingMessageInfo()) {
       hash = (37 * hash) + READINGMESSAGEINFO_FIELD_NUMBER;
       hash = (53 * hash) + getReadingMessageInfo().hashCode();
-    }
-    if (hasIed()) {
-      hash = (37 * hash) + IED_FIELD_NUMBER;
-      hash = (53 * hash) + getIed().hashCode();
     }
     if (getRegulatorReadingCount() > 0) {
       hash = (37 * hash) + REGULATORREADING_FIELD_NUMBER;
@@ -539,15 +498,9 @@ private static final long serialVersionUID = 0L;
         readingMessageInfo_ = null;
         readingMessageInfoBuilder_ = null;
       }
-      if (iedBuilder_ == null) {
-        ied_ = null;
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
       if (regulatorReadingBuilder_ == null) {
         regulatorReading_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
       } else {
         regulatorReadingBuilder_.clear();
       }
@@ -584,21 +537,15 @@ private static final long serialVersionUID = 0L;
     public openfmb.regulatormodule.RegulatorReadingProfile buildPartial() {
       openfmb.regulatormodule.RegulatorReadingProfile result = new openfmb.regulatormodule.RegulatorReadingProfile(this);
       int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
       if (readingMessageInfoBuilder_ == null) {
         result.readingMessageInfo_ = readingMessageInfo_;
       } else {
         result.readingMessageInfo_ = readingMessageInfoBuilder_.build();
       }
-      if (iedBuilder_ == null) {
-        result.ied_ = ied_;
-      } else {
-        result.ied_ = iedBuilder_.build();
-      }
       if (regulatorReadingBuilder_ == null) {
-        if (((bitField0_ & 0x00000004) != 0)) {
+        if (((bitField0_ & 0x00000001) != 0)) {
           regulatorReading_ = java.util.Collections.unmodifiableList(regulatorReading_);
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000001);
         }
         result.regulatorReading_ = regulatorReading_;
       } else {
@@ -609,7 +556,6 @@ private static final long serialVersionUID = 0L;
       } else {
         result.regulatorSystem_ = regulatorSystemBuilder_.build();
       }
-      result.bitField0_ = to_bitField0_;
       onBuilt();
       return result;
     }
@@ -661,14 +607,11 @@ private static final long serialVersionUID = 0L;
       if (other.hasReadingMessageInfo()) {
         mergeReadingMessageInfo(other.getReadingMessageInfo());
       }
-      if (other.hasIed()) {
-        mergeIed(other.getIed());
-      }
       if (regulatorReadingBuilder_ == null) {
         if (!other.regulatorReading_.isEmpty()) {
           if (regulatorReading_.isEmpty()) {
             regulatorReading_ = other.regulatorReading_;
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000001);
           } else {
             ensureRegulatorReadingIsMutable();
             regulatorReading_.addAll(other.regulatorReading_);
@@ -681,7 +624,7 @@ private static final long serialVersionUID = 0L;
             regulatorReadingBuilder_.dispose();
             regulatorReadingBuilder_ = null;
             regulatorReading_ = other.regulatorReading_;
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000001);
             regulatorReadingBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getRegulatorReadingFieldBuilder() : null;
@@ -732,6 +675,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the readingMessageInfo field is set.
      */
     public boolean hasReadingMessageInfo() {
       return readingMessageInfoBuilder_ != null || readingMessageInfo_ != null;
@@ -742,6 +686,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The readingMessageInfo.
      */
     public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
       if (readingMessageInfoBuilder_ == null) {
@@ -876,165 +821,12 @@ private static final long serialVersionUID = 0L;
       return readingMessageInfoBuilder_;
     }
 
-    private openfmb.commonmodule.IED ied_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> iedBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasIed() {
-      return iedBuilder_ != null || ied_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED getIed() {
-      if (iedBuilder_ == null) {
-        return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      } else {
-        return iedBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ied_ = value;
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(
-        openfmb.commonmodule.IED.Builder builderForValue) {
-      if (iedBuilder_ == null) {
-        ied_ = builderForValue.build();
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (ied_ != null) {
-          ied_ =
-            openfmb.commonmodule.IED.newBuilder(ied_).mergeFrom(value).buildPartial();
-        } else {
-          ied_ = value;
-        }
-        onChanged();
-      } else {
-        iedBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearIed() {
-      if (iedBuilder_ == null) {
-        ied_ = null;
-        onChanged();
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED.Builder getIedBuilder() {
-      
-      onChanged();
-      return getIedFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-      if (iedBuilder_ != null) {
-        return iedBuilder_.getMessageOrBuilder();
-      } else {
-        return ied_ == null ?
-            openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> 
-        getIedFieldBuilder() {
-      if (iedBuilder_ == null) {
-        iedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder>(
-                getIed(),
-                getParentForChildren(),
-                isClean());
-        ied_ = null;
-      }
-      return iedBuilder_;
-    }
-
     private java.util.List<openfmb.regulatormodule.RegulatorReading> regulatorReading_ =
       java.util.Collections.emptyList();
     private void ensureRegulatorReadingIsMutable() {
-      if (!((bitField0_ & 0x00000004) != 0)) {
+      if (!((bitField0_ & 0x00000001) != 0)) {
         regulatorReading_ = new java.util.ArrayList<openfmb.regulatormodule.RegulatorReading>(regulatorReading_);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
        }
     }
 
@@ -1046,7 +838,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public java.util.List<openfmb.regulatormodule.RegulatorReading> getRegulatorReadingList() {
       if (regulatorReadingBuilder_ == null) {
@@ -1060,7 +852,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public int getRegulatorReadingCount() {
       if (regulatorReadingBuilder_ == null) {
@@ -1074,7 +866,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.regulatormodule.RegulatorReading getRegulatorReading(int index) {
       if (regulatorReadingBuilder_ == null) {
@@ -1088,7 +880,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder setRegulatorReading(
         int index, openfmb.regulatormodule.RegulatorReading value) {
@@ -1109,7 +901,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder setRegulatorReading(
         int index, openfmb.regulatormodule.RegulatorReading.Builder builderForValue) {
@@ -1127,7 +919,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addRegulatorReading(openfmb.regulatormodule.RegulatorReading value) {
       if (regulatorReadingBuilder_ == null) {
@@ -1147,7 +939,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addRegulatorReading(
         int index, openfmb.regulatormodule.RegulatorReading value) {
@@ -1168,7 +960,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addRegulatorReading(
         openfmb.regulatormodule.RegulatorReading.Builder builderForValue) {
@@ -1186,7 +978,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addRegulatorReading(
         int index, openfmb.regulatormodule.RegulatorReading.Builder builderForValue) {
@@ -1204,7 +996,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder addAllRegulatorReading(
         java.lang.Iterable<? extends openfmb.regulatormodule.RegulatorReading> values) {
@@ -1223,12 +1015,12 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder clearRegulatorReading() {
       if (regulatorReadingBuilder_ == null) {
         regulatorReading_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
       } else {
         regulatorReadingBuilder_.clear();
@@ -1240,7 +1032,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public Builder removeRegulatorReading(int index) {
       if (regulatorReadingBuilder_ == null) {
@@ -1257,7 +1049,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.regulatormodule.RegulatorReading.Builder getRegulatorReadingBuilder(
         int index) {
@@ -1268,7 +1060,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.regulatormodule.RegulatorReadingOrBuilder getRegulatorReadingOrBuilder(
         int index) {
@@ -1282,7 +1074,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public java.util.List<? extends openfmb.regulatormodule.RegulatorReadingOrBuilder> 
          getRegulatorReadingOrBuilderList() {
@@ -1297,7 +1089,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.regulatormodule.RegulatorReading.Builder addRegulatorReadingBuilder() {
       return getRegulatorReadingFieldBuilder().addBuilder(
@@ -1308,7 +1100,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public openfmb.regulatormodule.RegulatorReading.Builder addRegulatorReadingBuilder(
         int index) {
@@ -1320,7 +1112,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+     * <code>repeated .regulatormodule.RegulatorReading regulatorReading = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
      */
     public java.util.List<openfmb.regulatormodule.RegulatorReading.Builder> 
          getRegulatorReadingBuilderList() {
@@ -1333,7 +1125,7 @@ private static final long serialVersionUID = 0L;
         regulatorReadingBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.regulatormodule.RegulatorReading, openfmb.regulatormodule.RegulatorReading.Builder, openfmb.regulatormodule.RegulatorReadingOrBuilder>(
                 regulatorReading_,
-                ((bitField0_ & 0x00000004) != 0),
+                ((bitField0_ & 0x00000001) != 0),
                 getParentForChildren(),
                 isClean());
         regulatorReading_ = null;
@@ -1349,7 +1141,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the regulatorSystem field is set.
      */
     public boolean hasRegulatorSystem() {
       return regulatorSystemBuilder_ != null || regulatorSystem_ != null;
@@ -1359,7 +1152,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The regulatorSystem.
      */
     public openfmb.regulatormodule.RegulatorSystem getRegulatorSystem() {
       if (regulatorSystemBuilder_ == null) {
@@ -1373,7 +1167,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setRegulatorSystem(openfmb.regulatormodule.RegulatorSystem value) {
       if (regulatorSystemBuilder_ == null) {
@@ -1393,7 +1187,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setRegulatorSystem(
         openfmb.regulatormodule.RegulatorSystem.Builder builderForValue) {
@@ -1411,7 +1205,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder mergeRegulatorSystem(openfmb.regulatormodule.RegulatorSystem value) {
       if (regulatorSystemBuilder_ == null) {
@@ -1433,7 +1227,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearRegulatorSystem() {
       if (regulatorSystemBuilder_ == null) {
@@ -1451,7 +1245,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.regulatormodule.RegulatorSystem.Builder getRegulatorSystemBuilder() {
       
@@ -1463,7 +1257,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.regulatormodule.RegulatorSystemOrBuilder getRegulatorSystemOrBuilder() {
       if (regulatorSystemBuilder_ != null) {
@@ -1478,7 +1272,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.regulatormodule.RegulatorSystem, openfmb.regulatormodule.RegulatorSystem.Builder, openfmb.regulatormodule.RegulatorSystemOrBuilder> 

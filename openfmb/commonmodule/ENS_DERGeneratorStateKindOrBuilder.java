@@ -12,7 +12,8 @@ public interface ENS_DERGeneratorStateKindOrBuilder extends
    * Quality of the value in 'stVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
+   * @return Whether the q field is set.
    */
   boolean hasQ();
   /**
@@ -20,7 +21,8 @@ public interface ENS_DERGeneratorStateKindOrBuilder extends
    * Quality of the value in 'stVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
+   * @return The q.
    */
   openfmb.commonmodule.Quality getQ();
   /**
@@ -28,7 +30,7 @@ public interface ENS_DERGeneratorStateKindOrBuilder extends
    * Quality of the value in 'stVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
    */
   openfmb.commonmodule.QualityOrBuilder getQOrBuilder();
 
@@ -38,6 +40,7 @@ public interface ENS_DERGeneratorStateKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.DERGeneratorStateKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for stVal.
    */
   int getStValValue();
   /**
@@ -46,6 +49,7 @@ public interface ENS_DERGeneratorStateKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.DERGeneratorStateKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
   openfmb.commonmodule.DERGeneratorStateKind getStVal();
 
@@ -54,7 +58,8 @@ public interface ENS_DERGeneratorStateKindOrBuilder extends
    * Timestamp of the last change or update event of 'stVal' or the last change of value in 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
   boolean hasT();
   /**
@@ -62,7 +67,8 @@ public interface ENS_DERGeneratorStateKindOrBuilder extends
    * Timestamp of the last change or update event of 'stVal' or the last change of value in 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
   openfmb.commonmodule.Timestamp getT();
   /**
@@ -70,7 +76,7 @@ public interface ENS_DERGeneratorStateKindOrBuilder extends
    * Timestamp of the last change or update event of 'stVal' or the last change of value in 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
    */
   openfmb.commonmodule.TimestampOrBuilder getTOrBuilder();
 }

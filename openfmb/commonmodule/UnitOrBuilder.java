@@ -13,6 +13,7 @@ public interface UnitOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+   * @return Whether the multiplier field is set.
    */
   boolean hasMultiplier();
   /**
@@ -21,6 +22,7 @@ public interface UnitOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+   * @return The multiplier.
    */
   openfmb.commonmodule.Optional_UnitMultiplierKind getMultiplier();
   /**
@@ -38,6 +40,7 @@ public interface UnitOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.UnitSymbolKind SIUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for sIUnit.
    */
   int getSIUnitValue();
   /**
@@ -46,6 +49,7 @@ public interface UnitOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.UnitSymbolKind SIUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The sIUnit.
    */
   openfmb.commonmodule.UnitSymbolKind getSIUnit();
 }

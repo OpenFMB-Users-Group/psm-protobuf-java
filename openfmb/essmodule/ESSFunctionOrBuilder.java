@@ -13,6 +13,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.CapacityFirming capacityFirming = 1;</code>
+   * @return Whether the capacityFirming field is set.
    */
   boolean hasCapacityFirming();
   /**
@@ -21,6 +22,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.CapacityFirming capacityFirming = 1;</code>
+   * @return The capacityFirming.
    */
   openfmb.essmodule.CapacityFirming getCapacityFirming();
   /**
@@ -38,6 +40,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.FrequencyRegulation frequencyRegulation = 2;</code>
+   * @return Whether the frequencyRegulation field is set.
    */
   boolean hasFrequencyRegulation();
   /**
@@ -46,6 +49,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.FrequencyRegulation frequencyRegulation = 2;</code>
+   * @return The frequencyRegulation.
    */
   openfmb.essmodule.FrequencyRegulation getFrequencyRegulation();
   /**
@@ -63,6 +67,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.PeakShaving peakShaving = 3;</code>
+   * @return Whether the peakShaving field is set.
    */
   boolean hasPeakShaving();
   /**
@@ -71,6 +76,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.PeakShaving peakShaving = 3;</code>
+   * @return The peakShaving.
    */
   openfmb.essmodule.PeakShaving getPeakShaving();
   /**
@@ -88,6 +94,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.SocLimit socLimit = 4;</code>
+   * @return Whether the socLimit field is set.
    */
   boolean hasSocLimit();
   /**
@@ -96,6 +103,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.SocLimit socLimit = 4;</code>
+   * @return The socLimit.
    */
   openfmb.essmodule.SocLimit getSocLimit();
   /**
@@ -113,6 +121,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.SOCManagement socManagement = 5;</code>
+   * @return Whether the socManagement field is set.
    */
   boolean hasSocManagement();
   /**
@@ -121,6 +130,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.SOCManagement socManagement = 5;</code>
+   * @return The socManagement.
    */
   openfmb.essmodule.SOCManagement getSocManagement();
   /**
@@ -138,6 +148,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.VoltageDroop voltageDroop = 6;</code>
+   * @return Whether the voltageDroop field is set.
    */
   boolean hasVoltageDroop();
   /**
@@ -146,6 +157,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.VoltageDroop voltageDroop = 6;</code>
+   * @return The voltageDroop.
    */
   openfmb.essmodule.VoltageDroop getVoltageDroop();
   /**
@@ -163,6 +175,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.VoltagePI voltagePI = 7;</code>
+   * @return Whether the voltagePI field is set.
    */
   boolean hasVoltagePI();
   /**
@@ -171,6 +184,7 @@ public interface ESSFunctionOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.VoltagePI voltagePI = 7;</code>
+   * @return The voltagePI.
    */
   openfmb.essmodule.VoltagePI getVoltagePI();
   /**

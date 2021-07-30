@@ -10,7 +10,7 @@ package openfmb.switchmodule;
  *
  * Protobuf type {@code switchmodule.SwitchStatusXSWI}
  */
-public  final class SwitchStatusXSWI extends
+public final class SwitchStatusXSWI extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:switchmodule.SwitchStatusXSWI)
     SwitchStatusXSWIOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private SwitchStatusXSWI() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SwitchStatusXSWI();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -72,15 +78,28 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
-          case 26: {
-            openfmb.commonmodule.StatusDPS.Builder subBuilder = null;
+          case 34: {
+            openfmb.commonmodule.PhaseDPS.Builder subBuilder = null;
             if (pos_ != null) {
               subBuilder = pos_.toBuilder();
             }
-            pos_ = input.readMessage(openfmb.commonmodule.StatusDPS.parser(), extensionRegistry);
+            pos_ = input.readMessage(openfmb.commonmodule.PhaseDPS.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(pos_);
               pos_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 42: {
+            openfmb.commonmodule.PhaseSPS.Builder subBuilder = null;
+            if (protectionPickup_ != null) {
+              subBuilder = protectionPickup_.toBuilder();
+            }
+            protectionPickup_ = input.readMessage(openfmb.commonmodule.PhaseSPS.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(protectionPickup_);
+              protectionPickup_ = subBuilder.buildPartial();
             }
 
             break;
@@ -125,7 +144,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ != null;
   }
@@ -135,7 +156,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ == null ? openfmb.commonmodule.LogicalNodeForEventAndStatus.getDefaultInstance() : logicalNodeForEventAndStatus_;
   }
@@ -146,6 +169,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatusOrBuilder getLogicalNodeForEventAndStatusOrBuilder() {
     return getLogicalNodeForEventAndStatus();
   }
@@ -158,7 +182,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return Whether the dynamicTest field is set.
    */
+  @java.lang.Override
   public boolean hasDynamicTest() {
     return dynamicTest_ != null;
   }
@@ -168,7 +194,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return The dynamicTest.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest() {
     return dynamicTest_ == null ? openfmb.commonmodule.ENS_DynamicTestKind.getDefaultInstance() : dynamicTest_;
   }
@@ -179,19 +207,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENS_DynamicTestKindOrBuilder getDynamicTestOrBuilder() {
     return getDynamicTest();
   }
 
-  public static final int POS_FIELD_NUMBER = 3;
-  private openfmb.commonmodule.StatusDPS pos_;
+  public static final int POS_FIELD_NUMBER = 4;
+  private openfmb.commonmodule.PhaseDPS pos_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 4;</code>
+   * @return Whether the pos field is set.
    */
+  @java.lang.Override
   public boolean hasPos() {
     return pos_ != null;
   }
@@ -200,20 +231,61 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 4;</code>
+   * @return The pos.
    */
-  public openfmb.commonmodule.StatusDPS getPos() {
-    return pos_ == null ? openfmb.commonmodule.StatusDPS.getDefaultInstance() : pos_;
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseDPS getPos() {
+    return pos_ == null ? openfmb.commonmodule.PhaseDPS.getDefaultInstance() : pos_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 4;</code>
    */
-  public openfmb.commonmodule.StatusDPSOrBuilder getPosOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseDPSOrBuilder getPosOrBuilder() {
     return getPos();
+  }
+
+  public static final int PROTECTIONPICKUP_FIELD_NUMBER = 5;
+  private openfmb.commonmodule.PhaseSPS protectionPickup_;
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the protectionPickup field is set.
+   */
+  @java.lang.Override
+  public boolean hasProtectionPickup() {
+    return protectionPickup_ != null;
+  }
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The protectionPickup.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPS getProtectionPickup() {
+    return protectionPickup_ == null ? openfmb.commonmodule.PhaseSPS.getDefaultInstance() : protectionPickup_;
+  }
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseSPSOrBuilder getProtectionPickupOrBuilder() {
+    return getProtectionPickup();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -237,7 +309,10 @@ private static final long serialVersionUID = 0L;
       output.writeMessage(2, getDynamicTest());
     }
     if (pos_ != null) {
-      output.writeMessage(3, getPos());
+      output.writeMessage(4, getPos());
+    }
+    if (protectionPickup_ != null) {
+      output.writeMessage(5, getProtectionPickup());
     }
     unknownFields.writeTo(output);
   }
@@ -258,7 +333,11 @@ private static final long serialVersionUID = 0L;
     }
     if (pos_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getPos());
+        .computeMessageSize(4, getPos());
+    }
+    if (protectionPickup_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(5, getProtectionPickup());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -290,6 +369,11 @@ private static final long serialVersionUID = 0L;
       if (!getPos()
           .equals(other.getPos())) return false;
     }
+    if (hasProtectionPickup() != other.hasProtectionPickup()) return false;
+    if (hasProtectionPickup()) {
+      if (!getProtectionPickup()
+          .equals(other.getProtectionPickup())) return false;
+    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -312,6 +396,10 @@ private static final long serialVersionUID = 0L;
     if (hasPos()) {
       hash = (37 * hash) + POS_FIELD_NUMBER;
       hash = (53 * hash) + getPos().hashCode();
+    }
+    if (hasProtectionPickup()) {
+      hash = (37 * hash) + PROTECTIONPICKUP_FIELD_NUMBER;
+      hash = (53 * hash) + getProtectionPickup().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -468,6 +556,12 @@ private static final long serialVersionUID = 0L;
         pos_ = null;
         posBuilder_ = null;
       }
+      if (protectionPickupBuilder_ == null) {
+        protectionPickup_ = null;
+      } else {
+        protectionPickup_ = null;
+        protectionPickupBuilder_ = null;
+      }
       return this;
     }
 
@@ -508,6 +602,11 @@ private static final long serialVersionUID = 0L;
         result.pos_ = pos_;
       } else {
         result.pos_ = posBuilder_.build();
+      }
+      if (protectionPickupBuilder_ == null) {
+        result.protectionPickup_ = protectionPickup_;
+      } else {
+        result.protectionPickup_ = protectionPickupBuilder_.build();
       }
       onBuilt();
       return result;
@@ -566,6 +665,9 @@ private static final long serialVersionUID = 0L;
       if (other.hasPos()) {
         mergePos(other.getPos());
       }
+      if (other.hasProtectionPickup()) {
+        mergeProtectionPickup(other.getProtectionPickup());
+      }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
       return this;
@@ -604,6 +706,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNodeForEventAndStatus field is set.
      */
     public boolean hasLogicalNodeForEventAndStatus() {
       return logicalNodeForEventAndStatusBuilder_ != null || logicalNodeForEventAndStatus_ != null;
@@ -614,6 +717,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNodeForEventAndStatus.
      */
     public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
       if (logicalNodeForEventAndStatusBuilder_ == null) {
@@ -757,6 +861,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+     * @return Whether the dynamicTest field is set.
      */
     public boolean hasDynamicTest() {
       return dynamicTestBuilder_ != null || dynamicTest_ != null;
@@ -767,6 +872,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+     * @return The dynamicTest.
      */
     public openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest() {
       if (dynamicTestBuilder_ == null) {
@@ -901,15 +1007,16 @@ private static final long serialVersionUID = 0L;
       return dynamicTestBuilder_;
     }
 
-    private openfmb.commonmodule.StatusDPS pos_;
+    private openfmb.commonmodule.PhaseDPS pos_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.StatusDPS, openfmb.commonmodule.StatusDPS.Builder, openfmb.commonmodule.StatusDPSOrBuilder> posBuilder_;
+        openfmb.commonmodule.PhaseDPS, openfmb.commonmodule.PhaseDPS.Builder, openfmb.commonmodule.PhaseDPSOrBuilder> posBuilder_;
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 4;</code>
+     * @return Whether the pos field is set.
      */
     public boolean hasPos() {
       return posBuilder_ != null || pos_ != null;
@@ -919,11 +1026,12 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 4;</code>
+     * @return The pos.
      */
-    public openfmb.commonmodule.StatusDPS getPos() {
+    public openfmb.commonmodule.PhaseDPS getPos() {
       if (posBuilder_ == null) {
-        return pos_ == null ? openfmb.commonmodule.StatusDPS.getDefaultInstance() : pos_;
+        return pos_ == null ? openfmb.commonmodule.PhaseDPS.getDefaultInstance() : pos_;
       } else {
         return posBuilder_.getMessage();
       }
@@ -933,9 +1041,9 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 4;</code>
      */
-    public Builder setPos(openfmb.commonmodule.StatusDPS value) {
+    public Builder setPos(openfmb.commonmodule.PhaseDPS value) {
       if (posBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -953,10 +1061,10 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 4;</code>
      */
     public Builder setPos(
-        openfmb.commonmodule.StatusDPS.Builder builderForValue) {
+        openfmb.commonmodule.PhaseDPS.Builder builderForValue) {
       if (posBuilder_ == null) {
         pos_ = builderForValue.build();
         onChanged();
@@ -971,13 +1079,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 4;</code>
      */
-    public Builder mergePos(openfmb.commonmodule.StatusDPS value) {
+    public Builder mergePos(openfmb.commonmodule.PhaseDPS value) {
       if (posBuilder_ == null) {
         if (pos_ != null) {
           pos_ =
-            openfmb.commonmodule.StatusDPS.newBuilder(pos_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.PhaseDPS.newBuilder(pos_).mergeFrom(value).buildPartial();
         } else {
           pos_ = value;
         }
@@ -993,7 +1101,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 4;</code>
      */
     public Builder clearPos() {
       if (posBuilder_ == null) {
@@ -1011,9 +1119,9 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 4;</code>
      */
-    public openfmb.commonmodule.StatusDPS.Builder getPosBuilder() {
+    public openfmb.commonmodule.PhaseDPS.Builder getPosBuilder() {
       
       onChanged();
       return getPosFieldBuilder().getBuilder();
@@ -1023,14 +1131,14 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 4;</code>
      */
-    public openfmb.commonmodule.StatusDPSOrBuilder getPosOrBuilder() {
+    public openfmb.commonmodule.PhaseDPSOrBuilder getPosOrBuilder() {
       if (posBuilder_ != null) {
         return posBuilder_.getMessageOrBuilder();
       } else {
         return pos_ == null ?
-            openfmb.commonmodule.StatusDPS.getDefaultInstance() : pos_;
+            openfmb.commonmodule.PhaseDPS.getDefaultInstance() : pos_;
       }
     }
     /**
@@ -1038,20 +1146,175 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.PhaseDPS Pos = 4;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.StatusDPS, openfmb.commonmodule.StatusDPS.Builder, openfmb.commonmodule.StatusDPSOrBuilder> 
+        openfmb.commonmodule.PhaseDPS, openfmb.commonmodule.PhaseDPS.Builder, openfmb.commonmodule.PhaseDPSOrBuilder> 
         getPosFieldBuilder() {
       if (posBuilder_ == null) {
         posBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.StatusDPS, openfmb.commonmodule.StatusDPS.Builder, openfmb.commonmodule.StatusDPSOrBuilder>(
+            openfmb.commonmodule.PhaseDPS, openfmb.commonmodule.PhaseDPS.Builder, openfmb.commonmodule.PhaseDPSOrBuilder>(
                 getPos(),
                 getParentForChildren(),
                 isClean());
         pos_ = null;
       }
       return posBuilder_;
+    }
+
+    private openfmb.commonmodule.PhaseSPS protectionPickup_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseSPS, openfmb.commonmodule.PhaseSPS.Builder, openfmb.commonmodule.PhaseSPSOrBuilder> protectionPickupBuilder_;
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the protectionPickup field is set.
+     */
+    public boolean hasProtectionPickup() {
+      return protectionPickupBuilder_ != null || protectionPickup_ != null;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The protectionPickup.
+     */
+    public openfmb.commonmodule.PhaseSPS getProtectionPickup() {
+      if (protectionPickupBuilder_ == null) {
+        return protectionPickup_ == null ? openfmb.commonmodule.PhaseSPS.getDefaultInstance() : protectionPickup_;
+      } else {
+        return protectionPickupBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setProtectionPickup(openfmb.commonmodule.PhaseSPS value) {
+      if (protectionPickupBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        protectionPickup_ = value;
+        onChanged();
+      } else {
+        protectionPickupBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setProtectionPickup(
+        openfmb.commonmodule.PhaseSPS.Builder builderForValue) {
+      if (protectionPickupBuilder_ == null) {
+        protectionPickup_ = builderForValue.build();
+        onChanged();
+      } else {
+        protectionPickupBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder mergeProtectionPickup(openfmb.commonmodule.PhaseSPS value) {
+      if (protectionPickupBuilder_ == null) {
+        if (protectionPickup_ != null) {
+          protectionPickup_ =
+            openfmb.commonmodule.PhaseSPS.newBuilder(protectionPickup_).mergeFrom(value).buildPartial();
+        } else {
+          protectionPickup_ = value;
+        }
+        onChanged();
+      } else {
+        protectionPickupBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder clearProtectionPickup() {
+      if (protectionPickupBuilder_ == null) {
+        protectionPickup_ = null;
+        onChanged();
+      } else {
+        protectionPickup_ = null;
+        protectionPickupBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.PhaseSPS.Builder getProtectionPickupBuilder() {
+      
+      onChanged();
+      return getProtectionPickupFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.PhaseSPSOrBuilder getProtectionPickupOrBuilder() {
+      if (protectionPickupBuilder_ != null) {
+        return protectionPickupBuilder_.getMessageOrBuilder();
+      } else {
+        return protectionPickup_ == null ?
+            openfmb.commonmodule.PhaseSPS.getDefaultInstance() : protectionPickup_;
+      }
+    }
+    /**
+     * <pre>
+     * Fault latch: LT01=51A OR 51B OR 51C
+     * </pre>
+     *
+     * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PhaseSPS, openfmb.commonmodule.PhaseSPS.Builder, openfmb.commonmodule.PhaseSPSOrBuilder> 
+        getProtectionPickupFieldBuilder() {
+      if (protectionPickupBuilder_ == null) {
+        protectionPickupBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.PhaseSPS, openfmb.commonmodule.PhaseSPS.Builder, openfmb.commonmodule.PhaseSPSOrBuilder>(
+                getProtectionPickup(),
+                getParentForChildren(),
+                isClean());
+        protectionPickup_ = null;
+      }
+      return protectionPickupBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

@@ -13,6 +13,7 @@ public interface ActivePowerOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+   * @return Whether the multiplier field is set.
    */
   boolean hasMultiplier();
   /**
@@ -21,6 +22,7 @@ public interface ActivePowerOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+   * @return The multiplier.
    */
   openfmb.commonmodule.Optional_UnitMultiplierKind getMultiplier();
   /**
@@ -38,6 +40,7 @@ public interface ActivePowerOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitSymbolKind unit = 2;</code>
+   * @return Whether the unit field is set.
    */
   boolean hasUnit();
   /**
@@ -46,6 +49,7 @@ public interface ActivePowerOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitSymbolKind unit = 2;</code>
+   * @return The unit.
    */
   openfmb.commonmodule.Optional_UnitSymbolKind getUnit();
   /**
@@ -63,6 +67,7 @@ public interface ActivePowerOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue value = 3;</code>
+   * @return Whether the value field is set.
    */
   boolean hasValue();
   /**
@@ -71,6 +76,7 @@ public interface ActivePowerOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue value = 3;</code>
+   * @return The value.
    */
   com.google.protobuf.FloatValue getValue();
   /**

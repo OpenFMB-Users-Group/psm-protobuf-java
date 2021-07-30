@@ -13,6 +13,7 @@ public interface StatusAndEventXCBROrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
   boolean hasLogicalNodeForEventAndStatus();
   /**
@@ -21,6 +22,7 @@ public interface StatusAndEventXCBROrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
   openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus();
   /**
@@ -38,6 +40,7 @@ public interface StatusAndEventXCBROrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return Whether the dynamicTest field is set.
    */
   boolean hasDynamicTest();
   /**
@@ -46,6 +49,7 @@ public interface StatusAndEventXCBROrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return The dynamicTest.
    */
   openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest();
   /**
@@ -62,7 +66,8 @@ public interface StatusAndEventXCBROrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 3;</code>
+   * @return Whether the pos field is set.
    */
   boolean hasPos();
   /**
@@ -70,15 +75,127 @@ public interface StatusAndEventXCBROrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 3;</code>
+   * @return The pos.
    */
-  openfmb.commonmodule.StatusDPS getPos();
+  openfmb.commonmodule.PhaseDPS getPos();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 3;</code>
    */
-  openfmb.commonmodule.StatusDPSOrBuilder getPosOrBuilder();
+  openfmb.commonmodule.PhaseDPSOrBuilder getPosOrBuilder();
+
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+   * @return Whether the protectionPickup field is set.
+   */
+  boolean hasProtectionPickup();
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+   * @return The protectionPickup.
+   */
+  openfmb.commonmodule.ACD getProtectionPickup();
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.ACD ProtectionPickup = 4;</code>
+   */
+  openfmb.commonmodule.ACDOrBuilder getProtectionPickupOrBuilder();
+
+  /**
+   * <pre>
+   * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+   * by a circuit segment service.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+   * @return Whether the protectionMode field is set.
+   */
+  boolean hasProtectionMode();
+  /**
+   * <pre>
+   * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+   * by a circuit segment service.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+   * @return The protectionMode.
+   */
+  openfmb.commonmodule.StatusINS getProtectionMode();
+  /**
+   * <pre>
+   * Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+   * by a circuit segment service.
+   * </pre>
+   *
+   * <code>.commonmodule.StatusINS ProtectionMode = 5;</code>
+   */
+  openfmb.commonmodule.StatusINSOrBuilder getProtectionModeOrBuilder();
+
+  /**
+   * <pre>
+   * Reclose enabled
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+   * @return Whether the recloseEnabled field is set.
+   */
+  boolean hasRecloseEnabled();
+  /**
+   * <pre>
+   * Reclose enabled
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+   * @return The recloseEnabled.
+   */
+  openfmb.commonmodule.PhaseSPS getRecloseEnabled();
+  /**
+   * <pre>
+   * Reclose enabled
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS RecloseEnabled = 6;</code>
+   */
+  openfmb.commonmodule.PhaseSPSOrBuilder getRecloseEnabledOrBuilder();
+
+  /**
+   * <pre>
+   * Reclose mode such idle, cycling and lockout.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+   * @return Whether the reclosingAction field is set.
+   */
+  boolean hasReclosingAction();
+  /**
+   * <pre>
+   * Reclose mode such idle, cycling and lockout.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+   * @return The reclosingAction.
+   */
+  openfmb.commonmodule.PhaseRecloseAction getReclosingAction();
+  /**
+   * <pre>
+   * Reclose mode such idle, cycling and lockout.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseRecloseAction ReclosingAction = 7;</code>
+   */
+  openfmb.commonmodule.PhaseRecloseActionOrBuilder getReclosingActionOrBuilder();
 }

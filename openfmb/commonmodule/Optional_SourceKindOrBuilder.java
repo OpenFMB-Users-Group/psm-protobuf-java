@@ -9,10 +9,12 @@ public interface Optional_SourceKindOrBuilder extends
 
   /**
    * <code>.commonmodule.SourceKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
   int getValueValue();
   /**
    * <code>.commonmodule.SourceKind value = 1;</code>
+   * @return The value.
    */
   openfmb.commonmodule.SourceKind getValue();
 }

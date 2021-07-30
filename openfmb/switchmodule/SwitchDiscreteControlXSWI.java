@@ -10,7 +10,7 @@ package openfmb.switchmodule;
  *
  * Protobuf type {@code switchmodule.SwitchDiscreteControlXSWI}
  */
-public  final class SwitchDiscreteControlXSWI extends
+public final class SwitchDiscreteControlXSWI extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:switchmodule.SwitchDiscreteControlXSWI)
     SwitchDiscreteControlXSWIOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private SwitchDiscreteControlXSWI() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SwitchDiscreteControlXSWI();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -60,14 +66,27 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 18: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.PhaseDPC.Builder subBuilder = null;
             if (pos_ != null) {
               subBuilder = pos_.toBuilder();
             }
-            pos_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            pos_ = input.readMessage(openfmb.commonmodule.PhaseDPC.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(pos_);
               pos_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 26: {
+            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
+            if (resetProtectionPickup_ != null) {
+              subBuilder = resetProtectionPickup_.toBuilder();
+            }
+            resetProtectionPickup_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(resetProtectionPickup_);
+              resetProtectionPickup_ = subBuilder.buildPartial();
             }
 
             break;
@@ -112,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForControl field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNodeForControl() {
     return logicalNodeForControl_ != null;
   }
@@ -122,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForControl.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl() {
     return logicalNodeForControl_ == null ? openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
   }
@@ -133,19 +156,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder() {
     return getLogicalNodeForControl();
   }
 
   public static final int POS_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.ControlDPC pos_;
+  private openfmb.commonmodule.PhaseDPC pos_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC Pos = 2;</code>
+   * <code>.commonmodule.PhaseDPC Pos = 2;</code>
+   * @return Whether the pos field is set.
    */
+  @java.lang.Override
   public boolean hasPos() {
     return pos_ != null;
   }
@@ -154,20 +180,61 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC Pos = 2;</code>
+   * <code>.commonmodule.PhaseDPC Pos = 2;</code>
+   * @return The pos.
    */
-  public openfmb.commonmodule.ControlDPC getPos() {
-    return pos_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : pos_;
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseDPC getPos() {
+    return pos_ == null ? openfmb.commonmodule.PhaseDPC.getDefaultInstance() : pos_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC Pos = 2;</code>
+   * <code>.commonmodule.PhaseDPC Pos = 2;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getPosOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.PhaseDPCOrBuilder getPosOrBuilder() {
     return getPos();
+  }
+
+  public static final int RESETPROTECTIONPICKUP_FIELD_NUMBER = 3;
+  private openfmb.commonmodule.ControlSPC resetProtectionPickup_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+   * @return Whether the resetProtectionPickup field is set.
+   */
+  @java.lang.Override
+  public boolean hasResetProtectionPickup() {
+    return resetProtectionPickup_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+   * @return The resetProtectionPickup.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPC getResetProtectionPickup() {
+    return resetProtectionPickup_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : resetProtectionPickup_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPCOrBuilder getResetProtectionPickupOrBuilder() {
+    return getResetProtectionPickup();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -190,6 +257,9 @@ private static final long serialVersionUID = 0L;
     if (pos_ != null) {
       output.writeMessage(2, getPos());
     }
+    if (resetProtectionPickup_ != null) {
+      output.writeMessage(3, getResetProtectionPickup());
+    }
     unknownFields.writeTo(output);
   }
 
@@ -206,6 +276,10 @@ private static final long serialVersionUID = 0L;
     if (pos_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getPos());
+    }
+    if (resetProtectionPickup_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(3, getResetProtectionPickup());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -232,6 +306,11 @@ private static final long serialVersionUID = 0L;
       if (!getPos()
           .equals(other.getPos())) return false;
     }
+    if (hasResetProtectionPickup() != other.hasResetProtectionPickup()) return false;
+    if (hasResetProtectionPickup()) {
+      if (!getResetProtectionPickup()
+          .equals(other.getResetProtectionPickup())) return false;
+    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -250,6 +329,10 @@ private static final long serialVersionUID = 0L;
     if (hasPos()) {
       hash = (37 * hash) + POS_FIELD_NUMBER;
       hash = (53 * hash) + getPos().hashCode();
+    }
+    if (hasResetProtectionPickup()) {
+      hash = (37 * hash) + RESETPROTECTIONPICKUP_FIELD_NUMBER;
+      hash = (53 * hash) + getResetProtectionPickup().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -400,6 +483,12 @@ private static final long serialVersionUID = 0L;
         pos_ = null;
         posBuilder_ = null;
       }
+      if (resetProtectionPickupBuilder_ == null) {
+        resetProtectionPickup_ = null;
+      } else {
+        resetProtectionPickup_ = null;
+        resetProtectionPickupBuilder_ = null;
+      }
       return this;
     }
 
@@ -435,6 +524,11 @@ private static final long serialVersionUID = 0L;
         result.pos_ = pos_;
       } else {
         result.pos_ = posBuilder_.build();
+      }
+      if (resetProtectionPickupBuilder_ == null) {
+        result.resetProtectionPickup_ = resetProtectionPickup_;
+      } else {
+        result.resetProtectionPickup_ = resetProtectionPickupBuilder_.build();
       }
       onBuilt();
       return result;
@@ -490,6 +584,9 @@ private static final long serialVersionUID = 0L;
       if (other.hasPos()) {
         mergePos(other.getPos());
       }
+      if (other.hasResetProtectionPickup()) {
+        mergeResetProtectionPickup(other.getResetProtectionPickup());
+      }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
       return this;
@@ -528,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNodeForControl field is set.
      */
     public boolean hasLogicalNodeForControl() {
       return logicalNodeForControlBuilder_ != null || logicalNodeForControl_ != null;
@@ -538,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNodeForControl.
      */
     public openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl() {
       if (logicalNodeForControlBuilder_ == null) {
@@ -672,15 +771,16 @@ private static final long serialVersionUID = 0L;
       return logicalNodeForControlBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC pos_;
+    private openfmb.commonmodule.PhaseDPC pos_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> posBuilder_;
+        openfmb.commonmodule.PhaseDPC, openfmb.commonmodule.PhaseDPC.Builder, openfmb.commonmodule.PhaseDPCOrBuilder> posBuilder_;
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC Pos = 2;</code>
+     * <code>.commonmodule.PhaseDPC Pos = 2;</code>
+     * @return Whether the pos field is set.
      */
     public boolean hasPos() {
       return posBuilder_ != null || pos_ != null;
@@ -690,11 +790,12 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC Pos = 2;</code>
+     * <code>.commonmodule.PhaseDPC Pos = 2;</code>
+     * @return The pos.
      */
-    public openfmb.commonmodule.ControlDPC getPos() {
+    public openfmb.commonmodule.PhaseDPC getPos() {
       if (posBuilder_ == null) {
-        return pos_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : pos_;
+        return pos_ == null ? openfmb.commonmodule.PhaseDPC.getDefaultInstance() : pos_;
       } else {
         return posBuilder_.getMessage();
       }
@@ -704,9 +805,9 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC Pos = 2;</code>
+     * <code>.commonmodule.PhaseDPC Pos = 2;</code>
      */
-    public Builder setPos(openfmb.commonmodule.ControlDPC value) {
+    public Builder setPos(openfmb.commonmodule.PhaseDPC value) {
       if (posBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -724,10 +825,10 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC Pos = 2;</code>
+     * <code>.commonmodule.PhaseDPC Pos = 2;</code>
      */
     public Builder setPos(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.PhaseDPC.Builder builderForValue) {
       if (posBuilder_ == null) {
         pos_ = builderForValue.build();
         onChanged();
@@ -742,13 +843,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC Pos = 2;</code>
+     * <code>.commonmodule.PhaseDPC Pos = 2;</code>
      */
-    public Builder mergePos(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergePos(openfmb.commonmodule.PhaseDPC value) {
       if (posBuilder_ == null) {
         if (pos_ != null) {
           pos_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(pos_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.PhaseDPC.newBuilder(pos_).mergeFrom(value).buildPartial();
         } else {
           pos_ = value;
         }
@@ -764,7 +865,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC Pos = 2;</code>
+     * <code>.commonmodule.PhaseDPC Pos = 2;</code>
      */
     public Builder clearPos() {
       if (posBuilder_ == null) {
@@ -782,9 +883,9 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC Pos = 2;</code>
+     * <code>.commonmodule.PhaseDPC Pos = 2;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getPosBuilder() {
+    public openfmb.commonmodule.PhaseDPC.Builder getPosBuilder() {
       
       onChanged();
       return getPosFieldBuilder().getBuilder();
@@ -794,14 +895,14 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC Pos = 2;</code>
+     * <code>.commonmodule.PhaseDPC Pos = 2;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getPosOrBuilder() {
+    public openfmb.commonmodule.PhaseDPCOrBuilder getPosOrBuilder() {
       if (posBuilder_ != null) {
         return posBuilder_.getMessageOrBuilder();
       } else {
         return pos_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : pos_;
+            openfmb.commonmodule.PhaseDPC.getDefaultInstance() : pos_;
       }
     }
     /**
@@ -809,20 +910,175 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC Pos = 2;</code>
+     * <code>.commonmodule.PhaseDPC Pos = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.PhaseDPC, openfmb.commonmodule.PhaseDPC.Builder, openfmb.commonmodule.PhaseDPCOrBuilder> 
         getPosFieldBuilder() {
       if (posBuilder_ == null) {
         posBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.PhaseDPC, openfmb.commonmodule.PhaseDPC.Builder, openfmb.commonmodule.PhaseDPCOrBuilder>(
                 getPos(),
                 getParentForChildren(),
                 isClean());
         pos_ = null;
       }
       return posBuilder_;
+    }
+
+    private openfmb.commonmodule.ControlSPC resetProtectionPickup_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> resetProtectionPickupBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+     * @return Whether the resetProtectionPickup field is set.
+     */
+    public boolean hasResetProtectionPickup() {
+      return resetProtectionPickupBuilder_ != null || resetProtectionPickup_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+     * @return The resetProtectionPickup.
+     */
+    public openfmb.commonmodule.ControlSPC getResetProtectionPickup() {
+      if (resetProtectionPickupBuilder_ == null) {
+        return resetProtectionPickup_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : resetProtectionPickup_;
+      } else {
+        return resetProtectionPickupBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+     */
+    public Builder setResetProtectionPickup(openfmb.commonmodule.ControlSPC value) {
+      if (resetProtectionPickupBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        resetProtectionPickup_ = value;
+        onChanged();
+      } else {
+        resetProtectionPickupBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+     */
+    public Builder setResetProtectionPickup(
+        openfmb.commonmodule.ControlSPC.Builder builderForValue) {
+      if (resetProtectionPickupBuilder_ == null) {
+        resetProtectionPickup_ = builderForValue.build();
+        onChanged();
+      } else {
+        resetProtectionPickupBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+     */
+    public Builder mergeResetProtectionPickup(openfmb.commonmodule.ControlSPC value) {
+      if (resetProtectionPickupBuilder_ == null) {
+        if (resetProtectionPickup_ != null) {
+          resetProtectionPickup_ =
+            openfmb.commonmodule.ControlSPC.newBuilder(resetProtectionPickup_).mergeFrom(value).buildPartial();
+        } else {
+          resetProtectionPickup_ = value;
+        }
+        onChanged();
+      } else {
+        resetProtectionPickupBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+     */
+    public Builder clearResetProtectionPickup() {
+      if (resetProtectionPickupBuilder_ == null) {
+        resetProtectionPickup_ = null;
+        onChanged();
+      } else {
+        resetProtectionPickup_ = null;
+        resetProtectionPickupBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+     */
+    public openfmb.commonmodule.ControlSPC.Builder getResetProtectionPickupBuilder() {
+      
+      onChanged();
+      return getResetProtectionPickupFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+     */
+    public openfmb.commonmodule.ControlSPCOrBuilder getResetProtectionPickupOrBuilder() {
+      if (resetProtectionPickupBuilder_ != null) {
+        return resetProtectionPickupBuilder_.getMessageOrBuilder();
+      } else {
+        return resetProtectionPickup_ == null ?
+            openfmb.commonmodule.ControlSPC.getDefaultInstance() : resetProtectionPickup_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC ResetProtectionPickup = 3;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> 
+        getResetProtectionPickupFieldBuilder() {
+      if (resetProtectionPickupBuilder_ == null) {
+        resetProtectionPickupBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder>(
+                getResetProtectionPickup(),
+                getParentForChildren(),
+                isClean());
+        resetProtectionPickup_ = null;
+      }
+      return resetProtectionPickupBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

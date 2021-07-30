@@ -13,6 +13,7 @@ public interface MeasurementValueOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
   boolean hasIdentifiedObject();
   /**
@@ -21,6 +22,7 @@ public interface MeasurementValueOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
   openfmb.commonmodule.IdentifiedObject getIdentifiedObject();
   /**

@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ENG_CalcMethodKind}
  */
-public  final class ENG_CalcMethodKind extends
+public final class ENG_CalcMethodKind extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ENG_CalcMethodKind)
     ENG_CalcMethodKindOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private ENG_CalcMethodKind() {
     setVal_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ENG_CalcMethodKind();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -93,8 +99,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CalcMethodKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for setVal.
    */
-  public int getSetValValue() {
+  @java.lang.Override public int getSetValValue() {
     return setVal_;
   }
   /**
@@ -103,8 +110,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CalcMethodKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The setVal.
    */
-  public openfmb.commonmodule.CalcMethodKind getSetVal() {
+  @java.lang.Override public openfmb.commonmodule.CalcMethodKind getSetVal() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.CalcMethodKind result = openfmb.commonmodule.CalcMethodKind.valueOf(setVal_);
     return result == null ? openfmb.commonmodule.CalcMethodKind.UNRECOGNIZED : result;
@@ -422,8 +430,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CalcMethodKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The enum numeric value on the wire for setVal.
      */
-    public int getSetValValue() {
+    @java.lang.Override public int getSetValValue() {
       return setVal_;
     }
     /**
@@ -432,8 +441,11 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CalcMethodKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The enum numeric value on the wire for setVal to set.
+     * @return This builder for chaining.
      */
     public Builder setSetValValue(int value) {
+      
       setVal_ = value;
       onChanged();
       return this;
@@ -444,7 +456,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CalcMethodKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The setVal.
      */
+    @java.lang.Override
     public openfmb.commonmodule.CalcMethodKind getSetVal() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.CalcMethodKind result = openfmb.commonmodule.CalcMethodKind.valueOf(setVal_);
@@ -456,6 +470,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CalcMethodKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The setVal to set.
+     * @return This builder for chaining.
      */
     public Builder setSetVal(openfmb.commonmodule.CalcMethodKind value) {
       if (value == null) {
@@ -472,6 +488,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CalcMethodKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearSetVal() {
       

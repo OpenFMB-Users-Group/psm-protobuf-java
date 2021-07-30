@@ -9,10 +9,12 @@ public interface Optional_ValidityKindOrBuilder extends
 
   /**
    * <code>.commonmodule.ValidityKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
   int getValueValue();
   /**
    * <code>.commonmodule.ValidityKind value = 1;</code>
+   * @return The value.
    */
   openfmb.commonmodule.ValidityKind getValue();
 }

@@ -15,6 +15,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue overVoltageDroop = 1;</code>
+   * @return Whether the overVoltageDroop field is set.
    */
   boolean hasOverVoltageDroop();
   /**
@@ -25,6 +26,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue overVoltageDroop = 1;</code>
+   * @return The overVoltageDroop.
    */
   com.google.protobuf.FloatValue getOverVoltageDroop();
   /**
@@ -46,6 +48,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue underVoltageDroop = 2;</code>
+   * @return Whether the underVoltageDroop field is set.
    */
   boolean hasUnderVoltageDroop();
   /**
@@ -56,6 +59,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue underVoltageDroop = 2;</code>
+   * @return The underVoltageDroop.
    */
   com.google.protobuf.FloatValue getUnderVoltageDroop();
   /**
@@ -77,6 +81,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandMinus = 3;</code>
+   * @return Whether the voltageDeadBandMinus field is set.
    */
   boolean hasVoltageDeadBandMinus();
   /**
@@ -87,6 +92,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandMinus = 3;</code>
+   * @return The voltageDeadBandMinus.
    */
   com.google.protobuf.FloatValue getVoltageDeadBandMinus();
   /**
@@ -108,6 +114,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandPlus = 4;</code>
+   * @return Whether the voltageDeadBandPlus field is set.
    */
   boolean hasVoltageDeadBandPlus();
   /**
@@ -118,6 +125,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandPlus = 4;</code>
+   * @return The voltageDeadBandPlus.
    */
   com.google.protobuf.FloatValue getVoltageDeadBandPlus();
   /**
@@ -139,6 +147,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageSetPoint = 5;</code>
+   * @return Whether the voltageSetPoint field is set.
    */
   boolean hasVoltageSetPoint();
   /**
@@ -149,6 +158,7 @@ public interface VoltageRegulationOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageSetPoint = 5;</code>
+   * @return The voltageSetPoint.
    */
   com.google.protobuf.FloatValue getVoltageSetPoint();
   /**

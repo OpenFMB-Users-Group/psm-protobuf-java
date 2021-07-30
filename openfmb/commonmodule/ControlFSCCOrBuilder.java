@@ -13,6 +13,7 @@ public interface ControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForControl field is set.
    */
   boolean hasLogicalNodeForControl();
   /**
@@ -21,6 +22,7 @@ public interface ControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForControl.
    */
   openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl();
   /**
@@ -38,6 +40,7 @@ public interface ControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlScheduleFSCH controlScheduleFSCH = 2;</code>
+   * @return Whether the controlScheduleFSCH field is set.
    */
   boolean hasControlScheduleFSCH();
   /**
@@ -46,6 +49,7 @@ public interface ControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlScheduleFSCH controlScheduleFSCH = 2;</code>
+   * @return The controlScheduleFSCH.
    */
   openfmb.commonmodule.ControlScheduleFSCH getControlScheduleFSCH();
   /**
@@ -63,6 +67,7 @@ public interface ControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlScheduleFSCH islandControlScheduleFSCH = 3;</code>
+   * @return Whether the islandControlScheduleFSCH field is set.
    */
   boolean hasIslandControlScheduleFSCH();
   /**
@@ -71,6 +76,7 @@ public interface ControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlScheduleFSCH islandControlScheduleFSCH = 3;</code>
+   * @return The islandControlScheduleFSCH.
    */
   openfmb.commonmodule.ControlScheduleFSCH getIslandControlScheduleFSCH();
   /**

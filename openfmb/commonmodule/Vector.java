@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.Vector}
  */
-public  final class Vector extends
+public final class Vector extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.Vector)
     VectorOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private Vector() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new Vector();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -47,11 +53,11 @@ private static final long serialVersionUID = 0L;
             done = true;
             break;
           case 10: {
-            openfmb.commonmodule.AnalogueValue.Builder subBuilder = null;
+            com.google.protobuf.DoubleValue.Builder subBuilder = null;
             if (ang_ != null) {
               subBuilder = ang_.toBuilder();
             }
-            ang_ = input.readMessage(openfmb.commonmodule.AnalogueValue.parser(), extensionRegistry);
+            ang_ = input.readMessage(com.google.protobuf.DoubleValue.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(ang_);
               ang_ = subBuilder.buildPartial();
@@ -59,17 +65,9 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
-          case 18: {
-            openfmb.commonmodule.AnalogueValue.Builder subBuilder = null;
-            if (mag_ != null) {
-              subBuilder = mag_.toBuilder();
-            }
-            mag_ = input.readMessage(openfmb.commonmodule.AnalogueValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(mag_);
-              mag_ = subBuilder.buildPartial();
-            }
+          case 17: {
 
+            mag_ = input.readDouble();
             break;
           }
           default: {
@@ -105,15 +103,17 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int ANG_FIELD_NUMBER = 1;
-  private openfmb.commonmodule.AnalogueValue ang_;
+  private com.google.protobuf.DoubleValue ang_;
   /**
    * <pre>
    * (range=[-180...180]) Angle of the complex value (Unit.SIUnit='deg' and Unit.multiplier='');
    * angle reference is defined in the context where this type is used.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue ang = 1;</code>
+   * <code>.google.protobuf.DoubleValue ang = 1;</code>
+   * @return Whether the ang field is set.
    */
+  @java.lang.Override
   public boolean hasAng() {
     return ang_ != null;
   }
@@ -123,10 +123,12 @@ private static final long serialVersionUID = 0L;
    * angle reference is defined in the context where this type is used.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue ang = 1;</code>
+   * <code>.google.protobuf.DoubleValue ang = 1;</code>
+   * @return The ang.
    */
-  public openfmb.commonmodule.AnalogueValue getAng() {
-    return ang_ == null ? openfmb.commonmodule.AnalogueValue.getDefaultInstance() : ang_;
+  @java.lang.Override
+  public com.google.protobuf.DoubleValue getAng() {
+    return ang_ == null ? com.google.protobuf.DoubleValue.getDefaultInstance() : ang_;
   }
   /**
    * <pre>
@@ -134,43 +136,26 @@ private static final long serialVersionUID = 0L;
    * angle reference is defined in the context where this type is used.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue ang = 1;</code>
+   * <code>.google.protobuf.DoubleValue ang = 1;</code>
    */
-  public openfmb.commonmodule.AnalogueValueOrBuilder getAngOrBuilder() {
+  @java.lang.Override
+  public com.google.protobuf.DoubleValueOrBuilder getAngOrBuilder() {
     return getAng();
   }
 
   public static final int MAG_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.AnalogueValue mag_;
+  private double mag_;
   /**
    * <pre>
    * Magnitude of the complex value.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>double mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The mag.
    */
-  public boolean hasMag() {
-    return mag_ != null;
-  }
-  /**
-   * <pre>
-   * Magnitude of the complex value.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.AnalogueValue getMag() {
-    return mag_ == null ? openfmb.commonmodule.AnalogueValue.getDefaultInstance() : mag_;
-  }
-  /**
-   * <pre>
-   * Magnitude of the complex value.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.AnalogueValueOrBuilder getMagOrBuilder() {
-    return getMag();
+  @java.lang.Override
+  public double getMag() {
+    return mag_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -190,8 +175,8 @@ private static final long serialVersionUID = 0L;
     if (ang_ != null) {
       output.writeMessage(1, getAng());
     }
-    if (mag_ != null) {
-      output.writeMessage(2, getMag());
+    if (mag_ != 0D) {
+      output.writeDouble(2, mag_);
     }
     unknownFields.writeTo(output);
   }
@@ -206,9 +191,9 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getAng());
     }
-    if (mag_ != null) {
+    if (mag_ != 0D) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getMag());
+        .computeDoubleSize(2, mag_);
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -230,11 +215,9 @@ private static final long serialVersionUID = 0L;
       if (!getAng()
           .equals(other.getAng())) return false;
     }
-    if (hasMag() != other.hasMag()) return false;
-    if (hasMag()) {
-      if (!getMag()
-          .equals(other.getMag())) return false;
-    }
+    if (java.lang.Double.doubleToLongBits(getMag())
+        != java.lang.Double.doubleToLongBits(
+            other.getMag())) return false;
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -250,10 +233,9 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + ANG_FIELD_NUMBER;
       hash = (53 * hash) + getAng().hashCode();
     }
-    if (hasMag()) {
-      hash = (37 * hash) + MAG_FIELD_NUMBER;
-      hash = (53 * hash) + getMag().hashCode();
-    }
+    hash = (37 * hash) + MAG_FIELD_NUMBER;
+    hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+        java.lang.Double.doubleToLongBits(getMag()));
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
     return hash;
@@ -397,12 +379,8 @@ private static final long serialVersionUID = 0L;
         ang_ = null;
         angBuilder_ = null;
       }
-      if (magBuilder_ == null) {
-        mag_ = null;
-      } else {
-        mag_ = null;
-        magBuilder_ = null;
-      }
+      mag_ = 0D;
+
       return this;
     }
 
@@ -434,11 +412,7 @@ private static final long serialVersionUID = 0L;
       } else {
         result.ang_ = angBuilder_.build();
       }
-      if (magBuilder_ == null) {
-        result.mag_ = mag_;
-      } else {
-        result.mag_ = magBuilder_.build();
-      }
+      result.mag_ = mag_;
       onBuilt();
       return result;
     }
@@ -490,8 +464,8 @@ private static final long serialVersionUID = 0L;
       if (other.hasAng()) {
         mergeAng(other.getAng());
       }
-      if (other.hasMag()) {
-        mergeMag(other.getMag());
+      if (other.getMag() != 0D) {
+        setMag(other.getMag());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -522,16 +496,17 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private openfmb.commonmodule.AnalogueValue ang_;
+    private com.google.protobuf.DoubleValue ang_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.AnalogueValue, openfmb.commonmodule.AnalogueValue.Builder, openfmb.commonmodule.AnalogueValueOrBuilder> angBuilder_;
+        com.google.protobuf.DoubleValue, com.google.protobuf.DoubleValue.Builder, com.google.protobuf.DoubleValueOrBuilder> angBuilder_;
     /**
      * <pre>
      * (range=[-180...180]) Angle of the complex value (Unit.SIUnit='deg' and Unit.multiplier='');
      * angle reference is defined in the context where this type is used.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue ang = 1;</code>
+     * <code>.google.protobuf.DoubleValue ang = 1;</code>
+     * @return Whether the ang field is set.
      */
     public boolean hasAng() {
       return angBuilder_ != null || ang_ != null;
@@ -542,11 +517,12 @@ private static final long serialVersionUID = 0L;
      * angle reference is defined in the context where this type is used.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue ang = 1;</code>
+     * <code>.google.protobuf.DoubleValue ang = 1;</code>
+     * @return The ang.
      */
-    public openfmb.commonmodule.AnalogueValue getAng() {
+    public com.google.protobuf.DoubleValue getAng() {
       if (angBuilder_ == null) {
-        return ang_ == null ? openfmb.commonmodule.AnalogueValue.getDefaultInstance() : ang_;
+        return ang_ == null ? com.google.protobuf.DoubleValue.getDefaultInstance() : ang_;
       } else {
         return angBuilder_.getMessage();
       }
@@ -557,9 +533,9 @@ private static final long serialVersionUID = 0L;
      * angle reference is defined in the context where this type is used.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue ang = 1;</code>
+     * <code>.google.protobuf.DoubleValue ang = 1;</code>
      */
-    public Builder setAng(openfmb.commonmodule.AnalogueValue value) {
+    public Builder setAng(com.google.protobuf.DoubleValue value) {
       if (angBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -578,10 +554,10 @@ private static final long serialVersionUID = 0L;
      * angle reference is defined in the context where this type is used.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue ang = 1;</code>
+     * <code>.google.protobuf.DoubleValue ang = 1;</code>
      */
     public Builder setAng(
-        openfmb.commonmodule.AnalogueValue.Builder builderForValue) {
+        com.google.protobuf.DoubleValue.Builder builderForValue) {
       if (angBuilder_ == null) {
         ang_ = builderForValue.build();
         onChanged();
@@ -597,13 +573,13 @@ private static final long serialVersionUID = 0L;
      * angle reference is defined in the context where this type is used.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue ang = 1;</code>
+     * <code>.google.protobuf.DoubleValue ang = 1;</code>
      */
-    public Builder mergeAng(openfmb.commonmodule.AnalogueValue value) {
+    public Builder mergeAng(com.google.protobuf.DoubleValue value) {
       if (angBuilder_ == null) {
         if (ang_ != null) {
           ang_ =
-            openfmb.commonmodule.AnalogueValue.newBuilder(ang_).mergeFrom(value).buildPartial();
+            com.google.protobuf.DoubleValue.newBuilder(ang_).mergeFrom(value).buildPartial();
         } else {
           ang_ = value;
         }
@@ -620,7 +596,7 @@ private static final long serialVersionUID = 0L;
      * angle reference is defined in the context where this type is used.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue ang = 1;</code>
+     * <code>.google.protobuf.DoubleValue ang = 1;</code>
      */
     public Builder clearAng() {
       if (angBuilder_ == null) {
@@ -639,9 +615,9 @@ private static final long serialVersionUID = 0L;
      * angle reference is defined in the context where this type is used.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue ang = 1;</code>
+     * <code>.google.protobuf.DoubleValue ang = 1;</code>
      */
-    public openfmb.commonmodule.AnalogueValue.Builder getAngBuilder() {
+    public com.google.protobuf.DoubleValue.Builder getAngBuilder() {
       
       onChanged();
       return getAngFieldBuilder().getBuilder();
@@ -652,14 +628,14 @@ private static final long serialVersionUID = 0L;
      * angle reference is defined in the context where this type is used.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue ang = 1;</code>
+     * <code>.google.protobuf.DoubleValue ang = 1;</code>
      */
-    public openfmb.commonmodule.AnalogueValueOrBuilder getAngOrBuilder() {
+    public com.google.protobuf.DoubleValueOrBuilder getAngOrBuilder() {
       if (angBuilder_ != null) {
         return angBuilder_.getMessageOrBuilder();
       } else {
         return ang_ == null ?
-            openfmb.commonmodule.AnalogueValue.getDefaultInstance() : ang_;
+            com.google.protobuf.DoubleValue.getDefaultInstance() : ang_;
       }
     }
     /**
@@ -668,14 +644,14 @@ private static final long serialVersionUID = 0L;
      * angle reference is defined in the context where this type is used.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue ang = 1;</code>
+     * <code>.google.protobuf.DoubleValue ang = 1;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.AnalogueValue, openfmb.commonmodule.AnalogueValue.Builder, openfmb.commonmodule.AnalogueValueOrBuilder> 
+        com.google.protobuf.DoubleValue, com.google.protobuf.DoubleValue.Builder, com.google.protobuf.DoubleValueOrBuilder> 
         getAngFieldBuilder() {
       if (angBuilder_ == null) {
         angBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.AnalogueValue, openfmb.commonmodule.AnalogueValue.Builder, openfmb.commonmodule.AnalogueValueOrBuilder>(
+            com.google.protobuf.DoubleValue, com.google.protobuf.DoubleValue.Builder, com.google.protobuf.DoubleValueOrBuilder>(
                 getAng(),
                 getParentForChildren(),
                 isClean());
@@ -684,51 +660,32 @@ private static final long serialVersionUID = 0L;
       return angBuilder_;
     }
 
-    private openfmb.commonmodule.AnalogueValue mag_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.AnalogueValue, openfmb.commonmodule.AnalogueValue.Builder, openfmb.commonmodule.AnalogueValueOrBuilder> magBuilder_;
+    private double mag_ ;
     /**
      * <pre>
      * Magnitude of the complex value.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The mag.
      */
-    public boolean hasMag() {
-      return magBuilder_ != null || mag_ != null;
+    @java.lang.Override
+    public double getMag() {
+      return mag_;
     }
     /**
      * <pre>
      * Magnitude of the complex value.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The mag to set.
+     * @return This builder for chaining.
      */
-    public openfmb.commonmodule.AnalogueValue getMag() {
-      if (magBuilder_ == null) {
-        return mag_ == null ? openfmb.commonmodule.AnalogueValue.getDefaultInstance() : mag_;
-      } else {
-        return magBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Magnitude of the complex value.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setMag(openfmb.commonmodule.AnalogueValue value) {
-      if (magBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        mag_ = value;
-        onChanged();
-      } else {
-        magBuilder_.setMessage(value);
-      }
-
+    public Builder setMag(double value) {
+      
+      mag_ = value;
+      onChanged();
       return this;
     }
     /**
@@ -736,105 +693,14 @@ private static final long serialVersionUID = 0L;
      * Magnitude of the complex value.
      * </pre>
      *
-     * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setMag(
-        openfmb.commonmodule.AnalogueValue.Builder builderForValue) {
-      if (magBuilder_ == null) {
-        mag_ = builderForValue.build();
-        onChanged();
-      } else {
-        magBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Magnitude of the complex value.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeMag(openfmb.commonmodule.AnalogueValue value) {
-      if (magBuilder_ == null) {
-        if (mag_ != null) {
-          mag_ =
-            openfmb.commonmodule.AnalogueValue.newBuilder(mag_).mergeFrom(value).buildPartial();
-        } else {
-          mag_ = value;
-        }
-        onChanged();
-      } else {
-        magBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Magnitude of the complex value.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearMag() {
-      if (magBuilder_ == null) {
-        mag_ = null;
-        onChanged();
-      } else {
-        mag_ = null;
-        magBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Magnitude of the complex value.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.AnalogueValue.Builder getMagBuilder() {
       
+      mag_ = 0D;
       onChanged();
-      return getMagFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Magnitude of the complex value.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.AnalogueValueOrBuilder getMagOrBuilder() {
-      if (magBuilder_ != null) {
-        return magBuilder_.getMessageOrBuilder();
-      } else {
-        return mag_ == null ?
-            openfmb.commonmodule.AnalogueValue.getDefaultInstance() : mag_;
-      }
-    }
-    /**
-     * <pre>
-     * Magnitude of the complex value.
-     * </pre>
-     *
-     * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.AnalogueValue, openfmb.commonmodule.AnalogueValue.Builder, openfmb.commonmodule.AnalogueValueOrBuilder> 
-        getMagFieldBuilder() {
-      if (magBuilder_ == null) {
-        magBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.AnalogueValue, openfmb.commonmodule.AnalogueValue.Builder, openfmb.commonmodule.AnalogueValueOrBuilder>(
-                getMag(),
-                getParentForChildren(),
-                isClean());
-        mag_ = null;
-      }
-      return magBuilder_;
+      return this;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

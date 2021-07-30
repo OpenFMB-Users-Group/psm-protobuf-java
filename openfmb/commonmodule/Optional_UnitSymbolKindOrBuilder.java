@@ -9,10 +9,12 @@ public interface Optional_UnitSymbolKindOrBuilder extends
 
   /**
    * <code>.commonmodule.UnitSymbolKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
   int getValueValue();
   /**
    * <code>.commonmodule.UnitSymbolKind value = 1;</code>
+   * @return The value.
    */
   openfmb.commonmodule.UnitSymbolKind getValue();
 }

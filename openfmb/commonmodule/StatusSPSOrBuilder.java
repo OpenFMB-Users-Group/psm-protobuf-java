@@ -13,6 +13,7 @@ public interface StatusSPSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Quality q = 1;</code>
+   * @return Whether the q field is set.
    */
   boolean hasQ();
   /**
@@ -21,6 +22,7 @@ public interface StatusSPSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Quality q = 1;</code>
+   * @return The q.
    */
   openfmb.commonmodule.Quality getQ();
   /**
@@ -38,6 +40,7 @@ public interface StatusSPSOrBuilder extends
    * </pre>
    *
    * <code>bool stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
   boolean getStVal();
 
@@ -47,6 +50,7 @@ public interface StatusSPSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
   boolean hasT();
   /**
@@ -55,6 +59,7 @@ public interface StatusSPSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
   openfmb.commonmodule.Timestamp getT();
   /**

@@ -10,7 +10,7 @@ package openfmb.generationmodule;
  *
  * Protobuf type {@code generationmodule.GenerationEventProfile}
  */
-public  final class GenerationEventProfile extends
+public final class GenerationEventProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:generationmodule.GenerationEventProfile)
     GenerationEventProfileOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private GenerationEventProfile() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new GenerationEventProfile();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -85,19 +91,6 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
-          case 34: {
-            openfmb.commonmodule.IED.Builder subBuilder = null;
-            if (ied_ != null) {
-              subBuilder = ied_.toBuilder();
-            }
-            ied_ = input.readMessage(openfmb.commonmodule.IED.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ied_);
-              ied_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
           default: {
             if (!parseUnknownField(
                 input, unknownFields, extensionRegistry, tag)) {
@@ -138,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasEventMessageInfo() {
     return eventMessageInfo_ != null;
   }
@@ -148,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventMessageInfo getEventMessageInfo() {
     return eventMessageInfo_ == null ? openfmb.commonmodule.EventMessageInfo.getDefaultInstance() : eventMessageInfo_;
   }
@@ -159,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventMessageInfoOrBuilder getEventMessageInfoOrBuilder() {
     return getEventMessageInfo();
   }
@@ -171,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generatingUnit field is set.
    */
+  @java.lang.Override
   public boolean hasGeneratingUnit() {
     return generatingUnit_ != null;
   }
@@ -181,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generatingUnit.
    */
+  @java.lang.Override
   public openfmb.generationmodule.GeneratingUnit getGeneratingUnit() {
     return generatingUnit_ == null ? openfmb.generationmodule.GeneratingUnit.getDefaultInstance() : generatingUnit_;
   }
@@ -192,6 +194,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.generationmodule.GeneratingUnitOrBuilder getGeneratingUnitOrBuilder() {
     return getGeneratingUnit();
   }
@@ -204,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GenerationEvent generationEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generationEvent field is set.
    */
+  @java.lang.Override
   public boolean hasGenerationEvent() {
     return generationEvent_ != null;
   }
@@ -214,7 +219,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GenerationEvent generationEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generationEvent.
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationEvent getGenerationEvent() {
     return generationEvent_ == null ? openfmb.generationmodule.GenerationEvent.getDefaultInstance() : generationEvent_;
   }
@@ -225,41 +232,9 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.generationmodule.GenerationEvent generationEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationEventOrBuilder getGenerationEventOrBuilder() {
     return getGenerationEvent();
-  }
-
-  public static final int IED_FIELD_NUMBER = 4;
-  private openfmb.commonmodule.IED ied_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasIed() {
-    return ied_ != null;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IED getIed() {
-    return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-    return getIed();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -285,9 +260,6 @@ private static final long serialVersionUID = 0L;
     if (generationEvent_ != null) {
       output.writeMessage(3, getGenerationEvent());
     }
-    if (ied_ != null) {
-      output.writeMessage(4, getIed());
-    }
     unknownFields.writeTo(output);
   }
 
@@ -308,10 +280,6 @@ private static final long serialVersionUID = 0L;
     if (generationEvent_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getGenerationEvent());
-    }
-    if (ied_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getIed());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -343,11 +311,6 @@ private static final long serialVersionUID = 0L;
       if (!getGenerationEvent()
           .equals(other.getGenerationEvent())) return false;
     }
-    if (hasIed() != other.hasIed()) return false;
-    if (hasIed()) {
-      if (!getIed()
-          .equals(other.getIed())) return false;
-    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -370,10 +333,6 @@ private static final long serialVersionUID = 0L;
     if (hasGenerationEvent()) {
       hash = (37 * hash) + GENERATIONEVENT_FIELD_NUMBER;
       hash = (53 * hash) + getGenerationEvent().hashCode();
-    }
-    if (hasIed()) {
-      hash = (37 * hash) + IED_FIELD_NUMBER;
-      hash = (53 * hash) + getIed().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -530,12 +489,6 @@ private static final long serialVersionUID = 0L;
         generationEvent_ = null;
         generationEventBuilder_ = null;
       }
-      if (iedBuilder_ == null) {
-        ied_ = null;
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
       return this;
     }
 
@@ -576,11 +529,6 @@ private static final long serialVersionUID = 0L;
         result.generationEvent_ = generationEvent_;
       } else {
         result.generationEvent_ = generationEventBuilder_.build();
-      }
-      if (iedBuilder_ == null) {
-        result.ied_ = ied_;
-      } else {
-        result.ied_ = iedBuilder_.build();
       }
       onBuilt();
       return result;
@@ -639,9 +587,6 @@ private static final long serialVersionUID = 0L;
       if (other.hasGenerationEvent()) {
         mergeGenerationEvent(other.getGenerationEvent());
       }
-      if (other.hasIed()) {
-        mergeIed(other.getIed());
-      }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
       return this;
@@ -680,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the eventMessageInfo field is set.
      */
     public boolean hasEventMessageInfo() {
       return eventMessageInfoBuilder_ != null || eventMessageInfo_ != null;
@@ -690,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The eventMessageInfo.
      */
     public openfmb.commonmodule.EventMessageInfo getEventMessageInfo() {
       if (eventMessageInfoBuilder_ == null) {
@@ -833,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the generatingUnit field is set.
      */
     public boolean hasGeneratingUnit() {
       return generatingUnitBuilder_ != null || generatingUnit_ != null;
@@ -843,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The generatingUnit.
      */
     public openfmb.generationmodule.GeneratingUnit getGeneratingUnit() {
       if (generatingUnitBuilder_ == null) {
@@ -986,6 +935,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GenerationEvent generationEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the generationEvent field is set.
      */
     public boolean hasGenerationEvent() {
       return generationEventBuilder_ != null || generationEvent_ != null;
@@ -996,6 +946,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GenerationEvent generationEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The generationEvent.
      */
     public openfmb.generationmodule.GenerationEvent getGenerationEvent() {
       if (generationEventBuilder_ == null) {
@@ -1128,159 +1079,6 @@ private static final long serialVersionUID = 0L;
         generationEvent_ = null;
       }
       return generationEventBuilder_;
-    }
-
-    private openfmb.commonmodule.IED ied_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> iedBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasIed() {
-      return iedBuilder_ != null || ied_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED getIed() {
-      if (iedBuilder_ == null) {
-        return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      } else {
-        return iedBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ied_ = value;
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(
-        openfmb.commonmodule.IED.Builder builderForValue) {
-      if (iedBuilder_ == null) {
-        ied_ = builderForValue.build();
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (ied_ != null) {
-          ied_ =
-            openfmb.commonmodule.IED.newBuilder(ied_).mergeFrom(value).buildPartial();
-        } else {
-          ied_ = value;
-        }
-        onChanged();
-      } else {
-        iedBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearIed() {
-      if (iedBuilder_ == null) {
-        ied_ = null;
-        onChanged();
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED.Builder getIedBuilder() {
-      
-      onChanged();
-      return getIedFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-      if (iedBuilder_ != null) {
-        return iedBuilder_.getMessageOrBuilder();
-      } else {
-        return ied_ == null ?
-            openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> 
-        getIedFieldBuilder() {
-      if (iedBuilder_ == null) {
-        iedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder>(
-                getIed(),
-                getParentForChildren(),
-                isClean());
-        ied_ = null;
-      }
-      return iedBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

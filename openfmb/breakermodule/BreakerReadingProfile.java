@@ -10,7 +10,7 @@ package openfmb.breakermodule;
  *
  * Protobuf type {@code breakermodule.BreakerReadingProfile}
  */
-public  final class BreakerReadingProfile extends
+public final class BreakerReadingProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:breakermodule.BreakerReadingProfile)
     BreakerReadingProfileOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private BreakerReadingProfile() {
     breakerReading_ = java.util.Collections.emptyList();
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new BreakerReadingProfile();
   }
 
   @java.lang.Override
@@ -74,25 +81,12 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 26: {
-            if (!((mutable_bitField0_ & 0x00000004) != 0)) {
+            if (!((mutable_bitField0_ & 0x00000001) != 0)) {
               breakerReading_ = new java.util.ArrayList<openfmb.breakermodule.BreakerReading>();
-              mutable_bitField0_ |= 0x00000004;
+              mutable_bitField0_ |= 0x00000001;
             }
             breakerReading_.add(
                 input.readMessage(openfmb.breakermodule.BreakerReading.parser(), extensionRegistry));
-            break;
-          }
-          case 34: {
-            openfmb.commonmodule.IED.Builder subBuilder = null;
-            if (ied_ != null) {
-              subBuilder = ied_.toBuilder();
-            }
-            ied_ = input.readMessage(openfmb.commonmodule.IED.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ied_);
-              ied_ = subBuilder.buildPartial();
-            }
-
             break;
           }
           default: {
@@ -110,7 +104,7 @@ private static final long serialVersionUID = 0L;
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
     } finally {
-      if (((mutable_bitField0_ & 0x00000004) != 0)) {
+      if (((mutable_bitField0_ & 0x00000001) != 0)) {
         breakerReading_ = java.util.Collections.unmodifiableList(breakerReading_);
       }
       this.unknownFields = unknownFields.build();
@@ -130,7 +124,6 @@ private static final long serialVersionUID = 0L;
             openfmb.breakermodule.BreakerReadingProfile.class, openfmb.breakermodule.BreakerReadingProfile.Builder.class);
   }
 
-  private int bitField0_;
   public static final int READINGMESSAGEINFO_FIELD_NUMBER = 1;
   private openfmb.commonmodule.ReadingMessageInfo readingMessageInfo_;
   /**
@@ -139,7 +132,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the readingMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasReadingMessageInfo() {
     return readingMessageInfo_ != null;
   }
@@ -149,7 +144,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The readingMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
     return readingMessageInfo_ == null ? openfmb.commonmodule.ReadingMessageInfo.getDefaultInstance() : readingMessageInfo_;
   }
@@ -160,6 +157,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfoOrBuilder getReadingMessageInfoOrBuilder() {
     return getReadingMessageInfo();
   }
@@ -172,7 +170,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the breaker field is set.
    */
+  @java.lang.Override
   public boolean hasBreaker() {
     return breaker_ != null;
   }
@@ -182,7 +182,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The breaker.
    */
+  @java.lang.Override
   public openfmb.breakermodule.Breaker getBreaker() {
     return breaker_ == null ? openfmb.breakermodule.Breaker.getDefaultInstance() : breaker_;
   }
@@ -193,6 +195,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.breakermodule.BreakerOrBuilder getBreakerOrBuilder() {
     return getBreaker();
   }
@@ -206,6 +209,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .breakermodule.BreakerReading breakerReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public java.util.List<openfmb.breakermodule.BreakerReading> getBreakerReadingList() {
     return breakerReading_;
   }
@@ -216,6 +220,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .breakermodule.BreakerReading breakerReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public java.util.List<? extends openfmb.breakermodule.BreakerReadingOrBuilder> 
       getBreakerReadingOrBuilderList() {
     return breakerReading_;
@@ -227,6 +232,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .breakermodule.BreakerReading breakerReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public int getBreakerReadingCount() {
     return breakerReading_.size();
   }
@@ -237,6 +243,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .breakermodule.BreakerReading breakerReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public openfmb.breakermodule.BreakerReading getBreakerReading(int index) {
     return breakerReading_.get(index);
   }
@@ -247,42 +254,10 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .breakermodule.BreakerReading breakerReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
+  @java.lang.Override
   public openfmb.breakermodule.BreakerReadingOrBuilder getBreakerReadingOrBuilder(
       int index) {
     return breakerReading_.get(index);
-  }
-
-  public static final int IED_FIELD_NUMBER = 4;
-  private openfmb.commonmodule.IED ied_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasIed() {
-    return ied_ != null;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IED getIed() {
-    return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-    return getIed();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -308,9 +283,6 @@ private static final long serialVersionUID = 0L;
     for (int i = 0; i < breakerReading_.size(); i++) {
       output.writeMessage(3, breakerReading_.get(i));
     }
-    if (ied_ != null) {
-      output.writeMessage(4, getIed());
-    }
     unknownFields.writeTo(output);
   }
 
@@ -331,10 +303,6 @@ private static final long serialVersionUID = 0L;
     for (int i = 0; i < breakerReading_.size(); i++) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, breakerReading_.get(i));
-    }
-    if (ied_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getIed());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -363,11 +331,6 @@ private static final long serialVersionUID = 0L;
     }
     if (!getBreakerReadingList()
         .equals(other.getBreakerReadingList())) return false;
-    if (hasIed() != other.hasIed()) return false;
-    if (hasIed()) {
-      if (!getIed()
-          .equals(other.getIed())) return false;
-    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -390,10 +353,6 @@ private static final long serialVersionUID = 0L;
     if (getBreakerReadingCount() > 0) {
       hash = (37 * hash) + BREAKERREADING_FIELD_NUMBER;
       hash = (53 * hash) + getBreakerReadingList().hashCode();
-    }
-    if (hasIed()) {
-      hash = (37 * hash) + IED_FIELD_NUMBER;
-      hash = (53 * hash) + getIed().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -547,15 +506,9 @@ private static final long serialVersionUID = 0L;
       }
       if (breakerReadingBuilder_ == null) {
         breakerReading_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
       } else {
         breakerReadingBuilder_.clear();
-      }
-      if (iedBuilder_ == null) {
-        ied_ = null;
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
       }
       return this;
     }
@@ -584,7 +537,6 @@ private static final long serialVersionUID = 0L;
     public openfmb.breakermodule.BreakerReadingProfile buildPartial() {
       openfmb.breakermodule.BreakerReadingProfile result = new openfmb.breakermodule.BreakerReadingProfile(this);
       int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
       if (readingMessageInfoBuilder_ == null) {
         result.readingMessageInfo_ = readingMessageInfo_;
       } else {
@@ -596,20 +548,14 @@ private static final long serialVersionUID = 0L;
         result.breaker_ = breakerBuilder_.build();
       }
       if (breakerReadingBuilder_ == null) {
-        if (((bitField0_ & 0x00000004) != 0)) {
+        if (((bitField0_ & 0x00000001) != 0)) {
           breakerReading_ = java.util.Collections.unmodifiableList(breakerReading_);
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000001);
         }
         result.breakerReading_ = breakerReading_;
       } else {
         result.breakerReading_ = breakerReadingBuilder_.build();
       }
-      if (iedBuilder_ == null) {
-        result.ied_ = ied_;
-      } else {
-        result.ied_ = iedBuilder_.build();
-      }
-      result.bitField0_ = to_bitField0_;
       onBuilt();
       return result;
     }
@@ -668,7 +614,7 @@ private static final long serialVersionUID = 0L;
         if (!other.breakerReading_.isEmpty()) {
           if (breakerReading_.isEmpty()) {
             breakerReading_ = other.breakerReading_;
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000001);
           } else {
             ensureBreakerReadingIsMutable();
             breakerReading_.addAll(other.breakerReading_);
@@ -681,7 +627,7 @@ private static final long serialVersionUID = 0L;
             breakerReadingBuilder_.dispose();
             breakerReadingBuilder_ = null;
             breakerReading_ = other.breakerReading_;
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000001);
             breakerReadingBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getBreakerReadingFieldBuilder() : null;
@@ -689,9 +635,6 @@ private static final long serialVersionUID = 0L;
             breakerReadingBuilder_.addAllMessages(other.breakerReading_);
           }
         }
-      }
-      if (other.hasIed()) {
-        mergeIed(other.getIed());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -732,6 +675,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the readingMessageInfo field is set.
      */
     public boolean hasReadingMessageInfo() {
       return readingMessageInfoBuilder_ != null || readingMessageInfo_ != null;
@@ -742,6 +686,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The readingMessageInfo.
      */
     public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
       if (readingMessageInfoBuilder_ == null) {
@@ -885,6 +830,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the breaker field is set.
      */
     public boolean hasBreaker() {
       return breakerBuilder_ != null || breaker_ != null;
@@ -895,6 +841,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The breaker.
      */
     public openfmb.breakermodule.Breaker getBreaker() {
       if (breakerBuilder_ == null) {
@@ -1032,9 +979,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.breakermodule.BreakerReading> breakerReading_ =
       java.util.Collections.emptyList();
     private void ensureBreakerReadingIsMutable() {
-      if (!((bitField0_ & 0x00000004) != 0)) {
+      if (!((bitField0_ & 0x00000001) != 0)) {
         breakerReading_ = new java.util.ArrayList<openfmb.breakermodule.BreakerReading>(breakerReading_);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
        }
     }
 
@@ -1228,7 +1175,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearBreakerReading() {
       if (breakerReadingBuilder_ == null) {
         breakerReading_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
       } else {
         breakerReadingBuilder_.clear();
@@ -1333,165 +1280,12 @@ private static final long serialVersionUID = 0L;
         breakerReadingBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.breakermodule.BreakerReading, openfmb.breakermodule.BreakerReading.Builder, openfmb.breakermodule.BreakerReadingOrBuilder>(
                 breakerReading_,
-                ((bitField0_ & 0x00000004) != 0),
+                ((bitField0_ & 0x00000001) != 0),
                 getParentForChildren(),
                 isClean());
         breakerReading_ = null;
       }
       return breakerReadingBuilder_;
-    }
-
-    private openfmb.commonmodule.IED ied_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> iedBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasIed() {
-      return iedBuilder_ != null || ied_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED getIed() {
-      if (iedBuilder_ == null) {
-        return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      } else {
-        return iedBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ied_ = value;
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(
-        openfmb.commonmodule.IED.Builder builderForValue) {
-      if (iedBuilder_ == null) {
-        ied_ = builderForValue.build();
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (ied_ != null) {
-          ied_ =
-            openfmb.commonmodule.IED.newBuilder(ied_).mergeFrom(value).buildPartial();
-        } else {
-          ied_ = value;
-        }
-        onChanged();
-      } else {
-        iedBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearIed() {
-      if (iedBuilder_ == null) {
-        ied_ = null;
-        onChanged();
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED.Builder getIedBuilder() {
-      
-      onChanged();
-      return getIedFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-      if (iedBuilder_ != null) {
-        return iedBuilder_.getMessageOrBuilder();
-      } else {
-        return ied_ == null ?
-            openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> 
-        getIedFieldBuilder() {
-      if (iedBuilder_ == null) {
-        iedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder>(
-                getIed(),
-                getParentForChildren(),
-                isClean());
-        ied_ = null;
-      }
-      return iedBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

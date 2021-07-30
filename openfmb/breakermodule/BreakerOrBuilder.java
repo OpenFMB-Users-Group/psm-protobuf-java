@@ -13,6 +13,7 @@ public interface BreakerOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the conductingEquipment field is set.
    */
   boolean hasConductingEquipment();
   /**
@@ -21,6 +22,7 @@ public interface BreakerOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The conductingEquipment.
    */
   openfmb.commonmodule.ConductingEquipment getConductingEquipment();
   /**

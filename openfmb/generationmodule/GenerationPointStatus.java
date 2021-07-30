@@ -10,7 +10,7 @@ package openfmb.generationmodule;
  *
  * Protobuf type {@code generationmodule.GenerationPointStatus}
  */
-public  final class GenerationPointStatus extends
+public final class GenerationPointStatus extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:generationmodule.GenerationPointStatus)
     GenerationPointStatusOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private GenerationPointStatus() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new GenerationPointStatus();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -47,11 +53,11 @@ private static final long serialVersionUID = 0L;
             done = true;
             break;
           case 10: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.StatusSPS.Builder subBuilder = null;
             if (blackStartEnabled_ != null) {
               subBuilder = blackStartEnabled_.toBuilder();
             }
-            blackStartEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            blackStartEnabled_ = input.readMessage(openfmb.commonmodule.StatusSPS.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(blackStartEnabled_);
               blackStartEnabled_ = subBuilder.buildPartial();
@@ -60,11 +66,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 18: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.StatusSPS.Builder subBuilder = null;
             if (frequencySetPointEnabled_ != null) {
               subBuilder = frequencySetPointEnabled_.toBuilder();
             }
-            frequencySetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            frequencySetPointEnabled_ = input.readMessage(openfmb.commonmodule.StatusSPS.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(frequencySetPointEnabled_);
               frequencySetPointEnabled_ = subBuilder.buildPartial();
@@ -112,11 +118,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 50: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.StatusSPS.Builder subBuilder = null;
             if (reactivePwrSetPointEnabled_ != null) {
               subBuilder = reactivePwrSetPointEnabled_.toBuilder();
             }
-            reactivePwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            reactivePwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.StatusSPS.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(reactivePwrSetPointEnabled_);
               reactivePwrSetPointEnabled_ = subBuilder.buildPartial();
@@ -125,11 +131,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 58: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.StatusSPS.Builder subBuilder = null;
             if (realPwrSetPointEnabled_ != null) {
               subBuilder = realPwrSetPointEnabled_.toBuilder();
             }
-            realPwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            realPwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.StatusSPS.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(realPwrSetPointEnabled_);
               realPwrSetPointEnabled_ = subBuilder.buildPartial();
@@ -151,11 +157,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 74: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.StatusSPS.Builder subBuilder = null;
             if (syncBackToGrid_ != null) {
               subBuilder = syncBackToGrid_.toBuilder();
             }
-            syncBackToGrid_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            syncBackToGrid_ = input.readMessage(openfmb.commonmodule.StatusSPS.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(syncBackToGrid_);
               syncBackToGrid_ = subBuilder.buildPartial();
@@ -164,11 +170,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 82: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.StatusSPS.Builder subBuilder = null;
             if (transToIslndOnGridLossEnabled_ != null) {
               subBuilder = transToIslndOnGridLossEnabled_.toBuilder();
             }
-            transToIslndOnGridLossEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            transToIslndOnGridLossEnabled_ = input.readMessage(openfmb.commonmodule.StatusSPS.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(transToIslndOnGridLossEnabled_);
               transToIslndOnGridLossEnabled_ = subBuilder.buildPartial();
@@ -177,11 +183,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 90: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.StatusSPS.Builder subBuilder = null;
             if (voltageSetPointEnabled_ != null) {
               subBuilder = voltageSetPointEnabled_.toBuilder();
             }
-            voltageSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            voltageSetPointEnabled_ = input.readMessage(openfmb.commonmodule.StatusSPS.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(voltageSetPointEnabled_);
               voltageSetPointEnabled_ = subBuilder.buildPartial();
@@ -222,14 +228,16 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int BLACKSTARTENABLED_FIELD_NUMBER = 1;
-  private openfmb.commonmodule.ControlDPC blackStartEnabled_;
+  private openfmb.commonmodule.StatusSPS blackStartEnabled_;
   /**
    * <pre>
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
+   * @return Whether the blackStartEnabled field is set.
    */
+  @java.lang.Override
   public boolean hasBlackStartEnabled() {
     return blackStartEnabled_ != null;
   }
@@ -238,31 +246,36 @@ private static final long serialVersionUID = 0L;
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
+   * @return The blackStartEnabled.
    */
-  public openfmb.commonmodule.ControlDPC getBlackStartEnabled() {
-    return blackStartEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : blackStartEnabled_;
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPS getBlackStartEnabled() {
+    return blackStartEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : blackStartEnabled_;
   }
   /**
    * <pre>
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getBlackStartEnabledOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPSOrBuilder getBlackStartEnabledOrBuilder() {
     return getBlackStartEnabled();
   }
 
   public static final int FREQUENCYSETPOINTENABLED_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.ControlDPC frequencySetPointEnabled_;
+  private openfmb.commonmodule.StatusSPS frequencySetPointEnabled_;
   /**
    * <pre>
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
+   * @return Whether the frequencySetPointEnabled field is set.
    */
+  @java.lang.Override
   public boolean hasFrequencySetPointEnabled() {
     return frequencySetPointEnabled_ != null;
   }
@@ -271,19 +284,22 @@ private static final long serialVersionUID = 0L;
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
+   * @return The frequencySetPointEnabled.
    */
-  public openfmb.commonmodule.ControlDPC getFrequencySetPointEnabled() {
-    return frequencySetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : frequencySetPointEnabled_;
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPS getFrequencySetPointEnabled() {
+    return frequencySetPointEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : frequencySetPointEnabled_;
   }
   /**
    * <pre>
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getFrequencySetPointEnabledOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPSOrBuilder getFrequencySetPointEnabledOrBuilder() {
     return getFrequencySetPointEnabled();
   }
 
@@ -295,7 +311,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
+   * @return Whether the pctHzDroop field is set.
    */
+  @java.lang.Override
   public boolean hasPctHzDroop() {
     return pctHzDroop_ != null;
   }
@@ -305,7 +323,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
+   * @return The pctHzDroop.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getPctHzDroop() {
     return pctHzDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : pctHzDroop_;
   }
@@ -316,6 +336,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPctHzDroopOrBuilder() {
     return getPctHzDroop();
   }
@@ -328,7 +349,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
+   * @return Whether the pctVDroop field is set.
    */
+  @java.lang.Override
   public boolean hasPctVDroop() {
     return pctVDroop_ != null;
   }
@@ -338,7 +361,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
+   * @return The pctVDroop.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getPctVDroop() {
     return pctVDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : pctVDroop_;
   }
@@ -349,6 +374,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPctVDroopOrBuilder() {
     return getPctVDroop();
   }
@@ -361,7 +387,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 5;</code>
+   * @return Whether the rampRates field is set.
    */
+  @java.lang.Override
   public boolean hasRampRates() {
     return rampRates_ != null;
   }
@@ -371,7 +399,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 5;</code>
+   * @return The rampRates.
    */
+  @java.lang.Override
   public openfmb.commonmodule.RampRate getRampRates() {
     return rampRates_ == null ? openfmb.commonmodule.RampRate.getDefaultInstance() : rampRates_;
   }
@@ -382,19 +412,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.RampRate rampRates = 5;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder() {
     return getRampRates();
   }
 
   public static final int REACTIVEPWRSETPOINTENABLED_FIELD_NUMBER = 6;
-  private openfmb.commonmodule.ControlDPC reactivePwrSetPointEnabled_;
+  private openfmb.commonmodule.StatusSPS reactivePwrSetPointEnabled_;
   /**
    * <pre>
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+   * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
+   * @return Whether the reactivePwrSetPointEnabled field is set.
    */
+  @java.lang.Override
   public boolean hasReactivePwrSetPointEnabled() {
     return reactivePwrSetPointEnabled_ != null;
   }
@@ -403,31 +436,36 @@ private static final long serialVersionUID = 0L;
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+   * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
+   * @return The reactivePwrSetPointEnabled.
    */
-  public openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled() {
-    return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPS getReactivePwrSetPointEnabled() {
+    return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : reactivePwrSetPointEnabled_;
   }
   /**
    * <pre>
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+   * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPSOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
     return getReactivePwrSetPointEnabled();
   }
 
   public static final int REALPWRSETPOINTENABLED_FIELD_NUMBER = 7;
-  private openfmb.commonmodule.ControlDPC realPwrSetPointEnabled_;
+  private openfmb.commonmodule.StatusSPS realPwrSetPointEnabled_;
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
+   * @return Whether the realPwrSetPointEnabled field is set.
    */
+  @java.lang.Override
   public boolean hasRealPwrSetPointEnabled() {
     return realPwrSetPointEnabled_ != null;
   }
@@ -436,19 +474,22 @@ private static final long serialVersionUID = 0L;
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
+   * @return The realPwrSetPointEnabled.
    */
-  public openfmb.commonmodule.ControlDPC getRealPwrSetPointEnabled() {
-    return realPwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : realPwrSetPointEnabled_;
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPS getRealPwrSetPointEnabled() {
+    return realPwrSetPointEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : realPwrSetPointEnabled_;
   }
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getRealPwrSetPointEnabledOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPSOrBuilder getRealPwrSetPointEnabledOrBuilder() {
     return getRealPwrSetPointEnabled();
   }
 
@@ -460,7 +501,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 8;</code>
+   * @return Whether the state field is set.
    */
+  @java.lang.Override
   public boolean hasState() {
     return state_ != null;
   }
@@ -470,7 +513,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 8;</code>
+   * @return The state.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_StateKind getState() {
     return state_ == null ? openfmb.commonmodule.Optional_StateKind.getDefaultInstance() : state_;
   }
@@ -481,19 +526,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Optional_StateKind state = 8;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_StateKindOrBuilder getStateOrBuilder() {
     return getState();
   }
 
   public static final int SYNCBACKTOGRID_FIELD_NUMBER = 9;
-  private openfmb.commonmodule.ControlDPC syncBackToGrid_;
+  private openfmb.commonmodule.StatusSPS syncBackToGrid_;
   /**
    * <pre>
    * Synchronize back to grid
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+   * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
+   * @return Whether the syncBackToGrid field is set.
    */
+  @java.lang.Override
   public boolean hasSyncBackToGrid() {
     return syncBackToGrid_ != null;
   }
@@ -502,31 +550,36 @@ private static final long serialVersionUID = 0L;
    * Synchronize back to grid
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+   * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
+   * @return The syncBackToGrid.
    */
-  public openfmb.commonmodule.ControlDPC getSyncBackToGrid() {
-    return syncBackToGrid_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : syncBackToGrid_;
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPS getSyncBackToGrid() {
+    return syncBackToGrid_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : syncBackToGrid_;
   }
   /**
    * <pre>
    * Synchronize back to grid
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+   * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getSyncBackToGridOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPSOrBuilder getSyncBackToGridOrBuilder() {
     return getSyncBackToGrid();
   }
 
   public static final int TRANSTOISLNDONGRIDLOSSENABLED_FIELD_NUMBER = 10;
-  private openfmb.commonmodule.ControlDPC transToIslndOnGridLossEnabled_;
+  private openfmb.commonmodule.StatusSPS transToIslndOnGridLossEnabled_;
   /**
    * <pre>
    * Transition to island on grid loss enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+   * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
+   * @return Whether the transToIslndOnGridLossEnabled field is set.
    */
+  @java.lang.Override
   public boolean hasTransToIslndOnGridLossEnabled() {
     return transToIslndOnGridLossEnabled_ != null;
   }
@@ -535,31 +588,36 @@ private static final long serialVersionUID = 0L;
    * Transition to island on grid loss enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+   * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
+   * @return The transToIslndOnGridLossEnabled.
    */
-  public openfmb.commonmodule.ControlDPC getTransToIslndOnGridLossEnabled() {
-    return transToIslndOnGridLossEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : transToIslndOnGridLossEnabled_;
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPS getTransToIslndOnGridLossEnabled() {
+    return transToIslndOnGridLossEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : transToIslndOnGridLossEnabled_;
   }
   /**
    * <pre>
    * Transition to island on grid loss enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+   * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getTransToIslndOnGridLossEnabledOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPSOrBuilder getTransToIslndOnGridLossEnabledOrBuilder() {
     return getTransToIslndOnGridLossEnabled();
   }
 
   public static final int VOLTAGESETPOINTENABLED_FIELD_NUMBER = 11;
-  private openfmb.commonmodule.ControlDPC voltageSetPointEnabled_;
+  private openfmb.commonmodule.StatusSPS voltageSetPointEnabled_;
   /**
    * <pre>
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+   * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
+   * @return Whether the voltageSetPointEnabled field is set.
    */
+  @java.lang.Override
   public boolean hasVoltageSetPointEnabled() {
     return voltageSetPointEnabled_ != null;
   }
@@ -568,19 +626,22 @@ private static final long serialVersionUID = 0L;
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+   * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
+   * @return The voltageSetPointEnabled.
    */
-  public openfmb.commonmodule.ControlDPC getVoltageSetPointEnabled() {
-    return voltageSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : voltageSetPointEnabled_;
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPS getVoltageSetPointEnabled() {
+    return voltageSetPointEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : voltageSetPointEnabled_;
   }
   /**
    * <pre>
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+   * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getVoltageSetPointEnabledOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPSOrBuilder getVoltageSetPointEnabledOrBuilder() {
     return getVoltageSetPointEnabled();
   }
 
@@ -1203,15 +1264,16 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private openfmb.commonmodule.ControlDPC blackStartEnabled_;
+    private openfmb.commonmodule.StatusSPS blackStartEnabled_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> blackStartEnabledBuilder_;
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> blackStartEnabledBuilder_;
     /**
      * <pre>
      * Black start enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+     * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
+     * @return Whether the blackStartEnabled field is set.
      */
     public boolean hasBlackStartEnabled() {
       return blackStartEnabledBuilder_ != null || blackStartEnabled_ != null;
@@ -1221,11 +1283,12 @@ private static final long serialVersionUID = 0L;
      * Black start enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+     * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
+     * @return The blackStartEnabled.
      */
-    public openfmb.commonmodule.ControlDPC getBlackStartEnabled() {
+    public openfmb.commonmodule.StatusSPS getBlackStartEnabled() {
       if (blackStartEnabledBuilder_ == null) {
-        return blackStartEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : blackStartEnabled_;
+        return blackStartEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : blackStartEnabled_;
       } else {
         return blackStartEnabledBuilder_.getMessage();
       }
@@ -1235,9 +1298,9 @@ private static final long serialVersionUID = 0L;
      * Black start enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+     * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
      */
-    public Builder setBlackStartEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder setBlackStartEnabled(openfmb.commonmodule.StatusSPS value) {
       if (blackStartEnabledBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -1255,10 +1318,10 @@ private static final long serialVersionUID = 0L;
      * Black start enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+     * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
      */
     public Builder setBlackStartEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.StatusSPS.Builder builderForValue) {
       if (blackStartEnabledBuilder_ == null) {
         blackStartEnabled_ = builderForValue.build();
         onChanged();
@@ -1273,13 +1336,13 @@ private static final long serialVersionUID = 0L;
      * Black start enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+     * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
      */
-    public Builder mergeBlackStartEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeBlackStartEnabled(openfmb.commonmodule.StatusSPS value) {
       if (blackStartEnabledBuilder_ == null) {
         if (blackStartEnabled_ != null) {
           blackStartEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(blackStartEnabled_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.StatusSPS.newBuilder(blackStartEnabled_).mergeFrom(value).buildPartial();
         } else {
           blackStartEnabled_ = value;
         }
@@ -1295,7 +1358,7 @@ private static final long serialVersionUID = 0L;
      * Black start enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+     * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
      */
     public Builder clearBlackStartEnabled() {
       if (blackStartEnabledBuilder_ == null) {
@@ -1313,9 +1376,9 @@ private static final long serialVersionUID = 0L;
      * Black start enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+     * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getBlackStartEnabledBuilder() {
+    public openfmb.commonmodule.StatusSPS.Builder getBlackStartEnabledBuilder() {
       
       onChanged();
       return getBlackStartEnabledFieldBuilder().getBuilder();
@@ -1325,14 +1388,14 @@ private static final long serialVersionUID = 0L;
      * Black start enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+     * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getBlackStartEnabledOrBuilder() {
+    public openfmb.commonmodule.StatusSPSOrBuilder getBlackStartEnabledOrBuilder() {
       if (blackStartEnabledBuilder_ != null) {
         return blackStartEnabledBuilder_.getMessageOrBuilder();
       } else {
         return blackStartEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : blackStartEnabled_;
+            openfmb.commonmodule.StatusSPS.getDefaultInstance() : blackStartEnabled_;
       }
     }
     /**
@@ -1340,14 +1403,14 @@ private static final long serialVersionUID = 0L;
      * Black start enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+     * <code>.commonmodule.StatusSPS blackStartEnabled = 1;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> 
         getBlackStartEnabledFieldBuilder() {
       if (blackStartEnabledBuilder_ == null) {
         blackStartEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder>(
                 getBlackStartEnabled(),
                 getParentForChildren(),
                 isClean());
@@ -1356,15 +1419,16 @@ private static final long serialVersionUID = 0L;
       return blackStartEnabledBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC frequencySetPointEnabled_;
+    private openfmb.commonmodule.StatusSPS frequencySetPointEnabled_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> frequencySetPointEnabledBuilder_;
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> frequencySetPointEnabledBuilder_;
     /**
      * <pre>
      * Enable frequency set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+     * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
+     * @return Whether the frequencySetPointEnabled field is set.
      */
     public boolean hasFrequencySetPointEnabled() {
       return frequencySetPointEnabledBuilder_ != null || frequencySetPointEnabled_ != null;
@@ -1374,11 +1438,12 @@ private static final long serialVersionUID = 0L;
      * Enable frequency set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+     * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
+     * @return The frequencySetPointEnabled.
      */
-    public openfmb.commonmodule.ControlDPC getFrequencySetPointEnabled() {
+    public openfmb.commonmodule.StatusSPS getFrequencySetPointEnabled() {
       if (frequencySetPointEnabledBuilder_ == null) {
-        return frequencySetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : frequencySetPointEnabled_;
+        return frequencySetPointEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : frequencySetPointEnabled_;
       } else {
         return frequencySetPointEnabledBuilder_.getMessage();
       }
@@ -1388,9 +1453,9 @@ private static final long serialVersionUID = 0L;
      * Enable frequency set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+     * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
      */
-    public Builder setFrequencySetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder setFrequencySetPointEnabled(openfmb.commonmodule.StatusSPS value) {
       if (frequencySetPointEnabledBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -1408,10 +1473,10 @@ private static final long serialVersionUID = 0L;
      * Enable frequency set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+     * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
      */
     public Builder setFrequencySetPointEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.StatusSPS.Builder builderForValue) {
       if (frequencySetPointEnabledBuilder_ == null) {
         frequencySetPointEnabled_ = builderForValue.build();
         onChanged();
@@ -1426,13 +1491,13 @@ private static final long serialVersionUID = 0L;
      * Enable frequency set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+     * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
      */
-    public Builder mergeFrequencySetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeFrequencySetPointEnabled(openfmb.commonmodule.StatusSPS value) {
       if (frequencySetPointEnabledBuilder_ == null) {
         if (frequencySetPointEnabled_ != null) {
           frequencySetPointEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(frequencySetPointEnabled_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.StatusSPS.newBuilder(frequencySetPointEnabled_).mergeFrom(value).buildPartial();
         } else {
           frequencySetPointEnabled_ = value;
         }
@@ -1448,7 +1513,7 @@ private static final long serialVersionUID = 0L;
      * Enable frequency set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+     * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
      */
     public Builder clearFrequencySetPointEnabled() {
       if (frequencySetPointEnabledBuilder_ == null) {
@@ -1466,9 +1531,9 @@ private static final long serialVersionUID = 0L;
      * Enable frequency set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+     * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getFrequencySetPointEnabledBuilder() {
+    public openfmb.commonmodule.StatusSPS.Builder getFrequencySetPointEnabledBuilder() {
       
       onChanged();
       return getFrequencySetPointEnabledFieldBuilder().getBuilder();
@@ -1478,14 +1543,14 @@ private static final long serialVersionUID = 0L;
      * Enable frequency set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+     * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getFrequencySetPointEnabledOrBuilder() {
+    public openfmb.commonmodule.StatusSPSOrBuilder getFrequencySetPointEnabledOrBuilder() {
       if (frequencySetPointEnabledBuilder_ != null) {
         return frequencySetPointEnabledBuilder_.getMessageOrBuilder();
       } else {
         return frequencySetPointEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : frequencySetPointEnabled_;
+            openfmb.commonmodule.StatusSPS.getDefaultInstance() : frequencySetPointEnabled_;
       }
     }
     /**
@@ -1493,14 +1558,14 @@ private static final long serialVersionUID = 0L;
      * Enable frequency set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+     * <code>.commonmodule.StatusSPS frequencySetPointEnabled = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> 
         getFrequencySetPointEnabledFieldBuilder() {
       if (frequencySetPointEnabledBuilder_ == null) {
         frequencySetPointEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder>(
                 getFrequencySetPointEnabled(),
                 getParentForChildren(),
                 isClean());
@@ -1518,6 +1583,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
+     * @return Whether the pctHzDroop field is set.
      */
     public boolean hasPctHzDroop() {
       return pctHzDroopBuilder_ != null || pctHzDroop_ != null;
@@ -1528,6 +1594,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
+     * @return The pctHzDroop.
      */
     public com.google.protobuf.FloatValue getPctHzDroop() {
       if (pctHzDroopBuilder_ == null) {
@@ -1671,6 +1738,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
+     * @return Whether the pctVDroop field is set.
      */
     public boolean hasPctVDroop() {
       return pctVDroopBuilder_ != null || pctVDroop_ != null;
@@ -1681,6 +1749,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
+     * @return The pctVDroop.
      */
     public com.google.protobuf.FloatValue getPctVDroop() {
       if (pctVDroopBuilder_ == null) {
@@ -1824,6 +1893,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.RampRate rampRates = 5;</code>
+     * @return Whether the rampRates field is set.
      */
     public boolean hasRampRates() {
       return rampRatesBuilder_ != null || rampRates_ != null;
@@ -1834,6 +1904,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.RampRate rampRates = 5;</code>
+     * @return The rampRates.
      */
     public openfmb.commonmodule.RampRate getRampRates() {
       if (rampRatesBuilder_ == null) {
@@ -1968,15 +2039,16 @@ private static final long serialVersionUID = 0L;
       return rampRatesBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC reactivePwrSetPointEnabled_;
+    private openfmb.commonmodule.StatusSPS reactivePwrSetPointEnabled_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> reactivePwrSetPointEnabledBuilder_;
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> reactivePwrSetPointEnabledBuilder_;
     /**
      * <pre>
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+     * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
+     * @return Whether the reactivePwrSetPointEnabled field is set.
      */
     public boolean hasReactivePwrSetPointEnabled() {
       return reactivePwrSetPointEnabledBuilder_ != null || reactivePwrSetPointEnabled_ != null;
@@ -1986,11 +2058,12 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+     * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
+     * @return The reactivePwrSetPointEnabled.
      */
-    public openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled() {
+    public openfmb.commonmodule.StatusSPS getReactivePwrSetPointEnabled() {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
-        return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
+        return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : reactivePwrSetPointEnabled_;
       } else {
         return reactivePwrSetPointEnabledBuilder_.getMessage();
       }
@@ -2000,9 +2073,9 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+     * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
      */
-    public Builder setReactivePwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder setReactivePwrSetPointEnabled(openfmb.commonmodule.StatusSPS value) {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -2020,10 +2093,10 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+     * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
      */
     public Builder setReactivePwrSetPointEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.StatusSPS.Builder builderForValue) {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
         reactivePwrSetPointEnabled_ = builderForValue.build();
         onChanged();
@@ -2038,13 +2111,13 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+     * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
      */
-    public Builder mergeReactivePwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeReactivePwrSetPointEnabled(openfmb.commonmodule.StatusSPS value) {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
         if (reactivePwrSetPointEnabled_ != null) {
           reactivePwrSetPointEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(reactivePwrSetPointEnabled_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.StatusSPS.newBuilder(reactivePwrSetPointEnabled_).mergeFrom(value).buildPartial();
         } else {
           reactivePwrSetPointEnabled_ = value;
         }
@@ -2060,7 +2133,7 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+     * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
      */
     public Builder clearReactivePwrSetPointEnabled() {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
@@ -2078,9 +2151,9 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+     * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getReactivePwrSetPointEnabledBuilder() {
+    public openfmb.commonmodule.StatusSPS.Builder getReactivePwrSetPointEnabledBuilder() {
       
       onChanged();
       return getReactivePwrSetPointEnabledFieldBuilder().getBuilder();
@@ -2090,14 +2163,14 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+     * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
+    public openfmb.commonmodule.StatusSPSOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
       if (reactivePwrSetPointEnabledBuilder_ != null) {
         return reactivePwrSetPointEnabledBuilder_.getMessageOrBuilder();
       } else {
         return reactivePwrSetPointEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
+            openfmb.commonmodule.StatusSPS.getDefaultInstance() : reactivePwrSetPointEnabled_;
       }
     }
     /**
@@ -2105,14 +2178,14 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+     * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 6;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> 
         getReactivePwrSetPointEnabledFieldBuilder() {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
         reactivePwrSetPointEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder>(
                 getReactivePwrSetPointEnabled(),
                 getParentForChildren(),
                 isClean());
@@ -2121,15 +2194,16 @@ private static final long serialVersionUID = 0L;
       return reactivePwrSetPointEnabledBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC realPwrSetPointEnabled_;
+    private openfmb.commonmodule.StatusSPS realPwrSetPointEnabled_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> realPwrSetPointEnabledBuilder_;
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> realPwrSetPointEnabledBuilder_;
     /**
      * <pre>
      * Enable real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+     * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
+     * @return Whether the realPwrSetPointEnabled field is set.
      */
     public boolean hasRealPwrSetPointEnabled() {
       return realPwrSetPointEnabledBuilder_ != null || realPwrSetPointEnabled_ != null;
@@ -2139,11 +2213,12 @@ private static final long serialVersionUID = 0L;
      * Enable real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+     * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
+     * @return The realPwrSetPointEnabled.
      */
-    public openfmb.commonmodule.ControlDPC getRealPwrSetPointEnabled() {
+    public openfmb.commonmodule.StatusSPS getRealPwrSetPointEnabled() {
       if (realPwrSetPointEnabledBuilder_ == null) {
-        return realPwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : realPwrSetPointEnabled_;
+        return realPwrSetPointEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : realPwrSetPointEnabled_;
       } else {
         return realPwrSetPointEnabledBuilder_.getMessage();
       }
@@ -2153,9 +2228,9 @@ private static final long serialVersionUID = 0L;
      * Enable real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+     * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
      */
-    public Builder setRealPwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder setRealPwrSetPointEnabled(openfmb.commonmodule.StatusSPS value) {
       if (realPwrSetPointEnabledBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -2173,10 +2248,10 @@ private static final long serialVersionUID = 0L;
      * Enable real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+     * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
      */
     public Builder setRealPwrSetPointEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.StatusSPS.Builder builderForValue) {
       if (realPwrSetPointEnabledBuilder_ == null) {
         realPwrSetPointEnabled_ = builderForValue.build();
         onChanged();
@@ -2191,13 +2266,13 @@ private static final long serialVersionUID = 0L;
      * Enable real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+     * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
      */
-    public Builder mergeRealPwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeRealPwrSetPointEnabled(openfmb.commonmodule.StatusSPS value) {
       if (realPwrSetPointEnabledBuilder_ == null) {
         if (realPwrSetPointEnabled_ != null) {
           realPwrSetPointEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(realPwrSetPointEnabled_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.StatusSPS.newBuilder(realPwrSetPointEnabled_).mergeFrom(value).buildPartial();
         } else {
           realPwrSetPointEnabled_ = value;
         }
@@ -2213,7 +2288,7 @@ private static final long serialVersionUID = 0L;
      * Enable real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+     * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
      */
     public Builder clearRealPwrSetPointEnabled() {
       if (realPwrSetPointEnabledBuilder_ == null) {
@@ -2231,9 +2306,9 @@ private static final long serialVersionUID = 0L;
      * Enable real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+     * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getRealPwrSetPointEnabledBuilder() {
+    public openfmb.commonmodule.StatusSPS.Builder getRealPwrSetPointEnabledBuilder() {
       
       onChanged();
       return getRealPwrSetPointEnabledFieldBuilder().getBuilder();
@@ -2243,14 +2318,14 @@ private static final long serialVersionUID = 0L;
      * Enable real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+     * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getRealPwrSetPointEnabledOrBuilder() {
+    public openfmb.commonmodule.StatusSPSOrBuilder getRealPwrSetPointEnabledOrBuilder() {
       if (realPwrSetPointEnabledBuilder_ != null) {
         return realPwrSetPointEnabledBuilder_.getMessageOrBuilder();
       } else {
         return realPwrSetPointEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : realPwrSetPointEnabled_;
+            openfmb.commonmodule.StatusSPS.getDefaultInstance() : realPwrSetPointEnabled_;
       }
     }
     /**
@@ -2258,14 +2333,14 @@ private static final long serialVersionUID = 0L;
      * Enable real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+     * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 7;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> 
         getRealPwrSetPointEnabledFieldBuilder() {
       if (realPwrSetPointEnabledBuilder_ == null) {
         realPwrSetPointEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder>(
                 getRealPwrSetPointEnabled(),
                 getParentForChildren(),
                 isClean());
@@ -2283,6 +2358,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
+     * @return Whether the state field is set.
      */
     public boolean hasState() {
       return stateBuilder_ != null || state_ != null;
@@ -2293,6 +2369,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
+     * @return The state.
      */
     public openfmb.commonmodule.Optional_StateKind getState() {
       if (stateBuilder_ == null) {
@@ -2427,15 +2504,16 @@ private static final long serialVersionUID = 0L;
       return stateBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC syncBackToGrid_;
+    private openfmb.commonmodule.StatusSPS syncBackToGrid_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> syncBackToGridBuilder_;
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> syncBackToGridBuilder_;
     /**
      * <pre>
      * Synchronize back to grid
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+     * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
+     * @return Whether the syncBackToGrid field is set.
      */
     public boolean hasSyncBackToGrid() {
       return syncBackToGridBuilder_ != null || syncBackToGrid_ != null;
@@ -2445,11 +2523,12 @@ private static final long serialVersionUID = 0L;
      * Synchronize back to grid
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+     * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
+     * @return The syncBackToGrid.
      */
-    public openfmb.commonmodule.ControlDPC getSyncBackToGrid() {
+    public openfmb.commonmodule.StatusSPS getSyncBackToGrid() {
       if (syncBackToGridBuilder_ == null) {
-        return syncBackToGrid_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : syncBackToGrid_;
+        return syncBackToGrid_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : syncBackToGrid_;
       } else {
         return syncBackToGridBuilder_.getMessage();
       }
@@ -2459,9 +2538,9 @@ private static final long serialVersionUID = 0L;
      * Synchronize back to grid
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+     * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
      */
-    public Builder setSyncBackToGrid(openfmb.commonmodule.ControlDPC value) {
+    public Builder setSyncBackToGrid(openfmb.commonmodule.StatusSPS value) {
       if (syncBackToGridBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -2479,10 +2558,10 @@ private static final long serialVersionUID = 0L;
      * Synchronize back to grid
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+     * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
      */
     public Builder setSyncBackToGrid(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.StatusSPS.Builder builderForValue) {
       if (syncBackToGridBuilder_ == null) {
         syncBackToGrid_ = builderForValue.build();
         onChanged();
@@ -2497,13 +2576,13 @@ private static final long serialVersionUID = 0L;
      * Synchronize back to grid
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+     * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
      */
-    public Builder mergeSyncBackToGrid(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeSyncBackToGrid(openfmb.commonmodule.StatusSPS value) {
       if (syncBackToGridBuilder_ == null) {
         if (syncBackToGrid_ != null) {
           syncBackToGrid_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(syncBackToGrid_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.StatusSPS.newBuilder(syncBackToGrid_).mergeFrom(value).buildPartial();
         } else {
           syncBackToGrid_ = value;
         }
@@ -2519,7 +2598,7 @@ private static final long serialVersionUID = 0L;
      * Synchronize back to grid
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+     * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
      */
     public Builder clearSyncBackToGrid() {
       if (syncBackToGridBuilder_ == null) {
@@ -2537,9 +2616,9 @@ private static final long serialVersionUID = 0L;
      * Synchronize back to grid
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+     * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getSyncBackToGridBuilder() {
+    public openfmb.commonmodule.StatusSPS.Builder getSyncBackToGridBuilder() {
       
       onChanged();
       return getSyncBackToGridFieldBuilder().getBuilder();
@@ -2549,14 +2628,14 @@ private static final long serialVersionUID = 0L;
      * Synchronize back to grid
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+     * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getSyncBackToGridOrBuilder() {
+    public openfmb.commonmodule.StatusSPSOrBuilder getSyncBackToGridOrBuilder() {
       if (syncBackToGridBuilder_ != null) {
         return syncBackToGridBuilder_.getMessageOrBuilder();
       } else {
         return syncBackToGrid_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : syncBackToGrid_;
+            openfmb.commonmodule.StatusSPS.getDefaultInstance() : syncBackToGrid_;
       }
     }
     /**
@@ -2564,14 +2643,14 @@ private static final long serialVersionUID = 0L;
      * Synchronize back to grid
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC syncBackToGrid = 9;</code>
+     * <code>.commonmodule.StatusSPS syncBackToGrid = 9;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> 
         getSyncBackToGridFieldBuilder() {
       if (syncBackToGridBuilder_ == null) {
         syncBackToGridBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder>(
                 getSyncBackToGrid(),
                 getParentForChildren(),
                 isClean());
@@ -2580,15 +2659,16 @@ private static final long serialVersionUID = 0L;
       return syncBackToGridBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC transToIslndOnGridLossEnabled_;
+    private openfmb.commonmodule.StatusSPS transToIslndOnGridLossEnabled_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> transToIslndOnGridLossEnabledBuilder_;
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> transToIslndOnGridLossEnabledBuilder_;
     /**
      * <pre>
      * Transition to island on grid loss enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+     * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
+     * @return Whether the transToIslndOnGridLossEnabled field is set.
      */
     public boolean hasTransToIslndOnGridLossEnabled() {
       return transToIslndOnGridLossEnabledBuilder_ != null || transToIslndOnGridLossEnabled_ != null;
@@ -2598,11 +2678,12 @@ private static final long serialVersionUID = 0L;
      * Transition to island on grid loss enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+     * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
+     * @return The transToIslndOnGridLossEnabled.
      */
-    public openfmb.commonmodule.ControlDPC getTransToIslndOnGridLossEnabled() {
+    public openfmb.commonmodule.StatusSPS getTransToIslndOnGridLossEnabled() {
       if (transToIslndOnGridLossEnabledBuilder_ == null) {
-        return transToIslndOnGridLossEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : transToIslndOnGridLossEnabled_;
+        return transToIslndOnGridLossEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : transToIslndOnGridLossEnabled_;
       } else {
         return transToIslndOnGridLossEnabledBuilder_.getMessage();
       }
@@ -2612,9 +2693,9 @@ private static final long serialVersionUID = 0L;
      * Transition to island on grid loss enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+     * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
      */
-    public Builder setTransToIslndOnGridLossEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder setTransToIslndOnGridLossEnabled(openfmb.commonmodule.StatusSPS value) {
       if (transToIslndOnGridLossEnabledBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -2632,10 +2713,10 @@ private static final long serialVersionUID = 0L;
      * Transition to island on grid loss enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+     * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
      */
     public Builder setTransToIslndOnGridLossEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.StatusSPS.Builder builderForValue) {
       if (transToIslndOnGridLossEnabledBuilder_ == null) {
         transToIslndOnGridLossEnabled_ = builderForValue.build();
         onChanged();
@@ -2650,13 +2731,13 @@ private static final long serialVersionUID = 0L;
      * Transition to island on grid loss enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+     * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
      */
-    public Builder mergeTransToIslndOnGridLossEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeTransToIslndOnGridLossEnabled(openfmb.commonmodule.StatusSPS value) {
       if (transToIslndOnGridLossEnabledBuilder_ == null) {
         if (transToIslndOnGridLossEnabled_ != null) {
           transToIslndOnGridLossEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(transToIslndOnGridLossEnabled_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.StatusSPS.newBuilder(transToIslndOnGridLossEnabled_).mergeFrom(value).buildPartial();
         } else {
           transToIslndOnGridLossEnabled_ = value;
         }
@@ -2672,7 +2753,7 @@ private static final long serialVersionUID = 0L;
      * Transition to island on grid loss enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+     * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
      */
     public Builder clearTransToIslndOnGridLossEnabled() {
       if (transToIslndOnGridLossEnabledBuilder_ == null) {
@@ -2690,9 +2771,9 @@ private static final long serialVersionUID = 0L;
      * Transition to island on grid loss enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+     * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getTransToIslndOnGridLossEnabledBuilder() {
+    public openfmb.commonmodule.StatusSPS.Builder getTransToIslndOnGridLossEnabledBuilder() {
       
       onChanged();
       return getTransToIslndOnGridLossEnabledFieldBuilder().getBuilder();
@@ -2702,14 +2783,14 @@ private static final long serialVersionUID = 0L;
      * Transition to island on grid loss enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+     * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getTransToIslndOnGridLossEnabledOrBuilder() {
+    public openfmb.commonmodule.StatusSPSOrBuilder getTransToIslndOnGridLossEnabledOrBuilder() {
       if (transToIslndOnGridLossEnabledBuilder_ != null) {
         return transToIslndOnGridLossEnabledBuilder_.getMessageOrBuilder();
       } else {
         return transToIslndOnGridLossEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : transToIslndOnGridLossEnabled_;
+            openfmb.commonmodule.StatusSPS.getDefaultInstance() : transToIslndOnGridLossEnabled_;
       }
     }
     /**
@@ -2717,14 +2798,14 @@ private static final long serialVersionUID = 0L;
      * Transition to island on grid loss enable
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC transToIslndOnGridLossEnabled = 10;</code>
+     * <code>.commonmodule.StatusSPS transToIslndOnGridLossEnabled = 10;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> 
         getTransToIslndOnGridLossEnabledFieldBuilder() {
       if (transToIslndOnGridLossEnabledBuilder_ == null) {
         transToIslndOnGridLossEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder>(
                 getTransToIslndOnGridLossEnabled(),
                 getParentForChildren(),
                 isClean());
@@ -2733,15 +2814,16 @@ private static final long serialVersionUID = 0L;
       return transToIslndOnGridLossEnabledBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC voltageSetPointEnabled_;
+    private openfmb.commonmodule.StatusSPS voltageSetPointEnabled_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> voltageSetPointEnabledBuilder_;
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> voltageSetPointEnabledBuilder_;
     /**
      * <pre>
      * Enable voltage set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+     * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
+     * @return Whether the voltageSetPointEnabled field is set.
      */
     public boolean hasVoltageSetPointEnabled() {
       return voltageSetPointEnabledBuilder_ != null || voltageSetPointEnabled_ != null;
@@ -2751,11 +2833,12 @@ private static final long serialVersionUID = 0L;
      * Enable voltage set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+     * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
+     * @return The voltageSetPointEnabled.
      */
-    public openfmb.commonmodule.ControlDPC getVoltageSetPointEnabled() {
+    public openfmb.commonmodule.StatusSPS getVoltageSetPointEnabled() {
       if (voltageSetPointEnabledBuilder_ == null) {
-        return voltageSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : voltageSetPointEnabled_;
+        return voltageSetPointEnabled_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : voltageSetPointEnabled_;
       } else {
         return voltageSetPointEnabledBuilder_.getMessage();
       }
@@ -2765,9 +2848,9 @@ private static final long serialVersionUID = 0L;
      * Enable voltage set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+     * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
      */
-    public Builder setVoltageSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder setVoltageSetPointEnabled(openfmb.commonmodule.StatusSPS value) {
       if (voltageSetPointEnabledBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -2785,10 +2868,10 @@ private static final long serialVersionUID = 0L;
      * Enable voltage set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+     * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
      */
     public Builder setVoltageSetPointEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.StatusSPS.Builder builderForValue) {
       if (voltageSetPointEnabledBuilder_ == null) {
         voltageSetPointEnabled_ = builderForValue.build();
         onChanged();
@@ -2803,13 +2886,13 @@ private static final long serialVersionUID = 0L;
      * Enable voltage set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+     * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
      */
-    public Builder mergeVoltageSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeVoltageSetPointEnabled(openfmb.commonmodule.StatusSPS value) {
       if (voltageSetPointEnabledBuilder_ == null) {
         if (voltageSetPointEnabled_ != null) {
           voltageSetPointEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(voltageSetPointEnabled_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.StatusSPS.newBuilder(voltageSetPointEnabled_).mergeFrom(value).buildPartial();
         } else {
           voltageSetPointEnabled_ = value;
         }
@@ -2825,7 +2908,7 @@ private static final long serialVersionUID = 0L;
      * Enable voltage set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+     * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
      */
     public Builder clearVoltageSetPointEnabled() {
       if (voltageSetPointEnabledBuilder_ == null) {
@@ -2843,9 +2926,9 @@ private static final long serialVersionUID = 0L;
      * Enable voltage set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+     * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getVoltageSetPointEnabledBuilder() {
+    public openfmb.commonmodule.StatusSPS.Builder getVoltageSetPointEnabledBuilder() {
       
       onChanged();
       return getVoltageSetPointEnabledFieldBuilder().getBuilder();
@@ -2855,14 +2938,14 @@ private static final long serialVersionUID = 0L;
      * Enable voltage set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+     * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getVoltageSetPointEnabledOrBuilder() {
+    public openfmb.commonmodule.StatusSPSOrBuilder getVoltageSetPointEnabledOrBuilder() {
       if (voltageSetPointEnabledBuilder_ != null) {
         return voltageSetPointEnabledBuilder_.getMessageOrBuilder();
       } else {
         return voltageSetPointEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : voltageSetPointEnabled_;
+            openfmb.commonmodule.StatusSPS.getDefaultInstance() : voltageSetPointEnabled_;
       }
     }
     /**
@@ -2870,14 +2953,14 @@ private static final long serialVersionUID = 0L;
      * Enable voltage set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 11;</code>
+     * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 11;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> 
         getVoltageSetPointEnabledFieldBuilder() {
       if (voltageSetPointEnabledBuilder_ == null) {
         voltageSetPointEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder>(
                 getVoltageSetPointEnabled(),
                 getParentForChildren(),
                 isClean());

@@ -15,7 +15,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ControlTimestamp}
  */
-public  final class ControlTimestamp extends
+public final class ControlTimestamp extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ControlTimestamp)
     ControlTimestampOrBuilder {
@@ -25,6 +25,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ControlTimestamp() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ControlTimestamp();
   }
 
   @java.lang.Override
@@ -40,7 +47,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -51,14 +57,14 @@ private static final long serialVersionUID = 0L;
           case 0:
             done = true;
             break;
-          case 8: {
-
-            fraction_ = input.readUInt32();
-            break;
-          }
           case 16: {
 
             seconds_ = input.readUInt64();
+            break;
+          }
+          case 24: {
+
+            nanoseconds_ = input.readUInt32();
             break;
           }
           default: {
@@ -93,20 +99,6 @@ private static final long serialVersionUID = 0L;
             openfmb.commonmodule.ControlTimestamp.class, openfmb.commonmodule.ControlTimestamp.Builder.class);
   }
 
-  public static final int FRACTION_FIELD_NUMBER = 1;
-  private int fraction_;
-  /**
-   * <pre>
-   * Fractional of the current second when the value of time stamp has been determined. It shall be
-   * calculated as (SUM from i=0 to 31 of bi*2**-(i+1)).
-   * </pre>
-   *
-   * <code>uint32 fraction = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public int getFraction() {
-    return fraction_;
-  }
-
   public static final int SECONDS_FIELD_NUMBER = 2;
   private long seconds_;
   /**
@@ -115,9 +107,26 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>uint64 seconds = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The seconds.
    */
+  @java.lang.Override
   public long getSeconds() {
     return seconds_;
+  }
+
+  public static final int NANOSECONDS_FIELD_NUMBER = 3;
+  private int nanoseconds_;
+  /**
+   * <pre>
+   * Partial (sub) second expressed in nanoseconds (10&lt;sup&gt;-9&lt;/sup&gt; second).
+   * </pre>
+   *
+   * <code>uint32 nanoseconds = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The nanoseconds.
+   */
+  @java.lang.Override
+  public int getNanoseconds() {
+    return nanoseconds_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -134,11 +143,11 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (fraction_ != 0) {
-      output.writeUInt32(1, fraction_);
-    }
     if (seconds_ != 0L) {
       output.writeUInt64(2, seconds_);
+    }
+    if (nanoseconds_ != 0) {
+      output.writeUInt32(3, nanoseconds_);
     }
     unknownFields.writeTo(output);
   }
@@ -149,13 +158,13 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (fraction_ != 0) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeUInt32Size(1, fraction_);
-    }
     if (seconds_ != 0L) {
       size += com.google.protobuf.CodedOutputStream
         .computeUInt64Size(2, seconds_);
+    }
+    if (nanoseconds_ != 0) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeUInt32Size(3, nanoseconds_);
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -172,10 +181,10 @@ private static final long serialVersionUID = 0L;
     }
     openfmb.commonmodule.ControlTimestamp other = (openfmb.commonmodule.ControlTimestamp) obj;
 
-    if (getFraction()
-        != other.getFraction()) return false;
     if (getSeconds()
         != other.getSeconds()) return false;
+    if (getNanoseconds()
+        != other.getNanoseconds()) return false;
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -187,11 +196,11 @@ private static final long serialVersionUID = 0L;
     }
     int hash = 41;
     hash = (19 * hash) + getDescriptor().hashCode();
-    hash = (37 * hash) + FRACTION_FIELD_NUMBER;
-    hash = (53 * hash) + getFraction();
     hash = (37 * hash) + SECONDS_FIELD_NUMBER;
     hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
         getSeconds());
+    hash = (37 * hash) + NANOSECONDS_FIELD_NUMBER;
+    hash = (53 * hash) + getNanoseconds();
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
     return hash;
@@ -334,9 +343,9 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      fraction_ = 0;
-
       seconds_ = 0L;
+
+      nanoseconds_ = 0;
 
       return this;
     }
@@ -364,8 +373,8 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.ControlTimestamp buildPartial() {
       openfmb.commonmodule.ControlTimestamp result = new openfmb.commonmodule.ControlTimestamp(this);
-      result.fraction_ = fraction_;
       result.seconds_ = seconds_;
+      result.nanoseconds_ = nanoseconds_;
       onBuilt();
       return result;
     }
@@ -414,11 +423,11 @@ private static final long serialVersionUID = 0L;
 
     public Builder mergeFrom(openfmb.commonmodule.ControlTimestamp other) {
       if (other == openfmb.commonmodule.ControlTimestamp.getDefaultInstance()) return this;
-      if (other.getFraction() != 0) {
-        setFraction(other.getFraction());
-      }
       if (other.getSeconds() != 0L) {
         setSeconds(other.getSeconds());
+      }
+      if (other.getNanoseconds() != 0) {
+        setNanoseconds(other.getNanoseconds());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -449,47 +458,6 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private int fraction_ ;
-    /**
-     * <pre>
-     * Fractional of the current second when the value of time stamp has been determined. It shall be
-     * calculated as (SUM from i=0 to 31 of bi*2**-(i+1)).
-     * </pre>
-     *
-     * <code>uint32 fraction = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public int getFraction() {
-      return fraction_;
-    }
-    /**
-     * <pre>
-     * Fractional of the current second when the value of time stamp has been determined. It shall be
-     * calculated as (SUM from i=0 to 31 of bi*2**-(i+1)).
-     * </pre>
-     *
-     * <code>uint32 fraction = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setFraction(int value) {
-      
-      fraction_ = value;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * Fractional of the current second when the value of time stamp has been determined. It shall be
-     * calculated as (SUM from i=0 to 31 of bi*2**-(i+1)).
-     * </pre>
-     *
-     * <code>uint32 fraction = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearFraction() {
-      
-      fraction_ = 0;
-      onChanged();
-      return this;
-    }
-
     private long seconds_ ;
     /**
      * <pre>
@@ -497,7 +465,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>uint64 seconds = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The seconds.
      */
+    @java.lang.Override
     public long getSeconds() {
       return seconds_;
     }
@@ -507,6 +477,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>uint64 seconds = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The seconds to set.
+     * @return This builder for chaining.
      */
     public Builder setSeconds(long value) {
       
@@ -520,10 +492,54 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>uint64 seconds = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearSeconds() {
       
       seconds_ = 0L;
+      onChanged();
+      return this;
+    }
+
+    private int nanoseconds_ ;
+    /**
+     * <pre>
+     * Partial (sub) second expressed in nanoseconds (10&lt;sup&gt;-9&lt;/sup&gt; second).
+     * </pre>
+     *
+     * <code>uint32 nanoseconds = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The nanoseconds.
+     */
+    @java.lang.Override
+    public int getNanoseconds() {
+      return nanoseconds_;
+    }
+    /**
+     * <pre>
+     * Partial (sub) second expressed in nanoseconds (10&lt;sup&gt;-9&lt;/sup&gt; second).
+     * </pre>
+     *
+     * <code>uint32 nanoseconds = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The nanoseconds to set.
+     * @return This builder for chaining.
+     */
+    public Builder setNanoseconds(int value) {
+      
+      nanoseconds_ = value;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Partial (sub) second expressed in nanoseconds (10&lt;sup&gt;-9&lt;/sup&gt; second).
+     * </pre>
+     *
+     * <code>uint32 nanoseconds = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
+     */
+    public Builder clearNanoseconds() {
+      
+      nanoseconds_ = 0;
       onChanged();
       return this;
     }

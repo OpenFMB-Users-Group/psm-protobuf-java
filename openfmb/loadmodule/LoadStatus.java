@@ -10,7 +10,7 @@ package openfmb.loadmodule;
  *
  * Protobuf type {@code loadmodule.LoadStatus}
  */
-public  final class LoadStatus extends
+public final class LoadStatus extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:loadmodule.LoadStatus)
     LoadStatusOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private LoadStatus() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new LoadStatus();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -60,6 +66,19 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 18: {
+            com.google.protobuf.BoolValue.Builder subBuilder = null;
+            if (isUncontrollable_ != null) {
+              subBuilder = isUncontrollable_.toBuilder();
+            }
+            isUncontrollable_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(isUncontrollable_);
+              isUncontrollable_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 26: {
             openfmb.loadmodule.LoadStatusZGLD.Builder subBuilder = null;
             if (loadStatusZGLD_ != null) {
               subBuilder = loadStatusZGLD_.toBuilder();
@@ -112,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusValue field is set.
    */
+  @java.lang.Override
   public boolean hasStatusValue() {
     return statusValue_ != null;
   }
@@ -122,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusValue.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusValue getStatusValue() {
     return statusValue_ == null ? openfmb.commonmodule.StatusValue.getDefaultInstance() : statusValue_;
   }
@@ -133,19 +156,60 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusValueOrBuilder getStatusValueOrBuilder() {
     return getStatusValue();
   }
 
-  public static final int LOADSTATUSZGLD_FIELD_NUMBER = 2;
+  public static final int ISUNCONTROLLABLE_FIELD_NUMBER = 2;
+  private com.google.protobuf.BoolValue isUncontrollable_;
+  /**
+   * <pre>
+   * True if the load is uncontrollable.
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+   * @return Whether the isUncontrollable field is set.
+   */
+  @java.lang.Override
+  public boolean hasIsUncontrollable() {
+    return isUncontrollable_ != null;
+  }
+  /**
+   * <pre>
+   * True if the load is uncontrollable.
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+   * @return The isUncontrollable.
+   */
+  @java.lang.Override
+  public com.google.protobuf.BoolValue getIsUncontrollable() {
+    return isUncontrollable_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : isUncontrollable_;
+  }
+  /**
+   * <pre>
+   * True if the load is uncontrollable.
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+   */
+  @java.lang.Override
+  public com.google.protobuf.BoolValueOrBuilder getIsUncontrollableOrBuilder() {
+    return getIsUncontrollable();
+  }
+
+  public static final int LOADSTATUSZGLD_FIELD_NUMBER = 3;
   private openfmb.loadmodule.LoadStatusZGLD loadStatusZGLD_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
+   * @return Whether the loadStatusZGLD field is set.
    */
+  @java.lang.Override
   public boolean hasLoadStatusZGLD() {
     return loadStatusZGLD_ != null;
   }
@@ -154,8 +218,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
+   * @return The loadStatusZGLD.
    */
+  @java.lang.Override
   public openfmb.loadmodule.LoadStatusZGLD getLoadStatusZGLD() {
     return loadStatusZGLD_ == null ? openfmb.loadmodule.LoadStatusZGLD.getDefaultInstance() : loadStatusZGLD_;
   }
@@ -164,8 +230,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
    */
+  @java.lang.Override
   public openfmb.loadmodule.LoadStatusZGLDOrBuilder getLoadStatusZGLDOrBuilder() {
     return getLoadStatusZGLD();
   }
@@ -187,8 +254,11 @@ private static final long serialVersionUID = 0L;
     if (statusValue_ != null) {
       output.writeMessage(1, getStatusValue());
     }
+    if (isUncontrollable_ != null) {
+      output.writeMessage(2, getIsUncontrollable());
+    }
     if (loadStatusZGLD_ != null) {
-      output.writeMessage(2, getLoadStatusZGLD());
+      output.writeMessage(3, getLoadStatusZGLD());
     }
     unknownFields.writeTo(output);
   }
@@ -203,9 +273,13 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getStatusValue());
     }
+    if (isUncontrollable_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(2, getIsUncontrollable());
+    }
     if (loadStatusZGLD_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getLoadStatusZGLD());
+        .computeMessageSize(3, getLoadStatusZGLD());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -227,6 +301,11 @@ private static final long serialVersionUID = 0L;
       if (!getStatusValue()
           .equals(other.getStatusValue())) return false;
     }
+    if (hasIsUncontrollable() != other.hasIsUncontrollable()) return false;
+    if (hasIsUncontrollable()) {
+      if (!getIsUncontrollable()
+          .equals(other.getIsUncontrollable())) return false;
+    }
     if (hasLoadStatusZGLD() != other.hasLoadStatusZGLD()) return false;
     if (hasLoadStatusZGLD()) {
       if (!getLoadStatusZGLD()
@@ -246,6 +325,10 @@ private static final long serialVersionUID = 0L;
     if (hasStatusValue()) {
       hash = (37 * hash) + STATUSVALUE_FIELD_NUMBER;
       hash = (53 * hash) + getStatusValue().hashCode();
+    }
+    if (hasIsUncontrollable()) {
+      hash = (37 * hash) + ISUNCONTROLLABLE_FIELD_NUMBER;
+      hash = (53 * hash) + getIsUncontrollable().hashCode();
     }
     if (hasLoadStatusZGLD()) {
       hash = (37 * hash) + LOADSTATUSZGLD_FIELD_NUMBER;
@@ -394,6 +477,12 @@ private static final long serialVersionUID = 0L;
         statusValue_ = null;
         statusValueBuilder_ = null;
       }
+      if (isUncontrollableBuilder_ == null) {
+        isUncontrollable_ = null;
+      } else {
+        isUncontrollable_ = null;
+        isUncontrollableBuilder_ = null;
+      }
       if (loadStatusZGLDBuilder_ == null) {
         loadStatusZGLD_ = null;
       } else {
@@ -430,6 +519,11 @@ private static final long serialVersionUID = 0L;
         result.statusValue_ = statusValue_;
       } else {
         result.statusValue_ = statusValueBuilder_.build();
+      }
+      if (isUncontrollableBuilder_ == null) {
+        result.isUncontrollable_ = isUncontrollable_;
+      } else {
+        result.isUncontrollable_ = isUncontrollableBuilder_.build();
       }
       if (loadStatusZGLDBuilder_ == null) {
         result.loadStatusZGLD_ = loadStatusZGLD_;
@@ -487,6 +581,9 @@ private static final long serialVersionUID = 0L;
       if (other.hasStatusValue()) {
         mergeStatusValue(other.getStatusValue());
       }
+      if (other.hasIsUncontrollable()) {
+        mergeIsUncontrollable(other.getIsUncontrollable());
+      }
       if (other.hasLoadStatusZGLD()) {
         mergeLoadStatusZGLD(other.getLoadStatusZGLD());
       }
@@ -528,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the statusValue field is set.
      */
     public boolean hasStatusValue() {
       return statusValueBuilder_ != null || statusValue_ != null;
@@ -538,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The statusValue.
      */
     public openfmb.commonmodule.StatusValue getStatusValue() {
       if (statusValueBuilder_ == null) {
@@ -672,6 +771,161 @@ private static final long serialVersionUID = 0L;
       return statusValueBuilder_;
     }
 
+    private com.google.protobuf.BoolValue isUncontrollable_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> isUncontrollableBuilder_;
+    /**
+     * <pre>
+     * True if the load is uncontrollable.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+     * @return Whether the isUncontrollable field is set.
+     */
+    public boolean hasIsUncontrollable() {
+      return isUncontrollableBuilder_ != null || isUncontrollable_ != null;
+    }
+    /**
+     * <pre>
+     * True if the load is uncontrollable.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+     * @return The isUncontrollable.
+     */
+    public com.google.protobuf.BoolValue getIsUncontrollable() {
+      if (isUncontrollableBuilder_ == null) {
+        return isUncontrollable_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : isUncontrollable_;
+      } else {
+        return isUncontrollableBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * True if the load is uncontrollable.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+     */
+    public Builder setIsUncontrollable(com.google.protobuf.BoolValue value) {
+      if (isUncontrollableBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        isUncontrollable_ = value;
+        onChanged();
+      } else {
+        isUncontrollableBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * True if the load is uncontrollable.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+     */
+    public Builder setIsUncontrollable(
+        com.google.protobuf.BoolValue.Builder builderForValue) {
+      if (isUncontrollableBuilder_ == null) {
+        isUncontrollable_ = builderForValue.build();
+        onChanged();
+      } else {
+        isUncontrollableBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * True if the load is uncontrollable.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+     */
+    public Builder mergeIsUncontrollable(com.google.protobuf.BoolValue value) {
+      if (isUncontrollableBuilder_ == null) {
+        if (isUncontrollable_ != null) {
+          isUncontrollable_ =
+            com.google.protobuf.BoolValue.newBuilder(isUncontrollable_).mergeFrom(value).buildPartial();
+        } else {
+          isUncontrollable_ = value;
+        }
+        onChanged();
+      } else {
+        isUncontrollableBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * True if the load is uncontrollable.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+     */
+    public Builder clearIsUncontrollable() {
+      if (isUncontrollableBuilder_ == null) {
+        isUncontrollable_ = null;
+        onChanged();
+      } else {
+        isUncontrollable_ = null;
+        isUncontrollableBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * True if the load is uncontrollable.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+     */
+    public com.google.protobuf.BoolValue.Builder getIsUncontrollableBuilder() {
+      
+      onChanged();
+      return getIsUncontrollableFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * True if the load is uncontrollable.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+     */
+    public com.google.protobuf.BoolValueOrBuilder getIsUncontrollableOrBuilder() {
+      if (isUncontrollableBuilder_ != null) {
+        return isUncontrollableBuilder_.getMessageOrBuilder();
+      } else {
+        return isUncontrollable_ == null ?
+            com.google.protobuf.BoolValue.getDefaultInstance() : isUncontrollable_;
+      }
+    }
+    /**
+     * <pre>
+     * True if the load is uncontrollable.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue isUncontrollable = 2;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> 
+        getIsUncontrollableFieldBuilder() {
+      if (isUncontrollableBuilder_ == null) {
+        isUncontrollableBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder>(
+                getIsUncontrollable(),
+                getParentForChildren(),
+                isClean());
+        isUncontrollable_ = null;
+      }
+      return isUncontrollableBuilder_;
+    }
+
     private openfmb.loadmodule.LoadStatusZGLD loadStatusZGLD_;
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.loadmodule.LoadStatusZGLD, openfmb.loadmodule.LoadStatusZGLD.Builder, openfmb.loadmodule.LoadStatusZGLDOrBuilder> loadStatusZGLDBuilder_;
@@ -680,7 +934,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
+     * @return Whether the loadStatusZGLD field is set.
      */
     public boolean hasLoadStatusZGLD() {
       return loadStatusZGLDBuilder_ != null || loadStatusZGLD_ != null;
@@ -690,7 +945,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
+     * @return The loadStatusZGLD.
      */
     public openfmb.loadmodule.LoadStatusZGLD getLoadStatusZGLD() {
       if (loadStatusZGLDBuilder_ == null) {
@@ -704,7 +960,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
      */
     public Builder setLoadStatusZGLD(openfmb.loadmodule.LoadStatusZGLD value) {
       if (loadStatusZGLDBuilder_ == null) {
@@ -724,7 +980,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
      */
     public Builder setLoadStatusZGLD(
         openfmb.loadmodule.LoadStatusZGLD.Builder builderForValue) {
@@ -742,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
      */
     public Builder mergeLoadStatusZGLD(openfmb.loadmodule.LoadStatusZGLD value) {
       if (loadStatusZGLDBuilder_ == null) {
@@ -764,7 +1020,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
      */
     public Builder clearLoadStatusZGLD() {
       if (loadStatusZGLDBuilder_ == null) {
@@ -782,7 +1038,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
      */
     public openfmb.loadmodule.LoadStatusZGLD.Builder getLoadStatusZGLDBuilder() {
       
@@ -794,7 +1050,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
      */
     public openfmb.loadmodule.LoadStatusZGLDOrBuilder getLoadStatusZGLDOrBuilder() {
       if (loadStatusZGLDBuilder_ != null) {
@@ -809,7 +1065,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadStatusZGLD loadStatusZGLD = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.loadmodule.LoadStatusZGLD, openfmb.loadmodule.LoadStatusZGLD.Builder, openfmb.loadmodule.LoadStatusZGLDOrBuilder> 

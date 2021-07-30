@@ -10,7 +10,7 @@ package openfmb.regulatormodule;
  *
  * Protobuf type {@code regulatormodule.RegulatorEventAndStatusANCR}
  */
-public  final class RegulatorEventAndStatusANCR extends
+public final class RegulatorEventAndStatusANCR extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:regulatormodule.RegulatorEventAndStatusANCR)
     RegulatorEventAndStatusANCROrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private RegulatorEventAndStatusANCR() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new RegulatorEventAndStatusANCR();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -73,11 +79,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 26: {
-            openfmb.regulatormodule.RegulatorEventAndStatusPoint.Builder subBuilder = null;
+            openfmb.regulatormodule.RegulatorEventAndStatusATCC.Builder subBuilder = null;
             if (pointStatus_ != null) {
               subBuilder = pointStatus_.toBuilder();
             }
-            pointStatus_ = input.readMessage(openfmb.regulatormodule.RegulatorEventAndStatusPoint.parser(), extensionRegistry);
+            pointStatus_ = input.readMessage(openfmb.regulatormodule.RegulatorEventAndStatusATCC.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(pointStatus_);
               pointStatus_ = subBuilder.buildPartial();
@@ -125,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ != null;
   }
@@ -135,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ == null ? openfmb.commonmodule.LogicalNodeForEventAndStatus.getDefaultInstance() : logicalNodeForEventAndStatus_;
   }
@@ -146,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatusOrBuilder getLogicalNodeForEventAndStatusOrBuilder() {
     return getLogicalNodeForEventAndStatus();
   }
@@ -158,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return Whether the dynamicTest field is set.
    */
+  @java.lang.Override
   public boolean hasDynamicTest() {
     return dynamicTest_ != null;
   }
@@ -168,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return The dynamicTest.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest() {
     return dynamicTest_ == null ? openfmb.commonmodule.ENS_DynamicTestKind.getDefaultInstance() : dynamicTest_;
   }
@@ -179,19 +194,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENS_DynamicTestKindOrBuilder getDynamicTestOrBuilder() {
     return getDynamicTest();
   }
 
   public static final int POINTSTATUS_FIELD_NUMBER = 3;
-  private openfmb.regulatormodule.RegulatorEventAndStatusPoint pointStatus_;
+  private openfmb.regulatormodule.RegulatorEventAndStatusATCC pointStatus_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
+   * @return Whether the pointStatus field is set.
    */
+  @java.lang.Override
   public boolean hasPointStatus() {
     return pointStatus_ != null;
   }
@@ -200,19 +218,22 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
+   * @return The pointStatus.
    */
-  public openfmb.regulatormodule.RegulatorEventAndStatusPoint getPointStatus() {
-    return pointStatus_ == null ? openfmb.regulatormodule.RegulatorEventAndStatusPoint.getDefaultInstance() : pointStatus_;
+  @java.lang.Override
+  public openfmb.regulatormodule.RegulatorEventAndStatusATCC getPointStatus() {
+    return pointStatus_ == null ? openfmb.regulatormodule.RegulatorEventAndStatusATCC.getDefaultInstance() : pointStatus_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
    */
-  public openfmb.regulatormodule.RegulatorEventAndStatusPointOrBuilder getPointStatusOrBuilder() {
+  @java.lang.Override
+  public openfmb.regulatormodule.RegulatorEventAndStatusATCCOrBuilder getPointStatusOrBuilder() {
     return getPointStatus();
   }
 
@@ -604,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNodeForEventAndStatus field is set.
      */
     public boolean hasLogicalNodeForEventAndStatus() {
       return logicalNodeForEventAndStatusBuilder_ != null || logicalNodeForEventAndStatus_ != null;
@@ -614,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNodeForEventAndStatus.
      */
     public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
       if (logicalNodeForEventAndStatusBuilder_ == null) {
@@ -757,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+     * @return Whether the dynamicTest field is set.
      */
     public boolean hasDynamicTest() {
       return dynamicTestBuilder_ != null || dynamicTest_ != null;
@@ -767,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+     * @return The dynamicTest.
      */
     public openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest() {
       if (dynamicTestBuilder_ == null) {
@@ -901,15 +926,16 @@ private static final long serialVersionUID = 0L;
       return dynamicTestBuilder_;
     }
 
-    private openfmb.regulatormodule.RegulatorEventAndStatusPoint pointStatus_;
+    private openfmb.regulatormodule.RegulatorEventAndStatusATCC pointStatus_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.regulatormodule.RegulatorEventAndStatusPoint, openfmb.regulatormodule.RegulatorEventAndStatusPoint.Builder, openfmb.regulatormodule.RegulatorEventAndStatusPointOrBuilder> pointStatusBuilder_;
+        openfmb.regulatormodule.RegulatorEventAndStatusATCC, openfmb.regulatormodule.RegulatorEventAndStatusATCC.Builder, openfmb.regulatormodule.RegulatorEventAndStatusATCCOrBuilder> pointStatusBuilder_;
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
+     * @return Whether the pointStatus field is set.
      */
     public boolean hasPointStatus() {
       return pointStatusBuilder_ != null || pointStatus_ != null;
@@ -919,11 +945,12 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
+     * @return The pointStatus.
      */
-    public openfmb.regulatormodule.RegulatorEventAndStatusPoint getPointStatus() {
+    public openfmb.regulatormodule.RegulatorEventAndStatusATCC getPointStatus() {
       if (pointStatusBuilder_ == null) {
-        return pointStatus_ == null ? openfmb.regulatormodule.RegulatorEventAndStatusPoint.getDefaultInstance() : pointStatus_;
+        return pointStatus_ == null ? openfmb.regulatormodule.RegulatorEventAndStatusATCC.getDefaultInstance() : pointStatus_;
       } else {
         return pointStatusBuilder_.getMessage();
       }
@@ -933,9 +960,9 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
      */
-    public Builder setPointStatus(openfmb.regulatormodule.RegulatorEventAndStatusPoint value) {
+    public Builder setPointStatus(openfmb.regulatormodule.RegulatorEventAndStatusATCC value) {
       if (pointStatusBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -953,10 +980,10 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
      */
     public Builder setPointStatus(
-        openfmb.regulatormodule.RegulatorEventAndStatusPoint.Builder builderForValue) {
+        openfmb.regulatormodule.RegulatorEventAndStatusATCC.Builder builderForValue) {
       if (pointStatusBuilder_ == null) {
         pointStatus_ = builderForValue.build();
         onChanged();
@@ -971,13 +998,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
      */
-    public Builder mergePointStatus(openfmb.regulatormodule.RegulatorEventAndStatusPoint value) {
+    public Builder mergePointStatus(openfmb.regulatormodule.RegulatorEventAndStatusATCC value) {
       if (pointStatusBuilder_ == null) {
         if (pointStatus_ != null) {
           pointStatus_ =
-            openfmb.regulatormodule.RegulatorEventAndStatusPoint.newBuilder(pointStatus_).mergeFrom(value).buildPartial();
+            openfmb.regulatormodule.RegulatorEventAndStatusATCC.newBuilder(pointStatus_).mergeFrom(value).buildPartial();
         } else {
           pointStatus_ = value;
         }
@@ -993,7 +1020,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
      */
     public Builder clearPointStatus() {
       if (pointStatusBuilder_ == null) {
@@ -1011,9 +1038,9 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
      */
-    public openfmb.regulatormodule.RegulatorEventAndStatusPoint.Builder getPointStatusBuilder() {
+    public openfmb.regulatormodule.RegulatorEventAndStatusATCC.Builder getPointStatusBuilder() {
       
       onChanged();
       return getPointStatusFieldBuilder().getBuilder();
@@ -1023,14 +1050,14 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
      */
-    public openfmb.regulatormodule.RegulatorEventAndStatusPointOrBuilder getPointStatusOrBuilder() {
+    public openfmb.regulatormodule.RegulatorEventAndStatusATCCOrBuilder getPointStatusOrBuilder() {
       if (pointStatusBuilder_ != null) {
         return pointStatusBuilder_.getMessageOrBuilder();
       } else {
         return pointStatus_ == null ?
-            openfmb.regulatormodule.RegulatorEventAndStatusPoint.getDefaultInstance() : pointStatus_;
+            openfmb.regulatormodule.RegulatorEventAndStatusATCC.getDefaultInstance() : pointStatus_;
       }
     }
     /**
@@ -1038,14 +1065,14 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.regulatormodule.RegulatorEventAndStatusPoint, openfmb.regulatormodule.RegulatorEventAndStatusPoint.Builder, openfmb.regulatormodule.RegulatorEventAndStatusPointOrBuilder> 
+        openfmb.regulatormodule.RegulatorEventAndStatusATCC, openfmb.regulatormodule.RegulatorEventAndStatusATCC.Builder, openfmb.regulatormodule.RegulatorEventAndStatusATCCOrBuilder> 
         getPointStatusFieldBuilder() {
       if (pointStatusBuilder_ == null) {
         pointStatusBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.regulatormodule.RegulatorEventAndStatusPoint, openfmb.regulatormodule.RegulatorEventAndStatusPoint.Builder, openfmb.regulatormodule.RegulatorEventAndStatusPointOrBuilder>(
+            openfmb.regulatormodule.RegulatorEventAndStatusATCC, openfmb.regulatormodule.RegulatorEventAndStatusATCC.Builder, openfmb.regulatormodule.RegulatorEventAndStatusATCCOrBuilder>(
                 getPointStatus(),
                 getParentForChildren(),
                 isClean());

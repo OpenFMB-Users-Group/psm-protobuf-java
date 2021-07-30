@@ -10,7 +10,7 @@ package openfmb.loadmodule;
  *
  * Protobuf type {@code loadmodule.LoadPoint}
  */
-public  final class LoadPoint extends
+public final class LoadPoint extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:loadmodule.LoadPoint)
     LoadPointOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private LoadPoint() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new LoadPoint();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -60,11 +66,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 18: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
             if (reactivePwrSetPointEnabled_ != null) {
               subBuilder = reactivePwrSetPointEnabled_.toBuilder();
             }
-            reactivePwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            reactivePwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(reactivePwrSetPointEnabled_);
               reactivePwrSetPointEnabled_ = subBuilder.buildPartial();
@@ -73,11 +79,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 26: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
             if (realPwrSetPointEnabled_ != null) {
               subBuilder = realPwrSetPointEnabled_.toBuilder();
             }
-            realPwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            realPwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(realPwrSetPointEnabled_);
               realPwrSetPointEnabled_ = subBuilder.buildPartial();
@@ -86,11 +92,11 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 34: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
+            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
             if (reset_ != null) {
               subBuilder = reset_.toBuilder();
             }
-            reset_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
+            reset_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
             if (subBuilder != null) {
               subBuilder.mergeFrom(reset_);
               reset_ = subBuilder.buildPartial();
@@ -164,7 +170,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 1;</code>
+   * @return Whether the rampRates field is set.
    */
+  @java.lang.Override
   public boolean hasRampRates() {
     return rampRates_ != null;
   }
@@ -174,7 +182,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 1;</code>
+   * @return The rampRates.
    */
+  @java.lang.Override
   public openfmb.commonmodule.RampRate getRampRates() {
     return rampRates_ == null ? openfmb.commonmodule.RampRate.getDefaultInstance() : rampRates_;
   }
@@ -185,19 +195,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.RampRate rampRates = 1;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder() {
     return getRampRates();
   }
 
   public static final int REACTIVEPWRSETPOINTENABLED_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.ControlDPC reactivePwrSetPointEnabled_;
+  private openfmb.commonmodule.ControlSPC reactivePwrSetPointEnabled_;
   /**
    * <pre>
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
+   * @return Whether the reactivePwrSetPointEnabled field is set.
    */
+  @java.lang.Override
   public boolean hasReactivePwrSetPointEnabled() {
     return reactivePwrSetPointEnabled_ != null;
   }
@@ -206,31 +219,36 @@ private static final long serialVersionUID = 0L;
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
+   * @return The reactivePwrSetPointEnabled.
    */
-  public openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled() {
-    return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPC getReactivePwrSetPointEnabled() {
+    return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
   }
   /**
    * <pre>
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPCOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
     return getReactivePwrSetPointEnabled();
   }
 
   public static final int REALPWRSETPOINTENABLED_FIELD_NUMBER = 3;
-  private openfmb.commonmodule.ControlDPC realPwrSetPointEnabled_;
+  private openfmb.commonmodule.ControlSPC realPwrSetPointEnabled_;
   /**
    * <pre>
    * Enable joint real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
+   * @return Whether the realPwrSetPointEnabled field is set.
    */
+  @java.lang.Override
   public boolean hasRealPwrSetPointEnabled() {
     return realPwrSetPointEnabled_ != null;
   }
@@ -239,31 +257,36 @@ private static final long serialVersionUID = 0L;
    * Enable joint real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
+   * @return The realPwrSetPointEnabled.
    */
-  public openfmb.commonmodule.ControlDPC getRealPwrSetPointEnabled() {
-    return realPwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : realPwrSetPointEnabled_;
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPC getRealPwrSetPointEnabled() {
+    return realPwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : realPwrSetPointEnabled_;
   }
   /**
    * <pre>
    * Enable joint real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getRealPwrSetPointEnabledOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPCOrBuilder getRealPwrSetPointEnabledOrBuilder() {
     return getRealPwrSetPointEnabled();
   }
 
   public static final int RESET_FIELD_NUMBER = 4;
-  private openfmb.commonmodule.ControlDPC reset_;
+  private openfmb.commonmodule.ControlSPC reset_;
   /**
    * <pre>
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 4;</code>
+   * <code>.commonmodule.ControlSPC reset = 4;</code>
+   * @return Whether the reset field is set.
    */
+  @java.lang.Override
   public boolean hasReset() {
     return reset_ != null;
   }
@@ -272,19 +295,22 @@ private static final long serialVersionUID = 0L;
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 4;</code>
+   * <code>.commonmodule.ControlSPC reset = 4;</code>
+   * @return The reset.
    */
-  public openfmb.commonmodule.ControlDPC getReset() {
-    return reset_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reset_;
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPC getReset() {
+    return reset_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : reset_;
   }
   /**
    * <pre>
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 4;</code>
+   * <code>.commonmodule.ControlSPC reset = 4;</code>
    */
-  public openfmb.commonmodule.ControlDPCOrBuilder getResetOrBuilder() {
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPCOrBuilder getResetOrBuilder() {
     return getReset();
   }
 
@@ -296,7 +322,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 5;</code>
+   * @return Whether the state field is set.
    */
+  @java.lang.Override
   public boolean hasState() {
     return state_ != null;
   }
@@ -306,7 +334,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 5;</code>
+   * @return The state.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_StateKind getState() {
     return state_ == null ? openfmb.commonmodule.Optional_StateKind.getDefaultInstance() : state_;
   }
@@ -317,6 +347,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Optional_StateKind state = 5;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_StateKindOrBuilder getStateOrBuilder() {
     return getState();
   }
@@ -329,7 +360,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the startTime field is set.
    */
+  @java.lang.Override
   public boolean hasStartTime() {
     return startTime_ != null;
   }
@@ -339,7 +372,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The startTime.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlTimestamp getStartTime() {
     return startTime_ == null ? openfmb.commonmodule.ControlTimestamp.getDefaultInstance() : startTime_;
   }
@@ -350,6 +385,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ControlTimestamp startTime = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlTimestampOrBuilder getStartTimeOrBuilder() {
     return getStartTime();
   }
@@ -832,6 +868,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.RampRate rampRates = 1;</code>
+     * @return Whether the rampRates field is set.
      */
     public boolean hasRampRates() {
       return rampRatesBuilder_ != null || rampRates_ != null;
@@ -842,6 +879,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.RampRate rampRates = 1;</code>
+     * @return The rampRates.
      */
     public openfmb.commonmodule.RampRate getRampRates() {
       if (rampRatesBuilder_ == null) {
@@ -976,15 +1014,16 @@ private static final long serialVersionUID = 0L;
       return rampRatesBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC reactivePwrSetPointEnabled_;
+    private openfmb.commonmodule.ControlSPC reactivePwrSetPointEnabled_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> reactivePwrSetPointEnabledBuilder_;
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> reactivePwrSetPointEnabledBuilder_;
     /**
      * <pre>
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+     * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
+     * @return Whether the reactivePwrSetPointEnabled field is set.
      */
     public boolean hasReactivePwrSetPointEnabled() {
       return reactivePwrSetPointEnabledBuilder_ != null || reactivePwrSetPointEnabled_ != null;
@@ -994,11 +1033,12 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+     * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
+     * @return The reactivePwrSetPointEnabled.
      */
-    public openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled() {
+    public openfmb.commonmodule.ControlSPC getReactivePwrSetPointEnabled() {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
-        return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
+        return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
       } else {
         return reactivePwrSetPointEnabledBuilder_.getMessage();
       }
@@ -1008,9 +1048,9 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+     * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
      */
-    public Builder setReactivePwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder setReactivePwrSetPointEnabled(openfmb.commonmodule.ControlSPC value) {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -1028,10 +1068,10 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+     * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
      */
     public Builder setReactivePwrSetPointEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
         reactivePwrSetPointEnabled_ = builderForValue.build();
         onChanged();
@@ -1046,13 +1086,13 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+     * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
      */
-    public Builder mergeReactivePwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeReactivePwrSetPointEnabled(openfmb.commonmodule.ControlSPC value) {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
         if (reactivePwrSetPointEnabled_ != null) {
           reactivePwrSetPointEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(reactivePwrSetPointEnabled_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.ControlSPC.newBuilder(reactivePwrSetPointEnabled_).mergeFrom(value).buildPartial();
         } else {
           reactivePwrSetPointEnabled_ = value;
         }
@@ -1068,7 +1108,7 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+     * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
      */
     public Builder clearReactivePwrSetPointEnabled() {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
@@ -1086,9 +1126,9 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+     * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getReactivePwrSetPointEnabledBuilder() {
+    public openfmb.commonmodule.ControlSPC.Builder getReactivePwrSetPointEnabledBuilder() {
       
       onChanged();
       return getReactivePwrSetPointEnabledFieldBuilder().getBuilder();
@@ -1098,14 +1138,14 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+     * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
+    public openfmb.commonmodule.ControlSPCOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
       if (reactivePwrSetPointEnabledBuilder_ != null) {
         return reactivePwrSetPointEnabledBuilder_.getMessageOrBuilder();
       } else {
         return reactivePwrSetPointEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
+            openfmb.commonmodule.ControlSPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
       }
     }
     /**
@@ -1113,14 +1153,14 @@ private static final long serialVersionUID = 0L;
      * Enable reactive power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+     * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> 
         getReactivePwrSetPointEnabledFieldBuilder() {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
         reactivePwrSetPointEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder>(
                 getReactivePwrSetPointEnabled(),
                 getParentForChildren(),
                 isClean());
@@ -1129,15 +1169,16 @@ private static final long serialVersionUID = 0L;
       return reactivePwrSetPointEnabledBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC realPwrSetPointEnabled_;
+    private openfmb.commonmodule.ControlSPC realPwrSetPointEnabled_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> realPwrSetPointEnabledBuilder_;
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> realPwrSetPointEnabledBuilder_;
     /**
      * <pre>
      * Enable joint real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+     * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
+     * @return Whether the realPwrSetPointEnabled field is set.
      */
     public boolean hasRealPwrSetPointEnabled() {
       return realPwrSetPointEnabledBuilder_ != null || realPwrSetPointEnabled_ != null;
@@ -1147,11 +1188,12 @@ private static final long serialVersionUID = 0L;
      * Enable joint real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+     * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
+     * @return The realPwrSetPointEnabled.
      */
-    public openfmb.commonmodule.ControlDPC getRealPwrSetPointEnabled() {
+    public openfmb.commonmodule.ControlSPC getRealPwrSetPointEnabled() {
       if (realPwrSetPointEnabledBuilder_ == null) {
-        return realPwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : realPwrSetPointEnabled_;
+        return realPwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : realPwrSetPointEnabled_;
       } else {
         return realPwrSetPointEnabledBuilder_.getMessage();
       }
@@ -1161,9 +1203,9 @@ private static final long serialVersionUID = 0L;
      * Enable joint real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+     * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
      */
-    public Builder setRealPwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder setRealPwrSetPointEnabled(openfmb.commonmodule.ControlSPC value) {
       if (realPwrSetPointEnabledBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -1181,10 +1223,10 @@ private static final long serialVersionUID = 0L;
      * Enable joint real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+     * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
      */
     public Builder setRealPwrSetPointEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (realPwrSetPointEnabledBuilder_ == null) {
         realPwrSetPointEnabled_ = builderForValue.build();
         onChanged();
@@ -1199,13 +1241,13 @@ private static final long serialVersionUID = 0L;
      * Enable joint real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+     * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
      */
-    public Builder mergeRealPwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeRealPwrSetPointEnabled(openfmb.commonmodule.ControlSPC value) {
       if (realPwrSetPointEnabledBuilder_ == null) {
         if (realPwrSetPointEnabled_ != null) {
           realPwrSetPointEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(realPwrSetPointEnabled_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.ControlSPC.newBuilder(realPwrSetPointEnabled_).mergeFrom(value).buildPartial();
         } else {
           realPwrSetPointEnabled_ = value;
         }
@@ -1221,7 +1263,7 @@ private static final long serialVersionUID = 0L;
      * Enable joint real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+     * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
      */
     public Builder clearRealPwrSetPointEnabled() {
       if (realPwrSetPointEnabledBuilder_ == null) {
@@ -1239,9 +1281,9 @@ private static final long serialVersionUID = 0L;
      * Enable joint real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+     * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getRealPwrSetPointEnabledBuilder() {
+    public openfmb.commonmodule.ControlSPC.Builder getRealPwrSetPointEnabledBuilder() {
       
       onChanged();
       return getRealPwrSetPointEnabledFieldBuilder().getBuilder();
@@ -1251,14 +1293,14 @@ private static final long serialVersionUID = 0L;
      * Enable joint real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+     * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getRealPwrSetPointEnabledOrBuilder() {
+    public openfmb.commonmodule.ControlSPCOrBuilder getRealPwrSetPointEnabledOrBuilder() {
       if (realPwrSetPointEnabledBuilder_ != null) {
         return realPwrSetPointEnabledBuilder_.getMessageOrBuilder();
       } else {
         return realPwrSetPointEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : realPwrSetPointEnabled_;
+            openfmb.commonmodule.ControlSPC.getDefaultInstance() : realPwrSetPointEnabled_;
       }
     }
     /**
@@ -1266,14 +1308,14 @@ private static final long serialVersionUID = 0L;
      * Enable joint real power set point
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+     * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> 
         getRealPwrSetPointEnabledFieldBuilder() {
       if (realPwrSetPointEnabledBuilder_ == null) {
         realPwrSetPointEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder>(
                 getRealPwrSetPointEnabled(),
                 getParentForChildren(),
                 isClean());
@@ -1282,15 +1324,16 @@ private static final long serialVersionUID = 0L;
       return realPwrSetPointEnabledBuilder_;
     }
 
-    private openfmb.commonmodule.ControlDPC reset_;
+    private openfmb.commonmodule.ControlSPC reset_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> resetBuilder_;
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> resetBuilder_;
     /**
      * <pre>
      * Reset device
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reset = 4;</code>
+     * <code>.commonmodule.ControlSPC reset = 4;</code>
+     * @return Whether the reset field is set.
      */
     public boolean hasReset() {
       return resetBuilder_ != null || reset_ != null;
@@ -1300,11 +1343,12 @@ private static final long serialVersionUID = 0L;
      * Reset device
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reset = 4;</code>
+     * <code>.commonmodule.ControlSPC reset = 4;</code>
+     * @return The reset.
      */
-    public openfmb.commonmodule.ControlDPC getReset() {
+    public openfmb.commonmodule.ControlSPC getReset() {
       if (resetBuilder_ == null) {
-        return reset_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reset_;
+        return reset_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : reset_;
       } else {
         return resetBuilder_.getMessage();
       }
@@ -1314,9 +1358,9 @@ private static final long serialVersionUID = 0L;
      * Reset device
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reset = 4;</code>
+     * <code>.commonmodule.ControlSPC reset = 4;</code>
      */
-    public Builder setReset(openfmb.commonmodule.ControlDPC value) {
+    public Builder setReset(openfmb.commonmodule.ControlSPC value) {
       if (resetBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -1334,10 +1378,10 @@ private static final long serialVersionUID = 0L;
      * Reset device
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reset = 4;</code>
+     * <code>.commonmodule.ControlSPC reset = 4;</code>
      */
     public Builder setReset(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
+        openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (resetBuilder_ == null) {
         reset_ = builderForValue.build();
         onChanged();
@@ -1352,13 +1396,13 @@ private static final long serialVersionUID = 0L;
      * Reset device
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reset = 4;</code>
+     * <code>.commonmodule.ControlSPC reset = 4;</code>
      */
-    public Builder mergeReset(openfmb.commonmodule.ControlDPC value) {
+    public Builder mergeReset(openfmb.commonmodule.ControlSPC value) {
       if (resetBuilder_ == null) {
         if (reset_ != null) {
           reset_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(reset_).mergeFrom(value).buildPartial();
+            openfmb.commonmodule.ControlSPC.newBuilder(reset_).mergeFrom(value).buildPartial();
         } else {
           reset_ = value;
         }
@@ -1374,7 +1418,7 @@ private static final long serialVersionUID = 0L;
      * Reset device
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reset = 4;</code>
+     * <code>.commonmodule.ControlSPC reset = 4;</code>
      */
     public Builder clearReset() {
       if (resetBuilder_ == null) {
@@ -1392,9 +1436,9 @@ private static final long serialVersionUID = 0L;
      * Reset device
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reset = 4;</code>
+     * <code>.commonmodule.ControlSPC reset = 4;</code>
      */
-    public openfmb.commonmodule.ControlDPC.Builder getResetBuilder() {
+    public openfmb.commonmodule.ControlSPC.Builder getResetBuilder() {
       
       onChanged();
       return getResetFieldBuilder().getBuilder();
@@ -1404,14 +1448,14 @@ private static final long serialVersionUID = 0L;
      * Reset device
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reset = 4;</code>
+     * <code>.commonmodule.ControlSPC reset = 4;</code>
      */
-    public openfmb.commonmodule.ControlDPCOrBuilder getResetOrBuilder() {
+    public openfmb.commonmodule.ControlSPCOrBuilder getResetOrBuilder() {
       if (resetBuilder_ != null) {
         return resetBuilder_.getMessageOrBuilder();
       } else {
         return reset_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : reset_;
+            openfmb.commonmodule.ControlSPC.getDefaultInstance() : reset_;
       }
     }
     /**
@@ -1419,14 +1463,14 @@ private static final long serialVersionUID = 0L;
      * Reset device
      * </pre>
      *
-     * <code>.commonmodule.ControlDPC reset = 4;</code>
+     * <code>.commonmodule.ControlSPC reset = 4;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> 
         getResetFieldBuilder() {
       if (resetBuilder_ == null) {
         resetBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
+            openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder>(
                 getReset(),
                 getParentForChildren(),
                 isClean());
@@ -1444,6 +1488,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 5;</code>
+     * @return Whether the state field is set.
      */
     public boolean hasState() {
       return stateBuilder_ != null || state_ != null;
@@ -1454,6 +1499,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 5;</code>
+     * @return The state.
      */
     public openfmb.commonmodule.Optional_StateKind getState() {
       if (stateBuilder_ == null) {
@@ -1597,6 +1643,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlTimestamp startTime = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the startTime field is set.
      */
     public boolean hasStartTime() {
       return startTimeBuilder_ != null || startTime_ != null;
@@ -1607,6 +1654,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlTimestamp startTime = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The startTime.
      */
     public openfmb.commonmodule.ControlTimestamp getStartTime() {
       if (startTimeBuilder_ == null) {

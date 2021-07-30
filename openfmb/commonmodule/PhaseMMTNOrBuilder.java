@@ -13,6 +13,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsA = 1;</code>
+   * @return Whether the phsA field is set.
    */
   boolean hasPhsA();
   /**
@@ -21,6 +22,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsA = 1;</code>
+   * @return The phsA.
    */
   openfmb.commonmodule.ReadingMMTN getPhsA();
   /**
@@ -38,6 +40,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsAB = 2;</code>
+   * @return Whether the phsAB field is set.
    */
   boolean hasPhsAB();
   /**
@@ -46,6 +49,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsAB = 2;</code>
+   * @return The phsAB.
    */
   openfmb.commonmodule.ReadingMMTN getPhsAB();
   /**
@@ -63,6 +67,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsB = 3;</code>
+   * @return Whether the phsB field is set.
    */
   boolean hasPhsB();
   /**
@@ -71,6 +76,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsB = 3;</code>
+   * @return The phsB.
    */
   openfmb.commonmodule.ReadingMMTN getPhsB();
   /**
@@ -88,6 +94,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsBC = 4;</code>
+   * @return Whether the phsBC field is set.
    */
   boolean hasPhsBC();
   /**
@@ -96,6 +103,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsBC = 4;</code>
+   * @return The phsBC.
    */
   openfmb.commonmodule.ReadingMMTN getPhsBC();
   /**
@@ -113,6 +121,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsC = 5;</code>
+   * @return Whether the phsC field is set.
    */
   boolean hasPhsC();
   /**
@@ -121,6 +130,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsC = 5;</code>
+   * @return The phsC.
    */
   openfmb.commonmodule.ReadingMMTN getPhsC();
   /**
@@ -138,6 +148,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsCA = 6;</code>
+   * @return Whether the phsCA field is set.
    */
   boolean hasPhsCA();
   /**
@@ -146,6 +157,7 @@ public interface PhaseMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsCA = 6;</code>
+   * @return The phsCA.
    */
   openfmb.commonmodule.ReadingMMTN getPhsCA();
   /**

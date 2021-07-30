@@ -9,10 +9,12 @@ public interface Optional_GridConnectModeKindOrBuilder extends
 
   /**
    * <code>.commonmodule.GridConnectModeKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
   int getValueValue();
   /**
    * <code>.commonmodule.GridConnectModeKind value = 1;</code>
+   * @return The value.
    */
   openfmb.commonmodule.GridConnectModeKind getValue();
 }
