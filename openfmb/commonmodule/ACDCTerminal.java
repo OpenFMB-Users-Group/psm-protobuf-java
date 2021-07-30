@@ -11,7 +11,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ACDCTerminal}
  */
-public  final class ACDCTerminal extends
+public final class ACDCTerminal extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ACDCTerminal)
     ACDCTerminalOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ACDCTerminal() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ACDCTerminal();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -126,7 +132,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
+  @java.lang.Override
   public boolean hasIdentifiedObject() {
     return identifiedObject_ != null;
   }
@@ -136,7 +144,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
+  @java.lang.Override
   public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
     return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
   }
@@ -147,6 +157,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
     return getIdentifiedObject();
   }
@@ -165,7 +176,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue connected = 2;</code>
+   * @return Whether the connected field is set.
    */
+  @java.lang.Override
   public boolean hasConnected() {
     return connected_ != null;
   }
@@ -181,7 +194,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue connected = 2;</code>
+   * @return The connected.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getConnected() {
     return connected_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : connected_;
   }
@@ -198,6 +213,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.BoolValue connected = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getConnectedOrBuilder() {
     return getConnected();
   }
@@ -212,7 +228,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.Int32Value sequenceNumber = 3;</code>
+   * @return Whether the sequenceNumber field is set.
    */
+  @java.lang.Override
   public boolean hasSequenceNumber() {
     return sequenceNumber_ != null;
   }
@@ -224,7 +242,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.Int32Value sequenceNumber = 3;</code>
+   * @return The sequenceNumber.
    */
+  @java.lang.Override
   public com.google.protobuf.Int32Value getSequenceNumber() {
     return sequenceNumber_ == null ? com.google.protobuf.Int32Value.getDefaultInstance() : sequenceNumber_;
   }
@@ -237,6 +257,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.Int32Value sequenceNumber = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.Int32ValueOrBuilder getSequenceNumberOrBuilder() {
     return getSequenceNumber();
   }
@@ -630,6 +651,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the identifiedObject field is set.
      */
     public boolean hasIdentifiedObject() {
       return identifiedObjectBuilder_ != null || identifiedObject_ != null;
@@ -640,6 +662,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The identifiedObject.
      */
     public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
       if (identifiedObjectBuilder_ == null) {
@@ -789,6 +812,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue connected = 2;</code>
+     * @return Whether the connected field is set.
      */
     public boolean hasConnected() {
       return connectedBuilder_ != null || connected_ != null;
@@ -805,6 +829,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue connected = 2;</code>
+     * @return The connected.
      */
     public com.google.protobuf.BoolValue getConnected() {
       if (connectedBuilder_ == null) {
@@ -992,6 +1017,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.Int32Value sequenceNumber = 3;</code>
+     * @return Whether the sequenceNumber field is set.
      */
     public boolean hasSequenceNumber() {
       return sequenceNumberBuilder_ != null || sequenceNumber_ != null;
@@ -1004,6 +1030,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.Int32Value sequenceNumber = 3;</code>
+     * @return The sequenceNumber.
      */
     public com.google.protobuf.Int32Value getSequenceNumber() {
       if (sequenceNumberBuilder_ == null) {

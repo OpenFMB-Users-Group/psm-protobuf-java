@@ -13,6 +13,7 @@ public interface StatusINSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Quality q = 1;</code>
+   * @return Whether the q field is set.
    */
   boolean hasQ();
   /**
@@ -21,6 +22,7 @@ public interface StatusINSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Quality q = 1;</code>
+   * @return The q.
    */
   openfmb.commonmodule.Quality getQ();
   /**
@@ -38,6 +40,7 @@ public interface StatusINSOrBuilder extends
    * </pre>
    *
    * <code>int32 stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
   int getStVal();
 
@@ -47,6 +50,7 @@ public interface StatusINSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
   boolean hasT();
   /**
@@ -55,6 +59,7 @@ public interface StatusINSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
   openfmb.commonmodule.Timestamp getT();
   /**
@@ -65,29 +70,4 @@ public interface StatusINSOrBuilder extends
    * <code>.commonmodule.Timestamp t = 3;</code>
    */
   openfmb.commonmodule.TimestampOrBuilder getTOrBuilder();
-
-  /**
-   * <pre>
-   * Units for: 'stVal', 'subVal'.
-   * </pre>
-   *
-   * <code>.commonmodule.Unit units = 4;</code>
-   */
-  boolean hasUnits();
-  /**
-   * <pre>
-   * Units for: 'stVal', 'subVal'.
-   * </pre>
-   *
-   * <code>.commonmodule.Unit units = 4;</code>
-   */
-  openfmb.commonmodule.Unit getUnits();
-  /**
-   * <pre>
-   * Units for: 'stVal', 'subVal'.
-   * </pre>
-   *
-   * <code>.commonmodule.Unit units = 4;</code>
-   */
-  openfmb.commonmodule.UnitOrBuilder getUnitsOrBuilder();
 }

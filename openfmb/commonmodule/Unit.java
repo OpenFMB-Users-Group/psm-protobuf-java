@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.Unit}
  */
-public  final class Unit extends
+public final class Unit extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.Unit)
     UnitOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private Unit() {
     sIUnit_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new Unit();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -106,7 +112,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+   * @return Whether the multiplier field is set.
    */
+  @java.lang.Override
   public boolean hasMultiplier() {
     return multiplier_ != null;
   }
@@ -116,7 +124,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+   * @return The multiplier.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_UnitMultiplierKind getMultiplier() {
     return multiplier_ == null ? openfmb.commonmodule.Optional_UnitMultiplierKind.getDefaultInstance() : multiplier_;
   }
@@ -127,6 +137,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_UnitMultiplierKindOrBuilder getMultiplierOrBuilder() {
     return getMultiplier();
   }
@@ -139,8 +150,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.UnitSymbolKind SIUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for sIUnit.
    */
-  public int getSIUnitValue() {
+  @java.lang.Override public int getSIUnitValue() {
     return sIUnit_;
   }
   /**
@@ -149,8 +161,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.UnitSymbolKind SIUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The sIUnit.
    */
-  public openfmb.commonmodule.UnitSymbolKind getSIUnit() {
+  @java.lang.Override public openfmb.commonmodule.UnitSymbolKind getSIUnit() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.UnitSymbolKind result = openfmb.commonmodule.UnitSymbolKind.valueOf(sIUnit_);
     return result == null ? openfmb.commonmodule.UnitSymbolKind.UNRECOGNIZED : result;
@@ -500,6 +513,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+     * @return Whether the multiplier field is set.
      */
     public boolean hasMultiplier() {
       return multiplierBuilder_ != null || multiplier_ != null;
@@ -510,6 +524,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_UnitMultiplierKind multiplier = 1;</code>
+     * @return The multiplier.
      */
     public openfmb.commonmodule.Optional_UnitMultiplierKind getMultiplier() {
       if (multiplierBuilder_ == null) {
@@ -651,8 +666,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.UnitSymbolKind SIUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The enum numeric value on the wire for sIUnit.
      */
-    public int getSIUnitValue() {
+    @java.lang.Override public int getSIUnitValue() {
       return sIUnit_;
     }
     /**
@@ -661,8 +677,11 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.UnitSymbolKind SIUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The enum numeric value on the wire for sIUnit to set.
+     * @return This builder for chaining.
      */
     public Builder setSIUnitValue(int value) {
+      
       sIUnit_ = value;
       onChanged();
       return this;
@@ -673,7 +692,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.UnitSymbolKind SIUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The sIUnit.
      */
+    @java.lang.Override
     public openfmb.commonmodule.UnitSymbolKind getSIUnit() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.UnitSymbolKind result = openfmb.commonmodule.UnitSymbolKind.valueOf(sIUnit_);
@@ -685,6 +706,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.UnitSymbolKind SIUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The sIUnit to set.
+     * @return This builder for chaining.
      */
     public Builder setSIUnit(openfmb.commonmodule.UnitSymbolKind value) {
       if (value == null) {
@@ -701,6 +724,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.UnitSymbolKind SIUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearSIUnit() {
       

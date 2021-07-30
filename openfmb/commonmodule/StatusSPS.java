@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.StatusSPS}
  */
-public  final class StatusSPS extends
+public final class StatusSPS extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.StatusSPS)
     StatusSPSOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private StatusSPS() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new StatusSPS();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -117,7 +123,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Quality q = 1;</code>
+   * @return Whether the q field is set.
    */
+  @java.lang.Override
   public boolean hasQ() {
     return q_ != null;
   }
@@ -127,7 +135,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Quality q = 1;</code>
+   * @return The q.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Quality getQ() {
     return q_ == null ? openfmb.commonmodule.Quality.getDefaultInstance() : q_;
   }
@@ -138,6 +148,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Quality q = 1;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.QualityOrBuilder getQOrBuilder() {
     return getQ();
   }
@@ -150,7 +161,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
+  @java.lang.Override
   public boolean getStVal() {
     return stVal_;
   }
@@ -163,7 +176,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
+  @java.lang.Override
   public boolean hasT() {
     return t_ != null;
   }
@@ -173,7 +188,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Timestamp getT() {
     return t_ == null ? openfmb.commonmodule.Timestamp.getDefaultInstance() : t_;
   }
@@ -184,6 +201,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Timestamp t = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.TimestampOrBuilder getTOrBuilder() {
     return getT();
   }
@@ -564,6 +582,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Quality q = 1;</code>
+     * @return Whether the q field is set.
      */
     public boolean hasQ() {
       return qBuilder_ != null || q_ != null;
@@ -574,6 +593,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Quality q = 1;</code>
+     * @return The q.
      */
     public openfmb.commonmodule.Quality getQ() {
       if (qBuilder_ == null) {
@@ -715,7 +735,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The stVal.
      */
+    @java.lang.Override
     public boolean getStVal() {
       return stVal_;
     }
@@ -725,6 +747,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The stVal to set.
+     * @return This builder for chaining.
      */
     public Builder setStVal(boolean value) {
       
@@ -738,6 +762,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearStVal() {
       
@@ -755,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Timestamp t = 3;</code>
+     * @return Whether the t field is set.
      */
     public boolean hasT() {
       return tBuilder_ != null || t_ != null;
@@ -765,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Timestamp t = 3;</code>
+     * @return The t.
      */
     public openfmb.commonmodule.Timestamp getT() {
       if (tBuilder_ == null) {

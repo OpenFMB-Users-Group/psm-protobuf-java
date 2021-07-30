@@ -17,42 +17,18 @@ public interface MVOrBuilder extends
    * is not the same as 'mag' of the constructed attribute class 'Vector'.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>double mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The mag.
    */
-  boolean hasMag();
-  /**
-   * <pre>
-   * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-   * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-   * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-   * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-   * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-   * is not the same as 'mag' of the constructed attribute class 'Vector'.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.AnalogueValue getMag();
-  /**
-   * <pre>
-   * Value of the magnitude based on a deadband calculation from the instantaneous value 'instMag'.
-   * The value of 'mag' shall be updated to the current instantaneous value 'instMag' when the value has
-   * changed according to the configuration parameter 'db'. If 'db'=0, 'mag'='instMag'.NOTE 1 This value
-   * is typically used to create reports for analogue values. Such a report sent "by exception" is not
-   * comparable to the transfer of sampled measured values as supported by the CDC SAV.NOTE 2 This 'mag'
-   * is not the same as 'mag' of the constructed attribute class 'Vector'.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValue mag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.AnalogueValueOrBuilder getMagOrBuilder();
+  double getMag();
 
   /**
    * <pre>
    * Quality of the values in 'instMag', 'mag', 'range'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
+   * @return Whether the q field is set.
    */
   boolean hasQ();
   /**
@@ -60,7 +36,8 @@ public interface MVOrBuilder extends
    * Quality of the values in 'instMag', 'mag', 'range'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
+   * @return The q.
    */
   openfmb.commonmodule.Quality getQ();
   /**
@@ -68,7 +45,7 @@ public interface MVOrBuilder extends
    * Quality of the values in 'instMag', 'mag', 'range'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
    */
   openfmb.commonmodule.QualityOrBuilder getQOrBuilder();
 
@@ -78,7 +55,8 @@ public interface MVOrBuilder extends
    * 'range' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
   boolean hasT();
   /**
@@ -87,7 +65,8 @@ public interface MVOrBuilder extends
    * 'range' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
   openfmb.commonmodule.Timestamp getT();
   /**
@@ -96,7 +75,7 @@ public interface MVOrBuilder extends
    * 'range' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
    */
   openfmb.commonmodule.TimestampOrBuilder getTOrBuilder();
 
@@ -106,6 +85,7 @@ public interface MVOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Unit units = 4;</code>
+   * @return Whether the units field is set.
    */
   boolean hasUnits();
   /**
@@ -114,6 +94,7 @@ public interface MVOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Unit units = 4;</code>
+   * @return The units.
    */
   openfmb.commonmodule.Unit getUnits();
   /**

@@ -13,6 +13,7 @@ public interface RecloserOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the conductingEquipment field is set.
    */
   boolean hasConductingEquipment();
   /**
@@ -21,6 +22,7 @@ public interface RecloserOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The conductingEquipment.
    */
   openfmb.commonmodule.ConductingEquipment getConductingEquipment();
   /**
@@ -38,6 +40,7 @@ public interface RecloserOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue normalOpen = 2;</code>
+   * @return Whether the normalOpen field is set.
    */
   boolean hasNormalOpen();
   /**
@@ -46,6 +49,7 @@ public interface RecloserOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue normalOpen = 2;</code>
+   * @return The normalOpen.
    */
   com.google.protobuf.BoolValue getNormalOpen();
   /**

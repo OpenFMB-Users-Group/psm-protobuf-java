@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.VoltageRegulation}
  */
-public  final class VoltageRegulation extends
+public final class VoltageRegulation extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.VoltageRegulation)
     VoltageRegulationOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private VoltageRegulation() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new VoltageRegulation();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -153,7 +159,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue overVoltageDroop = 1;</code>
+   * @return Whether the overVoltageDroop field is set.
    */
+  @java.lang.Override
   public boolean hasOverVoltageDroop() {
     return overVoltageDroop_ != null;
   }
@@ -165,7 +173,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue overVoltageDroop = 1;</code>
+   * @return The overVoltageDroop.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getOverVoltageDroop() {
     return overVoltageDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : overVoltageDroop_;
   }
@@ -178,6 +188,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue overVoltageDroop = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getOverVoltageDroopOrBuilder() {
     return getOverVoltageDroop();
   }
@@ -192,7 +203,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue underVoltageDroop = 2;</code>
+   * @return Whether the underVoltageDroop field is set.
    */
+  @java.lang.Override
   public boolean hasUnderVoltageDroop() {
     return underVoltageDroop_ != null;
   }
@@ -204,7 +217,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue underVoltageDroop = 2;</code>
+   * @return The underVoltageDroop.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getUnderVoltageDroop() {
     return underVoltageDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : underVoltageDroop_;
   }
@@ -217,6 +232,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue underVoltageDroop = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getUnderVoltageDroopOrBuilder() {
     return getUnderVoltageDroop();
   }
@@ -231,7 +247,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandMinus = 3;</code>
+   * @return Whether the voltageDeadBandMinus field is set.
    */
+  @java.lang.Override
   public boolean hasVoltageDeadBandMinus() {
     return voltageDeadBandMinus_ != null;
   }
@@ -243,7 +261,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandMinus = 3;</code>
+   * @return The voltageDeadBandMinus.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getVoltageDeadBandMinus() {
     return voltageDeadBandMinus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : voltageDeadBandMinus_;
   }
@@ -256,6 +276,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandMinus = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getVoltageDeadBandMinusOrBuilder() {
     return getVoltageDeadBandMinus();
   }
@@ -270,7 +291,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandPlus = 4;</code>
+   * @return Whether the voltageDeadBandPlus field is set.
    */
+  @java.lang.Override
   public boolean hasVoltageDeadBandPlus() {
     return voltageDeadBandPlus_ != null;
   }
@@ -282,7 +305,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandPlus = 4;</code>
+   * @return The voltageDeadBandPlus.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getVoltageDeadBandPlus() {
     return voltageDeadBandPlus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : voltageDeadBandPlus_;
   }
@@ -295,6 +320,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue voltageDeadBandPlus = 4;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getVoltageDeadBandPlusOrBuilder() {
     return getVoltageDeadBandPlus();
   }
@@ -309,7 +335,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageSetPoint = 5;</code>
+   * @return Whether the voltageSetPoint field is set.
    */
+  @java.lang.Override
   public boolean hasVoltageSetPoint() {
     return voltageSetPoint_ != null;
   }
@@ -321,7 +349,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue voltageSetPoint = 5;</code>
+   * @return The voltageSetPoint.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getVoltageSetPoint() {
     return voltageSetPoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : voltageSetPoint_;
   }
@@ -334,6 +364,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue voltageSetPoint = 5;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getVoltageSetPointOrBuilder() {
     return getVoltageSetPoint();
   }
@@ -788,6 +819,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue overVoltageDroop = 1;</code>
+     * @return Whether the overVoltageDroop field is set.
      */
     public boolean hasOverVoltageDroop() {
       return overVoltageDroopBuilder_ != null || overVoltageDroop_ != null;
@@ -800,6 +832,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue overVoltageDroop = 1;</code>
+     * @return The overVoltageDroop.
      */
     public com.google.protobuf.FloatValue getOverVoltageDroop() {
       if (overVoltageDroopBuilder_ == null) {
@@ -959,6 +992,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue underVoltageDroop = 2;</code>
+     * @return Whether the underVoltageDroop field is set.
      */
     public boolean hasUnderVoltageDroop() {
       return underVoltageDroopBuilder_ != null || underVoltageDroop_ != null;
@@ -971,6 +1005,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue underVoltageDroop = 2;</code>
+     * @return The underVoltageDroop.
      */
     public com.google.protobuf.FloatValue getUnderVoltageDroop() {
       if (underVoltageDroopBuilder_ == null) {
@@ -1130,6 +1165,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue voltageDeadBandMinus = 3;</code>
+     * @return Whether the voltageDeadBandMinus field is set.
      */
     public boolean hasVoltageDeadBandMinus() {
       return voltageDeadBandMinusBuilder_ != null || voltageDeadBandMinus_ != null;
@@ -1142,6 +1178,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue voltageDeadBandMinus = 3;</code>
+     * @return The voltageDeadBandMinus.
      */
     public com.google.protobuf.FloatValue getVoltageDeadBandMinus() {
       if (voltageDeadBandMinusBuilder_ == null) {
@@ -1301,6 +1338,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue voltageDeadBandPlus = 4;</code>
+     * @return Whether the voltageDeadBandPlus field is set.
      */
     public boolean hasVoltageDeadBandPlus() {
       return voltageDeadBandPlusBuilder_ != null || voltageDeadBandPlus_ != null;
@@ -1313,6 +1351,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue voltageDeadBandPlus = 4;</code>
+     * @return The voltageDeadBandPlus.
      */
     public com.google.protobuf.FloatValue getVoltageDeadBandPlus() {
       if (voltageDeadBandPlusBuilder_ == null) {
@@ -1472,6 +1511,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue voltageSetPoint = 5;</code>
+     * @return Whether the voltageSetPoint field is set.
      */
     public boolean hasVoltageSetPoint() {
       return voltageSetPointBuilder_ != null || voltageSetPoint_ != null;
@@ -1484,6 +1524,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue voltageSetPoint = 5;</code>
+     * @return The voltageSetPoint.
      */
     public com.google.protobuf.FloatValue getVoltageSetPoint() {
       if (voltageSetPointBuilder_ == null) {

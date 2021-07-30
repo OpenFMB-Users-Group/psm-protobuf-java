@@ -13,6 +13,7 @@ public interface SolarReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the readingMessageInfo field is set.
    */
   boolean hasReadingMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface SolarReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The readingMessageInfo.
    */
   openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo();
   /**
@@ -37,32 +39,8 @@ public interface SolarReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarInverter solarInverter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the solarInverter field is set.
    */
   boolean hasSolarInverter();
   /**
@@ -70,7 +48,8 @@ public interface SolarReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarInverter solarInverter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The solarInverter.
    */
   openfmb.solarmodule.SolarInverter getSolarInverter();
   /**
@@ -78,7 +57,7 @@ public interface SolarReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarInverter solarInverter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.solarmodule.SolarInverterOrBuilder getSolarInverterOrBuilder();
 
@@ -87,7 +66,8 @@ public interface SolarReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarReading solarReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarReading solarReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the solarReading field is set.
    */
   boolean hasSolarReading();
   /**
@@ -95,7 +75,8 @@ public interface SolarReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarReading solarReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarReading solarReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The solarReading.
    */
   openfmb.solarmodule.SolarReading getSolarReading();
   /**
@@ -103,7 +84,7 @@ public interface SolarReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarReading solarReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarReading solarReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.solarmodule.SolarReadingOrBuilder getSolarReadingOrBuilder();
 }

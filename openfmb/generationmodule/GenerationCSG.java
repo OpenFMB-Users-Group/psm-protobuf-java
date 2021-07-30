@@ -10,7 +10,7 @@ package openfmb.generationmodule;
  *
  * Protobuf type {@code generationmodule.GenerationCSG}
  */
-public  final class GenerationCSG extends
+public final class GenerationCSG extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:generationmodule.GenerationCSG)
     GenerationCSGOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private GenerationCSG() {
     crvPts_ = java.util.Collections.emptyList();
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new GenerationCSG();
   }
 
   @java.lang.Override
@@ -100,6 +107,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .generationmodule.GenerationPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public java.util.List<openfmb.generationmodule.GenerationPoint> getCrvPtsList() {
     return crvPts_;
   }
@@ -110,6 +118,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .generationmodule.GenerationPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public java.util.List<? extends openfmb.generationmodule.GenerationPointOrBuilder> 
       getCrvPtsOrBuilderList() {
     return crvPts_;
@@ -121,6 +130,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .generationmodule.GenerationPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public int getCrvPtsCount() {
     return crvPts_.size();
   }
@@ -131,6 +141,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .generationmodule.GenerationPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationPoint getCrvPts(int index) {
     return crvPts_.get(index);
   }
@@ -141,6 +152,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .generationmodule.GenerationPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationPointOrBuilder getCrvPtsOrBuilder(
       int index) {
     return crvPts_.get(index);

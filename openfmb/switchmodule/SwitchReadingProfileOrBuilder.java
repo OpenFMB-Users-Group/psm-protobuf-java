@@ -13,6 +13,7 @@ public interface SwitchReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the readingMessageInfo field is set.
    */
   boolean hasReadingMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface SwitchReadingProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The readingMessageInfo.
    */
   openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo();
   /**
@@ -37,32 +39,8 @@ public interface SwitchReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the protectedSwitch field is set.
    */
   boolean hasProtectedSwitch();
   /**
@@ -70,7 +48,8 @@ public interface SwitchReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The protectedSwitch.
    */
   openfmb.switchmodule.ProtectedSwitch getProtectedSwitch();
   /**
@@ -78,7 +57,7 @@ public interface SwitchReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.switchmodule.ProtectedSwitchOrBuilder getProtectedSwitchOrBuilder();
 
@@ -87,7 +66,7 @@ public interface SwitchReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
   java.util.List<openfmb.switchmodule.SwitchReading> 
       getSwitchReadingList();
@@ -96,7 +75,7 @@ public interface SwitchReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
   openfmb.switchmodule.SwitchReading getSwitchReading(int index);
   /**
@@ -104,7 +83,7 @@ public interface SwitchReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
   int getSwitchReadingCount();
   /**
@@ -112,7 +91,7 @@ public interface SwitchReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
   java.util.List<? extends openfmb.switchmodule.SwitchReadingOrBuilder> 
       getSwitchReadingOrBuilderList();
@@ -121,7 +100,7 @@ public interface SwitchReadingProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .switchmodule.SwitchReading switchReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
+   * <code>repeated .switchmodule.SwitchReading switchReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_multiplicity_max) = 2];</code>
    */
   openfmb.switchmodule.SwitchReadingOrBuilder getSwitchReadingOrBuilder(
       int index);

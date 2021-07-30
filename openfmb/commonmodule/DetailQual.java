@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.DetailQual}
  */
-public  final class DetailQual extends
+public final class DetailQual extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.DetailQual)
     DetailQualOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private DetailQual() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new DetailQual();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -128,7 +134,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool badReference = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The badReference.
    */
+  @java.lang.Override
   public boolean getBadReference() {
     return badReference_;
   }
@@ -141,7 +149,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool failure = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The failure.
    */
+  @java.lang.Override
   public boolean getFailure() {
     return failure_;
   }
@@ -155,7 +165,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool inaccurate = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The inaccurate.
    */
+  @java.lang.Override
   public boolean getInaccurate() {
     return inaccurate_;
   }
@@ -168,7 +180,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool inconsistent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The inconsistent.
    */
+  @java.lang.Override
   public boolean getInconsistent() {
     return inconsistent_;
   }
@@ -184,7 +198,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool oldData = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The oldData.
    */
+  @java.lang.Override
   public boolean getOldData() {
     return oldData_;
   }
@@ -207,7 +223,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool oscillatory = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The oscillatory.
    */
+  @java.lang.Override
   public boolean getOscillatory() {
     return oscillatory_;
   }
@@ -225,7 +243,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool outOfRange = 7 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The outOfRange.
    */
+  @java.lang.Override
   public boolean getOutOfRange() {
     return outOfRange_;
   }
@@ -241,7 +261,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool overflow = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The overflow.
    */
+  @java.lang.Override
   public boolean getOverflow() {
     return overflow_;
   }
@@ -688,7 +710,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool badReference = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The badReference.
      */
+    @java.lang.Override
     public boolean getBadReference() {
       return badReference_;
     }
@@ -700,6 +724,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool badReference = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The badReference to set.
+     * @return This builder for chaining.
      */
     public Builder setBadReference(boolean value) {
       
@@ -715,6 +741,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool badReference = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearBadReference() {
       
@@ -730,7 +757,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool failure = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The failure.
      */
+    @java.lang.Override
     public boolean getFailure() {
       return failure_;
     }
@@ -740,6 +769,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool failure = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The failure to set.
+     * @return This builder for chaining.
      */
     public Builder setFailure(boolean value) {
       
@@ -753,6 +784,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool failure = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearFailure() {
       
@@ -769,7 +801,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool inaccurate = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The inaccurate.
      */
+    @java.lang.Override
     public boolean getInaccurate() {
       return inaccurate_;
     }
@@ -780,6 +814,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool inaccurate = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The inaccurate to set.
+     * @return This builder for chaining.
      */
     public Builder setInaccurate(boolean value) {
       
@@ -794,6 +830,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool inaccurate = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearInaccurate() {
       
@@ -809,7 +846,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool inconsistent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The inconsistent.
      */
+    @java.lang.Override
     public boolean getInconsistent() {
       return inconsistent_;
     }
@@ -819,6 +858,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool inconsistent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The inconsistent to set.
+     * @return This builder for chaining.
      */
     public Builder setInconsistent(boolean value) {
       
@@ -832,6 +873,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool inconsistent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearInconsistent() {
       
@@ -850,7 +892,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool oldData = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The oldData.
      */
+    @java.lang.Override
     public boolean getOldData() {
       return oldData_;
     }
@@ -863,6 +907,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool oldData = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The oldData to set.
+     * @return This builder for chaining.
      */
     public Builder setOldData(boolean value) {
       
@@ -879,6 +925,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool oldData = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearOldData() {
       
@@ -904,7 +951,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool oscillatory = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The oscillatory.
      */
+    @java.lang.Override
     public boolean getOscillatory() {
       return oscillatory_;
     }
@@ -924,6 +973,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool oscillatory = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The oscillatory to set.
+     * @return This builder for chaining.
      */
     public Builder setOscillatory(boolean value) {
       
@@ -947,6 +998,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool oscillatory = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearOscillatory() {
       
@@ -967,7 +1019,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool outOfRange = 7 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The outOfRange.
      */
+    @java.lang.Override
     public boolean getOutOfRange() {
       return outOfRange_;
     }
@@ -982,6 +1036,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool outOfRange = 7 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The outOfRange to set.
+     * @return This builder for chaining.
      */
     public Builder setOutOfRange(boolean value) {
       
@@ -1000,6 +1056,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool outOfRange = 7 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearOutOfRange() {
       
@@ -1018,7 +1075,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool overflow = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The overflow.
      */
+    @java.lang.Override
     public boolean getOverflow() {
       return overflow_;
     }
@@ -1031,6 +1090,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool overflow = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The overflow to set.
+     * @return This builder for chaining.
      */
     public Builder setOverflow(boolean value) {
       
@@ -1047,6 +1108,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool overflow = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearOverflow() {
       

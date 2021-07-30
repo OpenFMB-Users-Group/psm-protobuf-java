@@ -15,6 +15,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV net = 1;</code>
+   * @return Whether the net field is set.
    */
   boolean hasNet();
   /**
@@ -25,6 +26,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV net = 1;</code>
+   * @return The net.
    */
   openfmb.commonmodule.CMV getNet();
   /**
@@ -47,6 +49,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV neut = 2;</code>
+   * @return Whether the neut field is set.
    */
   boolean hasNeut();
   /**
@@ -58,6 +61,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV neut = 2;</code>
+   * @return The neut.
    */
   openfmb.commonmodule.CMV getNeut();
   /**
@@ -78,6 +82,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsA = 3;</code>
+   * @return Whether the phsA field is set.
    */
   boolean hasPhsA();
   /**
@@ -86,6 +91,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsA = 3;</code>
+   * @return The phsA.
    */
   openfmb.commonmodule.CMV getPhsA();
   /**
@@ -103,6 +109,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsB = 4;</code>
+   * @return Whether the phsB field is set.
    */
   boolean hasPhsB();
   /**
@@ -111,6 +118,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsB = 4;</code>
+   * @return The phsB.
    */
   openfmb.commonmodule.CMV getPhsB();
   /**
@@ -128,6 +136,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsC = 5;</code>
+   * @return Whether the phsC field is set.
    */
   boolean hasPhsC();
   /**
@@ -136,6 +145,7 @@ public interface WYEOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsC = 5;</code>
+   * @return The phsC.
    */
   openfmb.commonmodule.CMV getPhsC();
   /**

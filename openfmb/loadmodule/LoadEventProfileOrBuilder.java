@@ -13,6 +13,7 @@ public interface LoadEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventMessageInfo field is set.
    */
   boolean hasEventMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface LoadEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventMessageInfo.
    */
   openfmb.commonmodule.EventMessageInfo getEventMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface LoadEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EnergyConsumer energyConsumer = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the energyConsumer field is set.
    */
   boolean hasEnergyConsumer();
   /**
@@ -46,6 +49,7 @@ public interface LoadEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EnergyConsumer energyConsumer = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The energyConsumer.
    */
   openfmb.commonmodule.EnergyConsumer getEnergyConsumer();
   /**
@@ -62,32 +66,8 @@ public interface LoadEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.loadmodule.LoadEvent loadEvent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.loadmodule.LoadEvent loadEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the loadEvent field is set.
    */
   boolean hasLoadEvent();
   /**
@@ -95,7 +75,8 @@ public interface LoadEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.loadmodule.LoadEvent loadEvent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.loadmodule.LoadEvent loadEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The loadEvent.
    */
   openfmb.loadmodule.LoadEvent getLoadEvent();
   /**
@@ -103,7 +84,7 @@ public interface LoadEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.loadmodule.LoadEvent loadEvent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.loadmodule.LoadEvent loadEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.loadmodule.LoadEventOrBuilder getLoadEventOrBuilder();
 }

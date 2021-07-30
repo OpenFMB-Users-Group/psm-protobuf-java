@@ -15,6 +15,7 @@ public interface CheckConditionsOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue interlockCheck = 1;</code>
+   * @return Whether the interlockCheck field is set.
    */
   boolean hasInterlockCheck();
   /**
@@ -25,6 +26,7 @@ public interface CheckConditionsOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue interlockCheck = 1;</code>
+   * @return The interlockCheck.
    */
   com.google.protobuf.BoolValue getInterlockCheck();
   /**
@@ -44,6 +46,7 @@ public interface CheckConditionsOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue synchroCheck = 2;</code>
+   * @return Whether the synchroCheck field is set.
    */
   boolean hasSynchroCheck();
   /**
@@ -52,6 +55,7 @@ public interface CheckConditionsOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue synchroCheck = 2;</code>
+   * @return The synchroCheck.
    */
   com.google.protobuf.BoolValue getSynchroCheck();
   /**

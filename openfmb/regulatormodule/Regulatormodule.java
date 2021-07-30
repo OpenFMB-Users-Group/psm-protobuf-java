@@ -15,6 +15,11 @@ public final class Regulatormodule {
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_regulatormodule_DirectionalATCC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_regulatormodule_DirectionalATCC_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_regulatormodule_RegulatorControlATCC_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -55,15 +60,20 @@ public final class Regulatormodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_regulatormodule_RegulatorControlProfile_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_regulatormodule_RegulatorDiscreteControl_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_regulatormodule_RegulatorDiscreteControl_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_regulatormodule_RegulatorDiscreteControlProfile_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_regulatormodule_RegulatorDiscreteControlProfile_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_regulatormodule_RegulatorEventAndStatusATCC_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_regulatormodule_RegulatorEventAndStatusATCC_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_regulatormodule_RegulatorEventAndStatusPoint_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_regulatormodule_RegulatorEventAndStatusPoint_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_regulatormodule_RegulatorEventAndStatusANCR_descriptor;
   static final 
@@ -109,231 +119,252 @@ public final class Regulatormodule {
   static {
     java.lang.String[] descriptorData = {
       "\n%regulatormodule/regulatormodule.proto\022" +
-      "\017regulatormodule\032\tuml.proto\032\036google/prot" +
-      "obuf/wrappers.proto\032\037commonmodule/common" +
-      "module.proto\"\277\002\n\024RegulatorControlATCC\022!\n" +
-      "\006BndCtr\030\001 \001(\0132\021.commonmodule.ASG\022!\n\006BndW" +
-      "id\030\002 \001(\0132\021.commonmodule.ASG\022+\n\tCtlDlTmms" +
-      "\030\003 \001(\0132\030.commonmodule.ControlING\022\037\n\004LDCR" +
-      "\030\004 \001(\0132\021.commonmodule.ASG\022\037\n\004LDCX\030\005 \001(\0132" +
-      "\021.commonmodule.ASG\022\037\n\004LDCZ\030\006 \001(\0132\021.commo" +
-      "nmodule.ASG\022\'\n\005ParOp\030\007 \001(\0132\030.commonmodul" +
-      "e.ControlSPC\022(\n\006TapPos\030\010 \001(\0132\030.commonmod" +
-      "ule.ControlISC\"\253\003\n\016RegulatorPoint\0226\n\007con" +
-      "trol\030\001 \001(\0132%.regulatormodule.RegulatorCo" +
-      "ntrolATCC\022.\n\tpctVDroop\030\002 \001(\0132\033.google.pr" +
-      "otobuf.FloatValue\022)\n\trampRates\030\003 \001(\0132\026.c" +
-      "ommonmodule.RampRate\022<\n\032reactivePwrSetPo" +
-      "intEnabled\030\004 \001(\0132\030.commonmodule.ControlD" +
-      "PC\022\'\n\005reset\030\005 \001(\0132\030.commonmodule.Control" +
-      "DPC\022/\n\005state\030\006 \001(\0132 .commonmodule.Option" +
-      "al_StateKind\0228\n\026voltageSetPointEnabled\030\007" +
-      " \001(\0132\030.commonmodule.ControlDPC\0224\n\tstartT" +
-      "ime\030\010 \001(\0132\027.commonmodule.TimestampB\010\210\265\030\001" +
-      "\220\265\030\001\"I\n\014RegulatorCSG\0229\n\006crvPts\030\001 \003(\0132\037.r" +
-      "egulatormodule.RegulatorPointB\010\210\265\030\001\220\265\030\001\"" +
-      "X\n\034RegulatorControlScheduleFSCH\0228\n\007ValDC" +
-      "SG\030\001 \001(\0132\035.regulatormodule.RegulatorCSGB" +
-      "\010\210\265\030\001\220\265\030\001\"\241\001\n\024RegulatorControlFSCC\0224\n\013co" +
-      "ntrolFSCC\030\001 \001(\0132\031.commonmodule.ControlFS" +
-      "CCB\004\200\265\030\001\022S\n\034regulatorControlScheduleFSCH" +
-      "\030\002 \001(\0132-.regulatormodule.RegulatorContro" +
-      "lScheduleFSCH\"\307\001\n\020RegulatorControl\0226\n\014co" +
-      "ntrolValue\030\001 \001(\0132\032.commonmodule.ControlV" +
-      "alueB\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.commonmodule" +
-      ".CheckConditions\022M\n\024regulatorControlFSCC" +
-      "\030\003 \001(\0132%.regulatormodule.RegulatorContro" +
-      "lFSCCB\010\210\265\030\001\220\265\030\001\"W\n\017RegulatorSystem\022D\n\023co" +
-      "nductingEquipment\030\001 \001(\0132!.commonmodule.C" +
-      "onductingEquipmentB\004\200\265\030\001\"\231\002\n\027RegulatorCo" +
-      "ntrolProfile\022B\n\022controlMessageInfo\030\001 \001(\013" +
-      "2 .commonmodule.ControlMessageInfoB\004\200\265\030\001" +
-      "\022(\n\003ied\030\002 \001(\0132\021.commonmodule.IEDB\010\210\265\030\001\220\265" +
-      "\030\001\022E\n\020regulatorControl\030\003 \001(\0132!.regulator" +
-      "module.RegulatorControlB\010\210\265\030\001\220\265\030\001\022C\n\017reg" +
-      "ulatorSystem\030\004 \001(\0132 .regulatormodule.Reg" +
-      "ulatorSystemB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\302\002\n\033Regulat" +
-      "orEventAndStatusATCC\022!\n\006BndCtr\030\001 \001(\0132\021.c" +
-      "ommonmodule.ASG\022!\n\006BndWid\030\002 \001(\0132\021.common" +
-      "module.ASG\022\037\n\004LDCR\030\003 \001(\0132\021.commonmodule." +
-      "ASG\022\037\n\004LDCX\030\004 \001(\0132\021.commonmodule.ASG\022\037\n\004" +
-      "LDCZ\030\005 \001(\0132\021.commonmodule.ASG\022&\n\005ParOp\030\006" +
-      " \001(\0132\027.commonmodule.StatusSPC\022)\n\010TapOpEr" +
-      "r\030\007 \001(\0132\027.commonmodule.StatusSPS\022\'\n\006TapP" +
-      "os\030\010 \001(\0132\027.commonmodule.StatusISC\"\346\002\n\034Re" +
-      "gulatorEventAndStatusPoint\022D\n\016eventAndSt" +
-      "atus\030\001 \001(\0132,.regulatormodule.RegulatorEv" +
-      "entAndStatusATCC\022.\n\tpctVDroop\030\002 \001(\0132\033.go" +
-      "ogle.protobuf.FloatValue\022)\n\trampRates\030\003 " +
-      "\001(\0132\026.commonmodule.RampRate\022;\n\032reactiveP" +
-      "wrSetPointEnabled\030\004 \001(\0132\027.commonmodule.S" +
-      "tatusSPC\022/\n\005state\030\005 \001(\0132 .commonmodule.O" +
-      "ptional_StateKind\0227\n\026voltageSetPointEnab" +
-      "led\030\006 \001(\0132\027.commonmodule.StatusSPC\"\373\001\n\033R" +
-      "egulatorEventAndStatusANCR\022V\n\034logicalNod" +
-      "eForEventAndStatus\030\001 \001(\0132*.commonmodule." +
-      "LogicalNodeForEventAndStatusB\004\200\265\030\001\0226\n\013Dy" +
-      "namicTest\030\002 \001(\0132!.commonmodule.ENS_Dynam" +
-      "icTestKind\022L\n\013PointStatus\030\003 \001(\0132-.regula" +
-      "tormodule.RegulatorEventAndStatusPointB\010" +
-      "\210\265\030\001\220\265\030\001\"\241\001\n\016RegulatorEvent\0222\n\neventValu" +
-      "e\030\001 \001(\0132\030.commonmodule.EventValueB\004\200\265\030\001\022" +
-      "[\n\033regulatorEventAndStatusANCR\030\002 \001(\0132,.r" +
-      "egulatormodule.RegulatorEventAndStatusAN" +
-      "CRB\010\210\265\030\001\220\265\030\001\"\217\002\n\025RegulatorEventProfile\022>" +
-      "\n\020eventMessageInfo\030\001 \001(\0132\036.commonmodule." +
-      "EventMessageInfoB\004\200\265\030\001\022(\n\003ied\030\002 \001(\0132\021.co" +
-      "mmonmodule.IEDB\010\210\265\030\001\220\265\030\001\022A\n\016regulatorEve" +
-      "nt\030\003 \001(\0132\037.regulatormodule.RegulatorEven" +
-      "tB\010\210\265\030\001\220\265\030\001\022C\n\017regulatorSystem\030\004 \001(\0132 .r" +
-      "egulatormodule.RegulatorSystemB\010\210\265\030\001\220\265\030\001" +
-      ":\004\300\363\030\001\"\202\002\n\020RegulatorReading\022b\n\"conductin" +
-      "gEquipmentTerminalReading\030\001 \001(\01320.common" +
-      "module.ConductingEquipmentTerminalReadin" +
-      "gB\004\200\265\030\001\022*\n\tphaseMMTN\030\002 \001(\0132\027.commonmodul" +
-      "e.PhaseMMTN\022.\n\013readingMMTR\030\003 \001(\0132\031.commo" +
-      "nmodule.ReadingMMTR\022.\n\013readingMMXU\030\004 \001(\013" +
-      "2\031.commonmodule.ReadingMMXU\"\235\002\n\027Regulato" +
-      "rReadingProfile\022B\n\022readingMessageInfo\030\001 " +
-      "\001(\0132 .commonmodule.ReadingMessageInfoB\004\200" +
-      "\265\030\001\022(\n\003ied\030\002 \001(\0132\021.commonmodule.IEDB\010\210\265\030" +
-      "\001\220\265\030\001\022I\n\020regulatorReading\030\003 \003(\0132!.regula" +
-      "tormodule.RegulatorReadingB\014\210\265\030\001\220\265\030\001\230\265\030\002" +
-      "\022C\n\017regulatorSystem\030\004 \001(\0132 .regulatormod" +
-      "ule.RegulatorSystemB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\244\001\n\017" +
-      "RegulatorStatus\0224\n\013statusValue\030\001 \001(\0132\031.c" +
-      "ommonmodule.StatusValueB\004\200\265\030\001\022[\n\033regulat" +
-      "orEventAndStatusANCR\030\002 \001(\0132,.regulatormo" +
-      "dule.RegulatorEventAndStatusANCRB\010\210\265\030\001\220\265" +
-      "\030\001\"\224\002\n\026RegulatorStatusProfile\022@\n\021statusM" +
-      "essageInfo\030\001 \001(\0132\037.commonmodule.StatusMe" +
-      "ssageInfoB\004\200\265\030\001\022(\n\003ied\030\002 \001(\0132\021.commonmod" +
-      "ule.IEDB\010\210\265\030\001\220\265\030\001\022C\n\017regulatorStatus\030\003 \001" +
-      "(\0132 .regulatormodule.RegulatorStatusB\010\210\265" +
-      "\030\001\220\265\030\001\022C\n\017regulatorSystem\030\004 \001(\0132 .regula" +
-      "tormodule.RegulatorSystemB\010\210\265\030\001\220\265\030\001:\004\300\363\030" +
-      "\001B\212\001\n\027openfmb.regulatormoduleP\001ZSgitlab." +
-      "com/openfmb/psm/ops/protobuf/go-openfmb-" +
-      "ops-protobuf/openfmb/regulatormodule\252\002\027o" +
+      "\017regulatormodule\032\tuml.proto\032\037commonmodul" +
+      "e/commonmodule.proto\"\220\002\n\017DirectionalATCC" +
+      "\022&\n\006BndWid\030\001 \001(\0132\026.commonmodule.PhaseAPC" +
+      "\022)\n\tCtlDlTmms\030\002 \001(\0132\026.commonmodule.Phase" +
+      "ISC\022$\n\004LDCR\030\003 \001(\0132\026.commonmodule.PhaseAP" +
+      "C\022$\n\004LDCX\030\004 \001(\0132\026.commonmodule.PhaseAPC\022" +
+      "&\n\006VolSpt\030\005 \001(\0132\026.commonmodule.PhaseAPC\022" +
+      "6\n\026voltageSetPointEnabled\030\006 \001(\0132\026.common" +
+      "module.PhaseDPC\"\214\005\n\024RegulatorControlATCC" +
+      "\022H\n\025logicalNodeForControl\030\001 \001(\0132#.common" +
+      "module.LogicalNodeForControlB\004\200\265\030\001\0220\n\006Di" +
+      "rFwd\030\002 \001(\0132 .regulatormodule.Directional" +
+      "ATCC\0229\n\007DirMode\030\003 \001(\0132(.commonmodule.Opt" +
+      "ional_DirectionModeKind\0220\n\006DirRev\030\004 \001(\0132" +
+      " .regulatormodule.DirectionalATCC\022&\n\006Dir" +
+      "Thd\030\005 \001(\0132\026.commonmodule.PhaseAPC\022%\n\005Par" +
+      "Op\030\006 \001(\0132\026.commonmodule.PhaseSPC\022)\n\tramp" +
+      "Rates\030\007 \001(\0132\026.commonmodule.RampRate\022/\n\005s" +
+      "tate\030\010 \001(\0132 .commonmodule.Optional_State" +
+      "Kind\022&\n\006TapOpL\030\t \001(\0132\026.commonmodule.Phas" +
+      "eSPC\022&\n\006TapOpR\030\n \001(\0132\026.commonmodule.Phas" +
+      "eSPC\022(\n\010VolLmtHi\030\013 \001(\0132\026.commonmodule.Ph" +
+      "aseAPC\022(\n\010VolLmtLo\030\014 \001(\0132\026.commonmodule." +
+      "PhaseAPC\022<\n\nVolLmtMode\030\r \001(\0132(.commonmod" +
+      "ule.Optional_VoltLimitModeKind\"~\n\016Regula" +
+      "torPoint\0226\n\007control\030\001 \001(\0132%.regulatormod" +
+      "ule.RegulatorControlATCC\0224\n\tstartTime\030\010 " +
+      "\001(\0132\027.commonmodule.TimestampB\010\210\265\030\001\220\265\030\001\"I" +
+      "\n\014RegulatorCSG\0229\n\006crvPts\030\001 \003(\0132\037.regulat" +
+      "ormodule.RegulatorPointB\010\210\265\030\001\220\265\030\001\"X\n\034Reg" +
+      "ulatorControlScheduleFSCH\0228\n\007ValDCSG\030\001 \001" +
+      "(\0132\035.regulatormodule.RegulatorCSGB\010\210\265\030\001\220" +
+      "\265\030\001\"\241\001\n\024RegulatorControlFSCC\0224\n\013controlF" +
+      "SCC\030\001 \001(\0132\031.commonmodule.ControlFSCCB\004\200\265" +
+      "\030\001\022S\n\034regulatorControlScheduleFSCH\030\002 \001(\013" +
+      "2-.regulatormodule.RegulatorControlSched" +
+      "uleFSCH\"\275\001\n\020RegulatorControl\0226\n\014controlV" +
+      "alue\030\001 \001(\0132\032.commonmodule.ControlValueB\004" +
+      "\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.commonmodule.Check" +
+      "Conditions\022C\n\024regulatorControlFSCC\030\003 \001(\013" +
+      "2%.regulatormodule.RegulatorControlFSCC\"" +
+      "W\n\017RegulatorSystem\022D\n\023conductingEquipmen" +
+      "t\030\001 \001(\0132!.commonmodule.ConductingEquipme" +
+      "ntB\004\200\265\030\001\"\357\001\n\027RegulatorControlProfile\022B\n\022" +
+      "controlMessageInfo\030\001 \001(\0132 .commonmodule." +
+      "ControlMessageInfoB\004\200\265\030\001\022E\n\020regulatorCon" +
+      "trol\030\002 \001(\0132!.regulatormodule.RegulatorCo" +
+      "ntrolB\010\210\265\030\001\220\265\030\001\022C\n\017regulatorSystem\030\003 \001(\013" +
+      "2 .regulatormodule.RegulatorSystemB\010\210\265\030\001" +
+      "\220\265\030\001:\004\300\363\030\001\"\305\001\n\030RegulatorDiscreteControl\022" +
+      "6\n\014controlValue\030\001 \001(\0132\032.commonmodule.Con" +
+      "trolValueB\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.commonm" +
+      "odule.CheckConditions\022C\n\024regulatorContro" +
+      "lATCC\030\003 \001(\0132%.regulatormodule.RegulatorC" +
+      "ontrolATCC\"\207\002\n\037RegulatorDiscreteControlP" +
+      "rofile\022B\n\022controlMessageInfo\030\001 \001(\0132 .com" +
+      "monmodule.ControlMessageInfoB\004\200\265\030\001\022U\n\030re" +
+      "gulatorDiscreteControl\030\002 \001(\0132).regulator" +
+      "module.RegulatorDiscreteControlB\010\210\265\030\001\220\265\030" +
+      "\001\022C\n\017regulatorSystem\030\003 \001(\0132 .regulatormo" +
+      "dule.RegulatorSystemB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\254\006\n" +
+      "\033RegulatorEventAndStatusATCC\022!\n\006BndCtr\030\001" +
+      " \001(\0132\021.commonmodule.ASG\022!\n\006BndWid\030\002 \001(\0132" +
+      "\021.commonmodule.ASG\022(\n\010BndWidHi\030\003 \001(\0132\026.c" +
+      "ommonmodule.PhaseSPS\022(\n\010BndWidLo\030\004 \001(\0132\026" +
+      ".commonmodule.PhaseSPS\022)\n\tDirCtlRev\030\005 \001(" +
+      "\0132\026.commonmodule.PhaseSPS\022\'\n\007DirIndt\030\006 \001" +
+      "(\0132\026.commonmodule.PhaseSPS\022&\n\006DirRev\030\007 \001" +
+      "(\0132\026.commonmodule.PhaseSPS\022\037\n\004LDCR\030\010 \001(\013" +
+      "2\021.commonmodule.ASG\022\037\n\004LDCX\030\t \001(\0132\021.comm" +
+      "onmodule.ASG\022&\n\005ParOp\030\n \001(\0132\027.commonmodu" +
+      "le.StatusSPS\022)\n\trampRates\030\013 \001(\0132\026.common" +
+      "module.RampRate\022/\n\005state\030\014 \001(\0132 .commonm" +
+      "odule.Optional_StateKind\022)\n\010StDlTmms\030\r \001" +
+      "(\0132\027.commonmodule.StatusINC\022)\n\010TapOpErr\030" +
+      "\016 \001(\0132\027.commonmodule.StatusSPS\022&\n\006TapPos" +
+      "\030\017 \001(\0132\026.commonmodule.PhaseINS\022(\n\010VolLmt" +
+      "Hi\030\020 \001(\0132\026.commonmodule.PhaseSPS\022(\n\010VolL" +
+      "mtLo\030\021 \001(\0132\026.commonmodule.PhaseSPS\022&\n\006Vo" +
+      "lSpt\030\022 \001(\0132\026.commonmodule.PhaseAPC\0227\n\026vo" +
+      "ltageSetPointEnabled\030\023 \001(\0132\027.commonmodul" +
+      "e.StatusSPS\"\360\001\n\033RegulatorEventAndStatusA" +
+      "NCR\022V\n\034logicalNodeForEventAndStatus\030\001 \001(" +
+      "\0132*.commonmodule.LogicalNodeForEventAndS" +
+      "tatusB\004\200\265\030\001\0226\n\013DynamicTest\030\002 \001(\0132!.commo" +
+      "nmodule.ENS_DynamicTestKind\022A\n\013PointStat" +
+      "us\030\003 \001(\0132,.regulatormodule.RegulatorEven" +
+      "tAndStatusATCC\"\227\001\n\016RegulatorEvent\0222\n\neve" +
+      "ntValue\030\001 \001(\0132\030.commonmodule.EventValueB" +
+      "\004\200\265\030\001\022Q\n\033regulatorEventAndStatusANCR\030\002 \001" +
+      "(\0132,.regulatormodule.RegulatorEventAndSt" +
+      "atusANCR\"\345\001\n\025RegulatorEventProfile\022>\n\020ev" +
+      "entMessageInfo\030\001 \001(\0132\036.commonmodule.Even" +
+      "tMessageInfoB\004\200\265\030\001\022A\n\016regulatorEvent\030\002 \001" +
+      "(\0132\037.regulatormodule.RegulatorEventB\010\210\265\030" +
+      "\001\220\265\030\001\022C\n\017regulatorSystem\030\003 \001(\0132 .regulat" +
+      "ormodule.RegulatorSystemB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001" +
+      "\"\273\002\n\020RegulatorReading\022b\n\"conductingEquip" +
+      "mentTerminalReading\030\001 \001(\01320.commonmodule" +
+      ".ConductingEquipmentTerminalReadingB\004\200\265\030" +
+      "\001\022*\n\tphaseMMTN\030\002 \001(\0132\027.commonmodule.Phas" +
+      "eMMTN\022.\n\013readingMMTR\030\003 \001(\0132\031.commonmodul" +
+      "e.ReadingMMTR\022.\n\013readingMMXU\030\004 \001(\0132\031.com" +
+      "monmodule.ReadingMMXU\0227\n\024secondaryReadin" +
+      "gMMXU\030\005 \001(\0132\031.commonmodule.ReadingMMXU\"\363" +
+      "\001\n\027RegulatorReadingProfile\022B\n\022readingMes" +
+      "sageInfo\030\001 \001(\0132 .commonmodule.ReadingMes" +
+      "sageInfoB\004\200\265\030\001\022I\n\020regulatorReading\030\002 \003(\013" +
+      "2!.regulatormodule.RegulatorReadingB\014\210\265\030" +
+      "\001\220\265\030\001\230\265\030\002\022C\n\017regulatorSystem\030\003 \001(\0132 .reg" +
+      "ulatormodule.RegulatorSystemB\010\210\265\030\001\220\265\030\001:\004" +
+      "\300\363\030\001\"\232\001\n\017RegulatorStatus\0224\n\013statusValue\030" +
+      "\001 \001(\0132\031.commonmodule.StatusValueB\004\200\265\030\001\022Q" +
+      "\n\033regulatorEventAndStatusANCR\030\002 \001(\0132,.re" +
+      "gulatormodule.RegulatorEventAndStatusANC" +
+      "R\"\352\001\n\026RegulatorStatusProfile\022@\n\021statusMe" +
+      "ssageInfo\030\001 \001(\0132\037.commonmodule.StatusMes" +
+      "sageInfoB\004\200\265\030\001\022C\n\017regulatorStatus\030\002 \001(\0132" +
+      " .regulatormodule.RegulatorStatusB\010\210\265\030\001\220" +
+      "\265\030\001\022C\n\017regulatorSystem\030\003 \001(\0132 .regulator" +
+      "module.RegulatorSystemB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\215" +
+      "\001\n\027openfmb.regulatormoduleP\001ZVgitlab.com" +
+      "/openfmb/psm/ops/protobuf/go-openfmb-ops" +
+      "-protobuf/v2/openfmb/regulatormodule\252\002\027o" +
       "penfmb.regulatormoduleb\006proto3"
     };
-    com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
-        new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
-          public com.google.protobuf.ExtensionRegistry assignDescriptors(
-              com.google.protobuf.Descriptors.FileDescriptor root) {
-            descriptor = root;
-            return null;
-          }
-        };
-    com.google.protobuf.Descriptors.FileDescriptor
+    descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           openfmb.Uml.getDescriptor(),
-          com.google.protobuf.WrappersProto.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
-        }, assigner);
-    internal_static_regulatormodule_RegulatorControlATCC_descriptor =
+        });
+    internal_static_regulatormodule_DirectionalATCC_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_regulatormodule_DirectionalATCC_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_regulatormodule_DirectionalATCC_descriptor,
+        new java.lang.String[] { "BndWid", "CtlDlTmms", "LDCR", "LDCX", "VolSpt", "VoltageSetPointEnabled", });
+    internal_static_regulatormodule_RegulatorControlATCC_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_regulatormodule_RegulatorControlATCC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorControlATCC_descriptor,
-        new java.lang.String[] { "BndCtr", "BndWid", "CtlDlTmms", "LDCR", "LDCX", "LDCZ", "ParOp", "TapPos", });
+        new java.lang.String[] { "LogicalNodeForControl", "DirFwd", "DirMode", "DirRev", "DirThd", "ParOp", "RampRates", "State", "TapOpL", "TapOpR", "VolLmtHi", "VolLmtLo", "VolLmtMode", });
     internal_static_regulatormodule_RegulatorPoint_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_regulatormodule_RegulatorPoint_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorPoint_descriptor,
-        new java.lang.String[] { "Control", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "Reset", "State", "VoltageSetPointEnabled", "StartTime", });
+        new java.lang.String[] { "Control", "StartTime", });
     internal_static_regulatormodule_RegulatorCSG_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_regulatormodule_RegulatorCSG_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorCSG_descriptor,
         new java.lang.String[] { "CrvPts", });
     internal_static_regulatormodule_RegulatorControlScheduleFSCH_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_regulatormodule_RegulatorControlScheduleFSCH_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorControlScheduleFSCH_descriptor,
         new java.lang.String[] { "ValDCSG", });
     internal_static_regulatormodule_RegulatorControlFSCC_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_regulatormodule_RegulatorControlFSCC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorControlFSCC_descriptor,
         new java.lang.String[] { "ControlFSCC", "RegulatorControlScheduleFSCH", });
     internal_static_regulatormodule_RegulatorControl_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_regulatormodule_RegulatorControl_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorControl_descriptor,
         new java.lang.String[] { "ControlValue", "Check", "RegulatorControlFSCC", });
     internal_static_regulatormodule_RegulatorSystem_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_regulatormodule_RegulatorSystem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorSystem_descriptor,
         new java.lang.String[] { "ConductingEquipment", });
     internal_static_regulatormodule_RegulatorControlProfile_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_regulatormodule_RegulatorControlProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorControlProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "Ied", "RegulatorControl", "RegulatorSystem", });
+        new java.lang.String[] { "ControlMessageInfo", "RegulatorControl", "RegulatorSystem", });
+    internal_static_regulatormodule_RegulatorDiscreteControl_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_regulatormodule_RegulatorDiscreteControl_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_regulatormodule_RegulatorDiscreteControl_descriptor,
+        new java.lang.String[] { "ControlValue", "Check", "RegulatorControlATCC", });
+    internal_static_regulatormodule_RegulatorDiscreteControlProfile_descriptor =
+      getDescriptor().getMessageTypes().get(10);
+    internal_static_regulatormodule_RegulatorDiscreteControlProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_regulatormodule_RegulatorDiscreteControlProfile_descriptor,
+        new java.lang.String[] { "ControlMessageInfo", "RegulatorDiscreteControl", "RegulatorSystem", });
     internal_static_regulatormodule_RegulatorEventAndStatusATCC_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_regulatormodule_RegulatorEventAndStatusATCC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorEventAndStatusATCC_descriptor,
-        new java.lang.String[] { "BndCtr", "BndWid", "LDCR", "LDCX", "LDCZ", "ParOp", "TapOpErr", "TapPos", });
-    internal_static_regulatormodule_RegulatorEventAndStatusPoint_descriptor =
-      getDescriptor().getMessageTypes().get(9);
-    internal_static_regulatormodule_RegulatorEventAndStatusPoint_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_regulatormodule_RegulatorEventAndStatusPoint_descriptor,
-        new java.lang.String[] { "EventAndStatus", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "State", "VoltageSetPointEnabled", });
+        new java.lang.String[] { "BndCtr", "BndWid", "BndWidHi", "BndWidLo", "DirCtlRev", "DirIndt", "DirRev", "LDCR", "LDCX", "ParOp", "RampRates", "State", "StDlTmms", "TapOpErr", "TapPos", "VolLmtHi", "VolLmtLo", "VolSpt", "VoltageSetPointEnabled", });
     internal_static_regulatormodule_RegulatorEventAndStatusANCR_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_regulatormodule_RegulatorEventAndStatusANCR_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorEventAndStatusANCR_descriptor,
         new java.lang.String[] { "LogicalNodeForEventAndStatus", "DynamicTest", "PointStatus", });
     internal_static_regulatormodule_RegulatorEvent_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_regulatormodule_RegulatorEvent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorEvent_descriptor,
         new java.lang.String[] { "EventValue", "RegulatorEventAndStatusANCR", });
     internal_static_regulatormodule_RegulatorEventProfile_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_regulatormodule_RegulatorEventProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorEventProfile_descriptor,
-        new java.lang.String[] { "EventMessageInfo", "Ied", "RegulatorEvent", "RegulatorSystem", });
+        new java.lang.String[] { "EventMessageInfo", "RegulatorEvent", "RegulatorSystem", });
     internal_static_regulatormodule_RegulatorReading_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_regulatormodule_RegulatorReading_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorReading_descriptor,
-        new java.lang.String[] { "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", });
+        new java.lang.String[] { "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", "SecondaryReadingMMXU", });
     internal_static_regulatormodule_RegulatorReadingProfile_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_regulatormodule_RegulatorReadingProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorReadingProfile_descriptor,
-        new java.lang.String[] { "ReadingMessageInfo", "Ied", "RegulatorReading", "RegulatorSystem", });
+        new java.lang.String[] { "ReadingMessageInfo", "RegulatorReading", "RegulatorSystem", });
     internal_static_regulatormodule_RegulatorStatus_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_regulatormodule_RegulatorStatus_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorStatus_descriptor,
         new java.lang.String[] { "StatusValue", "RegulatorEventAndStatusANCR", });
     internal_static_regulatormodule_RegulatorStatusProfile_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_regulatormodule_RegulatorStatusProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_regulatormodule_RegulatorStatusProfile_descriptor,
-        new java.lang.String[] { "StatusMessageInfo", "Ied", "RegulatorStatus", "RegulatorSystem", });
+        new java.lang.String[] { "StatusMessageInfo", "RegulatorStatus", "RegulatorSystem", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMax);
@@ -344,7 +375,6 @@ public final class Regulatormodule {
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     openfmb.Uml.getDescriptor();
-    com.google.protobuf.WrappersProto.getDescriptor();
     openfmb.commonmodule.Commonmodule.getDescriptor();
   }
 

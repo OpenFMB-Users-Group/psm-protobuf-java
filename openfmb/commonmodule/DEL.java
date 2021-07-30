@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.DEL}
  */
-public  final class DEL extends
+public final class DEL extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.DEL)
     DELOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private DEL() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new DEL();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -125,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CMV phsAB = 1;</code>
+   * @return Whether the phsAB field is set.
    */
+  @java.lang.Override
   public boolean hasPhsAB() {
     return phsAB_ != null;
   }
@@ -135,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CMV phsAB = 1;</code>
+   * @return The phsAB.
    */
+  @java.lang.Override
   public openfmb.commonmodule.CMV getPhsAB() {
     return phsAB_ == null ? openfmb.commonmodule.CMV.getDefaultInstance() : phsAB_;
   }
@@ -146,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.CMV phsAB = 1;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.CMVOrBuilder getPhsABOrBuilder() {
     return getPhsAB();
   }
@@ -158,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CMV phsBC = 2;</code>
+   * @return Whether the phsBC field is set.
    */
+  @java.lang.Override
   public boolean hasPhsBC() {
     return phsBC_ != null;
   }
@@ -168,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CMV phsBC = 2;</code>
+   * @return The phsBC.
    */
+  @java.lang.Override
   public openfmb.commonmodule.CMV getPhsBC() {
     return phsBC_ == null ? openfmb.commonmodule.CMV.getDefaultInstance() : phsBC_;
   }
@@ -179,6 +194,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.CMV phsBC = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.CMVOrBuilder getPhsBCOrBuilder() {
     return getPhsBC();
   }
@@ -191,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CMV phsCA = 3;</code>
+   * @return Whether the phsCA field is set.
    */
+  @java.lang.Override
   public boolean hasPhsCA() {
     return phsCA_ != null;
   }
@@ -201,7 +219,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CMV phsCA = 3;</code>
+   * @return The phsCA.
    */
+  @java.lang.Override
   public openfmb.commonmodule.CMV getPhsCA() {
     return phsCA_ == null ? openfmb.commonmodule.CMV.getDefaultInstance() : phsCA_;
   }
@@ -212,6 +232,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.CMV phsCA = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.CMVOrBuilder getPhsCAOrBuilder() {
     return getPhsCA();
   }
@@ -604,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CMV phsAB = 1;</code>
+     * @return Whether the phsAB field is set.
      */
     public boolean hasPhsAB() {
       return phsABBuilder_ != null || phsAB_ != null;
@@ -614,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CMV phsAB = 1;</code>
+     * @return The phsAB.
      */
     public openfmb.commonmodule.CMV getPhsAB() {
       if (phsABBuilder_ == null) {
@@ -757,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CMV phsBC = 2;</code>
+     * @return Whether the phsBC field is set.
      */
     public boolean hasPhsBC() {
       return phsBCBuilder_ != null || phsBC_ != null;
@@ -767,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CMV phsBC = 2;</code>
+     * @return The phsBC.
      */
     public openfmb.commonmodule.CMV getPhsBC() {
       if (phsBCBuilder_ == null) {
@@ -910,6 +935,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CMV phsCA = 3;</code>
+     * @return Whether the phsCA field is set.
      */
     public boolean hasPhsCA() {
       return phsCABuilder_ != null || phsCA_ != null;
@@ -920,6 +946,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CMV phsCA = 3;</code>
+     * @return The phsCA.
      */
     public openfmb.commonmodule.CMV getPhsCA() {
       if (phsCABuilder_ == null) {

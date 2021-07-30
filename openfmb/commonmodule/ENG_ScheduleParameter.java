@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ENG_ScheduleParameter}
  */
-public  final class ENG_ScheduleParameter extends
+public final class ENG_ScheduleParameter extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ENG_ScheduleParameter)
     ENG_ScheduleParameterOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private ENG_ScheduleParameter() {
     scheduleParameterType_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ENG_ScheduleParameter();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -53,9 +59,9 @@ private static final long serialVersionUID = 0L;
             scheduleParameterType_ = rawValue;
             break;
           }
-          case 21: {
+          case 17: {
 
-            value_ = input.readFloat();
+            value_ = input.readDouble();
             break;
           }
           default: {
@@ -98,8 +104,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ScheduleParameterKind scheduleParameterType = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for scheduleParameterType.
    */
-  public int getScheduleParameterTypeValue() {
+  @java.lang.Override public int getScheduleParameterTypeValue() {
     return scheduleParameterType_;
   }
   /**
@@ -108,23 +115,26 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ScheduleParameterKind scheduleParameterType = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The scheduleParameterType.
    */
-  public openfmb.commonmodule.ScheduleParameterKind getScheduleParameterType() {
+  @java.lang.Override public openfmb.commonmodule.ScheduleParameterKind getScheduleParameterType() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.ScheduleParameterKind result = openfmb.commonmodule.ScheduleParameterKind.valueOf(scheduleParameterType_);
     return result == null ? openfmb.commonmodule.ScheduleParameterKind.UNRECOGNIZED : result;
   }
 
   public static final int VALUE_FIELD_NUMBER = 2;
-  private float value_;
+  private double value_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>float value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>double value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The value.
    */
-  public float getValue() {
+  @java.lang.Override
+  public double getValue() {
     return value_;
   }
 
@@ -142,11 +152,11 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (scheduleParameterType_ != openfmb.commonmodule.ScheduleParameterKind.ScheduleParameterKind_none.getNumber()) {
+    if (scheduleParameterType_ != openfmb.commonmodule.ScheduleParameterKind.ScheduleParameterKind_UNDEFINED.getNumber()) {
       output.writeEnum(1, scheduleParameterType_);
     }
-    if (value_ != 0F) {
-      output.writeFloat(2, value_);
+    if (value_ != 0D) {
+      output.writeDouble(2, value_);
     }
     unknownFields.writeTo(output);
   }
@@ -157,13 +167,13 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (scheduleParameterType_ != openfmb.commonmodule.ScheduleParameterKind.ScheduleParameterKind_none.getNumber()) {
+    if (scheduleParameterType_ != openfmb.commonmodule.ScheduleParameterKind.ScheduleParameterKind_UNDEFINED.getNumber()) {
       size += com.google.protobuf.CodedOutputStream
         .computeEnumSize(1, scheduleParameterType_);
     }
-    if (value_ != 0F) {
+    if (value_ != 0D) {
       size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(2, value_);
+        .computeDoubleSize(2, value_);
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -181,8 +191,8 @@ private static final long serialVersionUID = 0L;
     openfmb.commonmodule.ENG_ScheduleParameter other = (openfmb.commonmodule.ENG_ScheduleParameter) obj;
 
     if (scheduleParameterType_ != other.scheduleParameterType_) return false;
-    if (java.lang.Float.floatToIntBits(getValue())
-        != java.lang.Float.floatToIntBits(
+    if (java.lang.Double.doubleToLongBits(getValue())
+        != java.lang.Double.doubleToLongBits(
             other.getValue())) return false;
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
@@ -198,8 +208,8 @@ private static final long serialVersionUID = 0L;
     hash = (37 * hash) + SCHEDULEPARAMETERTYPE_FIELD_NUMBER;
     hash = (53 * hash) + scheduleParameterType_;
     hash = (37 * hash) + VALUE_FIELD_NUMBER;
-    hash = (53 * hash) + java.lang.Float.floatToIntBits(
-        getValue());
+    hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+        java.lang.Double.doubleToLongBits(getValue()));
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
     return hash;
@@ -339,7 +349,7 @@ private static final long serialVersionUID = 0L;
       super.clear();
       scheduleParameterType_ = 0;
 
-      value_ = 0F;
+      value_ = 0D;
 
       return this;
     }
@@ -420,7 +430,7 @@ private static final long serialVersionUID = 0L;
       if (other.scheduleParameterType_ != 0) {
         setScheduleParameterTypeValue(other.getScheduleParameterTypeValue());
       }
-      if (other.getValue() != 0F) {
+      if (other.getValue() != 0D) {
         setValue(other.getValue());
       }
       this.mergeUnknownFields(other.unknownFields);
@@ -459,8 +469,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ScheduleParameterKind scheduleParameterType = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The enum numeric value on the wire for scheduleParameterType.
      */
-    public int getScheduleParameterTypeValue() {
+    @java.lang.Override public int getScheduleParameterTypeValue() {
       return scheduleParameterType_;
     }
     /**
@@ -469,8 +480,11 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ScheduleParameterKind scheduleParameterType = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The enum numeric value on the wire for scheduleParameterType to set.
+     * @return This builder for chaining.
      */
     public Builder setScheduleParameterTypeValue(int value) {
+      
       scheduleParameterType_ = value;
       onChanged();
       return this;
@@ -481,7 +495,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ScheduleParameterKind scheduleParameterType = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The scheduleParameterType.
      */
+    @java.lang.Override
     public openfmb.commonmodule.ScheduleParameterKind getScheduleParameterType() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.ScheduleParameterKind result = openfmb.commonmodule.ScheduleParameterKind.valueOf(scheduleParameterType_);
@@ -493,6 +509,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ScheduleParameterKind scheduleParameterType = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The scheduleParameterType to set.
+     * @return This builder for chaining.
      */
     public Builder setScheduleParameterType(openfmb.commonmodule.ScheduleParameterKind value) {
       if (value == null) {
@@ -509,6 +527,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ScheduleParameterKind scheduleParameterType = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearScheduleParameterType() {
       
@@ -517,15 +536,17 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private float value_ ;
+    private double value_ ;
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The value.
      */
-    public float getValue() {
+    @java.lang.Override
+    public double getValue() {
       return value_;
     }
     /**
@@ -533,9 +554,11 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The value to set.
+     * @return This builder for chaining.
      */
-    public Builder setValue(float value) {
+    public Builder setValue(double value) {
       
       value_ = value;
       onChanged();
@@ -546,11 +569,12 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>double value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearValue() {
       
-      value_ = 0F;
+      value_ = 0D;
       onChanged();
       return this;
     }

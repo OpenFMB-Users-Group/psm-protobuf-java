@@ -13,6 +13,7 @@ public interface SolarEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventMessageInfo field is set.
    */
   boolean hasEventMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface SolarEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventMessageInfo.
    */
   openfmb.commonmodule.EventMessageInfo getEventMessageInfo();
   /**
@@ -37,32 +39,8 @@ public interface SolarEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the solarEvent field is set.
    */
   boolean hasSolarEvent();
   /**
@@ -70,7 +48,8 @@ public interface SolarEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The solarEvent.
    */
   openfmb.solarmodule.SolarEvent getSolarEvent();
   /**
@@ -78,7 +57,7 @@ public interface SolarEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarEvent solarEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarEvent solarEvent = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.solarmodule.SolarEventOrBuilder getSolarEventOrBuilder();
 
@@ -87,7 +66,8 @@ public interface SolarEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the solarInverter field is set.
    */
   boolean hasSolarInverter();
   /**
@@ -95,7 +75,8 @@ public interface SolarEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The solarInverter.
    */
   openfmb.solarmodule.SolarInverter getSolarInverter();
   /**
@@ -103,7 +84,7 @@ public interface SolarEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.solarmodule.SolarInverter solarInverter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.solarmodule.SolarInverter solarInverter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.solarmodule.SolarInverterOrBuilder getSolarInverterOrBuilder();
 }

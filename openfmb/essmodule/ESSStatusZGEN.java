@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.ESSStatusZGEN}
  */
-public  final class ESSStatusZGEN extends
+public final class ESSStatusZGEN extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.ESSStatusZGEN)
     ESSStatusZGENOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ESSStatusZGEN() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ESSStatusZGEN();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -99,7 +105,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.ESSEventAndStatusZGEN eSSEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eSSEventAndStatusZGEN field is set.
    */
+  @java.lang.Override
   public boolean hasESSEventAndStatusZGEN() {
     return eSSEventAndStatusZGEN_ != null;
   }
@@ -109,7 +117,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.ESSEventAndStatusZGEN eSSEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eSSEventAndStatusZGEN.
    */
+  @java.lang.Override
   public openfmb.essmodule.ESSEventAndStatusZGEN getESSEventAndStatusZGEN() {
     return eSSEventAndStatusZGEN_ == null ? openfmb.essmodule.ESSEventAndStatusZGEN.getDefaultInstance() : eSSEventAndStatusZGEN_;
   }
@@ -120,6 +130,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.ESSEventAndStatusZGEN eSSEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.ESSEventAndStatusZGENOrBuilder getESSEventAndStatusZGENOrBuilder() {
     return getESSEventAndStatusZGEN();
   }
@@ -452,6 +463,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.ESSEventAndStatusZGEN eSSEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the eSSEventAndStatusZGEN field is set.
      */
     public boolean hasESSEventAndStatusZGEN() {
       return eSSEventAndStatusZGENBuilder_ != null || eSSEventAndStatusZGEN_ != null;
@@ -462,6 +474,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.ESSEventAndStatusZGEN eSSEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The eSSEventAndStatusZGEN.
      */
     public openfmb.essmodule.ESSEventAndStatusZGEN getESSEventAndStatusZGEN() {
       if (eSSEventAndStatusZGENBuilder_ == null) {

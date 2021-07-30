@@ -10,7 +10,7 @@ package openfmb.resourcemodule;
  *
  * Protobuf type {@code resourcemodule.ResourceStatus}
  */
-public  final class ResourceStatus extends
+public final class ResourceStatus extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:resourcemodule.ResourceStatus)
     ResourceStatusOrBuilder {
@@ -20,10 +20,17 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ResourceStatus() {
-    analogStatusGGIO_ = java.util.Collections.emptyList();
-    booleanStatusGGIO_ = java.util.Collections.emptyList();
-    integerStatusGGIO_ = java.util.Collections.emptyList();
-    stringStatusGGIO_ = java.util.Collections.emptyList();
+    analogEventAndStatusGGIO_ = java.util.Collections.emptyList();
+    booleanEventAndStatusGGIO_ = java.util.Collections.emptyList();
+    integerEventAndStatusGGIO_ = java.util.Collections.emptyList();
+    stringEventAndStatusGGIO_ = java.util.Collections.emptyList();
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ResourceStatus();
   }
 
   @java.lang.Override
@@ -51,52 +58,52 @@ private static final long serialVersionUID = 0L;
             done = true;
             break;
           case 10: {
-            openfmb.commonmodule.StatusValue.Builder subBuilder = null;
-            if (statusValue_ != null) {
-              subBuilder = statusValue_.toBuilder();
+            openfmb.commonmodule.IdentifiedObject.Builder subBuilder = null;
+            if (identifiedObject_ != null) {
+              subBuilder = identifiedObject_.toBuilder();
             }
-            statusValue_ = input.readMessage(openfmb.commonmodule.StatusValue.parser(), extensionRegistry);
+            identifiedObject_ = input.readMessage(openfmb.commonmodule.IdentifiedObject.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(statusValue_);
-              statusValue_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(identifiedObject_);
+              identifiedObject_ = subBuilder.buildPartial();
             }
 
             break;
           }
           case 18: {
-            if (!((mutable_bitField0_ & 0x00000002) != 0)) {
-              analogStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.AnalogStatusGGIO>();
-              mutable_bitField0_ |= 0x00000002;
+            if (!((mutable_bitField0_ & 0x00000001) != 0)) {
+              analogEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.AnalogEventAndStatusGGIO>();
+              mutable_bitField0_ |= 0x00000001;
             }
-            analogStatusGGIO_.add(
-                input.readMessage(openfmb.commonmodule.AnalogStatusGGIO.parser(), extensionRegistry));
+            analogEventAndStatusGGIO_.add(
+                input.readMessage(openfmb.commonmodule.AnalogEventAndStatusGGIO.parser(), extensionRegistry));
             break;
           }
           case 26: {
-            if (!((mutable_bitField0_ & 0x00000004) != 0)) {
-              booleanStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.BooleanStatusGGIO>();
-              mutable_bitField0_ |= 0x00000004;
+            if (!((mutable_bitField0_ & 0x00000002) != 0)) {
+              booleanEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.BooleanEventAndStatusGGIO>();
+              mutable_bitField0_ |= 0x00000002;
             }
-            booleanStatusGGIO_.add(
-                input.readMessage(openfmb.commonmodule.BooleanStatusGGIO.parser(), extensionRegistry));
+            booleanEventAndStatusGGIO_.add(
+                input.readMessage(openfmb.commonmodule.BooleanEventAndStatusGGIO.parser(), extensionRegistry));
             break;
           }
           case 34: {
-            if (!((mutable_bitField0_ & 0x00000008) != 0)) {
-              integerStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.IntegerStatusGGIO>();
-              mutable_bitField0_ |= 0x00000008;
+            if (!((mutable_bitField0_ & 0x00000004) != 0)) {
+              integerEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.IntegerEventAndStatusGGIO>();
+              mutable_bitField0_ |= 0x00000004;
             }
-            integerStatusGGIO_.add(
-                input.readMessage(openfmb.commonmodule.IntegerStatusGGIO.parser(), extensionRegistry));
+            integerEventAndStatusGGIO_.add(
+                input.readMessage(openfmb.commonmodule.IntegerEventAndStatusGGIO.parser(), extensionRegistry));
             break;
           }
           case 42: {
-            if (!((mutable_bitField0_ & 0x00000010) != 0)) {
-              stringStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.StringStatusGGIO>();
-              mutable_bitField0_ |= 0x00000010;
+            if (!((mutable_bitField0_ & 0x00000008) != 0)) {
+              stringEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.StringEventAndStatusGGIO>();
+              mutable_bitField0_ |= 0x00000008;
             }
-            stringStatusGGIO_.add(
-                input.readMessage(openfmb.commonmodule.StringStatusGGIO.parser(), extensionRegistry));
+            stringEventAndStatusGGIO_.add(
+                input.readMessage(openfmb.commonmodule.StringEventAndStatusGGIO.parser(), extensionRegistry));
             break;
           }
           default: {
@@ -114,17 +121,17 @@ private static final long serialVersionUID = 0L;
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
     } finally {
+      if (((mutable_bitField0_ & 0x00000001) != 0)) {
+        analogEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(analogEventAndStatusGGIO_);
+      }
       if (((mutable_bitField0_ & 0x00000002) != 0)) {
-        analogStatusGGIO_ = java.util.Collections.unmodifiableList(analogStatusGGIO_);
+        booleanEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(booleanEventAndStatusGGIO_);
       }
       if (((mutable_bitField0_ & 0x00000004) != 0)) {
-        booleanStatusGGIO_ = java.util.Collections.unmodifiableList(booleanStatusGGIO_);
+        integerEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(integerEventAndStatusGGIO_);
       }
       if (((mutable_bitField0_ & 0x00000008) != 0)) {
-        integerStatusGGIO_ = java.util.Collections.unmodifiableList(integerStatusGGIO_);
-      }
-      if (((mutable_bitField0_ & 0x00000010) != 0)) {
-        stringStatusGGIO_ = java.util.Collections.unmodifiableList(stringStatusGGIO_);
+        stringEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(stringEventAndStatusGGIO_);
       }
       this.unknownFields = unknownFields.build();
       makeExtensionsImmutable();
@@ -143,258 +150,282 @@ private static final long serialVersionUID = 0L;
             openfmb.resourcemodule.ResourceStatus.class, openfmb.resourcemodule.ResourceStatus.Builder.class);
   }
 
-  private int bitField0_;
-  public static final int STATUSVALUE_FIELD_NUMBER = 1;
-  private openfmb.commonmodule.StatusValue statusValue_;
+  public static final int IDENTIFIEDOBJECT_FIELD_NUMBER = 1;
+  private openfmb.commonmodule.IdentifiedObject identifiedObject_;
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
-  public boolean hasStatusValue() {
-    return statusValue_ != null;
-  }
-  /**
-   * <pre>
-   * UML inherited base object
-   * </pre>
-   *
-   * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
-   */
-  public openfmb.commonmodule.StatusValue getStatusValue() {
-    return statusValue_ == null ? openfmb.commonmodule.StatusValue.getDefaultInstance() : statusValue_;
+  @java.lang.Override
+  public boolean hasIdentifiedObject() {
+    return identifiedObject_ != null;
   }
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
-  public openfmb.commonmodule.StatusValueOrBuilder getStatusValueOrBuilder() {
-    return getStatusValue();
+  @java.lang.Override
+  public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
+    return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
+  }
+  /**
+   * <pre>
+   * UML inherited base object
+   * </pre>
+   *
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
+    return getIdentifiedObject();
   }
 
-  public static final int ANALOGSTATUSGGIO_FIELD_NUMBER = 2;
-  private java.util.List<openfmb.commonmodule.AnalogStatusGGIO> analogStatusGGIO_;
+  public static final int ANALOGEVENTANDSTATUSGGIO_FIELD_NUMBER = 2;
+  private java.util.List<openfmb.commonmodule.AnalogEventAndStatusGGIO> analogEventAndStatusGGIO_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public java.util.List<openfmb.commonmodule.AnalogStatusGGIO> getAnalogStatusGGIOList() {
-    return analogStatusGGIO_;
+  @java.lang.Override
+  public java.util.List<openfmb.commonmodule.AnalogEventAndStatusGGIO> getAnalogEventAndStatusGGIOList() {
+    return analogEventAndStatusGGIO_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public java.util.List<? extends openfmb.commonmodule.AnalogStatusGGIOOrBuilder> 
-      getAnalogStatusGGIOOrBuilderList() {
-    return analogStatusGGIO_;
+  @java.lang.Override
+  public java.util.List<? extends openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder> 
+      getAnalogEventAndStatusGGIOOrBuilderList() {
+    return analogEventAndStatusGGIO_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public int getAnalogStatusGGIOCount() {
-    return analogStatusGGIO_.size();
+  @java.lang.Override
+  public int getAnalogEventAndStatusGGIOCount() {
+    return analogEventAndStatusGGIO_.size();
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public openfmb.commonmodule.AnalogStatusGGIO getAnalogStatusGGIO(int index) {
-    return analogStatusGGIO_.get(index);
+  @java.lang.Override
+  public openfmb.commonmodule.AnalogEventAndStatusGGIO getAnalogEventAndStatusGGIO(int index) {
+    return analogEventAndStatusGGIO_.get(index);
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public openfmb.commonmodule.AnalogStatusGGIOOrBuilder getAnalogStatusGGIOOrBuilder(
+  @java.lang.Override
+  public openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder getAnalogEventAndStatusGGIOOrBuilder(
       int index) {
-    return analogStatusGGIO_.get(index);
+    return analogEventAndStatusGGIO_.get(index);
   }
 
-  public static final int BOOLEANSTATUSGGIO_FIELD_NUMBER = 3;
-  private java.util.List<openfmb.commonmodule.BooleanStatusGGIO> booleanStatusGGIO_;
+  public static final int BOOLEANEVENTANDSTATUSGGIO_FIELD_NUMBER = 3;
+  private java.util.List<openfmb.commonmodule.BooleanEventAndStatusGGIO> booleanEventAndStatusGGIO_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public java.util.List<openfmb.commonmodule.BooleanStatusGGIO> getBooleanStatusGGIOList() {
-    return booleanStatusGGIO_;
+  @java.lang.Override
+  public java.util.List<openfmb.commonmodule.BooleanEventAndStatusGGIO> getBooleanEventAndStatusGGIOList() {
+    return booleanEventAndStatusGGIO_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public java.util.List<? extends openfmb.commonmodule.BooleanStatusGGIOOrBuilder> 
-      getBooleanStatusGGIOOrBuilderList() {
-    return booleanStatusGGIO_;
+  @java.lang.Override
+  public java.util.List<? extends openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder> 
+      getBooleanEventAndStatusGGIOOrBuilderList() {
+    return booleanEventAndStatusGGIO_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public int getBooleanStatusGGIOCount() {
-    return booleanStatusGGIO_.size();
+  @java.lang.Override
+  public int getBooleanEventAndStatusGGIOCount() {
+    return booleanEventAndStatusGGIO_.size();
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public openfmb.commonmodule.BooleanStatusGGIO getBooleanStatusGGIO(int index) {
-    return booleanStatusGGIO_.get(index);
+  @java.lang.Override
+  public openfmb.commonmodule.BooleanEventAndStatusGGIO getBooleanEventAndStatusGGIO(int index) {
+    return booleanEventAndStatusGGIO_.get(index);
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public openfmb.commonmodule.BooleanStatusGGIOOrBuilder getBooleanStatusGGIOOrBuilder(
+  @java.lang.Override
+  public openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder getBooleanEventAndStatusGGIOOrBuilder(
       int index) {
-    return booleanStatusGGIO_.get(index);
+    return booleanEventAndStatusGGIO_.get(index);
   }
 
-  public static final int INTEGERSTATUSGGIO_FIELD_NUMBER = 4;
-  private java.util.List<openfmb.commonmodule.IntegerStatusGGIO> integerStatusGGIO_;
+  public static final int INTEGEREVENTANDSTATUSGGIO_FIELD_NUMBER = 4;
+  private java.util.List<openfmb.commonmodule.IntegerEventAndStatusGGIO> integerEventAndStatusGGIO_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public java.util.List<openfmb.commonmodule.IntegerStatusGGIO> getIntegerStatusGGIOList() {
-    return integerStatusGGIO_;
+  @java.lang.Override
+  public java.util.List<openfmb.commonmodule.IntegerEventAndStatusGGIO> getIntegerEventAndStatusGGIOList() {
+    return integerEventAndStatusGGIO_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public java.util.List<? extends openfmb.commonmodule.IntegerStatusGGIOOrBuilder> 
-      getIntegerStatusGGIOOrBuilderList() {
-    return integerStatusGGIO_;
+  @java.lang.Override
+  public java.util.List<? extends openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder> 
+      getIntegerEventAndStatusGGIOOrBuilderList() {
+    return integerEventAndStatusGGIO_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public int getIntegerStatusGGIOCount() {
-    return integerStatusGGIO_.size();
+  @java.lang.Override
+  public int getIntegerEventAndStatusGGIOCount() {
+    return integerEventAndStatusGGIO_.size();
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public openfmb.commonmodule.IntegerStatusGGIO getIntegerStatusGGIO(int index) {
-    return integerStatusGGIO_.get(index);
+  @java.lang.Override
+  public openfmb.commonmodule.IntegerEventAndStatusGGIO getIntegerEventAndStatusGGIO(int index) {
+    return integerEventAndStatusGGIO_.get(index);
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public openfmb.commonmodule.IntegerStatusGGIOOrBuilder getIntegerStatusGGIOOrBuilder(
+  @java.lang.Override
+  public openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder getIntegerEventAndStatusGGIOOrBuilder(
       int index) {
-    return integerStatusGGIO_.get(index);
+    return integerEventAndStatusGGIO_.get(index);
   }
 
-  public static final int STRINGSTATUSGGIO_FIELD_NUMBER = 5;
-  private java.util.List<openfmb.commonmodule.StringStatusGGIO> stringStatusGGIO_;
+  public static final int STRINGEVENTANDSTATUSGGIO_FIELD_NUMBER = 5;
+  private java.util.List<openfmb.commonmodule.StringEventAndStatusGGIO> stringEventAndStatusGGIO_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public java.util.List<openfmb.commonmodule.StringStatusGGIO> getStringStatusGGIOList() {
-    return stringStatusGGIO_;
+  @java.lang.Override
+  public java.util.List<openfmb.commonmodule.StringEventAndStatusGGIO> getStringEventAndStatusGGIOList() {
+    return stringEventAndStatusGGIO_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public java.util.List<? extends openfmb.commonmodule.StringStatusGGIOOrBuilder> 
-      getStringStatusGGIOOrBuilderList() {
-    return stringStatusGGIO_;
+  @java.lang.Override
+  public java.util.List<? extends openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder> 
+      getStringEventAndStatusGGIOOrBuilderList() {
+    return stringEventAndStatusGGIO_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public int getStringStatusGGIOCount() {
-    return stringStatusGGIO_.size();
+  @java.lang.Override
+  public int getStringEventAndStatusGGIOCount() {
+    return stringEventAndStatusGGIO_.size();
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public openfmb.commonmodule.StringStatusGGIO getStringStatusGGIO(int index) {
-    return stringStatusGGIO_.get(index);
+  @java.lang.Override
+  public openfmb.commonmodule.StringEventAndStatusGGIO getStringEventAndStatusGGIO(int index) {
+    return stringEventAndStatusGGIO_.get(index);
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  public openfmb.commonmodule.StringStatusGGIOOrBuilder getStringStatusGGIOOrBuilder(
+  @java.lang.Override
+  public openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder getStringEventAndStatusGGIOOrBuilder(
       int index) {
-    return stringStatusGGIO_.get(index);
+    return stringEventAndStatusGGIO_.get(index);
   }
 
   private byte memoizedIsInitialized = -1;
@@ -411,20 +442,20 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (statusValue_ != null) {
-      output.writeMessage(1, getStatusValue());
+    if (identifiedObject_ != null) {
+      output.writeMessage(1, getIdentifiedObject());
     }
-    for (int i = 0; i < analogStatusGGIO_.size(); i++) {
-      output.writeMessage(2, analogStatusGGIO_.get(i));
+    for (int i = 0; i < analogEventAndStatusGGIO_.size(); i++) {
+      output.writeMessage(2, analogEventAndStatusGGIO_.get(i));
     }
-    for (int i = 0; i < booleanStatusGGIO_.size(); i++) {
-      output.writeMessage(3, booleanStatusGGIO_.get(i));
+    for (int i = 0; i < booleanEventAndStatusGGIO_.size(); i++) {
+      output.writeMessage(3, booleanEventAndStatusGGIO_.get(i));
     }
-    for (int i = 0; i < integerStatusGGIO_.size(); i++) {
-      output.writeMessage(4, integerStatusGGIO_.get(i));
+    for (int i = 0; i < integerEventAndStatusGGIO_.size(); i++) {
+      output.writeMessage(4, integerEventAndStatusGGIO_.get(i));
     }
-    for (int i = 0; i < stringStatusGGIO_.size(); i++) {
-      output.writeMessage(5, stringStatusGGIO_.get(i));
+    for (int i = 0; i < stringEventAndStatusGGIO_.size(); i++) {
+      output.writeMessage(5, stringEventAndStatusGGIO_.get(i));
     }
     unknownFields.writeTo(output);
   }
@@ -435,25 +466,25 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (statusValue_ != null) {
+    if (identifiedObject_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getStatusValue());
+        .computeMessageSize(1, getIdentifiedObject());
     }
-    for (int i = 0; i < analogStatusGGIO_.size(); i++) {
+    for (int i = 0; i < analogEventAndStatusGGIO_.size(); i++) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, analogStatusGGIO_.get(i));
+        .computeMessageSize(2, analogEventAndStatusGGIO_.get(i));
     }
-    for (int i = 0; i < booleanStatusGGIO_.size(); i++) {
+    for (int i = 0; i < booleanEventAndStatusGGIO_.size(); i++) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, booleanStatusGGIO_.get(i));
+        .computeMessageSize(3, booleanEventAndStatusGGIO_.get(i));
     }
-    for (int i = 0; i < integerStatusGGIO_.size(); i++) {
+    for (int i = 0; i < integerEventAndStatusGGIO_.size(); i++) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, integerStatusGGIO_.get(i));
+        .computeMessageSize(4, integerEventAndStatusGGIO_.get(i));
     }
-    for (int i = 0; i < stringStatusGGIO_.size(); i++) {
+    for (int i = 0; i < stringEventAndStatusGGIO_.size(); i++) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(5, stringStatusGGIO_.get(i));
+        .computeMessageSize(5, stringEventAndStatusGGIO_.get(i));
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -470,19 +501,19 @@ private static final long serialVersionUID = 0L;
     }
     openfmb.resourcemodule.ResourceStatus other = (openfmb.resourcemodule.ResourceStatus) obj;
 
-    if (hasStatusValue() != other.hasStatusValue()) return false;
-    if (hasStatusValue()) {
-      if (!getStatusValue()
-          .equals(other.getStatusValue())) return false;
+    if (hasIdentifiedObject() != other.hasIdentifiedObject()) return false;
+    if (hasIdentifiedObject()) {
+      if (!getIdentifiedObject()
+          .equals(other.getIdentifiedObject())) return false;
     }
-    if (!getAnalogStatusGGIOList()
-        .equals(other.getAnalogStatusGGIOList())) return false;
-    if (!getBooleanStatusGGIOList()
-        .equals(other.getBooleanStatusGGIOList())) return false;
-    if (!getIntegerStatusGGIOList()
-        .equals(other.getIntegerStatusGGIOList())) return false;
-    if (!getStringStatusGGIOList()
-        .equals(other.getStringStatusGGIOList())) return false;
+    if (!getAnalogEventAndStatusGGIOList()
+        .equals(other.getAnalogEventAndStatusGGIOList())) return false;
+    if (!getBooleanEventAndStatusGGIOList()
+        .equals(other.getBooleanEventAndStatusGGIOList())) return false;
+    if (!getIntegerEventAndStatusGGIOList()
+        .equals(other.getIntegerEventAndStatusGGIOList())) return false;
+    if (!getStringEventAndStatusGGIOList()
+        .equals(other.getStringEventAndStatusGGIOList())) return false;
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -494,25 +525,25 @@ private static final long serialVersionUID = 0L;
     }
     int hash = 41;
     hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasStatusValue()) {
-      hash = (37 * hash) + STATUSVALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getStatusValue().hashCode();
+    if (hasIdentifiedObject()) {
+      hash = (37 * hash) + IDENTIFIEDOBJECT_FIELD_NUMBER;
+      hash = (53 * hash) + getIdentifiedObject().hashCode();
     }
-    if (getAnalogStatusGGIOCount() > 0) {
-      hash = (37 * hash) + ANALOGSTATUSGGIO_FIELD_NUMBER;
-      hash = (53 * hash) + getAnalogStatusGGIOList().hashCode();
+    if (getAnalogEventAndStatusGGIOCount() > 0) {
+      hash = (37 * hash) + ANALOGEVENTANDSTATUSGGIO_FIELD_NUMBER;
+      hash = (53 * hash) + getAnalogEventAndStatusGGIOList().hashCode();
     }
-    if (getBooleanStatusGGIOCount() > 0) {
-      hash = (37 * hash) + BOOLEANSTATUSGGIO_FIELD_NUMBER;
-      hash = (53 * hash) + getBooleanStatusGGIOList().hashCode();
+    if (getBooleanEventAndStatusGGIOCount() > 0) {
+      hash = (37 * hash) + BOOLEANEVENTANDSTATUSGGIO_FIELD_NUMBER;
+      hash = (53 * hash) + getBooleanEventAndStatusGGIOList().hashCode();
     }
-    if (getIntegerStatusGGIOCount() > 0) {
-      hash = (37 * hash) + INTEGERSTATUSGGIO_FIELD_NUMBER;
-      hash = (53 * hash) + getIntegerStatusGGIOList().hashCode();
+    if (getIntegerEventAndStatusGGIOCount() > 0) {
+      hash = (37 * hash) + INTEGEREVENTANDSTATUSGGIO_FIELD_NUMBER;
+      hash = (53 * hash) + getIntegerEventAndStatusGGIOList().hashCode();
     }
-    if (getStringStatusGGIOCount() > 0) {
-      hash = (37 * hash) + STRINGSTATUSGGIO_FIELD_NUMBER;
-      hash = (53 * hash) + getStringStatusGGIOList().hashCode();
+    if (getStringEventAndStatusGGIOCount() > 0) {
+      hash = (37 * hash) + STRINGEVENTANDSTATUSGGIO_FIELD_NUMBER;
+      hash = (53 * hash) + getStringEventAndStatusGGIOList().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -646,44 +677,44 @@ private static final long serialVersionUID = 0L;
     private void maybeForceBuilderInitialization() {
       if (com.google.protobuf.GeneratedMessageV3
               .alwaysUseFieldBuilders) {
-        getAnalogStatusGGIOFieldBuilder();
-        getBooleanStatusGGIOFieldBuilder();
-        getIntegerStatusGGIOFieldBuilder();
-        getStringStatusGGIOFieldBuilder();
+        getAnalogEventAndStatusGGIOFieldBuilder();
+        getBooleanEventAndStatusGGIOFieldBuilder();
+        getIntegerEventAndStatusGGIOFieldBuilder();
+        getStringEventAndStatusGGIOFieldBuilder();
       }
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (statusValueBuilder_ == null) {
-        statusValue_ = null;
+      if (identifiedObjectBuilder_ == null) {
+        identifiedObject_ = null;
       } else {
-        statusValue_ = null;
-        statusValueBuilder_ = null;
+        identifiedObject_ = null;
+        identifiedObjectBuilder_ = null;
       }
-      if (analogStatusGGIOBuilder_ == null) {
-        analogStatusGGIO_ = java.util.Collections.emptyList();
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        analogEventAndStatusGGIO_ = java.util.Collections.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+      } else {
+        analogEventAndStatusGGIOBuilder_.clear();
+      }
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        booleanEventAndStatusGGIO_ = java.util.Collections.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);
       } else {
-        analogStatusGGIOBuilder_.clear();
+        booleanEventAndStatusGGIOBuilder_.clear();
       }
-      if (booleanStatusGGIOBuilder_ == null) {
-        booleanStatusGGIO_ = java.util.Collections.emptyList();
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        integerEventAndStatusGGIO_ = java.util.Collections.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);
       } else {
-        booleanStatusGGIOBuilder_.clear();
+        integerEventAndStatusGGIOBuilder_.clear();
       }
-      if (integerStatusGGIOBuilder_ == null) {
-        integerStatusGGIO_ = java.util.Collections.emptyList();
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        stringEventAndStatusGGIO_ = java.util.Collections.emptyList();
         bitField0_ = (bitField0_ & ~0x00000008);
       } else {
-        integerStatusGGIOBuilder_.clear();
-      }
-      if (stringStatusGGIOBuilder_ == null) {
-        stringStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000010);
-      } else {
-        stringStatusGGIOBuilder_.clear();
+        stringEventAndStatusGGIOBuilder_.clear();
       }
       return this;
     }
@@ -712,49 +743,47 @@ private static final long serialVersionUID = 0L;
     public openfmb.resourcemodule.ResourceStatus buildPartial() {
       openfmb.resourcemodule.ResourceStatus result = new openfmb.resourcemodule.ResourceStatus(this);
       int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (statusValueBuilder_ == null) {
-        result.statusValue_ = statusValue_;
+      if (identifiedObjectBuilder_ == null) {
+        result.identifiedObject_ = identifiedObject_;
       } else {
-        result.statusValue_ = statusValueBuilder_.build();
+        result.identifiedObject_ = identifiedObjectBuilder_.build();
       }
-      if (analogStatusGGIOBuilder_ == null) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          analogEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(analogEventAndStatusGGIO_);
+          bitField0_ = (bitField0_ & ~0x00000001);
+        }
+        result.analogEventAndStatusGGIO_ = analogEventAndStatusGGIO_;
+      } else {
+        result.analogEventAndStatusGGIO_ = analogEventAndStatusGGIOBuilder_.build();
+      }
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
         if (((bitField0_ & 0x00000002) != 0)) {
-          analogStatusGGIO_ = java.util.Collections.unmodifiableList(analogStatusGGIO_);
+          booleanEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(booleanEventAndStatusGGIO_);
           bitField0_ = (bitField0_ & ~0x00000002);
         }
-        result.analogStatusGGIO_ = analogStatusGGIO_;
+        result.booleanEventAndStatusGGIO_ = booleanEventAndStatusGGIO_;
       } else {
-        result.analogStatusGGIO_ = analogStatusGGIOBuilder_.build();
+        result.booleanEventAndStatusGGIO_ = booleanEventAndStatusGGIOBuilder_.build();
       }
-      if (booleanStatusGGIOBuilder_ == null) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
         if (((bitField0_ & 0x00000004) != 0)) {
-          booleanStatusGGIO_ = java.util.Collections.unmodifiableList(booleanStatusGGIO_);
+          integerEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(integerEventAndStatusGGIO_);
           bitField0_ = (bitField0_ & ~0x00000004);
         }
-        result.booleanStatusGGIO_ = booleanStatusGGIO_;
+        result.integerEventAndStatusGGIO_ = integerEventAndStatusGGIO_;
       } else {
-        result.booleanStatusGGIO_ = booleanStatusGGIOBuilder_.build();
+        result.integerEventAndStatusGGIO_ = integerEventAndStatusGGIOBuilder_.build();
       }
-      if (integerStatusGGIOBuilder_ == null) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
         if (((bitField0_ & 0x00000008) != 0)) {
-          integerStatusGGIO_ = java.util.Collections.unmodifiableList(integerStatusGGIO_);
+          stringEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(stringEventAndStatusGGIO_);
           bitField0_ = (bitField0_ & ~0x00000008);
         }
-        result.integerStatusGGIO_ = integerStatusGGIO_;
+        result.stringEventAndStatusGGIO_ = stringEventAndStatusGGIO_;
       } else {
-        result.integerStatusGGIO_ = integerStatusGGIOBuilder_.build();
+        result.stringEventAndStatusGGIO_ = stringEventAndStatusGGIOBuilder_.build();
       }
-      if (stringStatusGGIOBuilder_ == null) {
-        if (((bitField0_ & 0x00000010) != 0)) {
-          stringStatusGGIO_ = java.util.Collections.unmodifiableList(stringStatusGGIO_);
-          bitField0_ = (bitField0_ & ~0x00000010);
-        }
-        result.stringStatusGGIO_ = stringStatusGGIO_;
-      } else {
-        result.stringStatusGGIO_ = stringStatusGGIOBuilder_.build();
-      }
-      result.bitField0_ = to_bitField0_;
       onBuilt();
       return result;
     }
@@ -803,110 +832,110 @@ private static final long serialVersionUID = 0L;
 
     public Builder mergeFrom(openfmb.resourcemodule.ResourceStatus other) {
       if (other == openfmb.resourcemodule.ResourceStatus.getDefaultInstance()) return this;
-      if (other.hasStatusValue()) {
-        mergeStatusValue(other.getStatusValue());
+      if (other.hasIdentifiedObject()) {
+        mergeIdentifiedObject(other.getIdentifiedObject());
       }
-      if (analogStatusGGIOBuilder_ == null) {
-        if (!other.analogStatusGGIO_.isEmpty()) {
-          if (analogStatusGGIO_.isEmpty()) {
-            analogStatusGGIO_ = other.analogStatusGGIO_;
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        if (!other.analogEventAndStatusGGIO_.isEmpty()) {
+          if (analogEventAndStatusGGIO_.isEmpty()) {
+            analogEventAndStatusGGIO_ = other.analogEventAndStatusGGIO_;
+            bitField0_ = (bitField0_ & ~0x00000001);
+          } else {
+            ensureAnalogEventAndStatusGGIOIsMutable();
+            analogEventAndStatusGGIO_.addAll(other.analogEventAndStatusGGIO_);
+          }
+          onChanged();
+        }
+      } else {
+        if (!other.analogEventAndStatusGGIO_.isEmpty()) {
+          if (analogEventAndStatusGGIOBuilder_.isEmpty()) {
+            analogEventAndStatusGGIOBuilder_.dispose();
+            analogEventAndStatusGGIOBuilder_ = null;
+            analogEventAndStatusGGIO_ = other.analogEventAndStatusGGIO_;
+            bitField0_ = (bitField0_ & ~0x00000001);
+            analogEventAndStatusGGIOBuilder_ = 
+              com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                 getAnalogEventAndStatusGGIOFieldBuilder() : null;
+          } else {
+            analogEventAndStatusGGIOBuilder_.addAllMessages(other.analogEventAndStatusGGIO_);
+          }
+        }
+      }
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        if (!other.booleanEventAndStatusGGIO_.isEmpty()) {
+          if (booleanEventAndStatusGGIO_.isEmpty()) {
+            booleanEventAndStatusGGIO_ = other.booleanEventAndStatusGGIO_;
             bitField0_ = (bitField0_ & ~0x00000002);
           } else {
-            ensureAnalogStatusGGIOIsMutable();
-            analogStatusGGIO_.addAll(other.analogStatusGGIO_);
+            ensureBooleanEventAndStatusGGIOIsMutable();
+            booleanEventAndStatusGGIO_.addAll(other.booleanEventAndStatusGGIO_);
           }
           onChanged();
         }
       } else {
-        if (!other.analogStatusGGIO_.isEmpty()) {
-          if (analogStatusGGIOBuilder_.isEmpty()) {
-            analogStatusGGIOBuilder_.dispose();
-            analogStatusGGIOBuilder_ = null;
-            analogStatusGGIO_ = other.analogStatusGGIO_;
+        if (!other.booleanEventAndStatusGGIO_.isEmpty()) {
+          if (booleanEventAndStatusGGIOBuilder_.isEmpty()) {
+            booleanEventAndStatusGGIOBuilder_.dispose();
+            booleanEventAndStatusGGIOBuilder_ = null;
+            booleanEventAndStatusGGIO_ = other.booleanEventAndStatusGGIO_;
             bitField0_ = (bitField0_ & ~0x00000002);
-            analogStatusGGIOBuilder_ = 
+            booleanEventAndStatusGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                 getAnalogStatusGGIOFieldBuilder() : null;
+                 getBooleanEventAndStatusGGIOFieldBuilder() : null;
           } else {
-            analogStatusGGIOBuilder_.addAllMessages(other.analogStatusGGIO_);
+            booleanEventAndStatusGGIOBuilder_.addAllMessages(other.booleanEventAndStatusGGIO_);
           }
         }
       }
-      if (booleanStatusGGIOBuilder_ == null) {
-        if (!other.booleanStatusGGIO_.isEmpty()) {
-          if (booleanStatusGGIO_.isEmpty()) {
-            booleanStatusGGIO_ = other.booleanStatusGGIO_;
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        if (!other.integerEventAndStatusGGIO_.isEmpty()) {
+          if (integerEventAndStatusGGIO_.isEmpty()) {
+            integerEventAndStatusGGIO_ = other.integerEventAndStatusGGIO_;
             bitField0_ = (bitField0_ & ~0x00000004);
           } else {
-            ensureBooleanStatusGGIOIsMutable();
-            booleanStatusGGIO_.addAll(other.booleanStatusGGIO_);
+            ensureIntegerEventAndStatusGGIOIsMutable();
+            integerEventAndStatusGGIO_.addAll(other.integerEventAndStatusGGIO_);
           }
           onChanged();
         }
       } else {
-        if (!other.booleanStatusGGIO_.isEmpty()) {
-          if (booleanStatusGGIOBuilder_.isEmpty()) {
-            booleanStatusGGIOBuilder_.dispose();
-            booleanStatusGGIOBuilder_ = null;
-            booleanStatusGGIO_ = other.booleanStatusGGIO_;
+        if (!other.integerEventAndStatusGGIO_.isEmpty()) {
+          if (integerEventAndStatusGGIOBuilder_.isEmpty()) {
+            integerEventAndStatusGGIOBuilder_.dispose();
+            integerEventAndStatusGGIOBuilder_ = null;
+            integerEventAndStatusGGIO_ = other.integerEventAndStatusGGIO_;
             bitField0_ = (bitField0_ & ~0x00000004);
-            booleanStatusGGIOBuilder_ = 
+            integerEventAndStatusGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                 getBooleanStatusGGIOFieldBuilder() : null;
+                 getIntegerEventAndStatusGGIOFieldBuilder() : null;
           } else {
-            booleanStatusGGIOBuilder_.addAllMessages(other.booleanStatusGGIO_);
+            integerEventAndStatusGGIOBuilder_.addAllMessages(other.integerEventAndStatusGGIO_);
           }
         }
       }
-      if (integerStatusGGIOBuilder_ == null) {
-        if (!other.integerStatusGGIO_.isEmpty()) {
-          if (integerStatusGGIO_.isEmpty()) {
-            integerStatusGGIO_ = other.integerStatusGGIO_;
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        if (!other.stringEventAndStatusGGIO_.isEmpty()) {
+          if (stringEventAndStatusGGIO_.isEmpty()) {
+            stringEventAndStatusGGIO_ = other.stringEventAndStatusGGIO_;
             bitField0_ = (bitField0_ & ~0x00000008);
           } else {
-            ensureIntegerStatusGGIOIsMutable();
-            integerStatusGGIO_.addAll(other.integerStatusGGIO_);
+            ensureStringEventAndStatusGGIOIsMutable();
+            stringEventAndStatusGGIO_.addAll(other.stringEventAndStatusGGIO_);
           }
           onChanged();
         }
       } else {
-        if (!other.integerStatusGGIO_.isEmpty()) {
-          if (integerStatusGGIOBuilder_.isEmpty()) {
-            integerStatusGGIOBuilder_.dispose();
-            integerStatusGGIOBuilder_ = null;
-            integerStatusGGIO_ = other.integerStatusGGIO_;
+        if (!other.stringEventAndStatusGGIO_.isEmpty()) {
+          if (stringEventAndStatusGGIOBuilder_.isEmpty()) {
+            stringEventAndStatusGGIOBuilder_.dispose();
+            stringEventAndStatusGGIOBuilder_ = null;
+            stringEventAndStatusGGIO_ = other.stringEventAndStatusGGIO_;
             bitField0_ = (bitField0_ & ~0x00000008);
-            integerStatusGGIOBuilder_ = 
+            stringEventAndStatusGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                 getIntegerStatusGGIOFieldBuilder() : null;
+                 getStringEventAndStatusGGIOFieldBuilder() : null;
           } else {
-            integerStatusGGIOBuilder_.addAllMessages(other.integerStatusGGIO_);
-          }
-        }
-      }
-      if (stringStatusGGIOBuilder_ == null) {
-        if (!other.stringStatusGGIO_.isEmpty()) {
-          if (stringStatusGGIO_.isEmpty()) {
-            stringStatusGGIO_ = other.stringStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000010);
-          } else {
-            ensureStringStatusGGIOIsMutable();
-            stringStatusGGIO_.addAll(other.stringStatusGGIO_);
-          }
-          onChanged();
-        }
-      } else {
-        if (!other.stringStatusGGIO_.isEmpty()) {
-          if (stringStatusGGIOBuilder_.isEmpty()) {
-            stringStatusGGIOBuilder_.dispose();
-            stringStatusGGIOBuilder_ = null;
-            stringStatusGGIO_ = other.stringStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000010);
-            stringStatusGGIOBuilder_ = 
-              com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                 getStringStatusGGIOFieldBuilder() : null;
-          } else {
-            stringStatusGGIOBuilder_.addAllMessages(other.stringStatusGGIO_);
+            stringEventAndStatusGGIOBuilder_.addAllMessages(other.stringEventAndStatusGGIO_);
           }
         }
       }
@@ -940,31 +969,33 @@ private static final long serialVersionUID = 0L;
     }
     private int bitField0_;
 
-    private openfmb.commonmodule.StatusValue statusValue_;
+    private openfmb.commonmodule.IdentifiedObject identifiedObject_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.StatusValue, openfmb.commonmodule.StatusValue.Builder, openfmb.commonmodule.StatusValueOrBuilder> statusValueBuilder_;
+        openfmb.commonmodule.IdentifiedObject, openfmb.commonmodule.IdentifiedObject.Builder, openfmb.commonmodule.IdentifiedObjectOrBuilder> identifiedObjectBuilder_;
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the identifiedObject field is set.
      */
-    public boolean hasStatusValue() {
-      return statusValueBuilder_ != null || statusValue_ != null;
+    public boolean hasIdentifiedObject() {
+      return identifiedObjectBuilder_ != null || identifiedObject_ != null;
     }
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The identifiedObject.
      */
-    public openfmb.commonmodule.StatusValue getStatusValue() {
-      if (statusValueBuilder_ == null) {
-        return statusValue_ == null ? openfmb.commonmodule.StatusValue.getDefaultInstance() : statusValue_;
+    public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
+      if (identifiedObjectBuilder_ == null) {
+        return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
       } else {
-        return statusValueBuilder_.getMessage();
+        return identifiedObjectBuilder_.getMessage();
       }
     }
     /**
@@ -972,17 +1003,17 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setStatusValue(openfmb.commonmodule.StatusValue value) {
-      if (statusValueBuilder_ == null) {
+    public Builder setIdentifiedObject(openfmb.commonmodule.IdentifiedObject value) {
+      if (identifiedObjectBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        statusValue_ = value;
+        identifiedObject_ = value;
         onChanged();
       } else {
-        statusValueBuilder_.setMessage(value);
+        identifiedObjectBuilder_.setMessage(value);
       }
 
       return this;
@@ -992,15 +1023,15 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setStatusValue(
-        openfmb.commonmodule.StatusValue.Builder builderForValue) {
-      if (statusValueBuilder_ == null) {
-        statusValue_ = builderForValue.build();
+    public Builder setIdentifiedObject(
+        openfmb.commonmodule.IdentifiedObject.Builder builderForValue) {
+      if (identifiedObjectBuilder_ == null) {
+        identifiedObject_ = builderForValue.build();
         onChanged();
       } else {
-        statusValueBuilder_.setMessage(builderForValue.build());
+        identifiedObjectBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
@@ -1010,19 +1041,19 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder mergeStatusValue(openfmb.commonmodule.StatusValue value) {
-      if (statusValueBuilder_ == null) {
-        if (statusValue_ != null) {
-          statusValue_ =
-            openfmb.commonmodule.StatusValue.newBuilder(statusValue_).mergeFrom(value).buildPartial();
+    public Builder mergeIdentifiedObject(openfmb.commonmodule.IdentifiedObject value) {
+      if (identifiedObjectBuilder_ == null) {
+        if (identifiedObject_ != null) {
+          identifiedObject_ =
+            openfmb.commonmodule.IdentifiedObject.newBuilder(identifiedObject_).mergeFrom(value).buildPartial();
         } else {
-          statusValue_ = value;
+          identifiedObject_ = value;
         }
         onChanged();
       } else {
-        statusValueBuilder_.mergeFrom(value);
+        identifiedObjectBuilder_.mergeFrom(value);
       }
 
       return this;
@@ -1032,15 +1063,15 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder clearStatusValue() {
-      if (statusValueBuilder_ == null) {
-        statusValue_ = null;
+    public Builder clearIdentifiedObject() {
+      if (identifiedObjectBuilder_ == null) {
+        identifiedObject_ = null;
         onChanged();
       } else {
-        statusValue_ = null;
-        statusValueBuilder_ = null;
+        identifiedObject_ = null;
+        identifiedObjectBuilder_ = null;
       }
 
       return this;
@@ -1050,26 +1081,26 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.StatusValue.Builder getStatusValueBuilder() {
+    public openfmb.commonmodule.IdentifiedObject.Builder getIdentifiedObjectBuilder() {
       
       onChanged();
-      return getStatusValueFieldBuilder().getBuilder();
+      return getIdentifiedObjectFieldBuilder().getBuilder();
     }
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.StatusValueOrBuilder getStatusValueOrBuilder() {
-      if (statusValueBuilder_ != null) {
-        return statusValueBuilder_.getMessageOrBuilder();
+    public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
+      if (identifiedObjectBuilder_ != null) {
+        return identifiedObjectBuilder_.getMessageOrBuilder();
       } else {
-        return statusValue_ == null ?
-            openfmb.commonmodule.StatusValue.getDefaultInstance() : statusValue_;
+        return identifiedObject_ == null ?
+            openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
       }
     }
     /**
@@ -1077,46 +1108,358 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.StatusValue, openfmb.commonmodule.StatusValue.Builder, openfmb.commonmodule.StatusValueOrBuilder> 
-        getStatusValueFieldBuilder() {
-      if (statusValueBuilder_ == null) {
-        statusValueBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.StatusValue, openfmb.commonmodule.StatusValue.Builder, openfmb.commonmodule.StatusValueOrBuilder>(
-                getStatusValue(),
+        openfmb.commonmodule.IdentifiedObject, openfmb.commonmodule.IdentifiedObject.Builder, openfmb.commonmodule.IdentifiedObjectOrBuilder> 
+        getIdentifiedObjectFieldBuilder() {
+      if (identifiedObjectBuilder_ == null) {
+        identifiedObjectBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.IdentifiedObject, openfmb.commonmodule.IdentifiedObject.Builder, openfmb.commonmodule.IdentifiedObjectOrBuilder>(
+                getIdentifiedObject(),
                 getParentForChildren(),
                 isClean());
-        statusValue_ = null;
+        identifiedObject_ = null;
       }
-      return statusValueBuilder_;
+      return identifiedObjectBuilder_;
     }
 
-    private java.util.List<openfmb.commonmodule.AnalogStatusGGIO> analogStatusGGIO_ =
+    private java.util.List<openfmb.commonmodule.AnalogEventAndStatusGGIO> analogEventAndStatusGGIO_ =
       java.util.Collections.emptyList();
-    private void ensureAnalogStatusGGIOIsMutable() {
+    private void ensureAnalogEventAndStatusGGIOIsMutable() {
+      if (!((bitField0_ & 0x00000001) != 0)) {
+        analogEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.AnalogEventAndStatusGGIO>(analogEventAndStatusGGIO_);
+        bitField0_ |= 0x00000001;
+       }
+    }
+
+    private com.google.protobuf.RepeatedFieldBuilderV3<
+        openfmb.commonmodule.AnalogEventAndStatusGGIO, openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder, openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder> analogEventAndStatusGGIOBuilder_;
+
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public java.util.List<openfmb.commonmodule.AnalogEventAndStatusGGIO> getAnalogEventAndStatusGGIOList() {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        return java.util.Collections.unmodifiableList(analogEventAndStatusGGIO_);
+      } else {
+        return analogEventAndStatusGGIOBuilder_.getMessageList();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public int getAnalogEventAndStatusGGIOCount() {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        return analogEventAndStatusGGIO_.size();
+      } else {
+        return analogEventAndStatusGGIOBuilder_.getCount();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public openfmb.commonmodule.AnalogEventAndStatusGGIO getAnalogEventAndStatusGGIO(int index) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        return analogEventAndStatusGGIO_.get(index);
+      } else {
+        return analogEventAndStatusGGIOBuilder_.getMessage(index);
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public Builder setAnalogEventAndStatusGGIO(
+        int index, openfmb.commonmodule.AnalogEventAndStatusGGIO value) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        ensureAnalogEventAndStatusGGIOIsMutable();
+        analogEventAndStatusGGIO_.set(index, value);
+        onChanged();
+      } else {
+        analogEventAndStatusGGIOBuilder_.setMessage(index, value);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public Builder setAnalogEventAndStatusGGIO(
+        int index, openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder builderForValue) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        ensureAnalogEventAndStatusGGIOIsMutable();
+        analogEventAndStatusGGIO_.set(index, builderForValue.build());
+        onChanged();
+      } else {
+        analogEventAndStatusGGIOBuilder_.setMessage(index, builderForValue.build());
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public Builder addAnalogEventAndStatusGGIO(openfmb.commonmodule.AnalogEventAndStatusGGIO value) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        ensureAnalogEventAndStatusGGIOIsMutable();
+        analogEventAndStatusGGIO_.add(value);
+        onChanged();
+      } else {
+        analogEventAndStatusGGIOBuilder_.addMessage(value);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public Builder addAnalogEventAndStatusGGIO(
+        int index, openfmb.commonmodule.AnalogEventAndStatusGGIO value) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        ensureAnalogEventAndStatusGGIOIsMutable();
+        analogEventAndStatusGGIO_.add(index, value);
+        onChanged();
+      } else {
+        analogEventAndStatusGGIOBuilder_.addMessage(index, value);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public Builder addAnalogEventAndStatusGGIO(
+        openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder builderForValue) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        ensureAnalogEventAndStatusGGIOIsMutable();
+        analogEventAndStatusGGIO_.add(builderForValue.build());
+        onChanged();
+      } else {
+        analogEventAndStatusGGIOBuilder_.addMessage(builderForValue.build());
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public Builder addAnalogEventAndStatusGGIO(
+        int index, openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder builderForValue) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        ensureAnalogEventAndStatusGGIOIsMutable();
+        analogEventAndStatusGGIO_.add(index, builderForValue.build());
+        onChanged();
+      } else {
+        analogEventAndStatusGGIOBuilder_.addMessage(index, builderForValue.build());
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public Builder addAllAnalogEventAndStatusGGIO(
+        java.lang.Iterable<? extends openfmb.commonmodule.AnalogEventAndStatusGGIO> values) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        ensureAnalogEventAndStatusGGIOIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, analogEventAndStatusGGIO_);
+        onChanged();
+      } else {
+        analogEventAndStatusGGIOBuilder_.addAllMessages(values);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public Builder clearAnalogEventAndStatusGGIO() {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        analogEventAndStatusGGIO_ = java.util.Collections.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+      } else {
+        analogEventAndStatusGGIOBuilder_.clear();
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public Builder removeAnalogEventAndStatusGGIO(int index) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        ensureAnalogEventAndStatusGGIOIsMutable();
+        analogEventAndStatusGGIO_.remove(index);
+        onChanged();
+      } else {
+        analogEventAndStatusGGIOBuilder_.remove(index);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder getAnalogEventAndStatusGGIOBuilder(
+        int index) {
+      return getAnalogEventAndStatusGGIOFieldBuilder().getBuilder(index);
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder getAnalogEventAndStatusGGIOOrBuilder(
+        int index) {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        return analogEventAndStatusGGIO_.get(index);  } else {
+        return analogEventAndStatusGGIOBuilder_.getMessageOrBuilder(index);
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public java.util.List<? extends openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder> 
+         getAnalogEventAndStatusGGIOOrBuilderList() {
+      if (analogEventAndStatusGGIOBuilder_ != null) {
+        return analogEventAndStatusGGIOBuilder_.getMessageOrBuilderList();
+      } else {
+        return java.util.Collections.unmodifiableList(analogEventAndStatusGGIO_);
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder addAnalogEventAndStatusGGIOBuilder() {
+      return getAnalogEventAndStatusGGIOFieldBuilder().addBuilder(
+          openfmb.commonmodule.AnalogEventAndStatusGGIO.getDefaultInstance());
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder addAnalogEventAndStatusGGIOBuilder(
+        int index) {
+      return getAnalogEventAndStatusGGIOFieldBuilder().addBuilder(
+          index, openfmb.commonmodule.AnalogEventAndStatusGGIO.getDefaultInstance());
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     */
+    public java.util.List<openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder> 
+         getAnalogEventAndStatusGGIOBuilderList() {
+      return getAnalogEventAndStatusGGIOFieldBuilder().getBuilderList();
+    }
+    private com.google.protobuf.RepeatedFieldBuilderV3<
+        openfmb.commonmodule.AnalogEventAndStatusGGIO, openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder, openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder> 
+        getAnalogEventAndStatusGGIOFieldBuilder() {
+      if (analogEventAndStatusGGIOBuilder_ == null) {
+        analogEventAndStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+            openfmb.commonmodule.AnalogEventAndStatusGGIO, openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder, openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder>(
+                analogEventAndStatusGGIO_,
+                ((bitField0_ & 0x00000001) != 0),
+                getParentForChildren(),
+                isClean());
+        analogEventAndStatusGGIO_ = null;
+      }
+      return analogEventAndStatusGGIOBuilder_;
+    }
+
+    private java.util.List<openfmb.commonmodule.BooleanEventAndStatusGGIO> booleanEventAndStatusGGIO_ =
+      java.util.Collections.emptyList();
+    private void ensureBooleanEventAndStatusGGIOIsMutable() {
       if (!((bitField0_ & 0x00000002) != 0)) {
-        analogStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.AnalogStatusGGIO>(analogStatusGGIO_);
+        booleanEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.BooleanEventAndStatusGGIO>(booleanEventAndStatusGGIO_);
         bitField0_ |= 0x00000002;
        }
     }
 
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.commonmodule.AnalogStatusGGIO, openfmb.commonmodule.AnalogStatusGGIO.Builder, openfmb.commonmodule.AnalogStatusGGIOOrBuilder> analogStatusGGIOBuilder_;
+        openfmb.commonmodule.BooleanEventAndStatusGGIO, openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder, openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder> booleanEventAndStatusGGIOBuilder_;
 
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public java.util.List<openfmb.commonmodule.AnalogStatusGGIO> getAnalogStatusGGIOList() {
-      if (analogStatusGGIOBuilder_ == null) {
-        return java.util.Collections.unmodifiableList(analogStatusGGIO_);
+    public java.util.List<openfmb.commonmodule.BooleanEventAndStatusGGIO> getBooleanEventAndStatusGGIOList() {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        return java.util.Collections.unmodifiableList(booleanEventAndStatusGGIO_);
       } else {
-        return analogStatusGGIOBuilder_.getMessageList();
+        return booleanEventAndStatusGGIOBuilder_.getMessageList();
       }
     }
     /**
@@ -1124,13 +1467,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public int getAnalogStatusGGIOCount() {
-      if (analogStatusGGIOBuilder_ == null) {
-        return analogStatusGGIO_.size();
+    public int getBooleanEventAndStatusGGIOCount() {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        return booleanEventAndStatusGGIO_.size();
       } else {
-        return analogStatusGGIOBuilder_.getCount();
+        return booleanEventAndStatusGGIOBuilder_.getCount();
       }
     }
     /**
@@ -1138,13 +1481,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.AnalogStatusGGIO getAnalogStatusGGIO(int index) {
-      if (analogStatusGGIOBuilder_ == null) {
-        return analogStatusGGIO_.get(index);
+    public openfmb.commonmodule.BooleanEventAndStatusGGIO getBooleanEventAndStatusGGIO(int index) {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        return booleanEventAndStatusGGIO_.get(index);
       } else {
-        return analogStatusGGIOBuilder_.getMessage(index);
+        return booleanEventAndStatusGGIOBuilder_.getMessage(index);
       }
     }
     /**
@@ -1152,19 +1495,19 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder setAnalogStatusGGIO(
-        int index, openfmb.commonmodule.AnalogStatusGGIO value) {
-      if (analogStatusGGIOBuilder_ == null) {
+    public Builder setBooleanEventAndStatusGGIO(
+        int index, openfmb.commonmodule.BooleanEventAndStatusGGIO value) {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ensureAnalogStatusGGIOIsMutable();
-        analogStatusGGIO_.set(index, value);
+        ensureBooleanEventAndStatusGGIOIsMutable();
+        booleanEventAndStatusGGIO_.set(index, value);
         onChanged();
       } else {
-        analogStatusGGIOBuilder_.setMessage(index, value);
+        booleanEventAndStatusGGIOBuilder_.setMessage(index, value);
       }
       return this;
     }
@@ -1173,16 +1516,16 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder setAnalogStatusGGIO(
-        int index, openfmb.commonmodule.AnalogStatusGGIO.Builder builderForValue) {
-      if (analogStatusGGIOBuilder_ == null) {
-        ensureAnalogStatusGGIOIsMutable();
-        analogStatusGGIO_.set(index, builderForValue.build());
+    public Builder setBooleanEventAndStatusGGIO(
+        int index, openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder builderForValue) {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        ensureBooleanEventAndStatusGGIOIsMutable();
+        booleanEventAndStatusGGIO_.set(index, builderForValue.build());
         onChanged();
       } else {
-        analogStatusGGIOBuilder_.setMessage(index, builderForValue.build());
+        booleanEventAndStatusGGIOBuilder_.setMessage(index, builderForValue.build());
       }
       return this;
     }
@@ -1191,18 +1534,18 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addAnalogStatusGGIO(openfmb.commonmodule.AnalogStatusGGIO value) {
-      if (analogStatusGGIOBuilder_ == null) {
+    public Builder addBooleanEventAndStatusGGIO(openfmb.commonmodule.BooleanEventAndStatusGGIO value) {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ensureAnalogStatusGGIOIsMutable();
-        analogStatusGGIO_.add(value);
+        ensureBooleanEventAndStatusGGIOIsMutable();
+        booleanEventAndStatusGGIO_.add(value);
         onChanged();
       } else {
-        analogStatusGGIOBuilder_.addMessage(value);
+        booleanEventAndStatusGGIOBuilder_.addMessage(value);
       }
       return this;
     }
@@ -1211,19 +1554,19 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addAnalogStatusGGIO(
-        int index, openfmb.commonmodule.AnalogStatusGGIO value) {
-      if (analogStatusGGIOBuilder_ == null) {
+    public Builder addBooleanEventAndStatusGGIO(
+        int index, openfmb.commonmodule.BooleanEventAndStatusGGIO value) {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ensureAnalogStatusGGIOIsMutable();
-        analogStatusGGIO_.add(index, value);
+        ensureBooleanEventAndStatusGGIOIsMutable();
+        booleanEventAndStatusGGIO_.add(index, value);
         onChanged();
       } else {
-        analogStatusGGIOBuilder_.addMessage(index, value);
+        booleanEventAndStatusGGIOBuilder_.addMessage(index, value);
       }
       return this;
     }
@@ -1232,16 +1575,16 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addAnalogStatusGGIO(
-        openfmb.commonmodule.AnalogStatusGGIO.Builder builderForValue) {
-      if (analogStatusGGIOBuilder_ == null) {
-        ensureAnalogStatusGGIOIsMutable();
-        analogStatusGGIO_.add(builderForValue.build());
+    public Builder addBooleanEventAndStatusGGIO(
+        openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder builderForValue) {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        ensureBooleanEventAndStatusGGIOIsMutable();
+        booleanEventAndStatusGGIO_.add(builderForValue.build());
         onChanged();
       } else {
-        analogStatusGGIOBuilder_.addMessage(builderForValue.build());
+        booleanEventAndStatusGGIOBuilder_.addMessage(builderForValue.build());
       }
       return this;
     }
@@ -1250,16 +1593,16 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addAnalogStatusGGIO(
-        int index, openfmb.commonmodule.AnalogStatusGGIO.Builder builderForValue) {
-      if (analogStatusGGIOBuilder_ == null) {
-        ensureAnalogStatusGGIOIsMutable();
-        analogStatusGGIO_.add(index, builderForValue.build());
+    public Builder addBooleanEventAndStatusGGIO(
+        int index, openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder builderForValue) {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        ensureBooleanEventAndStatusGGIOIsMutable();
+        booleanEventAndStatusGGIO_.add(index, builderForValue.build());
         onChanged();
       } else {
-        analogStatusGGIOBuilder_.addMessage(index, builderForValue.build());
+        booleanEventAndStatusGGIOBuilder_.addMessage(index, builderForValue.build());
       }
       return this;
     }
@@ -1268,17 +1611,17 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addAllAnalogStatusGGIO(
-        java.lang.Iterable<? extends openfmb.commonmodule.AnalogStatusGGIO> values) {
-      if (analogStatusGGIOBuilder_ == null) {
-        ensureAnalogStatusGGIOIsMutable();
+    public Builder addAllBooleanEventAndStatusGGIO(
+        java.lang.Iterable<? extends openfmb.commonmodule.BooleanEventAndStatusGGIO> values) {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        ensureBooleanEventAndStatusGGIOIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, analogStatusGGIO_);
+            values, booleanEventAndStatusGGIO_);
         onChanged();
       } else {
-        analogStatusGGIOBuilder_.addAllMessages(values);
+        booleanEventAndStatusGGIOBuilder_.addAllMessages(values);
       }
       return this;
     }
@@ -1287,15 +1630,15 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder clearAnalogStatusGGIO() {
-      if (analogStatusGGIOBuilder_ == null) {
-        analogStatusGGIO_ = java.util.Collections.emptyList();
+    public Builder clearBooleanEventAndStatusGGIO() {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        booleanEventAndStatusGGIO_ = java.util.Collections.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
       } else {
-        analogStatusGGIOBuilder_.clear();
+        booleanEventAndStatusGGIOBuilder_.clear();
       }
       return this;
     }
@@ -1304,15 +1647,15 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder removeAnalogStatusGGIO(int index) {
-      if (analogStatusGGIOBuilder_ == null) {
-        ensureAnalogStatusGGIOIsMutable();
-        analogStatusGGIO_.remove(index);
+    public Builder removeBooleanEventAndStatusGGIO(int index) {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        ensureBooleanEventAndStatusGGIOIsMutable();
+        booleanEventAndStatusGGIO_.remove(index);
         onChanged();
       } else {
-        analogStatusGGIOBuilder_.remove(index);
+        booleanEventAndStatusGGIOBuilder_.remove(index);
       }
       return this;
     }
@@ -1321,24 +1664,24 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.AnalogStatusGGIO.Builder getAnalogStatusGGIOBuilder(
+    public openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder getBooleanEventAndStatusGGIOBuilder(
         int index) {
-      return getAnalogStatusGGIOFieldBuilder().getBuilder(index);
+      return getBooleanEventAndStatusGGIOFieldBuilder().getBuilder(index);
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.AnalogStatusGGIOOrBuilder getAnalogStatusGGIOOrBuilder(
+    public openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder getBooleanEventAndStatusGGIOOrBuilder(
         int index) {
-      if (analogStatusGGIOBuilder_ == null) {
-        return analogStatusGGIO_.get(index);  } else {
-        return analogStatusGGIOBuilder_.getMessageOrBuilder(index);
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        return booleanEventAndStatusGGIO_.get(index);  } else {
+        return booleanEventAndStatusGGIOBuilder_.getMessageOrBuilder(index);
       }
     }
     /**
@@ -1346,14 +1689,14 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public java.util.List<? extends openfmb.commonmodule.AnalogStatusGGIOOrBuilder> 
-         getAnalogStatusGGIOOrBuilderList() {
-      if (analogStatusGGIOBuilder_ != null) {
-        return analogStatusGGIOBuilder_.getMessageOrBuilderList();
+    public java.util.List<? extends openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder> 
+         getBooleanEventAndStatusGGIOOrBuilderList() {
+      if (booleanEventAndStatusGGIOBuilder_ != null) {
+        return booleanEventAndStatusGGIOBuilder_.getMessageOrBuilderList();
       } else {
-        return java.util.Collections.unmodifiableList(analogStatusGGIO_);
+        return java.util.Collections.unmodifiableList(booleanEventAndStatusGGIO_);
       }
     }
     /**
@@ -1361,74 +1704,74 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.AnalogStatusGGIO.Builder addAnalogStatusGGIOBuilder() {
-      return getAnalogStatusGGIOFieldBuilder().addBuilder(
-          openfmb.commonmodule.AnalogStatusGGIO.getDefaultInstance());
+    public openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder addBooleanEventAndStatusGGIOBuilder() {
+      return getBooleanEventAndStatusGGIOFieldBuilder().addBuilder(
+          openfmb.commonmodule.BooleanEventAndStatusGGIO.getDefaultInstance());
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.AnalogStatusGGIO.Builder addAnalogStatusGGIOBuilder(
+    public openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder addBooleanEventAndStatusGGIOBuilder(
         int index) {
-      return getAnalogStatusGGIOFieldBuilder().addBuilder(
-          index, openfmb.commonmodule.AnalogStatusGGIO.getDefaultInstance());
+      return getBooleanEventAndStatusGGIOFieldBuilder().addBuilder(
+          index, openfmb.commonmodule.BooleanEventAndStatusGGIO.getDefaultInstance());
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public java.util.List<openfmb.commonmodule.AnalogStatusGGIO.Builder> 
-         getAnalogStatusGGIOBuilderList() {
-      return getAnalogStatusGGIOFieldBuilder().getBuilderList();
+    public java.util.List<openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder> 
+         getBooleanEventAndStatusGGIOBuilderList() {
+      return getBooleanEventAndStatusGGIOFieldBuilder().getBuilderList();
     }
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.commonmodule.AnalogStatusGGIO, openfmb.commonmodule.AnalogStatusGGIO.Builder, openfmb.commonmodule.AnalogStatusGGIOOrBuilder> 
-        getAnalogStatusGGIOFieldBuilder() {
-      if (analogStatusGGIOBuilder_ == null) {
-        analogStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-            openfmb.commonmodule.AnalogStatusGGIO, openfmb.commonmodule.AnalogStatusGGIO.Builder, openfmb.commonmodule.AnalogStatusGGIOOrBuilder>(
-                analogStatusGGIO_,
+        openfmb.commonmodule.BooleanEventAndStatusGGIO, openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder, openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder> 
+        getBooleanEventAndStatusGGIOFieldBuilder() {
+      if (booleanEventAndStatusGGIOBuilder_ == null) {
+        booleanEventAndStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+            openfmb.commonmodule.BooleanEventAndStatusGGIO, openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder, openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder>(
+                booleanEventAndStatusGGIO_,
                 ((bitField0_ & 0x00000002) != 0),
                 getParentForChildren(),
                 isClean());
-        analogStatusGGIO_ = null;
+        booleanEventAndStatusGGIO_ = null;
       }
-      return analogStatusGGIOBuilder_;
+      return booleanEventAndStatusGGIOBuilder_;
     }
 
-    private java.util.List<openfmb.commonmodule.BooleanStatusGGIO> booleanStatusGGIO_ =
+    private java.util.List<openfmb.commonmodule.IntegerEventAndStatusGGIO> integerEventAndStatusGGIO_ =
       java.util.Collections.emptyList();
-    private void ensureBooleanStatusGGIOIsMutable() {
+    private void ensureIntegerEventAndStatusGGIOIsMutable() {
       if (!((bitField0_ & 0x00000004) != 0)) {
-        booleanStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.BooleanStatusGGIO>(booleanStatusGGIO_);
+        integerEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.IntegerEventAndStatusGGIO>(integerEventAndStatusGGIO_);
         bitField0_ |= 0x00000004;
        }
     }
 
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.commonmodule.BooleanStatusGGIO, openfmb.commonmodule.BooleanStatusGGIO.Builder, openfmb.commonmodule.BooleanStatusGGIOOrBuilder> booleanStatusGGIOBuilder_;
+        openfmb.commonmodule.IntegerEventAndStatusGGIO, openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder, openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder> integerEventAndStatusGGIOBuilder_;
 
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public java.util.List<openfmb.commonmodule.BooleanStatusGGIO> getBooleanStatusGGIOList() {
-      if (booleanStatusGGIOBuilder_ == null) {
-        return java.util.Collections.unmodifiableList(booleanStatusGGIO_);
+    public java.util.List<openfmb.commonmodule.IntegerEventAndStatusGGIO> getIntegerEventAndStatusGGIOList() {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        return java.util.Collections.unmodifiableList(integerEventAndStatusGGIO_);
       } else {
-        return booleanStatusGGIOBuilder_.getMessageList();
+        return integerEventAndStatusGGIOBuilder_.getMessageList();
       }
     }
     /**
@@ -1436,13 +1779,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public int getBooleanStatusGGIOCount() {
-      if (booleanStatusGGIOBuilder_ == null) {
-        return booleanStatusGGIO_.size();
+    public int getIntegerEventAndStatusGGIOCount() {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        return integerEventAndStatusGGIO_.size();
       } else {
-        return booleanStatusGGIOBuilder_.getCount();
+        return integerEventAndStatusGGIOBuilder_.getCount();
       }
     }
     /**
@@ -1450,13 +1793,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.BooleanStatusGGIO getBooleanStatusGGIO(int index) {
-      if (booleanStatusGGIOBuilder_ == null) {
-        return booleanStatusGGIO_.get(index);
+    public openfmb.commonmodule.IntegerEventAndStatusGGIO getIntegerEventAndStatusGGIO(int index) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        return integerEventAndStatusGGIO_.get(index);
       } else {
-        return booleanStatusGGIOBuilder_.getMessage(index);
+        return integerEventAndStatusGGIOBuilder_.getMessage(index);
       }
     }
     /**
@@ -1464,19 +1807,19 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder setBooleanStatusGGIO(
-        int index, openfmb.commonmodule.BooleanStatusGGIO value) {
-      if (booleanStatusGGIOBuilder_ == null) {
+    public Builder setIntegerEventAndStatusGGIO(
+        int index, openfmb.commonmodule.IntegerEventAndStatusGGIO value) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ensureBooleanStatusGGIOIsMutable();
-        booleanStatusGGIO_.set(index, value);
+        ensureIntegerEventAndStatusGGIOIsMutable();
+        integerEventAndStatusGGIO_.set(index, value);
         onChanged();
       } else {
-        booleanStatusGGIOBuilder_.setMessage(index, value);
+        integerEventAndStatusGGIOBuilder_.setMessage(index, value);
       }
       return this;
     }
@@ -1485,16 +1828,16 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder setBooleanStatusGGIO(
-        int index, openfmb.commonmodule.BooleanStatusGGIO.Builder builderForValue) {
-      if (booleanStatusGGIOBuilder_ == null) {
-        ensureBooleanStatusGGIOIsMutable();
-        booleanStatusGGIO_.set(index, builderForValue.build());
+    public Builder setIntegerEventAndStatusGGIO(
+        int index, openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder builderForValue) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        ensureIntegerEventAndStatusGGIOIsMutable();
+        integerEventAndStatusGGIO_.set(index, builderForValue.build());
         onChanged();
       } else {
-        booleanStatusGGIOBuilder_.setMessage(index, builderForValue.build());
+        integerEventAndStatusGGIOBuilder_.setMessage(index, builderForValue.build());
       }
       return this;
     }
@@ -1503,18 +1846,18 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addBooleanStatusGGIO(openfmb.commonmodule.BooleanStatusGGIO value) {
-      if (booleanStatusGGIOBuilder_ == null) {
+    public Builder addIntegerEventAndStatusGGIO(openfmb.commonmodule.IntegerEventAndStatusGGIO value) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ensureBooleanStatusGGIOIsMutable();
-        booleanStatusGGIO_.add(value);
+        ensureIntegerEventAndStatusGGIOIsMutable();
+        integerEventAndStatusGGIO_.add(value);
         onChanged();
       } else {
-        booleanStatusGGIOBuilder_.addMessage(value);
+        integerEventAndStatusGGIOBuilder_.addMessage(value);
       }
       return this;
     }
@@ -1523,19 +1866,19 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addBooleanStatusGGIO(
-        int index, openfmb.commonmodule.BooleanStatusGGIO value) {
-      if (booleanStatusGGIOBuilder_ == null) {
+    public Builder addIntegerEventAndStatusGGIO(
+        int index, openfmb.commonmodule.IntegerEventAndStatusGGIO value) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ensureBooleanStatusGGIOIsMutable();
-        booleanStatusGGIO_.add(index, value);
+        ensureIntegerEventAndStatusGGIOIsMutable();
+        integerEventAndStatusGGIO_.add(index, value);
         onChanged();
       } else {
-        booleanStatusGGIOBuilder_.addMessage(index, value);
+        integerEventAndStatusGGIOBuilder_.addMessage(index, value);
       }
       return this;
     }
@@ -1544,16 +1887,16 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addBooleanStatusGGIO(
-        openfmb.commonmodule.BooleanStatusGGIO.Builder builderForValue) {
-      if (booleanStatusGGIOBuilder_ == null) {
-        ensureBooleanStatusGGIOIsMutable();
-        booleanStatusGGIO_.add(builderForValue.build());
+    public Builder addIntegerEventAndStatusGGIO(
+        openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder builderForValue) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        ensureIntegerEventAndStatusGGIOIsMutable();
+        integerEventAndStatusGGIO_.add(builderForValue.build());
         onChanged();
       } else {
-        booleanStatusGGIOBuilder_.addMessage(builderForValue.build());
+        integerEventAndStatusGGIOBuilder_.addMessage(builderForValue.build());
       }
       return this;
     }
@@ -1562,16 +1905,16 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addBooleanStatusGGIO(
-        int index, openfmb.commonmodule.BooleanStatusGGIO.Builder builderForValue) {
-      if (booleanStatusGGIOBuilder_ == null) {
-        ensureBooleanStatusGGIOIsMutable();
-        booleanStatusGGIO_.add(index, builderForValue.build());
+    public Builder addIntegerEventAndStatusGGIO(
+        int index, openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder builderForValue) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        ensureIntegerEventAndStatusGGIOIsMutable();
+        integerEventAndStatusGGIO_.add(index, builderForValue.build());
         onChanged();
       } else {
-        booleanStatusGGIOBuilder_.addMessage(index, builderForValue.build());
+        integerEventAndStatusGGIOBuilder_.addMessage(index, builderForValue.build());
       }
       return this;
     }
@@ -1580,17 +1923,17 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addAllBooleanStatusGGIO(
-        java.lang.Iterable<? extends openfmb.commonmodule.BooleanStatusGGIO> values) {
-      if (booleanStatusGGIOBuilder_ == null) {
-        ensureBooleanStatusGGIOIsMutable();
+    public Builder addAllIntegerEventAndStatusGGIO(
+        java.lang.Iterable<? extends openfmb.commonmodule.IntegerEventAndStatusGGIO> values) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        ensureIntegerEventAndStatusGGIOIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, booleanStatusGGIO_);
+            values, integerEventAndStatusGGIO_);
         onChanged();
       } else {
-        booleanStatusGGIOBuilder_.addAllMessages(values);
+        integerEventAndStatusGGIOBuilder_.addAllMessages(values);
       }
       return this;
     }
@@ -1599,15 +1942,15 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder clearBooleanStatusGGIO() {
-      if (booleanStatusGGIOBuilder_ == null) {
-        booleanStatusGGIO_ = java.util.Collections.emptyList();
+    public Builder clearIntegerEventAndStatusGGIO() {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        integerEventAndStatusGGIO_ = java.util.Collections.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
       } else {
-        booleanStatusGGIOBuilder_.clear();
+        integerEventAndStatusGGIOBuilder_.clear();
       }
       return this;
     }
@@ -1616,15 +1959,15 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder removeBooleanStatusGGIO(int index) {
-      if (booleanStatusGGIOBuilder_ == null) {
-        ensureBooleanStatusGGIOIsMutable();
-        booleanStatusGGIO_.remove(index);
+    public Builder removeIntegerEventAndStatusGGIO(int index) {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        ensureIntegerEventAndStatusGGIOIsMutable();
+        integerEventAndStatusGGIO_.remove(index);
         onChanged();
       } else {
-        booleanStatusGGIOBuilder_.remove(index);
+        integerEventAndStatusGGIOBuilder_.remove(index);
       }
       return this;
     }
@@ -1633,24 +1976,24 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.BooleanStatusGGIO.Builder getBooleanStatusGGIOBuilder(
+    public openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder getIntegerEventAndStatusGGIOBuilder(
         int index) {
-      return getBooleanStatusGGIOFieldBuilder().getBuilder(index);
+      return getIntegerEventAndStatusGGIOFieldBuilder().getBuilder(index);
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.BooleanStatusGGIOOrBuilder getBooleanStatusGGIOOrBuilder(
+    public openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder getIntegerEventAndStatusGGIOOrBuilder(
         int index) {
-      if (booleanStatusGGIOBuilder_ == null) {
-        return booleanStatusGGIO_.get(index);  } else {
-        return booleanStatusGGIOBuilder_.getMessageOrBuilder(index);
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        return integerEventAndStatusGGIO_.get(index);  } else {
+        return integerEventAndStatusGGIOBuilder_.getMessageOrBuilder(index);
       }
     }
     /**
@@ -1658,14 +2001,14 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public java.util.List<? extends openfmb.commonmodule.BooleanStatusGGIOOrBuilder> 
-         getBooleanStatusGGIOOrBuilderList() {
-      if (booleanStatusGGIOBuilder_ != null) {
-        return booleanStatusGGIOBuilder_.getMessageOrBuilderList();
+    public java.util.List<? extends openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder> 
+         getIntegerEventAndStatusGGIOOrBuilderList() {
+      if (integerEventAndStatusGGIOBuilder_ != null) {
+        return integerEventAndStatusGGIOBuilder_.getMessageOrBuilderList();
       } else {
-        return java.util.Collections.unmodifiableList(booleanStatusGGIO_);
+        return java.util.Collections.unmodifiableList(integerEventAndStatusGGIO_);
       }
     }
     /**
@@ -1673,74 +2016,74 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.BooleanStatusGGIO.Builder addBooleanStatusGGIOBuilder() {
-      return getBooleanStatusGGIOFieldBuilder().addBuilder(
-          openfmb.commonmodule.BooleanStatusGGIO.getDefaultInstance());
+    public openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder addIntegerEventAndStatusGGIOBuilder() {
+      return getIntegerEventAndStatusGGIOFieldBuilder().addBuilder(
+          openfmb.commonmodule.IntegerEventAndStatusGGIO.getDefaultInstance());
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.BooleanStatusGGIO.Builder addBooleanStatusGGIOBuilder(
+    public openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder addIntegerEventAndStatusGGIOBuilder(
         int index) {
-      return getBooleanStatusGGIOFieldBuilder().addBuilder(
-          index, openfmb.commonmodule.BooleanStatusGGIO.getDefaultInstance());
+      return getIntegerEventAndStatusGGIOFieldBuilder().addBuilder(
+          index, openfmb.commonmodule.IntegerEventAndStatusGGIO.getDefaultInstance());
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public java.util.List<openfmb.commonmodule.BooleanStatusGGIO.Builder> 
-         getBooleanStatusGGIOBuilderList() {
-      return getBooleanStatusGGIOFieldBuilder().getBuilderList();
+    public java.util.List<openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder> 
+         getIntegerEventAndStatusGGIOBuilderList() {
+      return getIntegerEventAndStatusGGIOFieldBuilder().getBuilderList();
     }
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.commonmodule.BooleanStatusGGIO, openfmb.commonmodule.BooleanStatusGGIO.Builder, openfmb.commonmodule.BooleanStatusGGIOOrBuilder> 
-        getBooleanStatusGGIOFieldBuilder() {
-      if (booleanStatusGGIOBuilder_ == null) {
-        booleanStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-            openfmb.commonmodule.BooleanStatusGGIO, openfmb.commonmodule.BooleanStatusGGIO.Builder, openfmb.commonmodule.BooleanStatusGGIOOrBuilder>(
-                booleanStatusGGIO_,
+        openfmb.commonmodule.IntegerEventAndStatusGGIO, openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder, openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder> 
+        getIntegerEventAndStatusGGIOFieldBuilder() {
+      if (integerEventAndStatusGGIOBuilder_ == null) {
+        integerEventAndStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+            openfmb.commonmodule.IntegerEventAndStatusGGIO, openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder, openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder>(
+                integerEventAndStatusGGIO_,
                 ((bitField0_ & 0x00000004) != 0),
                 getParentForChildren(),
                 isClean());
-        booleanStatusGGIO_ = null;
+        integerEventAndStatusGGIO_ = null;
       }
-      return booleanStatusGGIOBuilder_;
+      return integerEventAndStatusGGIOBuilder_;
     }
 
-    private java.util.List<openfmb.commonmodule.IntegerStatusGGIO> integerStatusGGIO_ =
+    private java.util.List<openfmb.commonmodule.StringEventAndStatusGGIO> stringEventAndStatusGGIO_ =
       java.util.Collections.emptyList();
-    private void ensureIntegerStatusGGIOIsMutable() {
+    private void ensureStringEventAndStatusGGIOIsMutable() {
       if (!((bitField0_ & 0x00000008) != 0)) {
-        integerStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.IntegerStatusGGIO>(integerStatusGGIO_);
+        stringEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.StringEventAndStatusGGIO>(stringEventAndStatusGGIO_);
         bitField0_ |= 0x00000008;
        }
     }
 
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.commonmodule.IntegerStatusGGIO, openfmb.commonmodule.IntegerStatusGGIO.Builder, openfmb.commonmodule.IntegerStatusGGIOOrBuilder> integerStatusGGIOBuilder_;
+        openfmb.commonmodule.StringEventAndStatusGGIO, openfmb.commonmodule.StringEventAndStatusGGIO.Builder, openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder> stringEventAndStatusGGIOBuilder_;
 
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public java.util.List<openfmb.commonmodule.IntegerStatusGGIO> getIntegerStatusGGIOList() {
-      if (integerStatusGGIOBuilder_ == null) {
-        return java.util.Collections.unmodifiableList(integerStatusGGIO_);
+    public java.util.List<openfmb.commonmodule.StringEventAndStatusGGIO> getStringEventAndStatusGGIOList() {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        return java.util.Collections.unmodifiableList(stringEventAndStatusGGIO_);
       } else {
-        return integerStatusGGIOBuilder_.getMessageList();
+        return stringEventAndStatusGGIOBuilder_.getMessageList();
       }
     }
     /**
@@ -1748,13 +2091,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public int getIntegerStatusGGIOCount() {
-      if (integerStatusGGIOBuilder_ == null) {
-        return integerStatusGGIO_.size();
+    public int getStringEventAndStatusGGIOCount() {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        return stringEventAndStatusGGIO_.size();
       } else {
-        return integerStatusGGIOBuilder_.getCount();
+        return stringEventAndStatusGGIOBuilder_.getCount();
       }
     }
     /**
@@ -1762,13 +2105,13 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.IntegerStatusGGIO getIntegerStatusGGIO(int index) {
-      if (integerStatusGGIOBuilder_ == null) {
-        return integerStatusGGIO_.get(index);
+    public openfmb.commonmodule.StringEventAndStatusGGIO getStringEventAndStatusGGIO(int index) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        return stringEventAndStatusGGIO_.get(index);
       } else {
-        return integerStatusGGIOBuilder_.getMessage(index);
+        return stringEventAndStatusGGIOBuilder_.getMessage(index);
       }
     }
     /**
@@ -1776,19 +2119,19 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder setIntegerStatusGGIO(
-        int index, openfmb.commonmodule.IntegerStatusGGIO value) {
-      if (integerStatusGGIOBuilder_ == null) {
+    public Builder setStringEventAndStatusGGIO(
+        int index, openfmb.commonmodule.StringEventAndStatusGGIO value) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ensureIntegerStatusGGIOIsMutable();
-        integerStatusGGIO_.set(index, value);
+        ensureStringEventAndStatusGGIOIsMutable();
+        stringEventAndStatusGGIO_.set(index, value);
         onChanged();
       } else {
-        integerStatusGGIOBuilder_.setMessage(index, value);
+        stringEventAndStatusGGIOBuilder_.setMessage(index, value);
       }
       return this;
     }
@@ -1797,16 +2140,16 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder setIntegerStatusGGIO(
-        int index, openfmb.commonmodule.IntegerStatusGGIO.Builder builderForValue) {
-      if (integerStatusGGIOBuilder_ == null) {
-        ensureIntegerStatusGGIOIsMutable();
-        integerStatusGGIO_.set(index, builderForValue.build());
+    public Builder setStringEventAndStatusGGIO(
+        int index, openfmb.commonmodule.StringEventAndStatusGGIO.Builder builderForValue) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        ensureStringEventAndStatusGGIOIsMutable();
+        stringEventAndStatusGGIO_.set(index, builderForValue.build());
         onChanged();
       } else {
-        integerStatusGGIOBuilder_.setMessage(index, builderForValue.build());
+        stringEventAndStatusGGIOBuilder_.setMessage(index, builderForValue.build());
       }
       return this;
     }
@@ -1815,18 +2158,18 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addIntegerStatusGGIO(openfmb.commonmodule.IntegerStatusGGIO value) {
-      if (integerStatusGGIOBuilder_ == null) {
+    public Builder addStringEventAndStatusGGIO(openfmb.commonmodule.StringEventAndStatusGGIO value) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ensureIntegerStatusGGIOIsMutable();
-        integerStatusGGIO_.add(value);
+        ensureStringEventAndStatusGGIOIsMutable();
+        stringEventAndStatusGGIO_.add(value);
         onChanged();
       } else {
-        integerStatusGGIOBuilder_.addMessage(value);
+        stringEventAndStatusGGIOBuilder_.addMessage(value);
       }
       return this;
     }
@@ -1835,19 +2178,19 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addIntegerStatusGGIO(
-        int index, openfmb.commonmodule.IntegerStatusGGIO value) {
-      if (integerStatusGGIOBuilder_ == null) {
+    public Builder addStringEventAndStatusGGIO(
+        int index, openfmb.commonmodule.StringEventAndStatusGGIO value) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        ensureIntegerStatusGGIOIsMutable();
-        integerStatusGGIO_.add(index, value);
+        ensureStringEventAndStatusGGIOIsMutable();
+        stringEventAndStatusGGIO_.add(index, value);
         onChanged();
       } else {
-        integerStatusGGIOBuilder_.addMessage(index, value);
+        stringEventAndStatusGGIOBuilder_.addMessage(index, value);
       }
       return this;
     }
@@ -1856,16 +2199,16 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addIntegerStatusGGIO(
-        openfmb.commonmodule.IntegerStatusGGIO.Builder builderForValue) {
-      if (integerStatusGGIOBuilder_ == null) {
-        ensureIntegerStatusGGIOIsMutable();
-        integerStatusGGIO_.add(builderForValue.build());
+    public Builder addStringEventAndStatusGGIO(
+        openfmb.commonmodule.StringEventAndStatusGGIO.Builder builderForValue) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        ensureStringEventAndStatusGGIOIsMutable();
+        stringEventAndStatusGGIO_.add(builderForValue.build());
         onChanged();
       } else {
-        integerStatusGGIOBuilder_.addMessage(builderForValue.build());
+        stringEventAndStatusGGIOBuilder_.addMessage(builderForValue.build());
       }
       return this;
     }
@@ -1874,16 +2217,16 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addIntegerStatusGGIO(
-        int index, openfmb.commonmodule.IntegerStatusGGIO.Builder builderForValue) {
-      if (integerStatusGGIOBuilder_ == null) {
-        ensureIntegerStatusGGIOIsMutable();
-        integerStatusGGIO_.add(index, builderForValue.build());
+    public Builder addStringEventAndStatusGGIO(
+        int index, openfmb.commonmodule.StringEventAndStatusGGIO.Builder builderForValue) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        ensureStringEventAndStatusGGIOIsMutable();
+        stringEventAndStatusGGIO_.add(index, builderForValue.build());
         onChanged();
       } else {
-        integerStatusGGIOBuilder_.addMessage(index, builderForValue.build());
+        stringEventAndStatusGGIOBuilder_.addMessage(index, builderForValue.build());
       }
       return this;
     }
@@ -1892,17 +2235,17 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder addAllIntegerStatusGGIO(
-        java.lang.Iterable<? extends openfmb.commonmodule.IntegerStatusGGIO> values) {
-      if (integerStatusGGIOBuilder_ == null) {
-        ensureIntegerStatusGGIOIsMutable();
+    public Builder addAllStringEventAndStatusGGIO(
+        java.lang.Iterable<? extends openfmb.commonmodule.StringEventAndStatusGGIO> values) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        ensureStringEventAndStatusGGIOIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, integerStatusGGIO_);
+            values, stringEventAndStatusGGIO_);
         onChanged();
       } else {
-        integerStatusGGIOBuilder_.addAllMessages(values);
+        stringEventAndStatusGGIOBuilder_.addAllMessages(values);
       }
       return this;
     }
@@ -1911,15 +2254,15 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder clearIntegerStatusGGIO() {
-      if (integerStatusGGIOBuilder_ == null) {
-        integerStatusGGIO_ = java.util.Collections.emptyList();
+    public Builder clearStringEventAndStatusGGIO() {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        stringEventAndStatusGGIO_ = java.util.Collections.emptyList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
       } else {
-        integerStatusGGIOBuilder_.clear();
+        stringEventAndStatusGGIOBuilder_.clear();
       }
       return this;
     }
@@ -1928,15 +2271,15 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public Builder removeIntegerStatusGGIO(int index) {
-      if (integerStatusGGIOBuilder_ == null) {
-        ensureIntegerStatusGGIOIsMutable();
-        integerStatusGGIO_.remove(index);
+    public Builder removeStringEventAndStatusGGIO(int index) {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        ensureStringEventAndStatusGGIOIsMutable();
+        stringEventAndStatusGGIO_.remove(index);
         onChanged();
       } else {
-        integerStatusGGIOBuilder_.remove(index);
+        stringEventAndStatusGGIOBuilder_.remove(index);
       }
       return this;
     }
@@ -1945,24 +2288,24 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.IntegerStatusGGIO.Builder getIntegerStatusGGIOBuilder(
+    public openfmb.commonmodule.StringEventAndStatusGGIO.Builder getStringEventAndStatusGGIOBuilder(
         int index) {
-      return getIntegerStatusGGIOFieldBuilder().getBuilder(index);
+      return getStringEventAndStatusGGIOFieldBuilder().getBuilder(index);
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.IntegerStatusGGIOOrBuilder getIntegerStatusGGIOOrBuilder(
+    public openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder getStringEventAndStatusGGIOOrBuilder(
         int index) {
-      if (integerStatusGGIOBuilder_ == null) {
-        return integerStatusGGIO_.get(index);  } else {
-        return integerStatusGGIOBuilder_.getMessageOrBuilder(index);
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        return stringEventAndStatusGGIO_.get(index);  } else {
+        return stringEventAndStatusGGIOBuilder_.getMessageOrBuilder(index);
       }
     }
     /**
@@ -1970,14 +2313,14 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public java.util.List<? extends openfmb.commonmodule.IntegerStatusGGIOOrBuilder> 
-         getIntegerStatusGGIOOrBuilderList() {
-      if (integerStatusGGIOBuilder_ != null) {
-        return integerStatusGGIOBuilder_.getMessageOrBuilderList();
+    public java.util.List<? extends openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder> 
+         getStringEventAndStatusGGIOOrBuilderList() {
+      if (stringEventAndStatusGGIOBuilder_ != null) {
+        return stringEventAndStatusGGIOBuilder_.getMessageOrBuilderList();
       } else {
-        return java.util.Collections.unmodifiableList(integerStatusGGIO_);
+        return java.util.Collections.unmodifiableList(stringEventAndStatusGGIO_);
       }
     }
     /**
@@ -1985,360 +2328,48 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.IntegerStatusGGIO.Builder addIntegerStatusGGIOBuilder() {
-      return getIntegerStatusGGIOFieldBuilder().addBuilder(
-          openfmb.commonmodule.IntegerStatusGGIO.getDefaultInstance());
+    public openfmb.commonmodule.StringEventAndStatusGGIO.Builder addStringEventAndStatusGGIOBuilder() {
+      return getStringEventAndStatusGGIOFieldBuilder().addBuilder(
+          openfmb.commonmodule.StringEventAndStatusGGIO.getDefaultInstance());
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public openfmb.commonmodule.IntegerStatusGGIO.Builder addIntegerStatusGGIOBuilder(
+    public openfmb.commonmodule.StringEventAndStatusGGIO.Builder addStringEventAndStatusGGIOBuilder(
         int index) {
-      return getIntegerStatusGGIOFieldBuilder().addBuilder(
-          index, openfmb.commonmodule.IntegerStatusGGIO.getDefaultInstance());
+      return getStringEventAndStatusGGIOFieldBuilder().addBuilder(
+          index, openfmb.commonmodule.StringEventAndStatusGGIO.getDefaultInstance());
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+     * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
      */
-    public java.util.List<openfmb.commonmodule.IntegerStatusGGIO.Builder> 
-         getIntegerStatusGGIOBuilderList() {
-      return getIntegerStatusGGIOFieldBuilder().getBuilderList();
+    public java.util.List<openfmb.commonmodule.StringEventAndStatusGGIO.Builder> 
+         getStringEventAndStatusGGIOBuilderList() {
+      return getStringEventAndStatusGGIOFieldBuilder().getBuilderList();
     }
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.commonmodule.IntegerStatusGGIO, openfmb.commonmodule.IntegerStatusGGIO.Builder, openfmb.commonmodule.IntegerStatusGGIOOrBuilder> 
-        getIntegerStatusGGIOFieldBuilder() {
-      if (integerStatusGGIOBuilder_ == null) {
-        integerStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-            openfmb.commonmodule.IntegerStatusGGIO, openfmb.commonmodule.IntegerStatusGGIO.Builder, openfmb.commonmodule.IntegerStatusGGIOOrBuilder>(
-                integerStatusGGIO_,
+        openfmb.commonmodule.StringEventAndStatusGGIO, openfmb.commonmodule.StringEventAndStatusGGIO.Builder, openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder> 
+        getStringEventAndStatusGGIOFieldBuilder() {
+      if (stringEventAndStatusGGIOBuilder_ == null) {
+        stringEventAndStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+            openfmb.commonmodule.StringEventAndStatusGGIO, openfmb.commonmodule.StringEventAndStatusGGIO.Builder, openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder>(
+                stringEventAndStatusGGIO_,
                 ((bitField0_ & 0x00000008) != 0),
                 getParentForChildren(),
                 isClean());
-        integerStatusGGIO_ = null;
+        stringEventAndStatusGGIO_ = null;
       }
-      return integerStatusGGIOBuilder_;
-    }
-
-    private java.util.List<openfmb.commonmodule.StringStatusGGIO> stringStatusGGIO_ =
-      java.util.Collections.emptyList();
-    private void ensureStringStatusGGIOIsMutable() {
-      if (!((bitField0_ & 0x00000010) != 0)) {
-        stringStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.StringStatusGGIO>(stringStatusGGIO_);
-        bitField0_ |= 0x00000010;
-       }
-    }
-
-    private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.commonmodule.StringStatusGGIO, openfmb.commonmodule.StringStatusGGIO.Builder, openfmb.commonmodule.StringStatusGGIOOrBuilder> stringStatusGGIOBuilder_;
-
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public java.util.List<openfmb.commonmodule.StringStatusGGIO> getStringStatusGGIOList() {
-      if (stringStatusGGIOBuilder_ == null) {
-        return java.util.Collections.unmodifiableList(stringStatusGGIO_);
-      } else {
-        return stringStatusGGIOBuilder_.getMessageList();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public int getStringStatusGGIOCount() {
-      if (stringStatusGGIOBuilder_ == null) {
-        return stringStatusGGIO_.size();
-      } else {
-        return stringStatusGGIOBuilder_.getCount();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public openfmb.commonmodule.StringStatusGGIO getStringStatusGGIO(int index) {
-      if (stringStatusGGIOBuilder_ == null) {
-        return stringStatusGGIO_.get(index);
-      } else {
-        return stringStatusGGIOBuilder_.getMessage(index);
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public Builder setStringStatusGGIO(
-        int index, openfmb.commonmodule.StringStatusGGIO value) {
-      if (stringStatusGGIOBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ensureStringStatusGGIOIsMutable();
-        stringStatusGGIO_.set(index, value);
-        onChanged();
-      } else {
-        stringStatusGGIOBuilder_.setMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public Builder setStringStatusGGIO(
-        int index, openfmb.commonmodule.StringStatusGGIO.Builder builderForValue) {
-      if (stringStatusGGIOBuilder_ == null) {
-        ensureStringStatusGGIOIsMutable();
-        stringStatusGGIO_.set(index, builderForValue.build());
-        onChanged();
-      } else {
-        stringStatusGGIOBuilder_.setMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public Builder addStringStatusGGIO(openfmb.commonmodule.StringStatusGGIO value) {
-      if (stringStatusGGIOBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ensureStringStatusGGIOIsMutable();
-        stringStatusGGIO_.add(value);
-        onChanged();
-      } else {
-        stringStatusGGIOBuilder_.addMessage(value);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public Builder addStringStatusGGIO(
-        int index, openfmb.commonmodule.StringStatusGGIO value) {
-      if (stringStatusGGIOBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ensureStringStatusGGIOIsMutable();
-        stringStatusGGIO_.add(index, value);
-        onChanged();
-      } else {
-        stringStatusGGIOBuilder_.addMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public Builder addStringStatusGGIO(
-        openfmb.commonmodule.StringStatusGGIO.Builder builderForValue) {
-      if (stringStatusGGIOBuilder_ == null) {
-        ensureStringStatusGGIOIsMutable();
-        stringStatusGGIO_.add(builderForValue.build());
-        onChanged();
-      } else {
-        stringStatusGGIOBuilder_.addMessage(builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public Builder addStringStatusGGIO(
-        int index, openfmb.commonmodule.StringStatusGGIO.Builder builderForValue) {
-      if (stringStatusGGIOBuilder_ == null) {
-        ensureStringStatusGGIOIsMutable();
-        stringStatusGGIO_.add(index, builderForValue.build());
-        onChanged();
-      } else {
-        stringStatusGGIOBuilder_.addMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public Builder addAllStringStatusGGIO(
-        java.lang.Iterable<? extends openfmb.commonmodule.StringStatusGGIO> values) {
-      if (stringStatusGGIOBuilder_ == null) {
-        ensureStringStatusGGIOIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, stringStatusGGIO_);
-        onChanged();
-      } else {
-        stringStatusGGIOBuilder_.addAllMessages(values);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public Builder clearStringStatusGGIO() {
-      if (stringStatusGGIOBuilder_ == null) {
-        stringStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-      } else {
-        stringStatusGGIOBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public Builder removeStringStatusGGIO(int index) {
-      if (stringStatusGGIOBuilder_ == null) {
-        ensureStringStatusGGIOIsMutable();
-        stringStatusGGIO_.remove(index);
-        onChanged();
-      } else {
-        stringStatusGGIOBuilder_.remove(index);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public openfmb.commonmodule.StringStatusGGIO.Builder getStringStatusGGIOBuilder(
-        int index) {
-      return getStringStatusGGIOFieldBuilder().getBuilder(index);
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public openfmb.commonmodule.StringStatusGGIOOrBuilder getStringStatusGGIOOrBuilder(
-        int index) {
-      if (stringStatusGGIOBuilder_ == null) {
-        return stringStatusGGIO_.get(index);  } else {
-        return stringStatusGGIOBuilder_.getMessageOrBuilder(index);
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public java.util.List<? extends openfmb.commonmodule.StringStatusGGIOOrBuilder> 
-         getStringStatusGGIOOrBuilderList() {
-      if (stringStatusGGIOBuilder_ != null) {
-        return stringStatusGGIOBuilder_.getMessageOrBuilderList();
-      } else {
-        return java.util.Collections.unmodifiableList(stringStatusGGIO_);
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public openfmb.commonmodule.StringStatusGGIO.Builder addStringStatusGGIOBuilder() {
-      return getStringStatusGGIOFieldBuilder().addBuilder(
-          openfmb.commonmodule.StringStatusGGIO.getDefaultInstance());
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public openfmb.commonmodule.StringStatusGGIO.Builder addStringStatusGGIOBuilder(
-        int index) {
-      return getStringStatusGGIOFieldBuilder().addBuilder(
-          index, openfmb.commonmodule.StringStatusGGIO.getDefaultInstance());
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
-     */
-    public java.util.List<openfmb.commonmodule.StringStatusGGIO.Builder> 
-         getStringStatusGGIOBuilderList() {
-      return getStringStatusGGIOFieldBuilder().getBuilderList();
-    }
-    private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.commonmodule.StringStatusGGIO, openfmb.commonmodule.StringStatusGGIO.Builder, openfmb.commonmodule.StringStatusGGIOOrBuilder> 
-        getStringStatusGGIOFieldBuilder() {
-      if (stringStatusGGIOBuilder_ == null) {
-        stringStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-            openfmb.commonmodule.StringStatusGGIO, openfmb.commonmodule.StringStatusGGIO.Builder, openfmb.commonmodule.StringStatusGGIOOrBuilder>(
-                stringStatusGGIO_,
-                ((bitField0_ & 0x00000010) != 0),
-                getParentForChildren(),
-                isClean());
-        stringStatusGGIO_ = null;
-      }
-      return stringStatusGGIOBuilder_;
+      return stringEventAndStatusGGIOBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

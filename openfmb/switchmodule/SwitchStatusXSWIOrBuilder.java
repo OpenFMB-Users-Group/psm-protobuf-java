@@ -13,6 +13,7 @@ public interface SwitchStatusXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
   boolean hasLogicalNodeForEventAndStatus();
   /**
@@ -21,6 +22,7 @@ public interface SwitchStatusXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
   openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus();
   /**
@@ -38,6 +40,7 @@ public interface SwitchStatusXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return Whether the dynamicTest field is set.
    */
   boolean hasDynamicTest();
   /**
@@ -46,6 +49,7 @@ public interface SwitchStatusXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return The dynamicTest.
    */
   openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest();
   /**
@@ -62,7 +66,8 @@ public interface SwitchStatusXSWIOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 4;</code>
+   * @return Whether the pos field is set.
    */
   boolean hasPos();
   /**
@@ -70,15 +75,43 @@ public interface SwitchStatusXSWIOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 4;</code>
+   * @return The pos.
    */
-  openfmb.commonmodule.StatusDPS getPos();
+  openfmb.commonmodule.PhaseDPS getPos();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 4;</code>
    */
-  openfmb.commonmodule.StatusDPSOrBuilder getPosOrBuilder();
+  openfmb.commonmodule.PhaseDPSOrBuilder getPosOrBuilder();
+
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the protectionPickup field is set.
+   */
+  boolean hasProtectionPickup();
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The protectionPickup.
+   */
+  openfmb.commonmodule.PhaseSPS getProtectionPickup();
+  /**
+   * <pre>
+   * Fault latch: LT01=51A OR 51B OR 51C
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS ProtectionPickup = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  openfmb.commonmodule.PhaseSPSOrBuilder getProtectionPickupOrBuilder();
 }

@@ -13,6 +13,7 @@ public interface QualityOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.DetailQual detailQual = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the detailQual field is set.
    */
   boolean hasDetailQual();
   /**
@@ -21,6 +22,7 @@ public interface QualityOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.DetailQual detailQual = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The detailQual.
    */
   openfmb.commonmodule.DetailQual getDetailQual();
   /**
@@ -44,6 +46,7 @@ public interface QualityOrBuilder extends
    * </pre>
    *
    * <code>bool operatorBlocked = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The operatorBlocked.
    */
   boolean getOperatorBlocked();
 
@@ -57,6 +60,7 @@ public interface QualityOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.SourceKind source = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for source.
    */
   int getSourceValue();
   /**
@@ -69,6 +73,7 @@ public interface QualityOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.SourceKind source = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The source.
    */
   openfmb.commonmodule.SourceKind getSource();
 
@@ -80,6 +85,7 @@ public interface QualityOrBuilder extends
    * </pre>
    *
    * <code>bool test = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The test.
    */
   boolean getTest();
 
@@ -90,6 +96,7 @@ public interface QualityOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ValidityKind validity = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for validity.
    */
   int getValidityValue();
   /**
@@ -99,6 +106,7 @@ public interface QualityOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ValidityKind validity = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The validity.
    */
   openfmb.commonmodule.ValidityKind getValidity();
 }

@@ -10,7 +10,7 @@ package openfmb.generationmodule;
  *
  * Protobuf type {@code generationmodule.GenerationStatusZGEN}
  */
-public  final class GenerationStatusZGEN extends
+public final class GenerationStatusZGEN extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:generationmodule.GenerationStatusZGEN)
     GenerationStatusZGENOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private GenerationStatusZGEN() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new GenerationStatusZGEN();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -99,7 +105,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GenerationEventAndStatusZGEN generationEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the generationEventAndStatusZGEN field is set.
    */
+  @java.lang.Override
   public boolean hasGenerationEventAndStatusZGEN() {
     return generationEventAndStatusZGEN_ != null;
   }
@@ -109,7 +117,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GenerationEventAndStatusZGEN generationEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The generationEventAndStatusZGEN.
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationEventAndStatusZGEN getGenerationEventAndStatusZGEN() {
     return generationEventAndStatusZGEN_ == null ? openfmb.generationmodule.GenerationEventAndStatusZGEN.getDefaultInstance() : generationEventAndStatusZGEN_;
   }
@@ -120,6 +130,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.generationmodule.GenerationEventAndStatusZGEN generationEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationEventAndStatusZGENOrBuilder getGenerationEventAndStatusZGENOrBuilder() {
     return getGenerationEventAndStatusZGEN();
   }
@@ -452,6 +463,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GenerationEventAndStatusZGEN generationEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the generationEventAndStatusZGEN field is set.
      */
     public boolean hasGenerationEventAndStatusZGEN() {
       return generationEventAndStatusZGENBuilder_ != null || generationEventAndStatusZGEN_ != null;
@@ -462,6 +474,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GenerationEventAndStatusZGEN generationEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The generationEventAndStatusZGEN.
      */
     public openfmb.generationmodule.GenerationEventAndStatusZGEN getGenerationEventAndStatusZGEN() {
       if (generationEventAndStatusZGENBuilder_ == null) {

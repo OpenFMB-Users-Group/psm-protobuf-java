@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.EnergyConsumer}
  */
-public  final class EnergyConsumer extends
+public final class EnergyConsumer extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.EnergyConsumer)
     EnergyConsumerOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private EnergyConsumer() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new EnergyConsumer();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the conductingEquipment field is set.
    */
+  @java.lang.Override
   public boolean hasConductingEquipment() {
     return conductingEquipment_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The conductingEquipment.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ConductingEquipment getConductingEquipment() {
     return conductingEquipment_ == null ? openfmb.commonmodule.ConductingEquipment.getDefaultInstance() : conductingEquipment_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ConductingEquipmentOrBuilder getConductingEquipmentOrBuilder() {
     return getConductingEquipment();
   }
@@ -145,7 +156,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.StringValue operatingLimit = 2;</code>
+   * @return Whether the operatingLimit field is set.
    */
+  @java.lang.Override
   public boolean hasOperatingLimit() {
     return operatingLimit_ != null;
   }
@@ -155,7 +168,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.StringValue operatingLimit = 2;</code>
+   * @return The operatingLimit.
    */
+  @java.lang.Override
   public com.google.protobuf.StringValue getOperatingLimit() {
     return operatingLimit_ == null ? com.google.protobuf.StringValue.getDefaultInstance() : operatingLimit_;
   }
@@ -166,6 +181,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.StringValue operatingLimit = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.StringValueOrBuilder getOperatingLimitOrBuilder() {
     return getOperatingLimit();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the conductingEquipment field is set.
      */
     public boolean hasConductingEquipment() {
       return conductingEquipmentBuilder_ != null || conductingEquipment_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ConductingEquipment conductingEquipment = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The conductingEquipment.
      */
     public openfmb.commonmodule.ConductingEquipment getConductingEquipment() {
       if (conductingEquipmentBuilder_ == null) {
@@ -681,6 +699,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.StringValue operatingLimit = 2;</code>
+     * @return Whether the operatingLimit field is set.
      */
     public boolean hasOperatingLimit() {
       return operatingLimitBuilder_ != null || operatingLimit_ != null;
@@ -691,6 +710,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.StringValue operatingLimit = 2;</code>
+     * @return The operatingLimit.
      */
     public com.google.protobuf.StringValue getOperatingLimit() {
       if (operatingLimitBuilder_ == null) {

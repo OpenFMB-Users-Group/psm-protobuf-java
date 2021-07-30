@@ -15,6 +15,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socDeadBandMinus = 1;</code>
+   * @return Whether the socDeadBandMinus field is set.
    */
   boolean hasSocDeadBandMinus();
   /**
@@ -25,6 +26,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socDeadBandMinus = 1;</code>
+   * @return The socDeadBandMinus.
    */
   com.google.protobuf.FloatValue getSocDeadBandMinus();
   /**
@@ -46,6 +48,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socDeadBandPlus = 2;</code>
+   * @return Whether the socDeadBandPlus field is set.
    */
   boolean hasSocDeadBandPlus();
   /**
@@ -56,6 +59,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socDeadBandPlus = 2;</code>
+   * @return The socDeadBandPlus.
    */
   com.google.protobuf.FloatValue getSocDeadBandPlus();
   /**
@@ -75,6 +79,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue socManagementCtl = 3;</code>
+   * @return Whether the socManagementCtl field is set.
    */
   boolean hasSocManagementCtl();
   /**
@@ -83,6 +88,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue socManagementCtl = 3;</code>
+   * @return The socManagementCtl.
    */
   com.google.protobuf.BoolValue getSocManagementCtl();
   /**
@@ -100,6 +106,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socPowerSetPoint = 4;</code>
+   * @return Whether the socPowerSetPoint field is set.
    */
   boolean hasSocPowerSetPoint();
   /**
@@ -108,6 +115,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socPowerSetPoint = 4;</code>
+   * @return The socPowerSetPoint.
    */
   com.google.protobuf.FloatValue getSocPowerSetPoint();
   /**
@@ -125,6 +133,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socSetPoint = 5;</code>
+   * @return Whether the socSetPoint field is set.
    */
   boolean hasSocSetPoint();
   /**
@@ -133,6 +142,7 @@ public interface SOCManagementOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socSetPoint = 5;</code>
+   * @return The socSetPoint.
    */
   com.google.protobuf.FloatValue getSocSetPoint();
   /**

@@ -13,6 +13,7 @@ public interface ConductingEquipmentTerminalReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Terminal terminal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the terminal field is set.
    */
   boolean hasTerminal();
   /**
@@ -21,6 +22,7 @@ public interface ConductingEquipmentTerminalReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Terminal terminal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The terminal.
    */
   openfmb.commonmodule.Terminal getTerminal();
   /**

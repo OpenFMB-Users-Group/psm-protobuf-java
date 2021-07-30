@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.SocLimit}
  */
-public  final class SocLimit extends
+public final class SocLimit extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.SocLimit)
     SocLimitOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private SocLimit() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SocLimit();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -154,7 +160,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socHighLimit = 1;</code>
+   * @return Whether the socHighLimit field is set.
    */
+  @java.lang.Override
   public boolean hasSocHighLimit() {
     return socHighLimit_ != null;
   }
@@ -167,7 +175,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socHighLimit = 1;</code>
+   * @return The socHighLimit.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocHighLimit() {
     return socHighLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socHighLimit_;
   }
@@ -181,6 +191,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socHighLimit = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocHighLimitOrBuilder() {
     return getSocHighLimit();
   }
@@ -196,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socHighLimitHysteresis = 2;</code>
+   * @return Whether the socHighLimitHysteresis field is set.
    */
+  @java.lang.Override
   public boolean hasSocHighLimitHysteresis() {
     return socHighLimitHysteresis_ != null;
   }
@@ -209,7 +222,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socHighLimitHysteresis = 2;</code>
+   * @return The socHighLimitHysteresis.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocHighLimitHysteresis() {
     return socHighLimitHysteresis_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socHighLimitHysteresis_;
   }
@@ -223,6 +238,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socHighLimitHysteresis = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocHighLimitHysteresisOrBuilder() {
     return getSocHighLimitHysteresis();
   }
@@ -235,7 +251,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue socLimitCtl = 3;</code>
+   * @return Whether the socLimitCtl field is set.
    */
+  @java.lang.Override
   public boolean hasSocLimitCtl() {
     return socLimitCtl_ != null;
   }
@@ -245,7 +263,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue socLimitCtl = 3;</code>
+   * @return The socLimitCtl.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getSocLimitCtl() {
     return socLimitCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : socLimitCtl_;
   }
@@ -256,6 +276,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.BoolValue socLimitCtl = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getSocLimitCtlOrBuilder() {
     return getSocLimitCtl();
   }
@@ -271,7 +292,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socLowLimit = 4;</code>
+   * @return Whether the socLowLimit field is set.
    */
+  @java.lang.Override
   public boolean hasSocLowLimit() {
     return socLowLimit_ != null;
   }
@@ -284,7 +307,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socLowLimit = 4;</code>
+   * @return The socLowLimit.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocLowLimit() {
     return socLowLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socLowLimit_;
   }
@@ -298,6 +323,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socLowLimit = 4;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocLowLimitOrBuilder() {
     return getSocLowLimit();
   }
@@ -313,7 +339,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socLowLimitHysteresis = 5;</code>
+   * @return Whether the socLowLimitHysteresis field is set.
    */
+  @java.lang.Override
   public boolean hasSocLowLimitHysteresis() {
     return socLowLimitHysteresis_ != null;
   }
@@ -326,7 +354,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socLowLimitHysteresis = 5;</code>
+   * @return The socLowLimitHysteresis.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocLowLimitHysteresis() {
     return socLowLimitHysteresis_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socLowLimitHysteresis_;
   }
@@ -340,6 +370,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socLowLimitHysteresis = 5;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocLowLimitHysteresisOrBuilder() {
     return getSocLowLimitHysteresis();
   }
@@ -795,6 +826,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socHighLimit = 1;</code>
+     * @return Whether the socHighLimit field is set.
      */
     public boolean hasSocHighLimit() {
       return socHighLimitBuilder_ != null || socHighLimit_ != null;
@@ -808,6 +840,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socHighLimit = 1;</code>
+     * @return The socHighLimit.
      */
     public com.google.protobuf.FloatValue getSocHighLimit() {
       if (socHighLimitBuilder_ == null) {
@@ -975,6 +1008,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socHighLimitHysteresis = 2;</code>
+     * @return Whether the socHighLimitHysteresis field is set.
      */
     public boolean hasSocHighLimitHysteresis() {
       return socHighLimitHysteresisBuilder_ != null || socHighLimitHysteresis_ != null;
@@ -988,6 +1022,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socHighLimitHysteresis = 2;</code>
+     * @return The socHighLimitHysteresis.
      */
     public com.google.protobuf.FloatValue getSocHighLimitHysteresis() {
       if (socHighLimitHysteresisBuilder_ == null) {
@@ -1152,6 +1187,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue socLimitCtl = 3;</code>
+     * @return Whether the socLimitCtl field is set.
      */
     public boolean hasSocLimitCtl() {
       return socLimitCtlBuilder_ != null || socLimitCtl_ != null;
@@ -1162,6 +1198,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue socLimitCtl = 3;</code>
+     * @return The socLimitCtl.
      */
     public com.google.protobuf.BoolValue getSocLimitCtl() {
       if (socLimitCtlBuilder_ == null) {
@@ -1308,6 +1345,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socLowLimit = 4;</code>
+     * @return Whether the socLowLimit field is set.
      */
     public boolean hasSocLowLimit() {
       return socLowLimitBuilder_ != null || socLowLimit_ != null;
@@ -1321,6 +1359,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socLowLimit = 4;</code>
+     * @return The socLowLimit.
      */
     public com.google.protobuf.FloatValue getSocLowLimit() {
       if (socLowLimitBuilder_ == null) {
@@ -1488,6 +1527,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socLowLimitHysteresis = 5;</code>
+     * @return Whether the socLowLimitHysteresis field is set.
      */
     public boolean hasSocLowLimitHysteresis() {
       return socLowLimitHysteresisBuilder_ != null || socLowLimitHysteresis_ != null;
@@ -1501,6 +1541,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socLowLimitHysteresis = 5;</code>
+     * @return The socLowLimitHysteresis.
      */
     public com.google.protobuf.FloatValue getSocLowLimitHysteresis() {
       if (socLowLimitHysteresisBuilder_ == null) {

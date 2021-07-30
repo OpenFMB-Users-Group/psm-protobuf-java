@@ -13,6 +13,7 @@ public interface LoadPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 1;</code>
+   * @return Whether the rampRates field is set.
    */
   boolean hasRampRates();
   /**
@@ -21,6 +22,7 @@ public interface LoadPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 1;</code>
+   * @return The rampRates.
    */
   openfmb.commonmodule.RampRate getRampRates();
   /**
@@ -37,7 +39,8 @@ public interface LoadPointStatusOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+   * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 2;</code>
+   * @return Whether the reactivePwrSetPointEnabled field is set.
    */
   boolean hasReactivePwrSetPointEnabled();
   /**
@@ -45,24 +48,26 @@ public interface LoadPointStatusOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+   * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 2;</code>
+   * @return The reactivePwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled();
+  openfmb.commonmodule.StatusSPS getReactivePwrSetPointEnabled();
   /**
    * <pre>
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 2;</code>
+   * <code>.commonmodule.StatusSPS reactivePwrSetPointEnabled = 2;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getReactivePwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable joint real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+   * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 3;</code>
+   * @return Whether the realPwrSetPointEnabled field is set.
    */
   boolean hasRealPwrSetPointEnabled();
   /**
@@ -70,24 +75,26 @@ public interface LoadPointStatusOrBuilder extends
    * Enable joint real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+   * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 3;</code>
+   * @return The realPwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getRealPwrSetPointEnabled();
+  openfmb.commonmodule.StatusSPS getRealPwrSetPointEnabled();
   /**
    * <pre>
    * Enable joint real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 3;</code>
+   * <code>.commonmodule.StatusSPS realPwrSetPointEnabled = 3;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getRealPwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 4;</code>
+   * <code>.commonmodule.StatusSPS reset = 4;</code>
+   * @return Whether the reset field is set.
    */
   boolean hasReset();
   /**
@@ -95,17 +102,18 @@ public interface LoadPointStatusOrBuilder extends
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 4;</code>
+   * <code>.commonmodule.StatusSPS reset = 4;</code>
+   * @return The reset.
    */
-  openfmb.commonmodule.ControlDPC getReset();
+  openfmb.commonmodule.StatusSPS getReset();
   /**
    * <pre>
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 4;</code>
+   * <code>.commonmodule.StatusSPS reset = 4;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getResetOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getResetOrBuilder();
 
   /**
    * <pre>
@@ -113,6 +121,7 @@ public interface LoadPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 5;</code>
+   * @return Whether the state field is set.
    */
   boolean hasState();
   /**
@@ -121,6 +130,7 @@ public interface LoadPointStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 5;</code>
+   * @return The state.
    */
   openfmb.commonmodule.Optional_StateKind getState();
   /**

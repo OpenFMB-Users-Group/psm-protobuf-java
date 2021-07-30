@@ -13,6 +13,7 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ASG BndCtr = 1;</code>
+   * @return Whether the bndCtr field is set.
    */
   boolean hasBndCtr();
   /**
@@ -21,6 +22,7 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ASG BndCtr = 1;</code>
+   * @return The bndCtr.
    */
   openfmb.commonmodule.ASG getBndCtr();
   /**
@@ -39,6 +41,7 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ASG BndWid = 2;</code>
+   * @return Whether the bndWid field is set.
    */
   boolean hasBndWid();
   /**
@@ -48,6 +51,7 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ASG BndWid = 2;</code>
+   * @return The bndWid.
    */
   openfmb.commonmodule.ASG getBndWid();
   /**
@@ -62,10 +66,146 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
 
   /**
    * <pre>
+   * Compensated Voltage Secondary compared with set point plus or minus Bandwidth
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS BndWidHi = 3;</code>
+   * @return Whether the bndWidHi field is set.
+   */
+  boolean hasBndWidHi();
+  /**
+   * <pre>
+   * Compensated Voltage Secondary compared with set point plus or minus Bandwidth
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS BndWidHi = 3;</code>
+   * @return The bndWidHi.
+   */
+  openfmb.commonmodule.PhaseSPS getBndWidHi();
+  /**
+   * <pre>
+   * Compensated Voltage Secondary compared with set point plus or minus Bandwidth
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS BndWidHi = 3;</code>
+   */
+  openfmb.commonmodule.PhaseSPSOrBuilder getBndWidHiOrBuilder();
+
+  /**
+   * <pre>
+   * Compensated Voltage Secondary compared with set point plus or minus Bandwidth
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS BndWidLo = 4;</code>
+   * @return Whether the bndWidLo field is set.
+   */
+  boolean hasBndWidLo();
+  /**
+   * <pre>
+   * Compensated Voltage Secondary compared with set point plus or minus Bandwidth
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS BndWidLo = 4;</code>
+   * @return The bndWidLo.
+   */
+  openfmb.commonmodule.PhaseSPS getBndWidLo();
+  /**
+   * <pre>
+   * Compensated Voltage Secondary compared with set point plus or minus Bandwidth
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS BndWidLo = 4;</code>
+   */
+  openfmb.commonmodule.PhaseSPSOrBuilder getBndWidLoOrBuilder();
+
+  /**
+   * <pre>
+   * Current Power Direction is the direction that regulator is regulating.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS DirCtlRev = 5;</code>
+   * @return Whether the dirCtlRev field is set.
+   */
+  boolean hasDirCtlRev();
+  /**
+   * <pre>
+   * Current Power Direction is the direction that regulator is regulating.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS DirCtlRev = 5;</code>
+   * @return The dirCtlRev.
+   */
+  openfmb.commonmodule.PhaseSPS getDirCtlRev();
+  /**
+   * <pre>
+   * Current Power Direction is the direction that regulator is regulating.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS DirCtlRev = 5;</code>
+   */
+  openfmb.commonmodule.PhaseSPSOrBuilder getDirCtlRevOrBuilder();
+
+  /**
+   * <pre>
+   * True if direction is indeterminate.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS DirIndt = 6;</code>
+   * @return Whether the dirIndt field is set.
+   */
+  boolean hasDirIndt();
+  /**
+   * <pre>
+   * True if direction is indeterminate.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS DirIndt = 6;</code>
+   * @return The dirIndt.
+   */
+  openfmb.commonmodule.PhaseSPS getDirIndt();
+  /**
+   * <pre>
+   * True if direction is indeterminate.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS DirIndt = 6;</code>
+   */
+  openfmb.commonmodule.PhaseSPSOrBuilder getDirIndtOrBuilder();
+
+  /**
+   * <pre>
+   * True if the current direction is the same as the System Direction
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS DirRev = 7;</code>
+   * @return Whether the dirRev field is set.
+   */
+  boolean hasDirRev();
+  /**
+   * <pre>
+   * True if the current direction is the same as the System Direction
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS DirRev = 7;</code>
+   * @return The dirRev.
+   */
+  openfmb.commonmodule.PhaseSPS getDirRev();
+  /**
+   * <pre>
+   * True if the current direction is the same as the System Direction
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS DirRev = 7;</code>
+   */
+  openfmb.commonmodule.PhaseSPSOrBuilder getDirRevOrBuilder();
+
+  /**
+   * <pre>
    * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCR = 3;</code>
+   * <code>.commonmodule.ASG LDCR = 8;</code>
+   * @return Whether the lDCR field is set.
    */
   boolean hasLDCR();
   /**
@@ -73,7 +213,8 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCR = 3;</code>
+   * <code>.commonmodule.ASG LDCR = 8;</code>
+   * @return The lDCR.
    */
   openfmb.commonmodule.ASG getLDCR();
   /**
@@ -81,7 +222,7 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * Line drop voltage due to line resistance component (forward power flow presumed) at rated current.
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCR = 3;</code>
+   * <code>.commonmodule.ASG LDCR = 8;</code>
    */
   openfmb.commonmodule.ASGOrBuilder getLDCROrBuilder();
 
@@ -90,7 +231,8 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCX = 4;</code>
+   * <code>.commonmodule.ASG LDCX = 9;</code>
+   * @return Whether the lDCX field is set.
    */
   boolean hasLDCX();
   /**
@@ -98,7 +240,8 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCX = 4;</code>
+   * <code>.commonmodule.ASG LDCX = 9;</code>
+   * @return The lDCX.
    */
   openfmb.commonmodule.ASG getLDCX();
   /**
@@ -106,41 +249,17 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * Line drop voltage due to line reactance component (forward power flow presumed) at rated current.
    * </pre>
    *
-   * <code>.commonmodule.ASG LDCX = 4;</code>
+   * <code>.commonmodule.ASG LDCX = 9;</code>
    */
   openfmb.commonmodule.ASGOrBuilder getLDCXOrBuilder();
-
-  /**
-   * <pre>
-   * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCZ = 5;</code>
-   */
-  boolean hasLDCZ();
-  /**
-   * <pre>
-   * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCZ = 5;</code>
-   */
-  openfmb.commonmodule.ASG getLDCZ();
-  /**
-   * <pre>
-   * Line drop voltage due to line total impedance (forward power flow presumed) at rated current.
-   * </pre>
-   *
-   * <code>.commonmodule.ASG LDCZ = 5;</code>
-   */
-  openfmb.commonmodule.ASGOrBuilder getLDCZOrBuilder();
 
   /**
    * <pre>
    * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
    * </pre>
    *
-   * <code>.commonmodule.StatusSPC ParOp = 6;</code>
+   * <code>.commonmodule.StatusSPS ParOp = 10;</code>
+   * @return Whether the parOp field is set.
    */
   boolean hasParOp();
   /**
@@ -148,17 +267,99 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
    * </pre>
    *
-   * <code>.commonmodule.StatusSPC ParOp = 6;</code>
+   * <code>.commonmodule.StatusSPS ParOp = 10;</code>
+   * @return The parOp.
    */
-  openfmb.commonmodule.StatusSPC getParOp();
+  openfmb.commonmodule.StatusSPS getParOp();
   /**
    * <pre>
    * (controllable) If true, transformers operate in parallel, otherwise they operate independently.
    * </pre>
    *
-   * <code>.commonmodule.StatusSPC ParOp = 6;</code>
+   * <code>.commonmodule.StatusSPS ParOp = 10;</code>
    */
-  openfmb.commonmodule.StatusSPCOrBuilder getParOpOrBuilder();
+  openfmb.commonmodule.StatusSPSOrBuilder getParOpOrBuilder();
+
+  /**
+   * <pre>
+   * Ramp rates
+   * </pre>
+   *
+   * <code>.commonmodule.RampRate rampRates = 11;</code>
+   * @return Whether the rampRates field is set.
+   */
+  boolean hasRampRates();
+  /**
+   * <pre>
+   * Ramp rates
+   * </pre>
+   *
+   * <code>.commonmodule.RampRate rampRates = 11;</code>
+   * @return The rampRates.
+   */
+  openfmb.commonmodule.RampRate getRampRates();
+  /**
+   * <pre>
+   * Ramp rates
+   * </pre>
+   *
+   * <code>.commonmodule.RampRate rampRates = 11;</code>
+   */
+  openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder();
+
+  /**
+   * <pre>
+   * State
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_StateKind state = 12;</code>
+   * @return Whether the state field is set.
+   */
+  boolean hasState();
+  /**
+   * <pre>
+   * State
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_StateKind state = 12;</code>
+   * @return The state.
+   */
+  openfmb.commonmodule.Optional_StateKind getState();
+  /**
+   * <pre>
+   * State
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_StateKind state = 12;</code>
+   */
+  openfmb.commonmodule.Optional_StateKindOrBuilder getStateOrBuilder();
+
+  /**
+   * <pre>
+   * OpenFMB extension:  Status for the time to wait before operating (CtrlDlTmms)
+   * </pre>
+   *
+   * <code>.commonmodule.StatusINC StDlTmms = 13;</code>
+   * @return Whether the stDlTmms field is set.
+   */
+  boolean hasStDlTmms();
+  /**
+   * <pre>
+   * OpenFMB extension:  Status for the time to wait before operating (CtrlDlTmms)
+   * </pre>
+   *
+   * <code>.commonmodule.StatusINC StDlTmms = 13;</code>
+   * @return The stDlTmms.
+   */
+  openfmb.commonmodule.StatusINC getStDlTmms();
+  /**
+   * <pre>
+   * OpenFMB extension:  Status for the time to wait before operating (CtrlDlTmms)
+   * </pre>
+   *
+   * <code>.commonmodule.StatusINC StDlTmms = 13;</code>
+   */
+  openfmb.commonmodule.StatusINCOrBuilder getStDlTmmsOrBuilder();
 
   /**
    * <pre>
@@ -166,7 +367,8 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * Binary Coded Decimal (BCD) code).
    * </pre>
    *
-   * <code>.commonmodule.StatusSPS TapOpErr = 7;</code>
+   * <code>.commonmodule.StatusSPS TapOpErr = 14;</code>
+   * @return Whether the tapOpErr field is set.
    */
   boolean hasTapOpErr();
   /**
@@ -175,7 +377,8 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * Binary Coded Decimal (BCD) code).
    * </pre>
    *
-   * <code>.commonmodule.StatusSPS TapOpErr = 7;</code>
+   * <code>.commonmodule.StatusSPS TapOpErr = 14;</code>
+   * @return The tapOpErr.
    */
   openfmb.commonmodule.StatusSPS getTapOpErr();
   /**
@@ -184,7 +387,7 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * Binary Coded Decimal (BCD) code).
    * </pre>
    *
-   * <code>.commonmodule.StatusSPS TapOpErr = 7;</code>
+   * <code>.commonmodule.StatusSPS TapOpErr = 14;</code>
    */
   openfmb.commonmodule.StatusSPSOrBuilder getTapOpErrOrBuilder();
 
@@ -193,7 +396,8 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * (controllable) Tap position change to the specified value.
    * </pre>
    *
-   * <code>.commonmodule.StatusISC TapPos = 8;</code>
+   * <code>.commonmodule.PhaseINS TapPos = 15;</code>
+   * @return Whether the tapPos field is set.
    */
   boolean hasTapPos();
   /**
@@ -201,15 +405,124 @@ public interface RegulatorEventAndStatusATCCOrBuilder extends
    * (controllable) Tap position change to the specified value.
    * </pre>
    *
-   * <code>.commonmodule.StatusISC TapPos = 8;</code>
+   * <code>.commonmodule.PhaseINS TapPos = 15;</code>
+   * @return The tapPos.
    */
-  openfmb.commonmodule.StatusISC getTapPos();
+  openfmb.commonmodule.PhaseINS getTapPos();
   /**
    * <pre>
    * (controllable) Tap position change to the specified value.
    * </pre>
    *
-   * <code>.commonmodule.StatusISC TapPos = 8;</code>
+   * <code>.commonmodule.PhaseINS TapPos = 15;</code>
    */
-  openfmb.commonmodule.StatusISCOrBuilder getTapPosOrBuilder();
+  openfmb.commonmodule.PhaseINSOrBuilder getTapPosOrBuilder();
+
+  /**
+   * <pre>
+   * Load Voltage Secondary compared with VolLmtHi
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS VolLmtHi = 16;</code>
+   * @return Whether the volLmtHi field is set.
+   */
+  boolean hasVolLmtHi();
+  /**
+   * <pre>
+   * Load Voltage Secondary compared with VolLmtHi
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS VolLmtHi = 16;</code>
+   * @return The volLmtHi.
+   */
+  openfmb.commonmodule.PhaseSPS getVolLmtHi();
+  /**
+   * <pre>
+   * Load Voltage Secondary compared with VolLmtHi
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS VolLmtHi = 16;</code>
+   */
+  openfmb.commonmodule.PhaseSPSOrBuilder getVolLmtHiOrBuilder();
+
+  /**
+   * <pre>
+   * Load Voltage Secondary compared with VolLmtLo
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS VolLmtLo = 17;</code>
+   * @return Whether the volLmtLo field is set.
+   */
+  boolean hasVolLmtLo();
+  /**
+   * <pre>
+   * Load Voltage Secondary compared with VolLmtLo
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS VolLmtLo = 17;</code>
+   * @return The volLmtLo.
+   */
+  openfmb.commonmodule.PhaseSPS getVolLmtLo();
+  /**
+   * <pre>
+   * Load Voltage Secondary compared with VolLmtLo
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseSPS VolLmtLo = 17;</code>
+   */
+  openfmb.commonmodule.PhaseSPSOrBuilder getVolLmtLoOrBuilder();
+
+  /**
+   * <pre>
+   * (controllable) Voltage setpoint. Analog value (MX) feeds back the setpoint of the controller.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolSpt = 18;</code>
+   * @return Whether the volSpt field is set.
+   */
+  boolean hasVolSpt();
+  /**
+   * <pre>
+   * (controllable) Voltage setpoint. Analog value (MX) feeds back the setpoint of the controller.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolSpt = 18;</code>
+   * @return The volSpt.
+   */
+  openfmb.commonmodule.PhaseAPC getVolSpt();
+  /**
+   * <pre>
+   * (controllable) Voltage setpoint. Analog value (MX) feeds back the setpoint of the controller.
+   * </pre>
+   *
+   * <code>.commonmodule.PhaseAPC VolSpt = 18;</code>
+   */
+  openfmb.commonmodule.PhaseAPCOrBuilder getVolSptOrBuilder();
+
+  /**
+   * <pre>
+   * Voltage set point status
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 19;</code>
+   * @return Whether the voltageSetPointEnabled field is set.
+   */
+  boolean hasVoltageSetPointEnabled();
+  /**
+   * <pre>
+   * Voltage set point status
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 19;</code>
+   * @return The voltageSetPointEnabled.
+   */
+  openfmb.commonmodule.StatusSPS getVoltageSetPointEnabled();
+  /**
+   * <pre>
+   * Voltage set point status
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 19;</code>
+   */
+  openfmb.commonmodule.StatusSPSOrBuilder getVoltageSetPointEnabledOrBuilder();
 }

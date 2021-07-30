@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ApplicationSystem}
  */
-public  final class ApplicationSystem extends
+public final class ApplicationSystem extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ApplicationSystem)
     ApplicationSystemOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private ApplicationSystem() {
     mRID_ = "";
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ApplicationSystem();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -106,7 +112,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.NamedObject namedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the namedObject field is set.
    */
+  @java.lang.Override
   public boolean hasNamedObject() {
     return namedObject_ != null;
   }
@@ -116,7 +124,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.NamedObject namedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The namedObject.
    */
+  @java.lang.Override
   public openfmb.commonmodule.NamedObject getNamedObject() {
     return namedObject_ == null ? openfmb.commonmodule.NamedObject.getDefaultInstance() : namedObject_;
   }
@@ -127,6 +137,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.NamedObject namedObject = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.NamedObjectOrBuilder getNamedObjectOrBuilder() {
     return getNamedObject();
   }
@@ -139,7 +150,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>string mRID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_uuid) = true];</code>
+   * @return The mRID.
    */
+  @java.lang.Override
   public java.lang.String getMRID() {
     java.lang.Object ref = mRID_;
     if (ref instanceof java.lang.String) {
@@ -158,7 +171,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>string mRID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_uuid) = true];</code>
+   * @return The bytes for mRID.
    */
+  @java.lang.Override
   public com.google.protobuf.ByteString
       getMRIDBytes() {
     java.lang.Object ref = mRID_;
@@ -518,6 +533,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.NamedObject namedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the namedObject field is set.
      */
     public boolean hasNamedObject() {
       return namedObjectBuilder_ != null || namedObject_ != null;
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.NamedObject namedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The namedObject.
      */
     public openfmb.commonmodule.NamedObject getNamedObject() {
       if (namedObjectBuilder_ == null) {
@@ -669,6 +686,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string mRID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_uuid) = true];</code>
+     * @return The mRID.
      */
     public java.lang.String getMRID() {
       java.lang.Object ref = mRID_;
@@ -688,6 +706,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string mRID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_uuid) = true];</code>
+     * @return The bytes for mRID.
      */
     public com.google.protobuf.ByteString
         getMRIDBytes() {
@@ -708,6 +727,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string mRID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_uuid) = true];</code>
+     * @param value The mRID to set.
+     * @return This builder for chaining.
      */
     public Builder setMRID(
         java.lang.String value) {
@@ -725,6 +746,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string mRID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_uuid) = true];</code>
+     * @return This builder for chaining.
      */
     public Builder clearMRID() {
       
@@ -738,6 +760,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string mRID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1, (.uml.option_uuid) = true];</code>
+     * @param value The bytes for mRID to set.
+     * @return This builder for chaining.
      */
     public Builder setMRIDBytes(
         com.google.protobuf.ByteString value) {

@@ -13,6 +13,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNode field is set.
    */
   boolean hasLogicalNode();
   /**
@@ -21,6 +22,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNode.
    */
   openfmb.commonmodule.LogicalNode getLogicalNode();
   /**
@@ -38,6 +40,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE A = 2;</code>
+   * @return Whether the a field is set.
    */
   boolean hasA();
   /**
@@ -46,6 +49,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE A = 2;</code>
+   * @return The a.
    */
   openfmb.commonmodule.WYE getA();
   /**
@@ -68,6 +72,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_CalcMethodKind ClcMth = 3;</code>
+   * @return Whether the clcMth field is set.
    */
   boolean hasClcMth();
   /**
@@ -81,6 +86,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_CalcMethodKind ClcMth = 3;</code>
+   * @return The clcMth.
    */
   openfmb.commonmodule.ENG_CalcMethodKind getClcMth();
   /**
@@ -103,6 +109,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.MV Hz = 4;</code>
+   * @return Whether the hz field is set.
    */
   boolean hasHz();
   /**
@@ -111,6 +118,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.MV Hz = 4;</code>
+   * @return The hz.
    */
   openfmb.commonmodule.MV getHz();
   /**
@@ -131,6 +139,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE PF = 5;</code>
+   * @return Whether the pF field is set.
    */
   boolean hasPF();
   /**
@@ -142,6 +151,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE PF = 5;</code>
+   * @return The pF.
    */
   openfmb.commonmodule.WYE getPF();
   /**
@@ -162,6 +172,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_PFSignKind PFSign = 6;</code>
+   * @return Whether the pFSign field is set.
    */
   boolean hasPFSign();
   /**
@@ -170,6 +181,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_PFSignKind PFSign = 6;</code>
+   * @return The pFSign.
    */
   openfmb.commonmodule.ENG_PFSignKind getPFSign();
   /**
@@ -187,6 +199,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE PhV = 7;</code>
+   * @return Whether the phV field is set.
    */
   boolean hasPhV();
   /**
@@ -195,6 +208,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE PhV = 7;</code>
+   * @return The phV.
    */
   openfmb.commonmodule.WYE getPhV();
   /**
@@ -212,6 +226,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.DEL PPV = 8;</code>
+   * @return Whether the pPV field is set.
    */
   boolean hasPPV();
   /**
@@ -220,6 +235,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.DEL PPV = 8;</code>
+   * @return The pPV.
    */
   openfmb.commonmodule.DEL getPPV();
   /**
@@ -237,6 +253,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE VA = 9;</code>
+   * @return Whether the vA field is set.
    */
   boolean hasVA();
   /**
@@ -245,6 +262,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE VA = 9;</code>
+   * @return The vA.
    */
   openfmb.commonmodule.WYE getVA();
   /**
@@ -262,6 +280,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE VAr = 10;</code>
+   * @return Whether the vAr field is set.
    */
   boolean hasVAr();
   /**
@@ -270,6 +289,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE VAr = 10;</code>
+   * @return The vAr.
    */
   openfmb.commonmodule.WYE getVAr();
   /**
@@ -287,6 +307,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE W = 11;</code>
+   * @return Whether the w field is set.
    */
   boolean hasW();
   /**
@@ -295,6 +316,7 @@ public interface ReadingMMXUOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.WYE W = 11;</code>
+   * @return The w.
    */
   openfmb.commonmodule.WYE getW();
   /**

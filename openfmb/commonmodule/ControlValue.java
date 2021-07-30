@@ -13,7 +13,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ControlValue}
  */
-public  final class ControlValue extends
+public final class ControlValue extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ControlValue)
     ControlValueOrBuilder {
@@ -23,6 +23,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ControlValue() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ControlValue();
   }
 
   @java.lang.Override
@@ -38,7 +45,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -62,7 +68,7 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
-          case 18: {
+          case 26: {
             com.google.protobuf.BoolValue.Builder subBuilder = null;
             if (modBlk_ != null) {
               subBuilder = modBlk_.toBuilder();
@@ -71,6 +77,19 @@ private static final long serialVersionUID = 0L;
             if (subBuilder != null) {
               subBuilder.mergeFrom(modBlk_);
               modBlk_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 34: {
+            com.google.protobuf.BoolValue.Builder subBuilder = null;
+            if (reset_ != null) {
+              subBuilder = reset_.toBuilder();
+            }
+            reset_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(reset_);
+              reset_ = subBuilder.buildPartial();
             }
 
             break;
@@ -115,7 +134,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
+  @java.lang.Override
   public boolean hasIdentifiedObject() {
     return identifiedObject_ != null;
   }
@@ -125,7 +146,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
+  @java.lang.Override
   public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
     return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
   }
@@ -136,47 +159,91 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
     return getIdentifiedObject();
   }
 
-  public static final int MODBLK_FIELD_NUMBER = 2;
+  public static final int MODBLK_FIELD_NUMBER = 3;
   private com.google.protobuf.BoolValue modBlk_;
   /**
    * <pre>
-   * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-   * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-   * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+   * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+   * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+   * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
    * </pre>
    *
-   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * <code>.google.protobuf.BoolValue modBlk = 3;</code>
+   * @return Whether the modBlk field is set.
    */
+  @java.lang.Override
   public boolean hasModBlk() {
     return modBlk_ != null;
   }
   /**
    * <pre>
-   * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-   * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-   * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+   * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+   * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+   * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
    * </pre>
    *
-   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * <code>.google.protobuf.BoolValue modBlk = 3;</code>
+   * @return The modBlk.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getModBlk() {
     return modBlk_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : modBlk_;
   }
   /**
    * <pre>
-   * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-   * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-   * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+   * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+   * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+   * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
    * </pre>
    *
-   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * <code>.google.protobuf.BoolValue modBlk = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getModBlkOrBuilder() {
     return getModBlk();
+  }
+
+  public static final int RESET_FIELD_NUMBER = 4;
+  private com.google.protobuf.BoolValue reset_;
+  /**
+   * <pre>
+   * If true, reset the device before executing any other controls.
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue reset = 4;</code>
+   * @return Whether the reset field is set.
+   */
+  @java.lang.Override
+  public boolean hasReset() {
+    return reset_ != null;
+  }
+  /**
+   * <pre>
+   * If true, reset the device before executing any other controls.
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue reset = 4;</code>
+   * @return The reset.
+   */
+  @java.lang.Override
+  public com.google.protobuf.BoolValue getReset() {
+    return reset_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : reset_;
+  }
+  /**
+   * <pre>
+   * If true, reset the device before executing any other controls.
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue reset = 4;</code>
+   */
+  @java.lang.Override
+  public com.google.protobuf.BoolValueOrBuilder getResetOrBuilder() {
+    return getReset();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -197,7 +264,10 @@ private static final long serialVersionUID = 0L;
       output.writeMessage(1, getIdentifiedObject());
     }
     if (modBlk_ != null) {
-      output.writeMessage(2, getModBlk());
+      output.writeMessage(3, getModBlk());
+    }
+    if (reset_ != null) {
+      output.writeMessage(4, getReset());
     }
     unknownFields.writeTo(output);
   }
@@ -214,7 +284,11 @@ private static final long serialVersionUID = 0L;
     }
     if (modBlk_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getModBlk());
+        .computeMessageSize(3, getModBlk());
+    }
+    if (reset_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(4, getReset());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -241,6 +315,11 @@ private static final long serialVersionUID = 0L;
       if (!getModBlk()
           .equals(other.getModBlk())) return false;
     }
+    if (hasReset() != other.hasReset()) return false;
+    if (hasReset()) {
+      if (!getReset()
+          .equals(other.getReset())) return false;
+    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -259,6 +338,10 @@ private static final long serialVersionUID = 0L;
     if (hasModBlk()) {
       hash = (37 * hash) + MODBLK_FIELD_NUMBER;
       hash = (53 * hash) + getModBlk().hashCode();
+    }
+    if (hasReset()) {
+      hash = (37 * hash) + RESET_FIELD_NUMBER;
+      hash = (53 * hash) + getReset().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -412,6 +495,12 @@ private static final long serialVersionUID = 0L;
         modBlk_ = null;
         modBlkBuilder_ = null;
       }
+      if (resetBuilder_ == null) {
+        reset_ = null;
+      } else {
+        reset_ = null;
+        resetBuilder_ = null;
+      }
       return this;
     }
 
@@ -447,6 +536,11 @@ private static final long serialVersionUID = 0L;
         result.modBlk_ = modBlk_;
       } else {
         result.modBlk_ = modBlkBuilder_.build();
+      }
+      if (resetBuilder_ == null) {
+        result.reset_ = reset_;
+      } else {
+        result.reset_ = resetBuilder_.build();
       }
       onBuilt();
       return result;
@@ -502,6 +596,9 @@ private static final long serialVersionUID = 0L;
       if (other.hasModBlk()) {
         mergeModBlk(other.getModBlk());
       }
+      if (other.hasReset()) {
+        mergeReset(other.getReset());
+      }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
       return this;
@@ -540,6 +637,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the identifiedObject field is set.
      */
     public boolean hasIdentifiedObject() {
       return identifiedObjectBuilder_ != null || identifiedObject_ != null;
@@ -550,6 +648,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The identifiedObject.
      */
     public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
       if (identifiedObjectBuilder_ == null) {
@@ -689,24 +788,26 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> modBlkBuilder_;
     /**
      * <pre>
-     * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-     * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-     * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+     * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+     * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+     * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
      * </pre>
      *
-     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * <code>.google.protobuf.BoolValue modBlk = 3;</code>
+     * @return Whether the modBlk field is set.
      */
     public boolean hasModBlk() {
       return modBlkBuilder_ != null || modBlk_ != null;
     }
     /**
      * <pre>
-     * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-     * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-     * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+     * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+     * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+     * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
      * </pre>
      *
-     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * <code>.google.protobuf.BoolValue modBlk = 3;</code>
+     * @return The modBlk.
      */
     public com.google.protobuf.BoolValue getModBlk() {
       if (modBlkBuilder_ == null) {
@@ -717,12 +818,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-     * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-     * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+     * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+     * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+     * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
      * </pre>
      *
-     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * <code>.google.protobuf.BoolValue modBlk = 3;</code>
      */
     public Builder setModBlk(com.google.protobuf.BoolValue value) {
       if (modBlkBuilder_ == null) {
@@ -739,12 +840,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-     * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-     * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+     * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+     * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+     * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
      * </pre>
      *
-     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * <code>.google.protobuf.BoolValue modBlk = 3;</code>
      */
     public Builder setModBlk(
         com.google.protobuf.BoolValue.Builder builderForValue) {
@@ -759,12 +860,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-     * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-     * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+     * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+     * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+     * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
      * </pre>
      *
-     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * <code>.google.protobuf.BoolValue modBlk = 3;</code>
      */
     public Builder mergeModBlk(com.google.protobuf.BoolValue value) {
       if (modBlkBuilder_ == null) {
@@ -783,12 +884,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-     * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-     * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+     * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+     * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+     * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
      * </pre>
      *
-     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * <code>.google.protobuf.BoolValue modBlk = 3;</code>
      */
     public Builder clearModBlk() {
       if (modBlkBuilder_ == null) {
@@ -803,12 +904,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-     * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-     * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+     * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+     * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+     * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
      * </pre>
      *
-     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * <code>.google.protobuf.BoolValue modBlk = 3;</code>
      */
     public com.google.protobuf.BoolValue.Builder getModBlkBuilder() {
       
@@ -817,12 +918,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-     * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-     * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+     * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+     * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+     * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
      * </pre>
      *
-     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * <code>.google.protobuf.BoolValue modBlk = 3;</code>
      */
     public com.google.protobuf.BoolValueOrBuilder getModBlkOrBuilder() {
       if (modBlkBuilder_ != null) {
@@ -834,12 +935,12 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * The attribute modBlk is used to tag out a device. if it is TRUE, any setpoints and control
-     * schedule in a message payload should be ignored.   It should also be presented in a status profile. 
-     * Any modBlk value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
+     * The attribute modBlk is used to tag out a device. If it is TRUE, any setpoints and control in a
+     * message payload should be ignored.   It should also be presented in a status profile.  Any modBlk
+     * value change (i.e. TRUE to FALSE and vice versa) should trigger an event.
      * </pre>
      *
-     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * <code>.google.protobuf.BoolValue modBlk = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> 
@@ -853,6 +954,161 @@ private static final long serialVersionUID = 0L;
         modBlk_ = null;
       }
       return modBlkBuilder_;
+    }
+
+    private com.google.protobuf.BoolValue reset_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> resetBuilder_;
+    /**
+     * <pre>
+     * If true, reset the device before executing any other controls.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue reset = 4;</code>
+     * @return Whether the reset field is set.
+     */
+    public boolean hasReset() {
+      return resetBuilder_ != null || reset_ != null;
+    }
+    /**
+     * <pre>
+     * If true, reset the device before executing any other controls.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue reset = 4;</code>
+     * @return The reset.
+     */
+    public com.google.protobuf.BoolValue getReset() {
+      if (resetBuilder_ == null) {
+        return reset_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : reset_;
+      } else {
+        return resetBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * If true, reset the device before executing any other controls.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue reset = 4;</code>
+     */
+    public Builder setReset(com.google.protobuf.BoolValue value) {
+      if (resetBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        reset_ = value;
+        onChanged();
+      } else {
+        resetBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, reset the device before executing any other controls.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue reset = 4;</code>
+     */
+    public Builder setReset(
+        com.google.protobuf.BoolValue.Builder builderForValue) {
+      if (resetBuilder_ == null) {
+        reset_ = builderForValue.build();
+        onChanged();
+      } else {
+        resetBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, reset the device before executing any other controls.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue reset = 4;</code>
+     */
+    public Builder mergeReset(com.google.protobuf.BoolValue value) {
+      if (resetBuilder_ == null) {
+        if (reset_ != null) {
+          reset_ =
+            com.google.protobuf.BoolValue.newBuilder(reset_).mergeFrom(value).buildPartial();
+        } else {
+          reset_ = value;
+        }
+        onChanged();
+      } else {
+        resetBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, reset the device before executing any other controls.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue reset = 4;</code>
+     */
+    public Builder clearReset() {
+      if (resetBuilder_ == null) {
+        reset_ = null;
+        onChanged();
+      } else {
+        reset_ = null;
+        resetBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * If true, reset the device before executing any other controls.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue reset = 4;</code>
+     */
+    public com.google.protobuf.BoolValue.Builder getResetBuilder() {
+      
+      onChanged();
+      return getResetFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * If true, reset the device before executing any other controls.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue reset = 4;</code>
+     */
+    public com.google.protobuf.BoolValueOrBuilder getResetOrBuilder() {
+      if (resetBuilder_ != null) {
+        return resetBuilder_.getMessageOrBuilder();
+      } else {
+        return reset_ == null ?
+            com.google.protobuf.BoolValue.getDefaultInstance() : reset_;
+      }
+    }
+    /**
+     * <pre>
+     * If true, reset the device before executing any other controls.
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue reset = 4;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> 
+        getResetFieldBuilder() {
+      if (resetBuilder_ == null) {
+        resetBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder>(
+                getReset(),
+                getParentForChildren(),
+                isClean());
+        reset_ = null;
+      }
+      return resetBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

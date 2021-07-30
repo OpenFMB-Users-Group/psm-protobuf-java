@@ -12,7 +12,8 @@ public interface SolarPointOrBuilder extends
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 1;</code>
+   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 1;</code>
+   * @return Whether the frequencySetPointEnabled field is set.
    */
   boolean hasFrequencySetPointEnabled();
   /**
@@ -20,17 +21,18 @@ public interface SolarPointOrBuilder extends
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 1;</code>
+   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 1;</code>
+   * @return The frequencySetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getFrequencySetPointEnabled();
+  openfmb.commonmodule.ControlSPC getFrequencySetPointEnabled();
   /**
    * <pre>
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 1;</code>
+   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 1;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getFrequencySetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getFrequencySetPointEnabledOrBuilder();
 
   /**
    * <pre>
@@ -38,6 +40,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind mode = 2;</code>
+   * @return Whether the mode field is set.
    */
   boolean hasMode();
   /**
@@ -46,6 +49,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind mode = 2;</code>
+   * @return The mode.
    */
   openfmb.commonmodule.ENG_GridConnectModeKind getMode();
   /**
@@ -63,6 +67,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
+   * @return Whether the pctHzDroop field is set.
    */
   boolean hasPctHzDroop();
   /**
@@ -71,6 +76,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
+   * @return The pctHzDroop.
    */
   com.google.protobuf.FloatValue getPctHzDroop();
   /**
@@ -88,6 +94,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
+   * @return Whether the pctVDroop field is set.
    */
   boolean hasPctVDroop();
   /**
@@ -96,6 +103,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
+   * @return The pctVDroop.
    */
   com.google.protobuf.FloatValue getPctVDroop();
   /**
@@ -113,6 +121,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 5;</code>
+   * @return Whether the rampRates field is set.
    */
   boolean hasRampRates();
   /**
@@ -121,6 +130,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 5;</code>
+   * @return The rampRates.
    */
   openfmb.commonmodule.RampRate getRampRates();
   /**
@@ -137,7 +147,8 @@ public interface SolarPointOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 6;</code>
+   * @return Whether the reactivePwrSetPointEnabled field is set.
    */
   boolean hasReactivePwrSetPointEnabled();
   /**
@@ -145,24 +156,26 @@ public interface SolarPointOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 6;</code>
+   * @return The reactivePwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled();
+  openfmb.commonmodule.ControlSPC getReactivePwrSetPointEnabled();
   /**
    * <pre>
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 6;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 6;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 7;</code>
+   * @return Whether the realPwrSetPointEnabled field is set.
    */
   boolean hasRealPwrSetPointEnabled();
   /**
@@ -170,24 +183,26 @@ public interface SolarPointOrBuilder extends
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 7;</code>
+   * @return The realPwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getRealPwrSetPointEnabled();
+  openfmb.commonmodule.ControlSPC getRealPwrSetPointEnabled();
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 7;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 8;</code>
+   * <code>.commonmodule.ControlSPC reset = 8;</code>
+   * @return Whether the reset field is set.
    */
   boolean hasReset();
   /**
@@ -195,17 +210,18 @@ public interface SolarPointOrBuilder extends
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 8;</code>
+   * <code>.commonmodule.ControlSPC reset = 8;</code>
+   * @return The reset.
    */
-  openfmb.commonmodule.ControlDPC getReset();
+  openfmb.commonmodule.ControlSPC getReset();
   /**
    * <pre>
    * Reset device
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reset = 8;</code>
+   * <code>.commonmodule.ControlSPC reset = 8;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getResetOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getResetOrBuilder();
 
   /**
    * <pre>
@@ -213,6 +229,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 9;</code>
+   * @return Whether the state field is set.
    */
   boolean hasState();
   /**
@@ -221,6 +238,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 9;</code>
+   * @return The state.
    */
   openfmb.commonmodule.Optional_StateKind getState();
   /**
@@ -237,7 +255,8 @@ public interface SolarPointOrBuilder extends
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 10;</code>
+   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 10;</code>
+   * @return Whether the voltageSetPointEnabled field is set.
    */
   boolean hasVoltageSetPointEnabled();
   /**
@@ -245,17 +264,18 @@ public interface SolarPointOrBuilder extends
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 10;</code>
+   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 10;</code>
+   * @return The voltageSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getVoltageSetPointEnabled();
+  openfmb.commonmodule.ControlSPC getVoltageSetPointEnabled();
   /**
    * <pre>
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 10;</code>
+   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 10;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getVoltageSetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getVoltageSetPointEnabledOrBuilder();
 
   /**
    * <pre>
@@ -263,6 +283,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 11 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the startTime field is set.
    */
   boolean hasStartTime();
   /**
@@ -271,6 +292,7 @@ public interface SolarPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 11 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The startTime.
    */
   openfmb.commonmodule.ControlTimestamp getStartTime();
   /**

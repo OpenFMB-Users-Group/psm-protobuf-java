@@ -10,7 +10,7 @@ package openfmb.regulatormodule;
  *
  * Protobuf type {@code regulatormodule.RegulatorControlFSCC}
  */
-public  final class RegulatorControlFSCC extends
+public final class RegulatorControlFSCC extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:regulatormodule.RegulatorControlFSCC)
     RegulatorControlFSCCOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private RegulatorControlFSCC() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new RegulatorControlFSCC();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlFSCC field is set.
    */
+  @java.lang.Override
   public boolean hasControlFSCC() {
     return controlFSCC_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlFSCC.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlFSCC getControlFSCC() {
     return controlFSCC_ == null ? openfmb.commonmodule.ControlFSCC.getDefaultInstance() : controlFSCC_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlFSCCOrBuilder getControlFSCCOrBuilder() {
     return getControlFSCC();
   }
@@ -145,7 +156,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.regulatormodule.RegulatorControlScheduleFSCH regulatorControlScheduleFSCH = 2;</code>
+   * @return Whether the regulatorControlScheduleFSCH field is set.
    */
+  @java.lang.Override
   public boolean hasRegulatorControlScheduleFSCH() {
     return regulatorControlScheduleFSCH_ != null;
   }
@@ -155,7 +168,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.regulatormodule.RegulatorControlScheduleFSCH regulatorControlScheduleFSCH = 2;</code>
+   * @return The regulatorControlScheduleFSCH.
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorControlScheduleFSCH getRegulatorControlScheduleFSCH() {
     return regulatorControlScheduleFSCH_ == null ? openfmb.regulatormodule.RegulatorControlScheduleFSCH.getDefaultInstance() : regulatorControlScheduleFSCH_;
   }
@@ -166,6 +181,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.regulatormodule.RegulatorControlScheduleFSCH regulatorControlScheduleFSCH = 2;</code>
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorControlScheduleFSCHOrBuilder getRegulatorControlScheduleFSCHOrBuilder() {
     return getRegulatorControlScheduleFSCH();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the controlFSCC field is set.
      */
     public boolean hasControlFSCC() {
       return controlFSCCBuilder_ != null || controlFSCC_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The controlFSCC.
      */
     public openfmb.commonmodule.ControlFSCC getControlFSCC() {
       if (controlFSCCBuilder_ == null) {
@@ -681,6 +699,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.regulatormodule.RegulatorControlScheduleFSCH regulatorControlScheduleFSCH = 2;</code>
+     * @return Whether the regulatorControlScheduleFSCH field is set.
      */
     public boolean hasRegulatorControlScheduleFSCH() {
       return regulatorControlScheduleFSCHBuilder_ != null || regulatorControlScheduleFSCH_ != null;
@@ -691,6 +710,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.regulatormodule.RegulatorControlScheduleFSCH regulatorControlScheduleFSCH = 2;</code>
+     * @return The regulatorControlScheduleFSCH.
      */
     public openfmb.regulatormodule.RegulatorControlScheduleFSCH getRegulatorControlScheduleFSCH() {
       if (regulatorControlScheduleFSCHBuilder_ == null) {

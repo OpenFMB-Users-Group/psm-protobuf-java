@@ -13,6 +13,7 @@ public interface RegulatorControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlMessageInfo field is set.
    */
   boolean hasControlMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface RegulatorControlProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlMessageInfo.
    */
   openfmb.commonmodule.ControlMessageInfo getControlMessageInfo();
   /**
@@ -37,32 +39,8 @@ public interface RegulatorControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.regulatormodule.RegulatorControl regulatorControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorControl regulatorControl = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the regulatorControl field is set.
    */
   boolean hasRegulatorControl();
   /**
@@ -70,7 +48,8 @@ public interface RegulatorControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorControl regulatorControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorControl regulatorControl = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The regulatorControl.
    */
   openfmb.regulatormodule.RegulatorControl getRegulatorControl();
   /**
@@ -78,7 +57,7 @@ public interface RegulatorControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorControl regulatorControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorControl regulatorControl = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.regulatormodule.RegulatorControlOrBuilder getRegulatorControlOrBuilder();
 
@@ -87,7 +66,8 @@ public interface RegulatorControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the regulatorSystem field is set.
    */
   boolean hasRegulatorSystem();
   /**
@@ -95,7 +75,8 @@ public interface RegulatorControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The regulatorSystem.
    */
   openfmb.regulatormodule.RegulatorSystem getRegulatorSystem();
   /**
@@ -103,7 +84,7 @@ public interface RegulatorControlProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorSystem regulatorSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.regulatormodule.RegulatorSystemOrBuilder getRegulatorSystemOrBuilder();
 }

@@ -13,6 +13,7 @@ public interface IdentifiedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue description = 1;</code>
+   * @return Whether the description field is set.
    */
   boolean hasDescription();
   /**
@@ -21,6 +22,7 @@ public interface IdentifiedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue description = 1;</code>
+   * @return The description.
    */
   com.google.protobuf.StringValue getDescription();
   /**
@@ -39,6 +41,7 @@ public interface IdentifiedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue mRID = 2 [(.uml.option_uuid) = true];</code>
+   * @return Whether the mRID field is set.
    */
   boolean hasMRID();
   /**
@@ -48,6 +51,7 @@ public interface IdentifiedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue mRID = 2 [(.uml.option_uuid) = true];</code>
+   * @return The mRID.
    */
   com.google.protobuf.StringValue getMRID();
   /**
@@ -66,6 +70,7 @@ public interface IdentifiedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue name = 3;</code>
+   * @return Whether the name field is set.
    */
   boolean hasName();
   /**
@@ -74,6 +79,7 @@ public interface IdentifiedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue name = 3;</code>
+   * @return The name.
    */
   com.google.protobuf.StringValue getName();
   /**

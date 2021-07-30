@@ -14,199 +14,215 @@ public enum UnitMultiplierKind
     implements com.google.protobuf.ProtocolMessageEnum {
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>UnitMultiplierKind_UNDEFINED = 0;</code>
+   */
+  UnitMultiplierKind_UNDEFINED(0),
+  /**
+   * <pre>
    * No multiplier or equivalently multiply by 1.
    * </pre>
    *
-   * <code>UnitMultiplierKind_none = 0;</code>
+   * <code>UnitMultiplierKind_none = 1;</code>
    */
-  UnitMultiplierKind_none(0),
+  UnitMultiplierKind_none(1),
   /**
    * <pre>
    * Other enum not listed
    * </pre>
    *
-   * <code>UnitMultiplierKind_other = 1;</code>
+   * <code>UnitMultiplierKind_other = 2;</code>
    */
-  UnitMultiplierKind_other(1),
+  UnitMultiplierKind_other(2),
   /**
    * <pre>
    * Centi 10**-2.
    * </pre>
    *
-   * <code>UnitMultiplierKind_centi = 2;</code>
+   * <code>UnitMultiplierKind_centi = 3;</code>
    */
-  UnitMultiplierKind_centi(2),
+  UnitMultiplierKind_centi(3),
   /**
    * <pre>
    * Deci 10**-1.
    * </pre>
    *
-   * <code>UnitMultiplierKind_deci = 3;</code>
+   * <code>UnitMultiplierKind_deci = 4;</code>
    */
-  UnitMultiplierKind_deci(3),
+  UnitMultiplierKind_deci(4),
   /**
    * <pre>
    * Giga 10**9.
    * </pre>
    *
-   * <code>UnitMultiplierKind_Giga = 4;</code>
+   * <code>UnitMultiplierKind_Giga = 5;</code>
    */
-  UnitMultiplierKind_Giga(4),
+  UnitMultiplierKind_Giga(5),
   /**
    * <pre>
    * Kilo 10**3.
    * </pre>
    *
-   * <code>UnitMultiplierKind_kilo = 5;</code>
+   * <code>UnitMultiplierKind_kilo = 6;</code>
    */
-  UnitMultiplierKind_kilo(5),
+  UnitMultiplierKind_kilo(6),
   /**
    * <pre>
    * Mega 10**6.
    * </pre>
    *
-   * <code>UnitMultiplierKind_Mega = 6;</code>
+   * <code>UnitMultiplierKind_Mega = 7;</code>
    */
-  UnitMultiplierKind_Mega(6),
+  UnitMultiplierKind_Mega(7),
   /**
    * <pre>
    * Micro 10**-6.
    * </pre>
    *
-   * <code>UnitMultiplierKind_micro = 7;</code>
+   * <code>UnitMultiplierKind_micro = 8;</code>
    */
-  UnitMultiplierKind_micro(7),
+  UnitMultiplierKind_micro(8),
   /**
    * <pre>
    * Milli 10**-3.
    * </pre>
    *
-   * <code>UnitMultiplierKind_milli = 8;</code>
+   * <code>UnitMultiplierKind_milli = 9;</code>
    */
-  UnitMultiplierKind_milli(8),
+  UnitMultiplierKind_milli(9),
   /**
    * <pre>
    * Nano 10**-9.
    * </pre>
    *
-   * <code>UnitMultiplierKind_nano = 9;</code>
+   * <code>UnitMultiplierKind_nano = 10;</code>
    */
-  UnitMultiplierKind_nano(9),
+  UnitMultiplierKind_nano(10),
   /**
    * <pre>
    * Pico 10**-12.
    * </pre>
    *
-   * <code>UnitMultiplierKind_pico = 10;</code>
+   * <code>UnitMultiplierKind_pico = 11;</code>
    */
-  UnitMultiplierKind_pico(10),
+  UnitMultiplierKind_pico(11),
   /**
    * <pre>
    * Tera 10**12.
    * </pre>
    *
-   * <code>UnitMultiplierKind_Tera = 11;</code>
+   * <code>UnitMultiplierKind_Tera = 12;</code>
    */
-  UnitMultiplierKind_Tera(11),
+  UnitMultiplierKind_Tera(12),
   UNRECOGNIZED(-1),
   ;
 
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>UnitMultiplierKind_UNDEFINED = 0;</code>
+   */
+  public static final int UnitMultiplierKind_UNDEFINED_VALUE = 0;
+  /**
+   * <pre>
    * No multiplier or equivalently multiply by 1.
    * </pre>
    *
-   * <code>UnitMultiplierKind_none = 0;</code>
+   * <code>UnitMultiplierKind_none = 1;</code>
    */
-  public static final int UnitMultiplierKind_none_VALUE = 0;
+  public static final int UnitMultiplierKind_none_VALUE = 1;
   /**
    * <pre>
    * Other enum not listed
    * </pre>
    *
-   * <code>UnitMultiplierKind_other = 1;</code>
+   * <code>UnitMultiplierKind_other = 2;</code>
    */
-  public static final int UnitMultiplierKind_other_VALUE = 1;
+  public static final int UnitMultiplierKind_other_VALUE = 2;
   /**
    * <pre>
    * Centi 10**-2.
    * </pre>
    *
-   * <code>UnitMultiplierKind_centi = 2;</code>
+   * <code>UnitMultiplierKind_centi = 3;</code>
    */
-  public static final int UnitMultiplierKind_centi_VALUE = 2;
+  public static final int UnitMultiplierKind_centi_VALUE = 3;
   /**
    * <pre>
    * Deci 10**-1.
    * </pre>
    *
-   * <code>UnitMultiplierKind_deci = 3;</code>
+   * <code>UnitMultiplierKind_deci = 4;</code>
    */
-  public static final int UnitMultiplierKind_deci_VALUE = 3;
+  public static final int UnitMultiplierKind_deci_VALUE = 4;
   /**
    * <pre>
    * Giga 10**9.
    * </pre>
    *
-   * <code>UnitMultiplierKind_Giga = 4;</code>
+   * <code>UnitMultiplierKind_Giga = 5;</code>
    */
-  public static final int UnitMultiplierKind_Giga_VALUE = 4;
+  public static final int UnitMultiplierKind_Giga_VALUE = 5;
   /**
    * <pre>
    * Kilo 10**3.
    * </pre>
    *
-   * <code>UnitMultiplierKind_kilo = 5;</code>
+   * <code>UnitMultiplierKind_kilo = 6;</code>
    */
-  public static final int UnitMultiplierKind_kilo_VALUE = 5;
+  public static final int UnitMultiplierKind_kilo_VALUE = 6;
   /**
    * <pre>
    * Mega 10**6.
    * </pre>
    *
-   * <code>UnitMultiplierKind_Mega = 6;</code>
+   * <code>UnitMultiplierKind_Mega = 7;</code>
    */
-  public static final int UnitMultiplierKind_Mega_VALUE = 6;
+  public static final int UnitMultiplierKind_Mega_VALUE = 7;
   /**
    * <pre>
    * Micro 10**-6.
    * </pre>
    *
-   * <code>UnitMultiplierKind_micro = 7;</code>
+   * <code>UnitMultiplierKind_micro = 8;</code>
    */
-  public static final int UnitMultiplierKind_micro_VALUE = 7;
+  public static final int UnitMultiplierKind_micro_VALUE = 8;
   /**
    * <pre>
    * Milli 10**-3.
    * </pre>
    *
-   * <code>UnitMultiplierKind_milli = 8;</code>
+   * <code>UnitMultiplierKind_milli = 9;</code>
    */
-  public static final int UnitMultiplierKind_milli_VALUE = 8;
+  public static final int UnitMultiplierKind_milli_VALUE = 9;
   /**
    * <pre>
    * Nano 10**-9.
    * </pre>
    *
-   * <code>UnitMultiplierKind_nano = 9;</code>
+   * <code>UnitMultiplierKind_nano = 10;</code>
    */
-  public static final int UnitMultiplierKind_nano_VALUE = 9;
+  public static final int UnitMultiplierKind_nano_VALUE = 10;
   /**
    * <pre>
    * Pico 10**-12.
    * </pre>
    *
-   * <code>UnitMultiplierKind_pico = 10;</code>
+   * <code>UnitMultiplierKind_pico = 11;</code>
    */
-  public static final int UnitMultiplierKind_pico_VALUE = 10;
+  public static final int UnitMultiplierKind_pico_VALUE = 11;
   /**
    * <pre>
    * Tera 10**12.
    * </pre>
    *
-   * <code>UnitMultiplierKind_Tera = 11;</code>
+   * <code>UnitMultiplierKind_Tera = 12;</code>
    */
-  public static final int UnitMultiplierKind_Tera_VALUE = 11;
+  public static final int UnitMultiplierKind_Tera_VALUE = 12;
 
 
   public final int getNumber() {
@@ -218,6 +234,8 @@ public enum UnitMultiplierKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -225,20 +243,25 @@ public enum UnitMultiplierKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static UnitMultiplierKind forNumber(int value) {
     switch (value) {
-      case 0: return UnitMultiplierKind_none;
-      case 1: return UnitMultiplierKind_other;
-      case 2: return UnitMultiplierKind_centi;
-      case 3: return UnitMultiplierKind_deci;
-      case 4: return UnitMultiplierKind_Giga;
-      case 5: return UnitMultiplierKind_kilo;
-      case 6: return UnitMultiplierKind_Mega;
-      case 7: return UnitMultiplierKind_micro;
-      case 8: return UnitMultiplierKind_milli;
-      case 9: return UnitMultiplierKind_nano;
-      case 10: return UnitMultiplierKind_pico;
-      case 11: return UnitMultiplierKind_Tera;
+      case 0: return UnitMultiplierKind_UNDEFINED;
+      case 1: return UnitMultiplierKind_none;
+      case 2: return UnitMultiplierKind_other;
+      case 3: return UnitMultiplierKind_centi;
+      case 4: return UnitMultiplierKind_deci;
+      case 5: return UnitMultiplierKind_Giga;
+      case 6: return UnitMultiplierKind_kilo;
+      case 7: return UnitMultiplierKind_Mega;
+      case 8: return UnitMultiplierKind_micro;
+      case 9: return UnitMultiplierKind_milli;
+      case 10: return UnitMultiplierKind_nano;
+      case 11: return UnitMultiplierKind_pico;
+      case 12: return UnitMultiplierKind_Tera;
       default: return null;
     }
   }
@@ -257,6 +280,10 @@ public enum UnitMultiplierKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -265,7 +292,7 @@ public enum UnitMultiplierKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(1);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(3);
   }
 
   private static final UnitMultiplierKind[] VALUES = values();

@@ -12,7 +12,8 @@ public interface InterconnectionPointOrBuilder extends
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 1;</code>
+   * @return Whether the blackStartEnabled field is set.
    */
   boolean hasBlackStartEnabled();
   /**
@@ -20,24 +21,26 @@ public interface InterconnectionPointOrBuilder extends
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 1;</code>
+   * @return The blackStartEnabled.
    */
-  openfmb.commonmodule.ControlDPC getBlackStartEnabled();
+  openfmb.commonmodule.ControlSPC getBlackStartEnabled();
   /**
    * <pre>
    * Black start enable
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC blackStartEnabled = 1;</code>
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 1;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getBlackStartEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getBlackStartEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
+   * @return Whether the frequencySetPointEnabled field is set.
    */
   boolean hasFrequencySetPointEnabled();
   /**
@@ -45,24 +48,26 @@ public interface InterconnectionPointOrBuilder extends
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
+   * @return The frequencySetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getFrequencySetPointEnabled();
+  openfmb.commonmodule.ControlSPC getFrequencySetPointEnabled();
   /**
    * <pre>
    * Enable frequency set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC frequencySetPointEnabled = 2;</code>
+   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getFrequencySetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getFrequencySetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Island control
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC island = 3;</code>
+   * <code>.commonmodule.ControlSPC island = 3;</code>
+   * @return Whether the island field is set.
    */
   boolean hasIsland();
   /**
@@ -70,17 +75,18 @@ public interface InterconnectionPointOrBuilder extends
    * Island control
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC island = 3;</code>
+   * <code>.commonmodule.ControlSPC island = 3;</code>
+   * @return The island.
    */
-  openfmb.commonmodule.ControlDPC getIsland();
+  openfmb.commonmodule.ControlSPC getIsland();
   /**
    * <pre>
    * Island control
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC island = 3;</code>
+   * <code>.commonmodule.ControlSPC island = 3;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getIslandOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getIslandOrBuilder();
 
   /**
    * <pre>
@@ -88,6 +94,7 @@ public interface InterconnectionPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 4;</code>
+   * @return Whether the pctHzDroop field is set.
    */
   boolean hasPctHzDroop();
   /**
@@ -96,6 +103,7 @@ public interface InterconnectionPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 4;</code>
+   * @return The pctHzDroop.
    */
   com.google.protobuf.FloatValue getPctHzDroop();
   /**
@@ -113,6 +121,7 @@ public interface InterconnectionPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 5;</code>
+   * @return Whether the pctVDroop field is set.
    */
   boolean hasPctVDroop();
   /**
@@ -121,6 +130,7 @@ public interface InterconnectionPointOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 5;</code>
+   * @return The pctVDroop.
    */
   com.google.protobuf.FloatValue getPctVDroop();
   /**
@@ -138,6 +148,7 @@ public interface InterconnectionPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 6;</code>
+   * @return Whether the rampRates field is set.
    */
   boolean hasRampRates();
   /**
@@ -146,6 +157,7 @@ public interface InterconnectionPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.RampRate rampRates = 6;</code>
+   * @return The rampRates.
    */
   openfmb.commonmodule.RampRate getRampRates();
   /**
@@ -162,7 +174,8 @@ public interface InterconnectionPointOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 7;</code>
+   * @return Whether the reactivePwrSetPointEnabled field is set.
    */
   boolean hasReactivePwrSetPointEnabled();
   /**
@@ -170,24 +183,26 @@ public interface InterconnectionPointOrBuilder extends
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 7;</code>
+   * @return The reactivePwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled();
+  openfmb.commonmodule.ControlSPC getReactivePwrSetPointEnabled();
   /**
    * <pre>
    * Enable reactive power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 7;</code>
+   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 7;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 8;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 8;</code>
+   * @return Whether the realPwrSetPointEnabled field is set.
    */
   boolean hasRealPwrSetPointEnabled();
   /**
@@ -195,24 +210,26 @@ public interface InterconnectionPointOrBuilder extends
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 8;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 8;</code>
+   * @return The realPwrSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getRealPwrSetPointEnabled();
+  openfmb.commonmodule.ControlSPC getRealPwrSetPointEnabled();
   /**
    * <pre>
    * Enable real power set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC realPwrSetPointEnabled = 8;</code>
+   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 8;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 9;</code>
+   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 9;</code>
+   * @return Whether the voltageSetPointEnabled field is set.
    */
   boolean hasVoltageSetPointEnabled();
   /**
@@ -220,17 +237,18 @@ public interface InterconnectionPointOrBuilder extends
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 9;</code>
+   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 9;</code>
+   * @return The voltageSetPointEnabled.
    */
-  openfmb.commonmodule.ControlDPC getVoltageSetPointEnabled();
+  openfmb.commonmodule.ControlSPC getVoltageSetPointEnabled();
   /**
    * <pre>
    * Enable voltage set point
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 9;</code>
+   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 9;</code>
    */
-  openfmb.commonmodule.ControlDPCOrBuilder getVoltageSetPointEnabledOrBuilder();
+  openfmb.commonmodule.ControlSPCOrBuilder getVoltageSetPointEnabledOrBuilder();
 
   /**
    * <pre>
@@ -238,6 +256,7 @@ public interface InterconnectionPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Timestamp startTime = 10 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the startTime field is set.
    */
   boolean hasStartTime();
   /**
@@ -246,6 +265,7 @@ public interface InterconnectionPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Timestamp startTime = 10 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The startTime.
    */
   openfmb.commonmodule.Timestamp getStartTime();
   /**

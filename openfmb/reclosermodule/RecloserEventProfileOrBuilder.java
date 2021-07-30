@@ -13,6 +13,7 @@ public interface RecloserEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventMessageInfo field is set.
    */
   boolean hasEventMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface RecloserEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventMessageInfo.
    */
   openfmb.commonmodule.EventMessageInfo getEventMessageInfo();
   /**
@@ -37,32 +39,8 @@ public interface RecloserEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.reclosermodule.Recloser recloser = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.Recloser recloser = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the recloser field is set.
    */
   boolean hasRecloser();
   /**
@@ -70,7 +48,8 @@ public interface RecloserEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.Recloser recloser = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.Recloser recloser = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The recloser.
    */
   openfmb.reclosermodule.Recloser getRecloser();
   /**
@@ -78,7 +57,7 @@ public interface RecloserEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.Recloser recloser = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.Recloser recloser = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.reclosermodule.RecloserOrBuilder getRecloserOrBuilder();
 
@@ -87,7 +66,8 @@ public interface RecloserEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.RecloserEvent recloserEvent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.RecloserEvent recloserEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the recloserEvent field is set.
    */
   boolean hasRecloserEvent();
   /**
@@ -95,7 +75,8 @@ public interface RecloserEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.RecloserEvent recloserEvent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.RecloserEvent recloserEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The recloserEvent.
    */
   openfmb.reclosermodule.RecloserEvent getRecloserEvent();
   /**
@@ -103,7 +84,7 @@ public interface RecloserEventProfileOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.reclosermodule.RecloserEvent recloserEvent = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.reclosermodule.RecloserEvent recloserEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.reclosermodule.RecloserEventOrBuilder getRecloserEventOrBuilder();
 }

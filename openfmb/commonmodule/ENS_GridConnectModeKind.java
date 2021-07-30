@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ENS_GridConnectModeKind}
  */
-public  final class ENS_GridConnectModeKind extends
+public final class ENS_GridConnectModeKind extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ENS_GridConnectModeKind)
     ENS_GridConnectModeKindOrBuilder {
@@ -22,6 +22,13 @@ private static final long serialVersionUID = 0L;
   private ENS_GridConnectModeKind() {
     stVal_ = 0;
     stValExtension_ = "";
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ENS_GridConnectModeKind();
   }
 
   @java.lang.Override
@@ -37,7 +44,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -100,8 +106,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.GridConnectModeKind stVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for stVal.
    */
-  public int getStValValue() {
+  @java.lang.Override public int getStValValue() {
     return stVal_;
   }
   /**
@@ -110,8 +117,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.GridConnectModeKind stVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
-  public openfmb.commonmodule.GridConnectModeKind getStVal() {
+  @java.lang.Override public openfmb.commonmodule.GridConnectModeKind getStVal() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.GridConnectModeKind result = openfmb.commonmodule.GridConnectModeKind.valueOf(stVal_);
     return result == null ? openfmb.commonmodule.GridConnectModeKind.UNRECOGNIZED : result;
@@ -125,7 +133,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>string stValExtension = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stValExtension.
    */
+  @java.lang.Override
   public java.lang.String getStValExtension() {
     java.lang.Object ref = stValExtension_;
     if (ref instanceof java.lang.String) {
@@ -144,7 +154,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>string stValExtension = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The bytes for stValExtension.
    */
+  @java.lang.Override
   public com.google.protobuf.ByteString
       getStValExtensionBytes() {
     java.lang.Object ref = stValExtension_;
@@ -488,8 +500,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind stVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The enum numeric value on the wire for stVal.
      */
-    public int getStValValue() {
+    @java.lang.Override public int getStValValue() {
       return stVal_;
     }
     /**
@@ -498,8 +511,11 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind stVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The enum numeric value on the wire for stVal to set.
+     * @return This builder for chaining.
      */
     public Builder setStValValue(int value) {
+      
       stVal_ = value;
       onChanged();
       return this;
@@ -510,7 +526,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind stVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The stVal.
      */
+    @java.lang.Override
     public openfmb.commonmodule.GridConnectModeKind getStVal() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.GridConnectModeKind result = openfmb.commonmodule.GridConnectModeKind.valueOf(stVal_);
@@ -522,6 +540,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind stVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The stVal to set.
+     * @return This builder for chaining.
      */
     public Builder setStVal(openfmb.commonmodule.GridConnectModeKind value) {
       if (value == null) {
@@ -538,6 +558,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind stVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearStVal() {
       
@@ -553,6 +574,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stValExtension = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The stValExtension.
      */
     public java.lang.String getStValExtension() {
       java.lang.Object ref = stValExtension_;
@@ -572,6 +594,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stValExtension = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The bytes for stValExtension.
      */
     public com.google.protobuf.ByteString
         getStValExtensionBytes() {
@@ -592,6 +615,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stValExtension = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The stValExtension to set.
+     * @return This builder for chaining.
      */
     public Builder setStValExtension(
         java.lang.String value) {
@@ -609,6 +634,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stValExtension = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearStValExtension() {
       
@@ -622,6 +648,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stValExtension = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The bytes for stValExtension to set.
+     * @return This builder for chaining.
      */
     public Builder setStValExtensionBytes(
         com.google.protobuf.ByteString value) {

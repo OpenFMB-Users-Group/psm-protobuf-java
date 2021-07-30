@@ -13,6 +13,7 @@ public interface EssStatusZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
   boolean hasLogicalNodeForEventAndStatus();
   /**
@@ -21,6 +22,7 @@ public interface EssStatusZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
   openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus();
   /**
@@ -37,7 +39,8 @@ public interface EssStatusZBATOrBuilder extends
    * Battery system status &amp;ndash; True: on
    * </pre>
    *
-   * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.StatusSPS BatSt = 2;</code>
+   * @return Whether the batSt field is set.
    */
   boolean hasBatSt();
   /**
@@ -45,7 +48,8 @@ public interface EssStatusZBATOrBuilder extends
    * Battery system status &amp;ndash; True: on
    * </pre>
    *
-   * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.StatusSPS BatSt = 2;</code>
+   * @return The batSt.
    */
   openfmb.commonmodule.StatusSPS getBatSt();
   /**
@@ -53,7 +57,7 @@ public interface EssStatusZBATOrBuilder extends
    * Battery system status &amp;ndash; True: on
    * </pre>
    *
-   * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.StatusSPS BatSt = 2;</code>
    */
   openfmb.commonmodule.StatusSPSOrBuilder getBatStOrBuilder();
 
@@ -63,6 +67,7 @@ public interface EssStatusZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 3;</code>
+   * @return Whether the griMod field is set.
    */
   boolean hasGriMod();
   /**
@@ -71,6 +76,7 @@ public interface EssStatusZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 3;</code>
+   * @return The griMod.
    */
   openfmb.commonmodule.ENG_GridConnectModeKind getGriMod();
   /**
@@ -88,6 +94,7 @@ public interface EssStatusZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.MV Soc = 4;</code>
+   * @return Whether the soc field is set.
    */
   boolean hasSoc();
   /**
@@ -96,6 +103,7 @@ public interface EssStatusZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.MV Soc = 4;</code>
+   * @return The soc.
    */
   openfmb.commonmodule.MV getSoc();
   /**
@@ -113,6 +121,7 @@ public interface EssStatusZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS Stdby = 5;</code>
+   * @return Whether the stdby field is set.
    */
   boolean hasStdby();
   /**
@@ -121,6 +130,7 @@ public interface EssStatusZBATOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusSPS Stdby = 5;</code>
+   * @return The stdby.
    */
   openfmb.commonmodule.StatusSPS getStdby();
   /**

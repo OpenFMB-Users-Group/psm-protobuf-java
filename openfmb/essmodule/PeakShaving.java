@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.PeakShaving}
  */
-public  final class PeakShaving extends
+public final class PeakShaving extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.PeakShaving)
     PeakShavingOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private PeakShaving() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new PeakShaving();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -151,7 +157,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue baseShavingLimit = 1;</code>
+   * @return Whether the baseShavingLimit field is set.
    */
+  @java.lang.Override
   public boolean hasBaseShavingLimit() {
     return baseShavingLimit_ != null;
   }
@@ -161,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue baseShavingLimit = 1;</code>
+   * @return The baseShavingLimit.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getBaseShavingLimit() {
     return baseShavingLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : baseShavingLimit_;
   }
@@ -172,6 +182,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue baseShavingLimit = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getBaseShavingLimitOrBuilder() {
     return getBaseShavingLimit();
   }
@@ -184,7 +195,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue peakShavingCtl = 2;</code>
+   * @return Whether the peakShavingCtl field is set.
    */
+  @java.lang.Override
   public boolean hasPeakShavingCtl() {
     return peakShavingCtl_ != null;
   }
@@ -194,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue peakShavingCtl = 2;</code>
+   * @return The peakShavingCtl.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getPeakShavingCtl() {
     return peakShavingCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : peakShavingCtl_;
   }
@@ -205,6 +220,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.BoolValue peakShavingCtl = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getPeakShavingCtlOrBuilder() {
     return getPeakShavingCtl();
   }
@@ -218,7 +234,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue peakShavingLimit = 3;</code>
+   * @return Whether the peakShavingLimit field is set.
    */
+  @java.lang.Override
   public boolean hasPeakShavingLimit() {
     return peakShavingLimit_ != null;
   }
@@ -229,7 +247,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue peakShavingLimit = 3;</code>
+   * @return The peakShavingLimit.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getPeakShavingLimit() {
     return peakShavingLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : peakShavingLimit_;
   }
@@ -241,6 +261,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue peakShavingLimit = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPeakShavingLimitOrBuilder() {
     return getPeakShavingLimit();
   }
@@ -254,7 +275,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedHighLimit = 4;</code>
+   * @return Whether the socManagementAllowedHighLimit field is set.
    */
+  @java.lang.Override
   public boolean hasSocManagementAllowedHighLimit() {
     return socManagementAllowedHighLimit_ != null;
   }
@@ -265,7 +288,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedHighLimit = 4;</code>
+   * @return The socManagementAllowedHighLimit.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocManagementAllowedHighLimit() {
     return socManagementAllowedHighLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socManagementAllowedHighLimit_;
   }
@@ -277,6 +302,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedHighLimit = 4;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocManagementAllowedHighLimitOrBuilder() {
     return getSocManagementAllowedHighLimit();
   }
@@ -290,7 +316,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedLowLimit = 5;</code>
+   * @return Whether the socManagementAllowedLowLimit field is set.
    */
+  @java.lang.Override
   public boolean hasSocManagementAllowedLowLimit() {
     return socManagementAllowedLowLimit_ != null;
   }
@@ -301,7 +329,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedLowLimit = 5;</code>
+   * @return The socManagementAllowedLowLimit.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocManagementAllowedLowLimit() {
     return socManagementAllowedLowLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socManagementAllowedLowLimit_;
   }
@@ -313,6 +343,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socManagementAllowedLowLimit = 5;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocManagementAllowedLowLimitOrBuilder() {
     return getSocManagementAllowedLowLimit();
   }
@@ -765,6 +796,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue baseShavingLimit = 1;</code>
+     * @return Whether the baseShavingLimit field is set.
      */
     public boolean hasBaseShavingLimit() {
       return baseShavingLimitBuilder_ != null || baseShavingLimit_ != null;
@@ -775,6 +807,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue baseShavingLimit = 1;</code>
+     * @return The baseShavingLimit.
      */
     public com.google.protobuf.FloatValue getBaseShavingLimit() {
       if (baseShavingLimitBuilder_ == null) {
@@ -918,6 +951,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue peakShavingCtl = 2;</code>
+     * @return Whether the peakShavingCtl field is set.
      */
     public boolean hasPeakShavingCtl() {
       return peakShavingCtlBuilder_ != null || peakShavingCtl_ != null;
@@ -928,6 +962,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue peakShavingCtl = 2;</code>
+     * @return The peakShavingCtl.
      */
     public com.google.protobuf.BoolValue getPeakShavingCtl() {
       if (peakShavingCtlBuilder_ == null) {
@@ -1072,6 +1107,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue peakShavingLimit = 3;</code>
+     * @return Whether the peakShavingLimit field is set.
      */
     public boolean hasPeakShavingLimit() {
       return peakShavingLimitBuilder_ != null || peakShavingLimit_ != null;
@@ -1083,6 +1119,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue peakShavingLimit = 3;</code>
+     * @return The peakShavingLimit.
      */
     public com.google.protobuf.FloatValue getPeakShavingLimit() {
       if (peakShavingLimitBuilder_ == null) {
@@ -1234,6 +1271,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socManagementAllowedHighLimit = 4;</code>
+     * @return Whether the socManagementAllowedHighLimit field is set.
      */
     public boolean hasSocManagementAllowedHighLimit() {
       return socManagementAllowedHighLimitBuilder_ != null || socManagementAllowedHighLimit_ != null;
@@ -1245,6 +1283,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socManagementAllowedHighLimit = 4;</code>
+     * @return The socManagementAllowedHighLimit.
      */
     public com.google.protobuf.FloatValue getSocManagementAllowedHighLimit() {
       if (socManagementAllowedHighLimitBuilder_ == null) {
@@ -1396,6 +1435,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socManagementAllowedLowLimit = 5;</code>
+     * @return Whether the socManagementAllowedLowLimit field is set.
      */
     public boolean hasSocManagementAllowedLowLimit() {
       return socManagementAllowedLowLimitBuilder_ != null || socManagementAllowedLowLimit_ != null;
@@ -1407,6 +1447,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socManagementAllowedLowLimit = 5;</code>
+     * @return The socManagementAllowedLowLimit.
      */
     public com.google.protobuf.FloatValue getSocManagementAllowedLowLimit() {
       if (socManagementAllowedLowLimitBuilder_ == null) {

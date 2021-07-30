@@ -13,6 +13,7 @@ public interface ControlDPCOrBuilder extends
    * </pre>
    *
    * <code>bool ctlVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The ctlVal.
    */
   boolean getCtlVal();
 }

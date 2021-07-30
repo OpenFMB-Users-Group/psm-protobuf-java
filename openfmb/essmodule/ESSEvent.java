@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.ESSEvent}
  */
-public  final class ESSEvent extends
+public final class ESSEvent extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.ESSEvent)
     ESSEventOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ESSEvent() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ESSEvent();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -125,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventValue field is set.
    */
+  @java.lang.Override
   public boolean hasEventValue() {
     return eventValue_ != null;
   }
@@ -135,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventValue.
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventValue getEventValue() {
     return eventValue_ == null ? openfmb.commonmodule.EventValue.getDefaultInstance() : eventValue_;
   }
@@ -146,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventValueOrBuilder getEventValueOrBuilder() {
     return getEventValue();
   }
@@ -158,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.EssEventZBAT essEventZBAT = 2;</code>
+   * @return Whether the essEventZBAT field is set.
    */
+  @java.lang.Override
   public boolean hasEssEventZBAT() {
     return essEventZBAT_ != null;
   }
@@ -168,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.EssEventZBAT essEventZBAT = 2;</code>
+   * @return The essEventZBAT.
    */
+  @java.lang.Override
   public openfmb.essmodule.EssEventZBAT getEssEventZBAT() {
     return essEventZBAT_ == null ? openfmb.essmodule.EssEventZBAT.getDefaultInstance() : essEventZBAT_;
   }
@@ -179,6 +194,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.EssEventZBAT essEventZBAT = 2;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.EssEventZBATOrBuilder getEssEventZBATOrBuilder() {
     return getEssEventZBAT();
   }
@@ -191,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.ESSEventZGEN essEventZGEN = 3;</code>
+   * @return Whether the essEventZGEN field is set.
    */
+  @java.lang.Override
   public boolean hasEssEventZGEN() {
     return essEventZGEN_ != null;
   }
@@ -201,7 +219,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.ESSEventZGEN essEventZGEN = 3;</code>
+   * @return The essEventZGEN.
    */
+  @java.lang.Override
   public openfmb.essmodule.ESSEventZGEN getEssEventZGEN() {
     return essEventZGEN_ == null ? openfmb.essmodule.ESSEventZGEN.getDefaultInstance() : essEventZGEN_;
   }
@@ -212,6 +232,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.ESSEventZGEN essEventZGEN = 3;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.ESSEventZGENOrBuilder getEssEventZGENOrBuilder() {
     return getEssEventZGEN();
   }
@@ -604,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the eventValue field is set.
      */
     public boolean hasEventValue() {
       return eventValueBuilder_ != null || eventValue_ != null;
@@ -614,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The eventValue.
      */
     public openfmb.commonmodule.EventValue getEventValue() {
       if (eventValueBuilder_ == null) {
@@ -757,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.EssEventZBAT essEventZBAT = 2;</code>
+     * @return Whether the essEventZBAT field is set.
      */
     public boolean hasEssEventZBAT() {
       return essEventZBATBuilder_ != null || essEventZBAT_ != null;
@@ -767,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.EssEventZBAT essEventZBAT = 2;</code>
+     * @return The essEventZBAT.
      */
     public openfmb.essmodule.EssEventZBAT getEssEventZBAT() {
       if (essEventZBATBuilder_ == null) {
@@ -910,6 +935,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.ESSEventZGEN essEventZGEN = 3;</code>
+     * @return Whether the essEventZGEN field is set.
      */
     public boolean hasEssEventZGEN() {
       return essEventZGENBuilder_ != null || essEventZGEN_ != null;
@@ -920,6 +946,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.ESSEventZGEN essEventZGEN = 3;</code>
+     * @return The essEventZGEN.
      */
     public openfmb.essmodule.ESSEventZGEN getEssEventZGEN() {
       if (essEventZGENBuilder_ == null) {

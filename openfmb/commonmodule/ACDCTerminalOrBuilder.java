@@ -13,6 +13,7 @@ public interface ACDCTerminalOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
   boolean hasIdentifiedObject();
   /**
@@ -21,6 +22,7 @@ public interface ACDCTerminalOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
   openfmb.commonmodule.IdentifiedObject getIdentifiedObject();
   /**
@@ -44,6 +46,7 @@ public interface ACDCTerminalOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue connected = 2;</code>
+   * @return Whether the connected field is set.
    */
   boolean hasConnected();
   /**
@@ -58,6 +61,7 @@ public interface ACDCTerminalOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue connected = 2;</code>
+   * @return The connected.
    */
   com.google.protobuf.BoolValue getConnected();
   /**
@@ -83,6 +87,7 @@ public interface ACDCTerminalOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.Int32Value sequenceNumber = 3;</code>
+   * @return Whether the sequenceNumber field is set.
    */
   boolean hasSequenceNumber();
   /**
@@ -93,6 +98,7 @@ public interface ACDCTerminalOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.Int32Value sequenceNumber = 3;</code>
+   * @return The sequenceNumber.
    */
   com.google.protobuf.Int32Value getSequenceNumber();
   /**

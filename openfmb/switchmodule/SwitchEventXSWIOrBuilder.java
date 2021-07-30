@@ -13,6 +13,7 @@ public interface SwitchEventXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
   boolean hasLogicalNodeForEventAndStatus();
   /**
@@ -21,6 +22,7 @@ public interface SwitchEventXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
   openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus();
   /**
@@ -38,6 +40,7 @@ public interface SwitchEventXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return Whether the dynamicTest field is set.
    */
   boolean hasDynamicTest();
   /**
@@ -46,6 +49,7 @@ public interface SwitchEventXSWIOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return The dynamicTest.
    */
   openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest();
   /**
@@ -62,7 +66,8 @@ public interface SwitchEventXSWIOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 3;</code>
+   * @return Whether the pos field is set.
    */
   boolean hasPos();
   /**
@@ -70,15 +75,16 @@ public interface SwitchEventXSWIOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 3;</code>
+   * @return The pos.
    */
-  openfmb.commonmodule.StatusDPS getPos();
+  openfmb.commonmodule.PhaseDPS getPos();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusDPS Pos = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.PhaseDPS Pos = 3;</code>
    */
-  openfmb.commonmodule.StatusDPSOrBuilder getPosOrBuilder();
+  openfmb.commonmodule.PhaseDPSOrBuilder getPosOrBuilder();
 }

@@ -10,7 +10,7 @@ package openfmb.interconnectionmodule;
  *
  * Protobuf type {@code interconnectionmodule.InterconnectionSchedule}
  */
-public  final class InterconnectionSchedule extends
+public final class InterconnectionSchedule extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:interconnectionmodule.InterconnectionSchedule)
     InterconnectionScheduleOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private InterconnectionSchedule() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new InterconnectionSchedule();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -47,14 +53,14 @@ private static final long serialVersionUID = 0L;
             done = true;
             break;
           case 10: {
-            openfmb.commonmodule.ControlValue.Builder subBuilder = null;
-            if (controlValue_ != null) {
-              subBuilder = controlValue_.toBuilder();
+            openfmb.commonmodule.IdentifiedObject.Builder subBuilder = null;
+            if (identifiedObject_ != null) {
+              subBuilder = identifiedObject_.toBuilder();
             }
-            controlValue_ = input.readMessage(openfmb.commonmodule.ControlValue.parser(), extensionRegistry);
+            identifiedObject_ = input.readMessage(openfmb.commonmodule.IdentifiedObject.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(controlValue_);
-              controlValue_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(identifiedObject_);
+              identifiedObject_ = subBuilder.buildPartial();
             }
 
             break;
@@ -117,37 +123,42 @@ private static final long serialVersionUID = 0L;
             openfmb.interconnectionmodule.InterconnectionSchedule.class, openfmb.interconnectionmodule.InterconnectionSchedule.Builder.class);
   }
 
-  public static final int CONTROLVALUE_FIELD_NUMBER = 1;
-  private openfmb.commonmodule.ControlValue controlValue_;
+  public static final int IDENTIFIEDOBJECT_FIELD_NUMBER = 1;
+  private openfmb.commonmodule.IdentifiedObject identifiedObject_;
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
-  public boolean hasControlValue() {
-    return controlValue_ != null;
+  @java.lang.Override
+  public boolean hasIdentifiedObject() {
+    return identifiedObject_ != null;
   }
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
-  public openfmb.commonmodule.ControlValue getControlValue() {
-    return controlValue_ == null ? openfmb.commonmodule.ControlValue.getDefaultInstance() : controlValue_;
+  @java.lang.Override
+  public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
+    return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
   }
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
    */
-  public openfmb.commonmodule.ControlValueOrBuilder getControlValueOrBuilder() {
-    return getControlValue();
+  @java.lang.Override
+  public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
+    return getIdentifiedObject();
   }
 
   public static final int CHECK_FIELD_NUMBER = 2;
@@ -158,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return Whether the check field is set.
    */
+  @java.lang.Override
   public boolean hasCheck() {
     return check_ != null;
   }
@@ -168,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
+   * @return The check.
    */
+  @java.lang.Override
   public openfmb.commonmodule.CheckConditions getCheck() {
     return check_ == null ? openfmb.commonmodule.CheckConditions.getDefaultInstance() : check_;
   }
@@ -179,6 +194,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.CheckConditions check = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.CheckConditionsOrBuilder getCheckOrBuilder() {
     return getCheck();
   }
@@ -191,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.interconnectionmodule.InterconnectionScheduleFSCC interconnectionScheduleFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the interconnectionScheduleFSCC field is set.
    */
+  @java.lang.Override
   public boolean hasInterconnectionScheduleFSCC() {
     return interconnectionScheduleFSCC_ != null;
   }
@@ -201,7 +219,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.interconnectionmodule.InterconnectionScheduleFSCC interconnectionScheduleFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The interconnectionScheduleFSCC.
    */
+  @java.lang.Override
   public openfmb.interconnectionmodule.InterconnectionScheduleFSCC getInterconnectionScheduleFSCC() {
     return interconnectionScheduleFSCC_ == null ? openfmb.interconnectionmodule.InterconnectionScheduleFSCC.getDefaultInstance() : interconnectionScheduleFSCC_;
   }
@@ -212,6 +232,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.interconnectionmodule.InterconnectionScheduleFSCC interconnectionScheduleFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.interconnectionmodule.InterconnectionScheduleFSCCOrBuilder getInterconnectionScheduleFSCCOrBuilder() {
     return getInterconnectionScheduleFSCC();
   }
@@ -230,8 +251,8 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (controlValue_ != null) {
-      output.writeMessage(1, getControlValue());
+    if (identifiedObject_ != null) {
+      output.writeMessage(1, getIdentifiedObject());
     }
     if (check_ != null) {
       output.writeMessage(2, getCheck());
@@ -248,9 +269,9 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (controlValue_ != null) {
+    if (identifiedObject_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getControlValue());
+        .computeMessageSize(1, getIdentifiedObject());
     }
     if (check_ != null) {
       size += com.google.protobuf.CodedOutputStream
@@ -275,10 +296,10 @@ private static final long serialVersionUID = 0L;
     }
     openfmb.interconnectionmodule.InterconnectionSchedule other = (openfmb.interconnectionmodule.InterconnectionSchedule) obj;
 
-    if (hasControlValue() != other.hasControlValue()) return false;
-    if (hasControlValue()) {
-      if (!getControlValue()
-          .equals(other.getControlValue())) return false;
+    if (hasIdentifiedObject() != other.hasIdentifiedObject()) return false;
+    if (hasIdentifiedObject()) {
+      if (!getIdentifiedObject()
+          .equals(other.getIdentifiedObject())) return false;
     }
     if (hasCheck() != other.hasCheck()) return false;
     if (hasCheck()) {
@@ -301,9 +322,9 @@ private static final long serialVersionUID = 0L;
     }
     int hash = 41;
     hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasControlValue()) {
-      hash = (37 * hash) + CONTROLVALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getControlValue().hashCode();
+    if (hasIdentifiedObject()) {
+      hash = (37 * hash) + IDENTIFIEDOBJECT_FIELD_NUMBER;
+      hash = (53 * hash) + getIdentifiedObject().hashCode();
     }
     if (hasCheck()) {
       hash = (37 * hash) + CHECK_FIELD_NUMBER;
@@ -450,11 +471,11 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (controlValueBuilder_ == null) {
-        controlValue_ = null;
+      if (identifiedObjectBuilder_ == null) {
+        identifiedObject_ = null;
       } else {
-        controlValue_ = null;
-        controlValueBuilder_ = null;
+        identifiedObject_ = null;
+        identifiedObjectBuilder_ = null;
       }
       if (checkBuilder_ == null) {
         check_ = null;
@@ -494,10 +515,10 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.interconnectionmodule.InterconnectionSchedule buildPartial() {
       openfmb.interconnectionmodule.InterconnectionSchedule result = new openfmb.interconnectionmodule.InterconnectionSchedule(this);
-      if (controlValueBuilder_ == null) {
-        result.controlValue_ = controlValue_;
+      if (identifiedObjectBuilder_ == null) {
+        result.identifiedObject_ = identifiedObject_;
       } else {
-        result.controlValue_ = controlValueBuilder_.build();
+        result.identifiedObject_ = identifiedObjectBuilder_.build();
       }
       if (checkBuilder_ == null) {
         result.check_ = check_;
@@ -557,8 +578,8 @@ private static final long serialVersionUID = 0L;
 
     public Builder mergeFrom(openfmb.interconnectionmodule.InterconnectionSchedule other) {
       if (other == openfmb.interconnectionmodule.InterconnectionSchedule.getDefaultInstance()) return this;
-      if (other.hasControlValue()) {
-        mergeControlValue(other.getControlValue());
+      if (other.hasIdentifiedObject()) {
+        mergeIdentifiedObject(other.getIdentifiedObject());
       }
       if (other.hasCheck()) {
         mergeCheck(other.getCheck());
@@ -595,31 +616,33 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private openfmb.commonmodule.ControlValue controlValue_;
+    private openfmb.commonmodule.IdentifiedObject identifiedObject_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlValue, openfmb.commonmodule.ControlValue.Builder, openfmb.commonmodule.ControlValueOrBuilder> controlValueBuilder_;
+        openfmb.commonmodule.IdentifiedObject, openfmb.commonmodule.IdentifiedObject.Builder, openfmb.commonmodule.IdentifiedObjectOrBuilder> identifiedObjectBuilder_;
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the identifiedObject field is set.
      */
-    public boolean hasControlValue() {
-      return controlValueBuilder_ != null || controlValue_ != null;
+    public boolean hasIdentifiedObject() {
+      return identifiedObjectBuilder_ != null || identifiedObject_ != null;
     }
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The identifiedObject.
      */
-    public openfmb.commonmodule.ControlValue getControlValue() {
-      if (controlValueBuilder_ == null) {
-        return controlValue_ == null ? openfmb.commonmodule.ControlValue.getDefaultInstance() : controlValue_;
+    public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
+      if (identifiedObjectBuilder_ == null) {
+        return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
       } else {
-        return controlValueBuilder_.getMessage();
+        return identifiedObjectBuilder_.getMessage();
       }
     }
     /**
@@ -627,17 +650,17 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setControlValue(openfmb.commonmodule.ControlValue value) {
-      if (controlValueBuilder_ == null) {
+    public Builder setIdentifiedObject(openfmb.commonmodule.IdentifiedObject value) {
+      if (identifiedObjectBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        controlValue_ = value;
+        identifiedObject_ = value;
         onChanged();
       } else {
-        controlValueBuilder_.setMessage(value);
+        identifiedObjectBuilder_.setMessage(value);
       }
 
       return this;
@@ -647,15 +670,15 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setControlValue(
-        openfmb.commonmodule.ControlValue.Builder builderForValue) {
-      if (controlValueBuilder_ == null) {
-        controlValue_ = builderForValue.build();
+    public Builder setIdentifiedObject(
+        openfmb.commonmodule.IdentifiedObject.Builder builderForValue) {
+      if (identifiedObjectBuilder_ == null) {
+        identifiedObject_ = builderForValue.build();
         onChanged();
       } else {
-        controlValueBuilder_.setMessage(builderForValue.build());
+        identifiedObjectBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
@@ -665,19 +688,19 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder mergeControlValue(openfmb.commonmodule.ControlValue value) {
-      if (controlValueBuilder_ == null) {
-        if (controlValue_ != null) {
-          controlValue_ =
-            openfmb.commonmodule.ControlValue.newBuilder(controlValue_).mergeFrom(value).buildPartial();
+    public Builder mergeIdentifiedObject(openfmb.commonmodule.IdentifiedObject value) {
+      if (identifiedObjectBuilder_ == null) {
+        if (identifiedObject_ != null) {
+          identifiedObject_ =
+            openfmb.commonmodule.IdentifiedObject.newBuilder(identifiedObject_).mergeFrom(value).buildPartial();
         } else {
-          controlValue_ = value;
+          identifiedObject_ = value;
         }
         onChanged();
       } else {
-        controlValueBuilder_.mergeFrom(value);
+        identifiedObjectBuilder_.mergeFrom(value);
       }
 
       return this;
@@ -687,15 +710,15 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder clearControlValue() {
-      if (controlValueBuilder_ == null) {
-        controlValue_ = null;
+    public Builder clearIdentifiedObject() {
+      if (identifiedObjectBuilder_ == null) {
+        identifiedObject_ = null;
         onChanged();
       } else {
-        controlValue_ = null;
-        controlValueBuilder_ = null;
+        identifiedObject_ = null;
+        identifiedObjectBuilder_ = null;
       }
 
       return this;
@@ -705,26 +728,26 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.ControlValue.Builder getControlValueBuilder() {
+    public openfmb.commonmodule.IdentifiedObject.Builder getIdentifiedObjectBuilder() {
       
       onChanged();
-      return getControlValueFieldBuilder().getBuilder();
+      return getIdentifiedObjectFieldBuilder().getBuilder();
     }
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.ControlValueOrBuilder getControlValueOrBuilder() {
-      if (controlValueBuilder_ != null) {
-        return controlValueBuilder_.getMessageOrBuilder();
+    public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
+      if (identifiedObjectBuilder_ != null) {
+        return identifiedObjectBuilder_.getMessageOrBuilder();
       } else {
-        return controlValue_ == null ?
-            openfmb.commonmodule.ControlValue.getDefaultInstance() : controlValue_;
+        return identifiedObject_ == null ?
+            openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
       }
     }
     /**
@@ -732,20 +755,20 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlValue, openfmb.commonmodule.ControlValue.Builder, openfmb.commonmodule.ControlValueOrBuilder> 
-        getControlValueFieldBuilder() {
-      if (controlValueBuilder_ == null) {
-        controlValueBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlValue, openfmb.commonmodule.ControlValue.Builder, openfmb.commonmodule.ControlValueOrBuilder>(
-                getControlValue(),
+        openfmb.commonmodule.IdentifiedObject, openfmb.commonmodule.IdentifiedObject.Builder, openfmb.commonmodule.IdentifiedObjectOrBuilder> 
+        getIdentifiedObjectFieldBuilder() {
+      if (identifiedObjectBuilder_ == null) {
+        identifiedObjectBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.IdentifiedObject, openfmb.commonmodule.IdentifiedObject.Builder, openfmb.commonmodule.IdentifiedObjectOrBuilder>(
+                getIdentifiedObject(),
                 getParentForChildren(),
                 isClean());
-        controlValue_ = null;
+        identifiedObject_ = null;
       }
-      return controlValueBuilder_;
+      return identifiedObjectBuilder_;
     }
 
     private openfmb.commonmodule.CheckConditions check_;
@@ -757,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CheckConditions check = 2;</code>
+     * @return Whether the check field is set.
      */
     public boolean hasCheck() {
       return checkBuilder_ != null || check_ != null;
@@ -767,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.CheckConditions check = 2;</code>
+     * @return The check.
      */
     public openfmb.commonmodule.CheckConditions getCheck() {
       if (checkBuilder_ == null) {
@@ -910,6 +935,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.interconnectionmodule.InterconnectionScheduleFSCC interconnectionScheduleFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the interconnectionScheduleFSCC field is set.
      */
     public boolean hasInterconnectionScheduleFSCC() {
       return interconnectionScheduleFSCCBuilder_ != null || interconnectionScheduleFSCC_ != null;
@@ -920,6 +946,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.interconnectionmodule.InterconnectionScheduleFSCC interconnectionScheduleFSCC = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The interconnectionScheduleFSCC.
      */
     public openfmb.interconnectionmodule.InterconnectionScheduleFSCC getInterconnectionScheduleFSCC() {
       if (interconnectionScheduleFSCCBuilder_ == null) {

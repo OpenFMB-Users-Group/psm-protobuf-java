@@ -5,13 +5,12 @@ package openfmb.breakermodule;
 
 /**
  * <pre>
- * OpenFMB specialization for BreakerDiscreteControlProfile: Added blk  LN: Circuit breaker   Name:
- * XCBR
+ * Reclose enabled
  * </pre>
  *
  * Protobuf type {@code breakermodule.BreakerDiscreteControlXCBR}
  */
-public  final class BreakerDiscreteControlXCBR extends
+public final class BreakerDiscreteControlXCBR extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:breakermodule.BreakerDiscreteControlXCBR)
     BreakerDiscreteControlXCBROrBuilder {
@@ -21,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private BreakerDiscreteControlXCBR() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new BreakerDiscreteControlXCBR();
   }
 
   @java.lang.Override
@@ -36,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -48,27 +53,14 @@ private static final long serialVersionUID = 0L;
             done = true;
             break;
           case 10: {
-            openfmb.commonmodule.LogicalNodeForControl.Builder subBuilder = null;
-            if (logicalNodeForControl_ != null) {
-              subBuilder = logicalNodeForControl_.toBuilder();
+            openfmb.commonmodule.DiscreteControlXCBR.Builder subBuilder = null;
+            if (discreteControlXCBR_ != null) {
+              subBuilder = discreteControlXCBR_.toBuilder();
             }
-            logicalNodeForControl_ = input.readMessage(openfmb.commonmodule.LogicalNodeForControl.parser(), extensionRegistry);
+            discreteControlXCBR_ = input.readMessage(openfmb.commonmodule.DiscreteControlXCBR.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(logicalNodeForControl_);
-              logicalNodeForControl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
-            if (pos_ != null) {
-              subBuilder = pos_.toBuilder();
-            }
-            pos_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(pos_);
-              pos_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(discreteControlXCBR_);
+              discreteControlXCBR_ = subBuilder.buildPartial();
             }
 
             break;
@@ -105,70 +97,42 @@ private static final long serialVersionUID = 0L;
             openfmb.breakermodule.BreakerDiscreteControlXCBR.class, openfmb.breakermodule.BreakerDiscreteControlXCBR.Builder.class);
   }
 
-  public static final int LOGICALNODEFORCONTROL_FIELD_NUMBER = 1;
-  private openfmb.commonmodule.LogicalNodeForControl logicalNodeForControl_;
+  public static final int DISCRETECONTROLXCBR_FIELD_NUMBER = 1;
+  private openfmb.commonmodule.DiscreteControlXCBR discreteControlXCBR_;
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the discreteControlXCBR field is set.
    */
-  public boolean hasLogicalNodeForControl() {
-    return logicalNodeForControl_ != null;
-  }
-  /**
-   * <pre>
-   * UML inherited base object
-   * </pre>
-   *
-   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
-   */
-  public openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl() {
-    return logicalNodeForControl_ == null ? openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
+  @java.lang.Override
+  public boolean hasDiscreteControlXCBR() {
+    return discreteControlXCBR_ != null;
   }
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The discreteControlXCBR.
    */
-  public openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder() {
-    return getLogicalNodeForControl();
-  }
-
-  public static final int POS_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.ControlDPC pos_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasPos() {
-    return pos_ != null;
+  @java.lang.Override
+  public openfmb.commonmodule.DiscreteControlXCBR getDiscreteControlXCBR() {
+    return discreteControlXCBR_ == null ? openfmb.commonmodule.DiscreteControlXCBR.getDefaultInstance() : discreteControlXCBR_;
   }
   /**
    * <pre>
-   * MISSING DOCUMENTATION!!!
+   * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
    */
-  public openfmb.commonmodule.ControlDPC getPos() {
-    return pos_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : pos_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.ControlDPCOrBuilder getPosOrBuilder() {
-    return getPos();
+  @java.lang.Override
+  public openfmb.commonmodule.DiscreteControlXCBROrBuilder getDiscreteControlXCBROrBuilder() {
+    return getDiscreteControlXCBR();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -185,11 +149,8 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (logicalNodeForControl_ != null) {
-      output.writeMessage(1, getLogicalNodeForControl());
-    }
-    if (pos_ != null) {
-      output.writeMessage(2, getPos());
+    if (discreteControlXCBR_ != null) {
+      output.writeMessage(1, getDiscreteControlXCBR());
     }
     unknownFields.writeTo(output);
   }
@@ -200,13 +161,9 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (logicalNodeForControl_ != null) {
+    if (discreteControlXCBR_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getLogicalNodeForControl());
-    }
-    if (pos_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getPos());
+        .computeMessageSize(1, getDiscreteControlXCBR());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -223,15 +180,10 @@ private static final long serialVersionUID = 0L;
     }
     openfmb.breakermodule.BreakerDiscreteControlXCBR other = (openfmb.breakermodule.BreakerDiscreteControlXCBR) obj;
 
-    if (hasLogicalNodeForControl() != other.hasLogicalNodeForControl()) return false;
-    if (hasLogicalNodeForControl()) {
-      if (!getLogicalNodeForControl()
-          .equals(other.getLogicalNodeForControl())) return false;
-    }
-    if (hasPos() != other.hasPos()) return false;
-    if (hasPos()) {
-      if (!getPos()
-          .equals(other.getPos())) return false;
+    if (hasDiscreteControlXCBR() != other.hasDiscreteControlXCBR()) return false;
+    if (hasDiscreteControlXCBR()) {
+      if (!getDiscreteControlXCBR()
+          .equals(other.getDiscreteControlXCBR())) return false;
     }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
@@ -244,13 +196,9 @@ private static final long serialVersionUID = 0L;
     }
     int hash = 41;
     hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasLogicalNodeForControl()) {
-      hash = (37 * hash) + LOGICALNODEFORCONTROL_FIELD_NUMBER;
-      hash = (53 * hash) + getLogicalNodeForControl().hashCode();
-    }
-    if (hasPos()) {
-      hash = (37 * hash) + POS_FIELD_NUMBER;
-      hash = (53 * hash) + getPos().hashCode();
+    if (hasDiscreteControlXCBR()) {
+      hash = (37 * hash) + DISCRETECONTROLXCBR_FIELD_NUMBER;
+      hash = (53 * hash) + getDiscreteControlXCBR().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -349,8 +297,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * OpenFMB specialization for BreakerDiscreteControlProfile: Added blk  LN: Circuit breaker   Name:
-   * XCBR
+   * Reclose enabled
    * </pre>
    *
    * Protobuf type {@code breakermodule.BreakerDiscreteControlXCBR}
@@ -390,17 +337,11 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (logicalNodeForControlBuilder_ == null) {
-        logicalNodeForControl_ = null;
+      if (discreteControlXCBRBuilder_ == null) {
+        discreteControlXCBR_ = null;
       } else {
-        logicalNodeForControl_ = null;
-        logicalNodeForControlBuilder_ = null;
-      }
-      if (posBuilder_ == null) {
-        pos_ = null;
-      } else {
-        pos_ = null;
-        posBuilder_ = null;
+        discreteControlXCBR_ = null;
+        discreteControlXCBRBuilder_ = null;
       }
       return this;
     }
@@ -428,15 +369,10 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.breakermodule.BreakerDiscreteControlXCBR buildPartial() {
       openfmb.breakermodule.BreakerDiscreteControlXCBR result = new openfmb.breakermodule.BreakerDiscreteControlXCBR(this);
-      if (logicalNodeForControlBuilder_ == null) {
-        result.logicalNodeForControl_ = logicalNodeForControl_;
+      if (discreteControlXCBRBuilder_ == null) {
+        result.discreteControlXCBR_ = discreteControlXCBR_;
       } else {
-        result.logicalNodeForControl_ = logicalNodeForControlBuilder_.build();
-      }
-      if (posBuilder_ == null) {
-        result.pos_ = pos_;
-      } else {
-        result.pos_ = posBuilder_.build();
+        result.discreteControlXCBR_ = discreteControlXCBRBuilder_.build();
       }
       onBuilt();
       return result;
@@ -486,11 +422,8 @@ private static final long serialVersionUID = 0L;
 
     public Builder mergeFrom(openfmb.breakermodule.BreakerDiscreteControlXCBR other) {
       if (other == openfmb.breakermodule.BreakerDiscreteControlXCBR.getDefaultInstance()) return this;
-      if (other.hasLogicalNodeForControl()) {
-        mergeLogicalNodeForControl(other.getLogicalNodeForControl());
-      }
-      if (other.hasPos()) {
-        mergePos(other.getPos());
+      if (other.hasDiscreteControlXCBR()) {
+        mergeDiscreteControlXCBR(other.getDiscreteControlXCBR());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -521,31 +454,33 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private openfmb.commonmodule.LogicalNodeForControl logicalNodeForControl_;
+    private openfmb.commonmodule.DiscreteControlXCBR discreteControlXCBR_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.LogicalNodeForControl, openfmb.commonmodule.LogicalNodeForControl.Builder, openfmb.commonmodule.LogicalNodeForControlOrBuilder> logicalNodeForControlBuilder_;
+        openfmb.commonmodule.DiscreteControlXCBR, openfmb.commonmodule.DiscreteControlXCBR.Builder, openfmb.commonmodule.DiscreteControlXCBROrBuilder> discreteControlXCBRBuilder_;
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the discreteControlXCBR field is set.
      */
-    public boolean hasLogicalNodeForControl() {
-      return logicalNodeForControlBuilder_ != null || logicalNodeForControl_ != null;
+    public boolean hasDiscreteControlXCBR() {
+      return discreteControlXCBRBuilder_ != null || discreteControlXCBR_ != null;
     }
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The discreteControlXCBR.
      */
-    public openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl() {
-      if (logicalNodeForControlBuilder_ == null) {
-        return logicalNodeForControl_ == null ? openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
+    public openfmb.commonmodule.DiscreteControlXCBR getDiscreteControlXCBR() {
+      if (discreteControlXCBRBuilder_ == null) {
+        return discreteControlXCBR_ == null ? openfmb.commonmodule.DiscreteControlXCBR.getDefaultInstance() : discreteControlXCBR_;
       } else {
-        return logicalNodeForControlBuilder_.getMessage();
+        return discreteControlXCBRBuilder_.getMessage();
       }
     }
     /**
@@ -553,17 +488,17 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setLogicalNodeForControl(openfmb.commonmodule.LogicalNodeForControl value) {
-      if (logicalNodeForControlBuilder_ == null) {
+    public Builder setDiscreteControlXCBR(openfmb.commonmodule.DiscreteControlXCBR value) {
+      if (discreteControlXCBRBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        logicalNodeForControl_ = value;
+        discreteControlXCBR_ = value;
         onChanged();
       } else {
-        logicalNodeForControlBuilder_.setMessage(value);
+        discreteControlXCBRBuilder_.setMessage(value);
       }
 
       return this;
@@ -573,15 +508,15 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setLogicalNodeForControl(
-        openfmb.commonmodule.LogicalNodeForControl.Builder builderForValue) {
-      if (logicalNodeForControlBuilder_ == null) {
-        logicalNodeForControl_ = builderForValue.build();
+    public Builder setDiscreteControlXCBR(
+        openfmb.commonmodule.DiscreteControlXCBR.Builder builderForValue) {
+      if (discreteControlXCBRBuilder_ == null) {
+        discreteControlXCBR_ = builderForValue.build();
         onChanged();
       } else {
-        logicalNodeForControlBuilder_.setMessage(builderForValue.build());
+        discreteControlXCBRBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
@@ -591,19 +526,19 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder mergeLogicalNodeForControl(openfmb.commonmodule.LogicalNodeForControl value) {
-      if (logicalNodeForControlBuilder_ == null) {
-        if (logicalNodeForControl_ != null) {
-          logicalNodeForControl_ =
-            openfmb.commonmodule.LogicalNodeForControl.newBuilder(logicalNodeForControl_).mergeFrom(value).buildPartial();
+    public Builder mergeDiscreteControlXCBR(openfmb.commonmodule.DiscreteControlXCBR value) {
+      if (discreteControlXCBRBuilder_ == null) {
+        if (discreteControlXCBR_ != null) {
+          discreteControlXCBR_ =
+            openfmb.commonmodule.DiscreteControlXCBR.newBuilder(discreteControlXCBR_).mergeFrom(value).buildPartial();
         } else {
-          logicalNodeForControl_ = value;
+          discreteControlXCBR_ = value;
         }
         onChanged();
       } else {
-        logicalNodeForControlBuilder_.mergeFrom(value);
+        discreteControlXCBRBuilder_.mergeFrom(value);
       }
 
       return this;
@@ -613,15 +548,15 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder clearLogicalNodeForControl() {
-      if (logicalNodeForControlBuilder_ == null) {
-        logicalNodeForControl_ = null;
+    public Builder clearDiscreteControlXCBR() {
+      if (discreteControlXCBRBuilder_ == null) {
+        discreteControlXCBR_ = null;
         onChanged();
       } else {
-        logicalNodeForControl_ = null;
-        logicalNodeForControlBuilder_ = null;
+        discreteControlXCBR_ = null;
+        discreteControlXCBRBuilder_ = null;
       }
 
       return this;
@@ -631,26 +566,26 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.LogicalNodeForControl.Builder getLogicalNodeForControlBuilder() {
+    public openfmb.commonmodule.DiscreteControlXCBR.Builder getDiscreteControlXCBRBuilder() {
       
       onChanged();
-      return getLogicalNodeForControlFieldBuilder().getBuilder();
+      return getDiscreteControlXCBRFieldBuilder().getBuilder();
     }
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder() {
-      if (logicalNodeForControlBuilder_ != null) {
-        return logicalNodeForControlBuilder_.getMessageOrBuilder();
+    public openfmb.commonmodule.DiscreteControlXCBROrBuilder getDiscreteControlXCBROrBuilder() {
+      if (discreteControlXCBRBuilder_ != null) {
+        return discreteControlXCBRBuilder_.getMessageOrBuilder();
       } else {
-        return logicalNodeForControl_ == null ?
-            openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
+        return discreteControlXCBR_ == null ?
+            openfmb.commonmodule.DiscreteControlXCBR.getDefaultInstance() : discreteControlXCBR_;
       }
     }
     /**
@@ -658,173 +593,20 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.LogicalNodeForControl, openfmb.commonmodule.LogicalNodeForControl.Builder, openfmb.commonmodule.LogicalNodeForControlOrBuilder> 
-        getLogicalNodeForControlFieldBuilder() {
-      if (logicalNodeForControlBuilder_ == null) {
-        logicalNodeForControlBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.LogicalNodeForControl, openfmb.commonmodule.LogicalNodeForControl.Builder, openfmb.commonmodule.LogicalNodeForControlOrBuilder>(
-                getLogicalNodeForControl(),
+        openfmb.commonmodule.DiscreteControlXCBR, openfmb.commonmodule.DiscreteControlXCBR.Builder, openfmb.commonmodule.DiscreteControlXCBROrBuilder> 
+        getDiscreteControlXCBRFieldBuilder() {
+      if (discreteControlXCBRBuilder_ == null) {
+        discreteControlXCBRBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.DiscreteControlXCBR, openfmb.commonmodule.DiscreteControlXCBR.Builder, openfmb.commonmodule.DiscreteControlXCBROrBuilder>(
+                getDiscreteControlXCBR(),
                 getParentForChildren(),
                 isClean());
-        logicalNodeForControl_ = null;
+        discreteControlXCBR_ = null;
       }
-      return logicalNodeForControlBuilder_;
-    }
-
-    private openfmb.commonmodule.ControlDPC pos_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> posBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasPos() {
-      return posBuilder_ != null || pos_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.ControlDPC getPos() {
-      if (posBuilder_ == null) {
-        return pos_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : pos_;
-      } else {
-        return posBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setPos(openfmb.commonmodule.ControlDPC value) {
-      if (posBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        pos_ = value;
-        onChanged();
-      } else {
-        posBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setPos(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
-      if (posBuilder_ == null) {
-        pos_ = builderForValue.build();
-        onChanged();
-      } else {
-        posBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergePos(openfmb.commonmodule.ControlDPC value) {
-      if (posBuilder_ == null) {
-        if (pos_ != null) {
-          pos_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(pos_).mergeFrom(value).buildPartial();
-        } else {
-          pos_ = value;
-        }
-        onChanged();
-      } else {
-        posBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearPos() {
-      if (posBuilder_ == null) {
-        pos_ = null;
-        onChanged();
-      } else {
-        pos_ = null;
-        posBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.ControlDPC.Builder getPosBuilder() {
-      
-      onChanged();
-      return getPosFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.ControlDPCOrBuilder getPosOrBuilder() {
-      if (posBuilder_ != null) {
-        return posBuilder_.getMessageOrBuilder();
-      } else {
-        return pos_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : pos_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
-        getPosFieldBuilder() {
-      if (posBuilder_ == null) {
-        posBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
-                getPos(),
-                getParentForChildren(),
-                isClean());
-        pos_ = null;
-      }
-      return posBuilder_;
+      return discreteControlXCBRBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

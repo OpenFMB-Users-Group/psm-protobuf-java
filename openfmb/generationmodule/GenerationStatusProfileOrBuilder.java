@@ -13,6 +13,7 @@ public interface GenerationStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusMessageInfo field is set.
    */
   boolean hasStatusMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface GenerationStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusMessageInfo.
    */
   openfmb.commonmodule.StatusMessageInfo getStatusMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface GenerationStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generatingUnit field is set.
    */
   boolean hasGeneratingUnit();
   /**
@@ -46,6 +49,7 @@ public interface GenerationStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generatingUnit.
    */
   openfmb.generationmodule.GeneratingUnit getGeneratingUnit();
   /**
@@ -63,6 +67,7 @@ public interface GenerationStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationStatus generationStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generationStatus field is set.
    */
   boolean hasGenerationStatus();
   /**
@@ -71,6 +76,7 @@ public interface GenerationStatusProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationStatus generationStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generationStatus.
    */
   openfmb.generationmodule.GenerationStatus getGenerationStatus();
   /**
@@ -81,29 +87,4 @@ public interface GenerationStatusProfileOrBuilder extends
    * <code>.generationmodule.GenerationStatus generationStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.generationmodule.GenerationStatusOrBuilder getGenerationStatusOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
 }

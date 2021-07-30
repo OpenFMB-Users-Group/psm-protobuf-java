@@ -9,10 +9,12 @@ public interface Optional_BehaviourModeKindOrBuilder extends
 
   /**
    * <code>.commonmodule.BehaviourModeKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
   int getValueValue();
   /**
    * <code>.commonmodule.BehaviourModeKind value = 1;</code>
+   * @return The value.
    */
   openfmb.commonmodule.BehaviourModeKind getValue();
 }

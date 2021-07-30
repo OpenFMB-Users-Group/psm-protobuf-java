@@ -12,48 +12,8 @@ public interface ASGOrBuilder extends
    * The value of the analogue setting.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>double setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The setMag.
    */
-  boolean hasSetMag();
-  /**
-   * <pre>
-   * The value of the analogue setting.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.AnalogueValueCtl getSetMag();
-  /**
-   * <pre>
-   * The value of the analogue setting.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValueCtl setMag = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.AnalogueValueCtlOrBuilder getSetMagOrBuilder();
-
-  /**
-   * <pre>
-   * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-   * </pre>
-   *
-   * <code>.commonmodule.Unit units = 2;</code>
-   */
-  boolean hasUnits();
-  /**
-   * <pre>
-   * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-   * </pre>
-   *
-   * <code>.commonmodule.Unit units = 2;</code>
-   */
-  openfmb.commonmodule.Unit getUnits();
-  /**
-   * <pre>
-   * Unit for 'setMag', 'minVal', 'maxVal', 'stepSize'.
-   * </pre>
-   *
-   * <code>.commonmodule.Unit units = 2;</code>
-   */
-  openfmb.commonmodule.UnitOrBuilder getUnitsOrBuilder();
+  double getSetMag();
 }

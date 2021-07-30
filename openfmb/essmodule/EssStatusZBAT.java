@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.EssStatusZBAT}
  */
-public  final class EssStatusZBAT extends
+public final class EssStatusZBAT extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.EssStatusZBAT)
     EssStatusZBATOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private EssStatusZBAT() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new EssStatusZBAT();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -151,7 +157,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ != null;
   }
@@ -161,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ == null ? openfmb.commonmodule.LogicalNodeForEventAndStatus.getDefaultInstance() : logicalNodeForEventAndStatus_;
   }
@@ -172,6 +182,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatusOrBuilder getLogicalNodeForEventAndStatusOrBuilder() {
     return getLogicalNodeForEventAndStatus();
   }
@@ -183,8 +194,10 @@ private static final long serialVersionUID = 0L;
    * Battery system status &amp;ndash; True: on
    * </pre>
    *
-   * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.StatusSPS BatSt = 2;</code>
+   * @return Whether the batSt field is set.
    */
+  @java.lang.Override
   public boolean hasBatSt() {
     return batSt_ != null;
   }
@@ -193,8 +206,10 @@ private static final long serialVersionUID = 0L;
    * Battery system status &amp;ndash; True: on
    * </pre>
    *
-   * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.StatusSPS BatSt = 2;</code>
+   * @return The batSt.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPS getBatSt() {
     return batSt_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : batSt_;
   }
@@ -203,8 +218,9 @@ private static final long serialVersionUID = 0L;
    * Battery system status &amp;ndash; True: on
    * </pre>
    *
-   * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.StatusSPS BatSt = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPSOrBuilder getBatStOrBuilder() {
     return getBatSt();
   }
@@ -217,7 +233,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 3;</code>
+   * @return Whether the griMod field is set.
    */
+  @java.lang.Override
   public boolean hasGriMod() {
     return griMod_ != null;
   }
@@ -227,7 +245,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 3;</code>
+   * @return The griMod.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_GridConnectModeKind getGriMod() {
     return griMod_ == null ? openfmb.commonmodule.ENG_GridConnectModeKind.getDefaultInstance() : griMod_;
   }
@@ -238,6 +258,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_GridConnectModeKindOrBuilder getGriModOrBuilder() {
     return getGriMod();
   }
@@ -250,7 +271,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.MV Soc = 4;</code>
+   * @return Whether the soc field is set.
    */
+  @java.lang.Override
   public boolean hasSoc() {
     return soc_ != null;
   }
@@ -260,7 +283,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.MV Soc = 4;</code>
+   * @return The soc.
    */
+  @java.lang.Override
   public openfmb.commonmodule.MV getSoc() {
     return soc_ == null ? openfmb.commonmodule.MV.getDefaultInstance() : soc_;
   }
@@ -271,6 +296,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.MV Soc = 4;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.MVOrBuilder getSocOrBuilder() {
     return getSoc();
   }
@@ -283,7 +309,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS Stdby = 5;</code>
+   * @return Whether the stdby field is set.
    */
+  @java.lang.Override
   public boolean hasStdby() {
     return stdby_ != null;
   }
@@ -293,7 +321,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS Stdby = 5;</code>
+   * @return The stdby.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPS getStdby() {
     return stdby_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : stdby_;
   }
@@ -304,6 +334,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusSPS Stdby = 5;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPSOrBuilder getStdbyOrBuilder() {
     return getStdby();
   }
@@ -756,6 +787,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNodeForEventAndStatus field is set.
      */
     public boolean hasLogicalNodeForEventAndStatus() {
       return logicalNodeForEventAndStatusBuilder_ != null || logicalNodeForEventAndStatus_ != null;
@@ -766,6 +798,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNodeForEventAndStatus.
      */
     public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
       if (logicalNodeForEventAndStatusBuilder_ == null) {
@@ -908,7 +941,8 @@ private static final long serialVersionUID = 0L;
      * Battery system status &amp;ndash; True: on
      * </pre>
      *
-     * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.StatusSPS BatSt = 2;</code>
+     * @return Whether the batSt field is set.
      */
     public boolean hasBatSt() {
       return batStBuilder_ != null || batSt_ != null;
@@ -918,7 +952,8 @@ private static final long serialVersionUID = 0L;
      * Battery system status &amp;ndash; True: on
      * </pre>
      *
-     * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.StatusSPS BatSt = 2;</code>
+     * @return The batSt.
      */
     public openfmb.commonmodule.StatusSPS getBatSt() {
       if (batStBuilder_ == null) {
@@ -932,7 +967,7 @@ private static final long serialVersionUID = 0L;
      * Battery system status &amp;ndash; True: on
      * </pre>
      *
-     * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.StatusSPS BatSt = 2;</code>
      */
     public Builder setBatSt(openfmb.commonmodule.StatusSPS value) {
       if (batStBuilder_ == null) {
@@ -952,7 +987,7 @@ private static final long serialVersionUID = 0L;
      * Battery system status &amp;ndash; True: on
      * </pre>
      *
-     * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.StatusSPS BatSt = 2;</code>
      */
     public Builder setBatSt(
         openfmb.commonmodule.StatusSPS.Builder builderForValue) {
@@ -970,7 +1005,7 @@ private static final long serialVersionUID = 0L;
      * Battery system status &amp;ndash; True: on
      * </pre>
      *
-     * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.StatusSPS BatSt = 2;</code>
      */
     public Builder mergeBatSt(openfmb.commonmodule.StatusSPS value) {
       if (batStBuilder_ == null) {
@@ -992,7 +1027,7 @@ private static final long serialVersionUID = 0L;
      * Battery system status &amp;ndash; True: on
      * </pre>
      *
-     * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.StatusSPS BatSt = 2;</code>
      */
     public Builder clearBatSt() {
       if (batStBuilder_ == null) {
@@ -1010,7 +1045,7 @@ private static final long serialVersionUID = 0L;
      * Battery system status &amp;ndash; True: on
      * </pre>
      *
-     * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.StatusSPS BatSt = 2;</code>
      */
     public openfmb.commonmodule.StatusSPS.Builder getBatStBuilder() {
       
@@ -1022,7 +1057,7 @@ private static final long serialVersionUID = 0L;
      * Battery system status &amp;ndash; True: on
      * </pre>
      *
-     * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.StatusSPS BatSt = 2;</code>
      */
     public openfmb.commonmodule.StatusSPSOrBuilder getBatStOrBuilder() {
       if (batStBuilder_ != null) {
@@ -1037,7 +1072,7 @@ private static final long serialVersionUID = 0L;
      * Battery system status &amp;ndash; True: on
      * </pre>
      *
-     * <code>.commonmodule.StatusSPS BatSt = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.StatusSPS BatSt = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> 
@@ -1062,6 +1097,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 3;</code>
+     * @return Whether the griMod field is set.
      */
     public boolean hasGriMod() {
       return griModBuilder_ != null || griMod_ != null;
@@ -1072,6 +1108,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 3;</code>
+     * @return The griMod.
      */
     public openfmb.commonmodule.ENG_GridConnectModeKind getGriMod() {
       if (griModBuilder_ == null) {
@@ -1215,6 +1252,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.MV Soc = 4;</code>
+     * @return Whether the soc field is set.
      */
     public boolean hasSoc() {
       return socBuilder_ != null || soc_ != null;
@@ -1225,6 +1263,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.MV Soc = 4;</code>
+     * @return The soc.
      */
     public openfmb.commonmodule.MV getSoc() {
       if (socBuilder_ == null) {
@@ -1368,6 +1407,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS Stdby = 5;</code>
+     * @return Whether the stdby field is set.
      */
     public boolean hasStdby() {
       return stdbyBuilder_ != null || stdby_ != null;
@@ -1378,6 +1418,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS Stdby = 5;</code>
+     * @return The stdby.
      */
     public openfmb.commonmodule.StatusSPS getStdby() {
       if (stdbyBuilder_ == null) {

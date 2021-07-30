@@ -13,6 +13,7 @@ public interface ControlScheduleFSCHOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ScheduleCSG ValACSG = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the valACSG field is set.
    */
   boolean hasValACSG();
   /**
@@ -21,6 +22,7 @@ public interface ControlScheduleFSCHOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ScheduleCSG ValACSG = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The valACSG.
    */
   openfmb.commonmodule.ScheduleCSG getValACSG();
   /**

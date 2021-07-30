@@ -13,6 +13,7 @@ public interface SolarReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the conductingEquipmentTerminalReading field is set.
    */
   boolean hasConductingEquipmentTerminalReading();
   /**
@@ -21,6 +22,7 @@ public interface SolarReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The conductingEquipmentTerminalReading.
    */
   openfmb.commonmodule.ConductingEquipmentTerminalReading getConductingEquipmentTerminalReading();
   /**
@@ -38,6 +40,7 @@ public interface SolarReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.PhaseMMTN phaseMMTN = 2;</code>
+   * @return Whether the phaseMMTN field is set.
    */
   boolean hasPhaseMMTN();
   /**
@@ -46,6 +49,7 @@ public interface SolarReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.PhaseMMTN phaseMMTN = 2;</code>
+   * @return The phaseMMTN.
    */
   openfmb.commonmodule.PhaseMMTN getPhaseMMTN();
   /**
@@ -63,6 +67,7 @@ public interface SolarReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTR readingMMTR = 3;</code>
+   * @return Whether the readingMMTR field is set.
    */
   boolean hasReadingMMTR();
   /**
@@ -71,6 +76,7 @@ public interface SolarReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTR readingMMTR = 3;</code>
+   * @return The readingMMTR.
    */
   openfmb.commonmodule.ReadingMMTR getReadingMMTR();
   /**
@@ -88,6 +94,7 @@ public interface SolarReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMXU readingMMXU = 4;</code>
+   * @return Whether the readingMMXU field is set.
    */
   boolean hasReadingMMXU();
   /**
@@ -96,6 +103,7 @@ public interface SolarReadingOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ReadingMMXU readingMMXU = 4;</code>
+   * @return The readingMMXU.
    */
   openfmb.commonmodule.ReadingMMXU getReadingMMXU();
   /**

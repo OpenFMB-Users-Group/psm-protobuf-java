@@ -10,7 +10,7 @@ package openfmb.switchmodule;
  *
  * Protobuf type {@code switchmodule.SwitchStatus}
  */
-public  final class SwitchStatus extends
+public final class SwitchStatus extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:switchmodule.SwitchStatus)
     SwitchStatusOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private SwitchStatus() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SwitchStatus();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusValue field is set.
    */
+  @java.lang.Override
   public boolean hasStatusValue() {
     return statusValue_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusValue.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusValue getStatusValue() {
     return statusValue_ == null ? openfmb.commonmodule.StatusValue.getDefaultInstance() : statusValue_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusValueOrBuilder getStatusValueOrBuilder() {
     return getStatusValue();
   }
@@ -144,8 +155,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
+   * @return Whether the switchStatusXSWI field is set.
    */
+  @java.lang.Override
   public boolean hasSwitchStatusXSWI() {
     return switchStatusXSWI_ != null;
   }
@@ -154,8 +167,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
+   * @return The switchStatusXSWI.
    */
+  @java.lang.Override
   public openfmb.switchmodule.SwitchStatusXSWI getSwitchStatusXSWI() {
     return switchStatusXSWI_ == null ? openfmb.switchmodule.SwitchStatusXSWI.getDefaultInstance() : switchStatusXSWI_;
   }
@@ -164,8 +179,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
    */
+  @java.lang.Override
   public openfmb.switchmodule.SwitchStatusXSWIOrBuilder getSwitchStatusXSWIOrBuilder() {
     return getSwitchStatusXSWI();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the statusValue field is set.
      */
     public boolean hasStatusValue() {
       return statusValueBuilder_ != null || statusValue_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The statusValue.
      */
     public openfmb.commonmodule.StatusValue getStatusValue() {
       if (statusValueBuilder_ == null) {
@@ -680,7 +698,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
+     * @return Whether the switchStatusXSWI field is set.
      */
     public boolean hasSwitchStatusXSWI() {
       return switchStatusXSWIBuilder_ != null || switchStatusXSWI_ != null;
@@ -690,7 +709,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
+     * @return The switchStatusXSWI.
      */
     public openfmb.switchmodule.SwitchStatusXSWI getSwitchStatusXSWI() {
       if (switchStatusXSWIBuilder_ == null) {
@@ -704,7 +724,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
      */
     public Builder setSwitchStatusXSWI(openfmb.switchmodule.SwitchStatusXSWI value) {
       if (switchStatusXSWIBuilder_ == null) {
@@ -724,7 +744,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
      */
     public Builder setSwitchStatusXSWI(
         openfmb.switchmodule.SwitchStatusXSWI.Builder builderForValue) {
@@ -742,7 +762,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
      */
     public Builder mergeSwitchStatusXSWI(openfmb.switchmodule.SwitchStatusXSWI value) {
       if (switchStatusXSWIBuilder_ == null) {
@@ -764,7 +784,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
      */
     public Builder clearSwitchStatusXSWI() {
       if (switchStatusXSWIBuilder_ == null) {
@@ -782,7 +802,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
      */
     public openfmb.switchmodule.SwitchStatusXSWI.Builder getSwitchStatusXSWIBuilder() {
       
@@ -794,7 +814,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
      */
     public openfmb.switchmodule.SwitchStatusXSWIOrBuilder getSwitchStatusXSWIOrBuilder() {
       if (switchStatusXSWIBuilder_ != null) {
@@ -809,7 +829,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.switchmodule.SwitchStatusXSWI, openfmb.switchmodule.SwitchStatusXSWI.Builder, openfmb.switchmodule.SwitchStatusXSWIOrBuilder> 

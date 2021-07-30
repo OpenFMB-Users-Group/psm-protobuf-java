@@ -10,7 +10,7 @@ package openfmb.metermodule;
  *
  * Protobuf type {@code metermodule.MeterReadingProfile}
  */
-public  final class MeterReadingProfile extends
+public final class MeterReadingProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:metermodule.MeterReadingProfile)
     MeterReadingProfileOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private MeterReadingProfile() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new MeterReadingProfile();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -60,19 +66,6 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 18: {
-            openfmb.commonmodule.IED.Builder subBuilder = null;
-            if (ied_ != null) {
-              subBuilder = ied_.toBuilder();
-            }
-            ied_ = input.readMessage(openfmb.commonmodule.IED.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ied_);
-              ied_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
             openfmb.commonmodule.Meter.Builder subBuilder = null;
             if (meter_ != null) {
               subBuilder = meter_.toBuilder();
@@ -85,7 +78,7 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
-          case 34: {
+          case 26: {
             openfmb.metermodule.MeterReading.Builder subBuilder = null;
             if (meterReading_ != null) {
               subBuilder = meterReading_.toBuilder();
@@ -138,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the readingMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasReadingMessageInfo() {
     return readingMessageInfo_ != null;
   }
@@ -148,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The readingMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
     return readingMessageInfo_ == null ? openfmb.commonmodule.ReadingMessageInfo.getDefaultInstance() : readingMessageInfo_;
   }
@@ -159,52 +156,22 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfoOrBuilder getReadingMessageInfoOrBuilder() {
     return getReadingMessageInfo();
   }
 
-  public static final int IED_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.IED ied_;
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public boolean hasIed() {
-    return ied_ != null;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IED getIed() {
-    return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-  }
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-    return getIed();
-  }
-
-  public static final int METER_FIELD_NUMBER = 3;
+  public static final int METER_FIELD_NUMBER = 2;
   private openfmb.commonmodule.Meter meter_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the meter field is set.
    */
+  @java.lang.Override
   public boolean hasMeter() {
     return meter_ != null;
   }
@@ -213,8 +180,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The meter.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Meter getMeter() {
     return meter_ == null ? openfmb.commonmodule.Meter.getDefaultInstance() : meter_;
   }
@@ -223,21 +192,24 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.MeterOrBuilder getMeterOrBuilder() {
     return getMeter();
   }
 
-  public static final int METERREADING_FIELD_NUMBER = 4;
+  public static final int METERREADING_FIELD_NUMBER = 3;
   private openfmb.metermodule.MeterReading meterReading_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the meterReading field is set.
    */
+  @java.lang.Override
   public boolean hasMeterReading() {
     return meterReading_ != null;
   }
@@ -246,8 +218,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The meterReading.
    */
+  @java.lang.Override
   public openfmb.metermodule.MeterReading getMeterReading() {
     return meterReading_ == null ? openfmb.metermodule.MeterReading.getDefaultInstance() : meterReading_;
   }
@@ -256,8 +230,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.metermodule.MeterReadingOrBuilder getMeterReadingOrBuilder() {
     return getMeterReading();
   }
@@ -279,14 +254,11 @@ private static final long serialVersionUID = 0L;
     if (readingMessageInfo_ != null) {
       output.writeMessage(1, getReadingMessageInfo());
     }
-    if (ied_ != null) {
-      output.writeMessage(2, getIed());
-    }
     if (meter_ != null) {
-      output.writeMessage(3, getMeter());
+      output.writeMessage(2, getMeter());
     }
     if (meterReading_ != null) {
-      output.writeMessage(4, getMeterReading());
+      output.writeMessage(3, getMeterReading());
     }
     unknownFields.writeTo(output);
   }
@@ -301,17 +273,13 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getReadingMessageInfo());
     }
-    if (ied_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getIed());
-    }
     if (meter_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getMeter());
+        .computeMessageSize(2, getMeter());
     }
     if (meterReading_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getMeterReading());
+        .computeMessageSize(3, getMeterReading());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -332,11 +300,6 @@ private static final long serialVersionUID = 0L;
     if (hasReadingMessageInfo()) {
       if (!getReadingMessageInfo()
           .equals(other.getReadingMessageInfo())) return false;
-    }
-    if (hasIed() != other.hasIed()) return false;
-    if (hasIed()) {
-      if (!getIed()
-          .equals(other.getIed())) return false;
     }
     if (hasMeter() != other.hasMeter()) return false;
     if (hasMeter()) {
@@ -362,10 +325,6 @@ private static final long serialVersionUID = 0L;
     if (hasReadingMessageInfo()) {
       hash = (37 * hash) + READINGMESSAGEINFO_FIELD_NUMBER;
       hash = (53 * hash) + getReadingMessageInfo().hashCode();
-    }
-    if (hasIed()) {
-      hash = (37 * hash) + IED_FIELD_NUMBER;
-      hash = (53 * hash) + getIed().hashCode();
     }
     if (hasMeter()) {
       hash = (37 * hash) + METER_FIELD_NUMBER;
@@ -518,12 +477,6 @@ private static final long serialVersionUID = 0L;
         readingMessageInfo_ = null;
         readingMessageInfoBuilder_ = null;
       }
-      if (iedBuilder_ == null) {
-        ied_ = null;
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
       if (meterBuilder_ == null) {
         meter_ = null;
       } else {
@@ -566,11 +519,6 @@ private static final long serialVersionUID = 0L;
         result.readingMessageInfo_ = readingMessageInfo_;
       } else {
         result.readingMessageInfo_ = readingMessageInfoBuilder_.build();
-      }
-      if (iedBuilder_ == null) {
-        result.ied_ = ied_;
-      } else {
-        result.ied_ = iedBuilder_.build();
       }
       if (meterBuilder_ == null) {
         result.meter_ = meter_;
@@ -633,9 +581,6 @@ private static final long serialVersionUID = 0L;
       if (other.hasReadingMessageInfo()) {
         mergeReadingMessageInfo(other.getReadingMessageInfo());
       }
-      if (other.hasIed()) {
-        mergeIed(other.getIed());
-      }
       if (other.hasMeter()) {
         mergeMeter(other.getMeter());
       }
@@ -680,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the readingMessageInfo field is set.
      */
     public boolean hasReadingMessageInfo() {
       return readingMessageInfoBuilder_ != null || readingMessageInfo_ != null;
@@ -690,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The readingMessageInfo.
      */
     public openfmb.commonmodule.ReadingMessageInfo getReadingMessageInfo() {
       if (readingMessageInfoBuilder_ == null) {
@@ -824,159 +771,6 @@ private static final long serialVersionUID = 0L;
       return readingMessageInfoBuilder_;
     }
 
-    private openfmb.commonmodule.IED ied_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> iedBuilder_;
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public boolean hasIed() {
-      return iedBuilder_ != null || ied_ != null;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED getIed() {
-      if (iedBuilder_ == null) {
-        return ied_ == null ? openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      } else {
-        return iedBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ied_ = value;
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder setIed(
-        openfmb.commonmodule.IED.Builder builderForValue) {
-      if (iedBuilder_ == null) {
-        ied_ = builderForValue.build();
-        onChanged();
-      } else {
-        iedBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder mergeIed(openfmb.commonmodule.IED value) {
-      if (iedBuilder_ == null) {
-        if (ied_ != null) {
-          ied_ =
-            openfmb.commonmodule.IED.newBuilder(ied_).mergeFrom(value).buildPartial();
-        } else {
-          ied_ = value;
-        }
-        onChanged();
-      } else {
-        iedBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public Builder clearIed() {
-      if (iedBuilder_ == null) {
-        ied_ = null;
-        onChanged();
-      } else {
-        ied_ = null;
-        iedBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IED.Builder getIedBuilder() {
-      
-      onChanged();
-      return getIedFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    public openfmb.commonmodule.IEDOrBuilder getIedOrBuilder() {
-      if (iedBuilder_ != null) {
-        return iedBuilder_.getMessageOrBuilder();
-      } else {
-        return ied_ == null ?
-            openfmb.commonmodule.IED.getDefaultInstance() : ied_;
-      }
-    }
-    /**
-     * <pre>
-     * MISSING DOCUMENTATION!!!
-     * </pre>
-     *
-     * <code>.commonmodule.IED ied = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder> 
-        getIedFieldBuilder() {
-      if (iedBuilder_ == null) {
-        iedBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.IED, openfmb.commonmodule.IED.Builder, openfmb.commonmodule.IEDOrBuilder>(
-                getIed(),
-                getParentForChildren(),
-                isClean());
-        ied_ = null;
-      }
-      return iedBuilder_;
-    }
-
     private openfmb.commonmodule.Meter meter_;
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.Meter, openfmb.commonmodule.Meter.Builder, openfmb.commonmodule.MeterOrBuilder> meterBuilder_;
@@ -985,7 +779,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the meter field is set.
      */
     public boolean hasMeter() {
       return meterBuilder_ != null || meter_ != null;
@@ -995,7 +790,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The meter.
      */
     public openfmb.commonmodule.Meter getMeter() {
       if (meterBuilder_ == null) {
@@ -1009,7 +805,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setMeter(openfmb.commonmodule.Meter value) {
       if (meterBuilder_ == null) {
@@ -1029,7 +825,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setMeter(
         openfmb.commonmodule.Meter.Builder builderForValue) {
@@ -1047,7 +843,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder mergeMeter(openfmb.commonmodule.Meter value) {
       if (meterBuilder_ == null) {
@@ -1069,7 +865,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearMeter() {
       if (meterBuilder_ == null) {
@@ -1087,7 +883,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.Meter.Builder getMeterBuilder() {
       
@@ -1099,7 +895,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.MeterOrBuilder getMeterOrBuilder() {
       if (meterBuilder_ != null) {
@@ -1114,7 +910,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.Meter meter = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.Meter, openfmb.commonmodule.Meter.Builder, openfmb.commonmodule.MeterOrBuilder> 
@@ -1138,7 +934,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the meterReading field is set.
      */
     public boolean hasMeterReading() {
       return meterReadingBuilder_ != null || meterReading_ != null;
@@ -1148,7 +945,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The meterReading.
      */
     public openfmb.metermodule.MeterReading getMeterReading() {
       if (meterReadingBuilder_ == null) {
@@ -1162,7 +960,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setMeterReading(openfmb.metermodule.MeterReading value) {
       if (meterReadingBuilder_ == null) {
@@ -1182,7 +980,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setMeterReading(
         openfmb.metermodule.MeterReading.Builder builderForValue) {
@@ -1200,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder mergeMeterReading(openfmb.metermodule.MeterReading value) {
       if (meterReadingBuilder_ == null) {
@@ -1222,7 +1020,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearMeterReading() {
       if (meterReadingBuilder_ == null) {
@@ -1240,7 +1038,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.metermodule.MeterReading.Builder getMeterReadingBuilder() {
       
@@ -1252,7 +1050,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.metermodule.MeterReadingOrBuilder getMeterReadingOrBuilder() {
       if (meterReadingBuilder_ != null) {
@@ -1267,7 +1065,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.metermodule.MeterReading meterReading = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.metermodule.MeterReading, openfmb.metermodule.MeterReading.Builder, openfmb.metermodule.MeterReadingOrBuilder> 

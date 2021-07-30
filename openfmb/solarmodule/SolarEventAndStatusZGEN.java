@@ -10,7 +10,7 @@ package openfmb.solarmodule;
  *
  * Protobuf type {@code solarmodule.SolarEventAndStatusZGEN}
  */
-public  final class SolarEventAndStatusZGEN extends
+public final class SolarEventAndStatusZGEN extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:solarmodule.SolarEventAndStatusZGEN)
     SolarEventAndStatusZGENOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private SolarEventAndStatusZGEN() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SolarEventAndStatusZGEN();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -151,7 +157,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ != null;
   }
@@ -161,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
     return logicalNodeForEventAndStatus_ == null ? openfmb.commonmodule.LogicalNodeForEventAndStatus.getDefaultInstance() : logicalNodeForEventAndStatus_;
   }
@@ -172,6 +182,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForEventAndStatusOrBuilder getLogicalNodeForEventAndStatusOrBuilder() {
     return getLogicalNodeForEventAndStatus();
   }
@@ -184,7 +195,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS AuxPwrSt = 2;</code>
+   * @return Whether the auxPwrSt field is set.
    */
+  @java.lang.Override
   public boolean hasAuxPwrSt() {
     return auxPwrSt_ != null;
   }
@@ -194,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS AuxPwrSt = 2;</code>
+   * @return The auxPwrSt.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPS getAuxPwrSt() {
     return auxPwrSt_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : auxPwrSt_;
   }
@@ -205,6 +220,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusSPS AuxPwrSt = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPSOrBuilder getAuxPwrStOrBuilder() {
     return getAuxPwrSt();
   }
@@ -217,7 +233,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 3;</code>
+   * @return Whether the dynamicTest field is set.
    */
+  @java.lang.Override
   public boolean hasDynamicTest() {
     return dynamicTest_ != null;
   }
@@ -227,7 +245,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 3;</code>
+   * @return The dynamicTest.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest() {
     return dynamicTest_ == null ? openfmb.commonmodule.ENS_DynamicTestKind.getDefaultInstance() : dynamicTest_;
   }
@@ -238,6 +258,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENS_DynamicTestKindOrBuilder getDynamicTestOrBuilder() {
     return getDynamicTest();
   }
@@ -250,7 +271,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS EmgStop = 4;</code>
+   * @return Whether the emgStop field is set.
    */
+  @java.lang.Override
   public boolean hasEmgStop() {
     return emgStop_ != null;
   }
@@ -260,7 +283,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusSPS EmgStop = 4;</code>
+   * @return The emgStop.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPS getEmgStop() {
     return emgStop_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : emgStop_;
   }
@@ -271,6 +296,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusSPS EmgStop = 4;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusSPSOrBuilder getEmgStopOrBuilder() {
     return getEmgStop();
   }
@@ -283,7 +309,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.solarmodule.SolarPointStatus PointStatus = 5;</code>
+   * @return Whether the pointStatus field is set.
    */
+  @java.lang.Override
   public boolean hasPointStatus() {
     return pointStatus_ != null;
   }
@@ -293,7 +321,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.solarmodule.SolarPointStatus PointStatus = 5;</code>
+   * @return The pointStatus.
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarPointStatus getPointStatus() {
     return pointStatus_ == null ? openfmb.solarmodule.SolarPointStatus.getDefaultInstance() : pointStatus_;
   }
@@ -304,6 +334,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.solarmodule.SolarPointStatus PointStatus = 5;</code>
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarPointStatusOrBuilder getPointStatusOrBuilder() {
     return getPointStatus();
   }
@@ -756,6 +787,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNodeForEventAndStatus field is set.
      */
     public boolean hasLogicalNodeForEventAndStatus() {
       return logicalNodeForEventAndStatusBuilder_ != null || logicalNodeForEventAndStatus_ != null;
@@ -766,6 +798,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNodeForEventAndStatus.
      */
     public openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus() {
       if (logicalNodeForEventAndStatusBuilder_ == null) {
@@ -909,6 +942,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS AuxPwrSt = 2;</code>
+     * @return Whether the auxPwrSt field is set.
      */
     public boolean hasAuxPwrSt() {
       return auxPwrStBuilder_ != null || auxPwrSt_ != null;
@@ -919,6 +953,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS AuxPwrSt = 2;</code>
+     * @return The auxPwrSt.
      */
     public openfmb.commonmodule.StatusSPS getAuxPwrSt() {
       if (auxPwrStBuilder_ == null) {
@@ -1062,6 +1097,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 3;</code>
+     * @return Whether the dynamicTest field is set.
      */
     public boolean hasDynamicTest() {
       return dynamicTestBuilder_ != null || dynamicTest_ != null;
@@ -1072,6 +1108,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 3;</code>
+     * @return The dynamicTest.
      */
     public openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest() {
       if (dynamicTestBuilder_ == null) {
@@ -1215,6 +1252,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS EmgStop = 4;</code>
+     * @return Whether the emgStop field is set.
      */
     public boolean hasEmgStop() {
       return emgStopBuilder_ != null || emgStop_ != null;
@@ -1225,6 +1263,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusSPS EmgStop = 4;</code>
+     * @return The emgStop.
      */
     public openfmb.commonmodule.StatusSPS getEmgStop() {
       if (emgStopBuilder_ == null) {
@@ -1368,6 +1407,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.solarmodule.SolarPointStatus PointStatus = 5;</code>
+     * @return Whether the pointStatus field is set.
      */
     public boolean hasPointStatus() {
       return pointStatusBuilder_ != null || pointStatus_ != null;
@@ -1378,6 +1418,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.solarmodule.SolarPointStatus PointStatus = 5;</code>
+     * @return The pointStatus.
      */
     public openfmb.solarmodule.SolarPointStatus getPointStatus() {
       if (pointStatusBuilder_ == null) {

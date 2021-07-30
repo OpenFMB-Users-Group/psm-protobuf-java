@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.TimeQuality}
  */
-public  final class TimeQuality extends
+public final class TimeQuality extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.TimeQuality)
     TimeQualityOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private TimeQuality() {
     timeAccuracy_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new TimeQuality();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -109,7 +115,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool clockFailure = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The clockFailure.
    */
+  @java.lang.Override
   public boolean getClockFailure() {
     return clockFailure_;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool clockNotSynchronized = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The clockNotSynchronized.
    */
+  @java.lang.Override
   public boolean getClockNotSynchronized() {
     return clockNotSynchronized_;
   }
@@ -139,7 +149,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool leapSecondsKnown = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The leapSecondsKnown.
    */
+  @java.lang.Override
   public boolean getLeapSecondsKnown() {
     return leapSecondsKnown_;
   }
@@ -152,8 +164,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.TimeAccuracyKind timeAccuracy = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for timeAccuracy.
    */
-  public int getTimeAccuracyValue() {
+  @java.lang.Override public int getTimeAccuracyValue() {
     return timeAccuracy_;
   }
   /**
@@ -162,8 +175,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.TimeAccuracyKind timeAccuracy = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The timeAccuracy.
    */
-  public openfmb.commonmodule.TimeAccuracyKind getTimeAccuracy() {
+  @java.lang.Override public openfmb.commonmodule.TimeAccuracyKind getTimeAccuracy() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.TimeAccuracyKind result = openfmb.commonmodule.TimeAccuracyKind.valueOf(timeAccuracy_);
     return result == null ? openfmb.commonmodule.TimeAccuracyKind.UNRECOGNIZED : result;
@@ -536,7 +550,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool clockFailure = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The clockFailure.
      */
+    @java.lang.Override
     public boolean getClockFailure() {
       return clockFailure_;
     }
@@ -547,6 +563,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool clockFailure = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The clockFailure to set.
+     * @return This builder for chaining.
      */
     public Builder setClockFailure(boolean value) {
       
@@ -561,6 +579,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool clockFailure = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearClockFailure() {
       
@@ -576,7 +595,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool clockNotSynchronized = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The clockNotSynchronized.
      */
+    @java.lang.Override
     public boolean getClockNotSynchronized() {
       return clockNotSynchronized_;
     }
@@ -586,6 +607,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool clockNotSynchronized = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The clockNotSynchronized to set.
+     * @return This builder for chaining.
      */
     public Builder setClockNotSynchronized(boolean value) {
       
@@ -599,6 +622,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool clockNotSynchronized = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearClockNotSynchronized() {
       
@@ -618,7 +642,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool leapSecondsKnown = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The leapSecondsKnown.
      */
+    @java.lang.Override
     public boolean getLeapSecondsKnown() {
       return leapSecondsKnown_;
     }
@@ -632,6 +658,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool leapSecondsKnown = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The leapSecondsKnown to set.
+     * @return This builder for chaining.
      */
     public Builder setLeapSecondsKnown(boolean value) {
       
@@ -649,6 +677,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool leapSecondsKnown = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearLeapSecondsKnown() {
       
@@ -664,8 +693,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.TimeAccuracyKind timeAccuracy = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The enum numeric value on the wire for timeAccuracy.
      */
-    public int getTimeAccuracyValue() {
+    @java.lang.Override public int getTimeAccuracyValue() {
       return timeAccuracy_;
     }
     /**
@@ -674,8 +704,11 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.TimeAccuracyKind timeAccuracy = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The enum numeric value on the wire for timeAccuracy to set.
+     * @return This builder for chaining.
      */
     public Builder setTimeAccuracyValue(int value) {
+      
       timeAccuracy_ = value;
       onChanged();
       return this;
@@ -686,7 +719,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.TimeAccuracyKind timeAccuracy = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The timeAccuracy.
      */
+    @java.lang.Override
     public openfmb.commonmodule.TimeAccuracyKind getTimeAccuracy() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.TimeAccuracyKind result = openfmb.commonmodule.TimeAccuracyKind.valueOf(timeAccuracy_);
@@ -698,6 +733,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.TimeAccuracyKind timeAccuracy = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The timeAccuracy to set.
+     * @return This builder for chaining.
      */
     public Builder setTimeAccuracy(openfmb.commonmodule.TimeAccuracyKind value) {
       if (value == null) {
@@ -714,6 +751,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.TimeAccuracyKind timeAccuracy = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearTimeAccuracy() {
       

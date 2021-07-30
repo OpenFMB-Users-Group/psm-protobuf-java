@@ -16,6 +16,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socHighLimit = 1;</code>
+   * @return Whether the socHighLimit field is set.
    */
   boolean hasSocHighLimit();
   /**
@@ -27,6 +28,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socHighLimit = 1;</code>
+   * @return The socHighLimit.
    */
   com.google.protobuf.FloatValue getSocHighLimit();
   /**
@@ -50,6 +52,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socHighLimitHysteresis = 2;</code>
+   * @return Whether the socHighLimitHysteresis field is set.
    */
   boolean hasSocHighLimitHysteresis();
   /**
@@ -61,6 +64,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socHighLimitHysteresis = 2;</code>
+   * @return The socHighLimitHysteresis.
    */
   com.google.protobuf.FloatValue getSocHighLimitHysteresis();
   /**
@@ -81,6 +85,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue socLimitCtl = 3;</code>
+   * @return Whether the socLimitCtl field is set.
    */
   boolean hasSocLimitCtl();
   /**
@@ -89,6 +94,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue socLimitCtl = 3;</code>
+   * @return The socLimitCtl.
    */
   com.google.protobuf.BoolValue getSocLimitCtl();
   /**
@@ -109,6 +115,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socLowLimit = 4;</code>
+   * @return Whether the socLowLimit field is set.
    */
   boolean hasSocLowLimit();
   /**
@@ -120,6 +127,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socLowLimit = 4;</code>
+   * @return The socLowLimit.
    */
   com.google.protobuf.FloatValue getSocLowLimit();
   /**
@@ -143,6 +151,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socLowLimitHysteresis = 5;</code>
+   * @return Whether the socLowLimitHysteresis field is set.
    */
   boolean hasSocLowLimitHysteresis();
   /**
@@ -154,6 +163,7 @@ public interface SocLimitOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socLowLimitHysteresis = 5;</code>
+   * @return The socLowLimitHysteresis.
    */
   com.google.protobuf.FloatValue getSocLowLimitHysteresis();
   /**

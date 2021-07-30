@@ -13,6 +13,7 @@ public interface SolarStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the solarEventAndStatusZGEN field is set.
    */
   boolean hasSolarEventAndStatusZGEN();
   /**
@@ -21,6 +22,7 @@ public interface SolarStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The solarEventAndStatusZGEN.
    */
   openfmb.solarmodule.SolarEventAndStatusZGEN getSolarEventAndStatusZGEN();
   /**
@@ -38,6 +40,7 @@ public interface SolarStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 2;</code>
+   * @return Whether the griMod field is set.
    */
   boolean hasGriMod();
   /**
@@ -46,6 +49,7 @@ public interface SolarStatusZGENOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 2;</code>
+   * @return The griMod.
    */
   openfmb.commonmodule.ENG_GridConnectModeKind getGriMod();
   /**

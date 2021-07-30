@@ -13,6 +13,7 @@ public interface ENS_GridConnectModeKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.GridConnectModeKind stVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for stVal.
    */
   int getStValValue();
   /**
@@ -21,6 +22,7 @@ public interface ENS_GridConnectModeKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.GridConnectModeKind stVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
   openfmb.commonmodule.GridConnectModeKind getStVal();
 
@@ -30,6 +32,7 @@ public interface ENS_GridConnectModeKindOrBuilder extends
    * </pre>
    *
    * <code>string stValExtension = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stValExtension.
    */
   java.lang.String getStValExtension();
   /**
@@ -38,6 +41,7 @@ public interface ENS_GridConnectModeKindOrBuilder extends
    * </pre>
    *
    * <code>string stValExtension = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The bytes for stValExtension.
    */
   com.google.protobuf.ByteString
       getStValExtensionBytes();

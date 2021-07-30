@@ -13,6 +13,7 @@ public interface NamedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue description = 1;</code>
+   * @return Whether the description field is set.
    */
   boolean hasDescription();
   /**
@@ -21,6 +22,7 @@ public interface NamedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue description = 1;</code>
+   * @return The description.
    */
   com.google.protobuf.StringValue getDescription();
   /**
@@ -38,6 +40,7 @@ public interface NamedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue name = 2;</code>
+   * @return Whether the name field is set.
    */
   boolean hasName();
   /**
@@ -46,6 +49,7 @@ public interface NamedObjectOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.StringValue name = 2;</code>
+   * @return The name.
    */
   com.google.protobuf.StringValue getName();
   /**

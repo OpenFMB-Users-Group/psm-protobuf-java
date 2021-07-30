@@ -17,7 +17,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ForecastIED}
  */
-public  final class ForecastIED extends
+public final class ForecastIED extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ForecastIED)
     ForecastIEDOrBuilder {
@@ -28,6 +28,13 @@ private static final long serialVersionUID = 0L;
   }
   private ForecastIED() {
     sourceApplicationID_ = "";
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ForecastIED();
   }
 
   @java.lang.Override
@@ -43,7 +50,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -118,7 +124,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ForecastValueSource forecastValueSource = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the forecastValueSource field is set.
    */
+  @java.lang.Override
   public boolean hasForecastValueSource() {
     return forecastValueSource_ != null;
   }
@@ -128,7 +136,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ForecastValueSource forecastValueSource = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The forecastValueSource.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ForecastValueSource getForecastValueSource() {
     return forecastValueSource_ == null ? openfmb.commonmodule.ForecastValueSource.getDefaultInstance() : forecastValueSource_;
   }
@@ -139,6 +149,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ForecastValueSource forecastValueSource = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ForecastValueSourceOrBuilder getForecastValueSourceOrBuilder() {
     return getForecastValueSource();
   }
@@ -152,7 +163,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>string sourceApplicationID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The sourceApplicationID.
    */
+  @java.lang.Override
   public java.lang.String getSourceApplicationID() {
     java.lang.Object ref = sourceApplicationID_;
     if (ref instanceof java.lang.String) {
@@ -172,7 +185,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>string sourceApplicationID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The bytes for sourceApplicationID.
    */
+  @java.lang.Override
   public com.google.protobuf.ByteString
       getSourceApplicationIDBytes() {
     java.lang.Object ref = sourceApplicationID_;
@@ -195,7 +210,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>int64 sourceDateTime = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The sourceDateTime.
    */
+  @java.lang.Override
   public long getSourceDateTime() {
     return sourceDateTime_;
   }
@@ -570,6 +587,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ForecastValueSource forecastValueSource = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the forecastValueSource field is set.
      */
     public boolean hasForecastValueSource() {
       return forecastValueSourceBuilder_ != null || forecastValueSource_ != null;
@@ -580,6 +598,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ForecastValueSource forecastValueSource = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The forecastValueSource.
      */
     public openfmb.commonmodule.ForecastValueSource getForecastValueSource() {
       if (forecastValueSourceBuilder_ == null) {
@@ -722,6 +741,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string sourceApplicationID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The sourceApplicationID.
      */
     public java.lang.String getSourceApplicationID() {
       java.lang.Object ref = sourceApplicationID_;
@@ -742,6 +762,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string sourceApplicationID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The bytes for sourceApplicationID.
      */
     public com.google.protobuf.ByteString
         getSourceApplicationIDBytes() {
@@ -763,6 +784,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string sourceApplicationID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The sourceApplicationID to set.
+     * @return This builder for chaining.
      */
     public Builder setSourceApplicationID(
         java.lang.String value) {
@@ -781,6 +804,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string sourceApplicationID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearSourceApplicationID() {
       
@@ -795,6 +819,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string sourceApplicationID = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The bytes for sourceApplicationID to set.
+     * @return This builder for chaining.
      */
     public Builder setSourceApplicationIDBytes(
         com.google.protobuf.ByteString value) {
@@ -815,7 +841,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>int64 sourceDateTime = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The sourceDateTime.
      */
+    @java.lang.Override
     public long getSourceDateTime() {
       return sourceDateTime_;
     }
@@ -825,6 +853,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>int64 sourceDateTime = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The sourceDateTime to set.
+     * @return This builder for chaining.
      */
     public Builder setSourceDateTime(long value) {
       
@@ -838,6 +868,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>int64 sourceDateTime = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearSourceDateTime() {
       

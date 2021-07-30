@@ -13,6 +13,7 @@ public interface InterconnectionScheduleFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlFSCC field is set.
    */
   boolean hasControlFSCC();
   /**
@@ -21,6 +22,7 @@ public interface InterconnectionScheduleFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlFSCC.
    */
   openfmb.commonmodule.ControlFSCC getControlFSCC();
   /**

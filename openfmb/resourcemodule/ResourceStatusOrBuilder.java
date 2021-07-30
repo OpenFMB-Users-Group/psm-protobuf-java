@@ -12,68 +12,70 @@ public interface ResourceStatusOrBuilder extends
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
-  boolean hasStatusValue();
+  boolean hasIdentifiedObject();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
-  openfmb.commonmodule.StatusValue getStatusValue();
+  openfmb.commonmodule.IdentifiedObject getIdentifiedObject();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
    */
-  openfmb.commonmodule.StatusValueOrBuilder getStatusValueOrBuilder();
+  openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder();
 
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  java.util.List<openfmb.commonmodule.AnalogStatusGGIO> 
-      getAnalogStatusGGIOList();
+  java.util.List<openfmb.commonmodule.AnalogEventAndStatusGGIO> 
+      getAnalogEventAndStatusGGIOList();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  openfmb.commonmodule.AnalogStatusGGIO getAnalogStatusGGIO(int index);
+  openfmb.commonmodule.AnalogEventAndStatusGGIO getAnalogEventAndStatusGGIO(int index);
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  int getAnalogStatusGGIOCount();
+  int getAnalogEventAndStatusGGIOCount();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  java.util.List<? extends openfmb.commonmodule.AnalogStatusGGIOOrBuilder> 
-      getAnalogStatusGGIOOrBuilderList();
+  java.util.List<? extends openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder> 
+      getAnalogEventAndStatusGGIOOrBuilderList();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.AnalogStatusGGIO analogStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.AnalogEventAndStatusGGIO analogEventAndStatusGGIO = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  openfmb.commonmodule.AnalogStatusGGIOOrBuilder getAnalogStatusGGIOOrBuilder(
+  openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder getAnalogEventAndStatusGGIOOrBuilder(
       int index);
 
   /**
@@ -81,43 +83,43 @@ public interface ResourceStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  java.util.List<openfmb.commonmodule.BooleanStatusGGIO> 
-      getBooleanStatusGGIOList();
+  java.util.List<openfmb.commonmodule.BooleanEventAndStatusGGIO> 
+      getBooleanEventAndStatusGGIOList();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  openfmb.commonmodule.BooleanStatusGGIO getBooleanStatusGGIO(int index);
+  openfmb.commonmodule.BooleanEventAndStatusGGIO getBooleanEventAndStatusGGIO(int index);
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  int getBooleanStatusGGIOCount();
+  int getBooleanEventAndStatusGGIOCount();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  java.util.List<? extends openfmb.commonmodule.BooleanStatusGGIOOrBuilder> 
-      getBooleanStatusGGIOOrBuilderList();
+  java.util.List<? extends openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder> 
+      getBooleanEventAndStatusGGIOOrBuilderList();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.BooleanStatusGGIO booleanStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.BooleanEventAndStatusGGIO booleanEventAndStatusGGIO = 3 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  openfmb.commonmodule.BooleanStatusGGIOOrBuilder getBooleanStatusGGIOOrBuilder(
+  openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder getBooleanEventAndStatusGGIOOrBuilder(
       int index);
 
   /**
@@ -125,43 +127,43 @@ public interface ResourceStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  java.util.List<openfmb.commonmodule.IntegerStatusGGIO> 
-      getIntegerStatusGGIOList();
+  java.util.List<openfmb.commonmodule.IntegerEventAndStatusGGIO> 
+      getIntegerEventAndStatusGGIOList();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  openfmb.commonmodule.IntegerStatusGGIO getIntegerStatusGGIO(int index);
+  openfmb.commonmodule.IntegerEventAndStatusGGIO getIntegerEventAndStatusGGIO(int index);
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  int getIntegerStatusGGIOCount();
+  int getIntegerEventAndStatusGGIOCount();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  java.util.List<? extends openfmb.commonmodule.IntegerStatusGGIOOrBuilder> 
-      getIntegerStatusGGIOOrBuilderList();
+  java.util.List<? extends openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder> 
+      getIntegerEventAndStatusGGIOOrBuilderList();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.IntegerStatusGGIO integerStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.IntegerEventAndStatusGGIO integerEventAndStatusGGIO = 4 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  openfmb.commonmodule.IntegerStatusGGIOOrBuilder getIntegerStatusGGIOOrBuilder(
+  openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder getIntegerEventAndStatusGGIOOrBuilder(
       int index);
 
   /**
@@ -169,42 +171,42 @@ public interface ResourceStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  java.util.List<openfmb.commonmodule.StringStatusGGIO> 
-      getStringStatusGGIOList();
+  java.util.List<openfmb.commonmodule.StringEventAndStatusGGIO> 
+      getStringEventAndStatusGGIOList();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  openfmb.commonmodule.StringStatusGGIO getStringStatusGGIO(int index);
+  openfmb.commonmodule.StringEventAndStatusGGIO getStringEventAndStatusGGIO(int index);
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  int getStringStatusGGIOCount();
+  int getStringEventAndStatusGGIOCount();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  java.util.List<? extends openfmb.commonmodule.StringStatusGGIOOrBuilder> 
-      getStringStatusGGIOOrBuilderList();
+  java.util.List<? extends openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder> 
+      getStringEventAndStatusGGIOOrBuilderList();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>repeated .commonmodule.StringStatusGGIO stringStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
+   * <code>repeated .commonmodule.StringEventAndStatusGGIO stringEventAndStatusGGIO = 5 [(.uml.option_multiplicity_min) = 0];</code>
    */
-  openfmb.commonmodule.StringStatusGGIOOrBuilder getStringStatusGGIOOrBuilder(
+  openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder getStringEventAndStatusGGIOOrBuilder(
       int index);
 }

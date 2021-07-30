@@ -80,6 +80,8 @@ public enum PFSignKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -87,6 +89,10 @@ public enum PFSignKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static PFSignKind forNumber(int value) {
     switch (value) {
       case 0: return PFSignKind_UNDEFINED;
@@ -110,6 +116,10 @@ public enum PFSignKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -118,7 +128,7 @@ public enum PFSignKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(9);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(11);
   }
 
   private static final PFSignKind[] VALUES = values();

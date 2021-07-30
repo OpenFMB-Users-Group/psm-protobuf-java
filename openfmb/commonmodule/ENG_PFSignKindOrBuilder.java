@@ -13,6 +13,7 @@ public interface ENG_PFSignKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.PFSignKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for setVal.
    */
   int getSetValValue();
   /**
@@ -21,6 +22,7 @@ public interface ENG_PFSignKindOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.PFSignKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The setVal.
    */
   openfmb.commonmodule.PFSignKind getSetVal();
 }

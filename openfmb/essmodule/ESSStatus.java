@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.ESSStatus}
  */
-public  final class ESSStatus extends
+public final class ESSStatus extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.ESSStatus)
     ESSStatusOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ESSStatus() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ESSStatus();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -125,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusValue field is set.
    */
+  @java.lang.Override
   public boolean hasStatusValue() {
     return statusValue_ != null;
   }
@@ -135,7 +143,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusValue.
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusValue getStatusValue() {
     return statusValue_ == null ? openfmb.commonmodule.StatusValue.getDefaultInstance() : statusValue_;
   }
@@ -146,6 +156,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.StatusValueOrBuilder getStatusValueOrBuilder() {
     return getStatusValue();
   }
@@ -158,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.EssStatusZBAT essStatusZBAT = 2;</code>
+   * @return Whether the essStatusZBAT field is set.
    */
+  @java.lang.Override
   public boolean hasEssStatusZBAT() {
     return essStatusZBAT_ != null;
   }
@@ -168,7 +181,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.EssStatusZBAT essStatusZBAT = 2;</code>
+   * @return The essStatusZBAT.
    */
+  @java.lang.Override
   public openfmb.essmodule.EssStatusZBAT getEssStatusZBAT() {
     return essStatusZBAT_ == null ? openfmb.essmodule.EssStatusZBAT.getDefaultInstance() : essStatusZBAT_;
   }
@@ -179,6 +194,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.EssStatusZBAT essStatusZBAT = 2;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.EssStatusZBATOrBuilder getEssStatusZBATOrBuilder() {
     return getEssStatusZBAT();
   }
@@ -191,7 +207,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.ESSStatusZGEN essStatusZGEN = 3;</code>
+   * @return Whether the essStatusZGEN field is set.
    */
+  @java.lang.Override
   public boolean hasEssStatusZGEN() {
     return essStatusZGEN_ != null;
   }
@@ -201,7 +219,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.essmodule.ESSStatusZGEN essStatusZGEN = 3;</code>
+   * @return The essStatusZGEN.
    */
+  @java.lang.Override
   public openfmb.essmodule.ESSStatusZGEN getEssStatusZGEN() {
     return essStatusZGEN_ == null ? openfmb.essmodule.ESSStatusZGEN.getDefaultInstance() : essStatusZGEN_;
   }
@@ -212,6 +232,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.essmodule.ESSStatusZGEN essStatusZGEN = 3;</code>
    */
+  @java.lang.Override
   public openfmb.essmodule.ESSStatusZGENOrBuilder getEssStatusZGENOrBuilder() {
     return getEssStatusZGEN();
   }
@@ -604,6 +625,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the statusValue field is set.
      */
     public boolean hasStatusValue() {
       return statusValueBuilder_ != null || statusValue_ != null;
@@ -614,6 +636,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The statusValue.
      */
     public openfmb.commonmodule.StatusValue getStatusValue() {
       if (statusValueBuilder_ == null) {
@@ -757,6 +780,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.EssStatusZBAT essStatusZBAT = 2;</code>
+     * @return Whether the essStatusZBAT field is set.
      */
     public boolean hasEssStatusZBAT() {
       return essStatusZBATBuilder_ != null || essStatusZBAT_ != null;
@@ -767,6 +791,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.EssStatusZBAT essStatusZBAT = 2;</code>
+     * @return The essStatusZBAT.
      */
     public openfmb.essmodule.EssStatusZBAT getEssStatusZBAT() {
       if (essStatusZBATBuilder_ == null) {
@@ -910,6 +935,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.ESSStatusZGEN essStatusZGEN = 3;</code>
+     * @return Whether the essStatusZGEN field is set.
      */
     public boolean hasEssStatusZGEN() {
       return essStatusZGENBuilder_ != null || essStatusZGEN_ != null;
@@ -920,6 +946,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.essmodule.ESSStatusZGEN essStatusZGEN = 3;</code>
+     * @return The essStatusZGEN.
      */
     public openfmb.essmodule.ESSStatusZGEN getEssStatusZGEN() {
       if (essStatusZGENBuilder_ == null) {

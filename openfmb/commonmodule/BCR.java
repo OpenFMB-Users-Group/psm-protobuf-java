@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.BCR}
  */
-public  final class BCR extends
+public final class BCR extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.BCR)
     BCROrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private BCR() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new BCR();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -73,19 +79,6 @@ private static final long serialVersionUID = 0L;
             if (subBuilder != null) {
               subBuilder.mergeFrom(t_);
               t_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            openfmb.commonmodule.Optional_UnitSymbolKind.Builder subBuilder = null;
-            if (units_ != null) {
-              subBuilder = units_.toBuilder();
-            }
-            units_ = input.readMessage(openfmb.commonmodule.Optional_UnitSymbolKind.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(units_);
-              units_ = subBuilder.buildPartial();
             }
 
             break;
@@ -131,7 +124,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>int64 actVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The actVal.
    */
+  @java.lang.Override
   public long getActVal() {
     return actVal_;
   }
@@ -143,8 +138,10 @@ private static final long serialVersionUID = 0L;
    * Quality of the values in 'actVal', 'frVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
+   * @return Whether the q field is set.
    */
+  @java.lang.Override
   public boolean hasQ() {
     return q_ != null;
   }
@@ -153,8 +150,10 @@ private static final long serialVersionUID = 0L;
    * Quality of the values in 'actVal', 'frVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
+   * @return The q.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Quality getQ() {
     return q_ == null ? openfmb.commonmodule.Quality.getDefaultInstance() : q_;
   }
@@ -163,8 +162,9 @@ private static final long serialVersionUID = 0L;
    * Quality of the values in 'actVal', 'frVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.QualityOrBuilder getQOrBuilder() {
     return getQ();
   }
@@ -176,8 +176,10 @@ private static final long serialVersionUID = 0L;
    * Timestamp of the last change of value in 'actVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
+  @java.lang.Override
   public boolean hasT() {
     return t_ != null;
   }
@@ -186,8 +188,10 @@ private static final long serialVersionUID = 0L;
    * Timestamp of the last change of value in 'actVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Timestamp getT() {
     return t_ == null ? openfmb.commonmodule.Timestamp.getDefaultInstance() : t_;
   }
@@ -196,43 +200,11 @@ private static final long serialVersionUID = 0L;
    * Timestamp of the last change of value in 'actVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.TimestampOrBuilder getTOrBuilder() {
     return getT();
-  }
-
-  public static final int UNITS_FIELD_NUMBER = 4;
-  private openfmb.commonmodule.Optional_UnitSymbolKind units_;
-  /**
-   * <pre>
-   * Unit for value in 'pulsQty'.
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-   */
-  public boolean hasUnits() {
-    return units_ != null;
-  }
-  /**
-   * <pre>
-   * Unit for value in 'pulsQty'.
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-   */
-  public openfmb.commonmodule.Optional_UnitSymbolKind getUnits() {
-    return units_ == null ? openfmb.commonmodule.Optional_UnitSymbolKind.getDefaultInstance() : units_;
-  }
-  /**
-   * <pre>
-   * Unit for value in 'pulsQty'.
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-   */
-  public openfmb.commonmodule.Optional_UnitSymbolKindOrBuilder getUnitsOrBuilder() {
-    return getUnits();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -258,9 +230,6 @@ private static final long serialVersionUID = 0L;
     if (t_ != null) {
       output.writeMessage(3, getT());
     }
-    if (units_ != null) {
-      output.writeMessage(4, getUnits());
-    }
     unknownFields.writeTo(output);
   }
 
@@ -281,10 +250,6 @@ private static final long serialVersionUID = 0L;
     if (t_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getT());
-    }
-    if (units_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getUnits());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -313,11 +278,6 @@ private static final long serialVersionUID = 0L;
       if (!getT()
           .equals(other.getT())) return false;
     }
-    if (hasUnits() != other.hasUnits()) return false;
-    if (hasUnits()) {
-      if (!getUnits()
-          .equals(other.getUnits())) return false;
-    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -339,10 +299,6 @@ private static final long serialVersionUID = 0L;
     if (hasT()) {
       hash = (37 * hash) + T_FIELD_NUMBER;
       hash = (53 * hash) + getT().hashCode();
-    }
-    if (hasUnits()) {
-      hash = (37 * hash) + UNITS_FIELD_NUMBER;
-      hash = (53 * hash) + getUnits().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -495,12 +451,6 @@ private static final long serialVersionUID = 0L;
         t_ = null;
         tBuilder_ = null;
       }
-      if (unitsBuilder_ == null) {
-        units_ = null;
-      } else {
-        units_ = null;
-        unitsBuilder_ = null;
-      }
       return this;
     }
 
@@ -537,11 +487,6 @@ private static final long serialVersionUID = 0L;
         result.t_ = t_;
       } else {
         result.t_ = tBuilder_.build();
-      }
-      if (unitsBuilder_ == null) {
-        result.units_ = units_;
-      } else {
-        result.units_ = unitsBuilder_.build();
       }
       onBuilt();
       return result;
@@ -600,9 +545,6 @@ private static final long serialVersionUID = 0L;
       if (other.hasT()) {
         mergeT(other.getT());
       }
-      if (other.hasUnits()) {
-        mergeUnits(other.getUnits());
-      }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
       return this;
@@ -640,7 +582,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>int64 actVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The actVal.
      */
+    @java.lang.Override
     public long getActVal() {
       return actVal_;
     }
@@ -651,6 +595,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>int64 actVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The actVal to set.
+     * @return This builder for chaining.
      */
     public Builder setActVal(long value) {
       
@@ -665,6 +611,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>int64 actVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearActVal() {
       
@@ -681,7 +628,8 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'actVal', 'frVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
+     * @return Whether the q field is set.
      */
     public boolean hasQ() {
       return qBuilder_ != null || q_ != null;
@@ -691,7 +639,8 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'actVal', 'frVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
+     * @return The q.
      */
     public openfmb.commonmodule.Quality getQ() {
       if (qBuilder_ == null) {
@@ -705,7 +654,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'actVal', 'frVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public Builder setQ(openfmb.commonmodule.Quality value) {
       if (qBuilder_ == null) {
@@ -725,7 +674,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'actVal', 'frVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public Builder setQ(
         openfmb.commonmodule.Quality.Builder builderForValue) {
@@ -743,7 +692,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'actVal', 'frVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public Builder mergeQ(openfmb.commonmodule.Quality value) {
       if (qBuilder_ == null) {
@@ -765,7 +714,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'actVal', 'frVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public Builder clearQ() {
       if (qBuilder_ == null) {
@@ -783,7 +732,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'actVal', 'frVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public openfmb.commonmodule.Quality.Builder getQBuilder() {
       
@@ -795,7 +744,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'actVal', 'frVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     public openfmb.commonmodule.QualityOrBuilder getQOrBuilder() {
       if (qBuilder_ != null) {
@@ -810,7 +759,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the values in 'actVal', 'frVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.Quality, openfmb.commonmodule.Quality.Builder, openfmb.commonmodule.QualityOrBuilder> 
@@ -834,7 +783,8 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of value in 'actVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
+     * @return Whether the t field is set.
      */
     public boolean hasT() {
       return tBuilder_ != null || t_ != null;
@@ -844,7 +794,8 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of value in 'actVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
+     * @return The t.
      */
     public openfmb.commonmodule.Timestamp getT() {
       if (tBuilder_ == null) {
@@ -858,7 +809,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of value in 'actVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder setT(openfmb.commonmodule.Timestamp value) {
       if (tBuilder_ == null) {
@@ -878,7 +829,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of value in 'actVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder setT(
         openfmb.commonmodule.Timestamp.Builder builderForValue) {
@@ -896,7 +847,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of value in 'actVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder mergeT(openfmb.commonmodule.Timestamp value) {
       if (tBuilder_ == null) {
@@ -918,7 +869,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of value in 'actVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder clearT() {
       if (tBuilder_ == null) {
@@ -936,7 +887,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of value in 'actVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public openfmb.commonmodule.Timestamp.Builder getTBuilder() {
       
@@ -948,7 +899,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of value in 'actVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public openfmb.commonmodule.TimestampOrBuilder getTOrBuilder() {
       if (tBuilder_ != null) {
@@ -963,7 +914,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of value in 'actVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.Timestamp, openfmb.commonmodule.Timestamp.Builder, openfmb.commonmodule.TimestampOrBuilder> 
@@ -977,159 +928,6 @@ private static final long serialVersionUID = 0L;
         t_ = null;
       }
       return tBuilder_;
-    }
-
-    private openfmb.commonmodule.Optional_UnitSymbolKind units_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.Optional_UnitSymbolKind, openfmb.commonmodule.Optional_UnitSymbolKind.Builder, openfmb.commonmodule.Optional_UnitSymbolKindOrBuilder> unitsBuilder_;
-    /**
-     * <pre>
-     * Unit for value in 'pulsQty'.
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-     */
-    public boolean hasUnits() {
-      return unitsBuilder_ != null || units_ != null;
-    }
-    /**
-     * <pre>
-     * Unit for value in 'pulsQty'.
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-     */
-    public openfmb.commonmodule.Optional_UnitSymbolKind getUnits() {
-      if (unitsBuilder_ == null) {
-        return units_ == null ? openfmb.commonmodule.Optional_UnitSymbolKind.getDefaultInstance() : units_;
-      } else {
-        return unitsBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Unit for value in 'pulsQty'.
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-     */
-    public Builder setUnits(openfmb.commonmodule.Optional_UnitSymbolKind value) {
-      if (unitsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        units_ = value;
-        onChanged();
-      } else {
-        unitsBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Unit for value in 'pulsQty'.
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-     */
-    public Builder setUnits(
-        openfmb.commonmodule.Optional_UnitSymbolKind.Builder builderForValue) {
-      if (unitsBuilder_ == null) {
-        units_ = builderForValue.build();
-        onChanged();
-      } else {
-        unitsBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Unit for value in 'pulsQty'.
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-     */
-    public Builder mergeUnits(openfmb.commonmodule.Optional_UnitSymbolKind value) {
-      if (unitsBuilder_ == null) {
-        if (units_ != null) {
-          units_ =
-            openfmb.commonmodule.Optional_UnitSymbolKind.newBuilder(units_).mergeFrom(value).buildPartial();
-        } else {
-          units_ = value;
-        }
-        onChanged();
-      } else {
-        unitsBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Unit for value in 'pulsQty'.
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-     */
-    public Builder clearUnits() {
-      if (unitsBuilder_ == null) {
-        units_ = null;
-        onChanged();
-      } else {
-        units_ = null;
-        unitsBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Unit for value in 'pulsQty'.
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-     */
-    public openfmb.commonmodule.Optional_UnitSymbolKind.Builder getUnitsBuilder() {
-      
-      onChanged();
-      return getUnitsFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Unit for value in 'pulsQty'.
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-     */
-    public openfmb.commonmodule.Optional_UnitSymbolKindOrBuilder getUnitsOrBuilder() {
-      if (unitsBuilder_ != null) {
-        return unitsBuilder_.getMessageOrBuilder();
-      } else {
-        return units_ == null ?
-            openfmb.commonmodule.Optional_UnitSymbolKind.getDefaultInstance() : units_;
-      }
-    }
-    /**
-     * <pre>
-     * Unit for value in 'pulsQty'.
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_UnitSymbolKind units = 4;</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.Optional_UnitSymbolKind, openfmb.commonmodule.Optional_UnitSymbolKind.Builder, openfmb.commonmodule.Optional_UnitSymbolKindOrBuilder> 
-        getUnitsFieldBuilder() {
-      if (unitsBuilder_ == null) {
-        unitsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.Optional_UnitSymbolKind, openfmb.commonmodule.Optional_UnitSymbolKind.Builder, openfmb.commonmodule.Optional_UnitSymbolKindOrBuilder>(
-                getUnits(),
-                getParentForChildren(),
-                isClean());
-        units_ = null;
-      }
-      return unitsBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

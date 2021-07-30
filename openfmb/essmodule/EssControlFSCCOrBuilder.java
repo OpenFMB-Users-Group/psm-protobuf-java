@@ -13,6 +13,7 @@ public interface EssControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlFSCC field is set.
    */
   boolean hasControlFSCC();
   /**
@@ -21,6 +22,7 @@ public interface EssControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlFSCC.
    */
   openfmb.commonmodule.ControlFSCC getControlFSCC();
   /**
@@ -38,6 +40,7 @@ public interface EssControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSControlScheduleFSCH essControlScheduleFSCH = 2;</code>
+   * @return Whether the essControlScheduleFSCH field is set.
    */
   boolean hasEssControlScheduleFSCH();
   /**
@@ -46,6 +49,7 @@ public interface EssControlFSCCOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSControlScheduleFSCH essControlScheduleFSCH = 2;</code>
+   * @return The essControlScheduleFSCH.
    */
   openfmb.essmodule.ESSControlScheduleFSCH getEssControlScheduleFSCH();
   /**

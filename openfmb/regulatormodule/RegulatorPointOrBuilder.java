@@ -13,6 +13,7 @@ public interface RegulatorPointOrBuilder extends
    * </pre>
    *
    * <code>.regulatormodule.RegulatorControlATCC control = 1;</code>
+   * @return Whether the control field is set.
    */
   boolean hasControl();
   /**
@@ -21,6 +22,7 @@ public interface RegulatorPointOrBuilder extends
    * </pre>
    *
    * <code>.regulatormodule.RegulatorControlATCC control = 1;</code>
+   * @return The control.
    */
   openfmb.regulatormodule.RegulatorControlATCC getControl();
   /**
@@ -34,160 +36,11 @@ public interface RegulatorPointOrBuilder extends
 
   /**
    * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-   */
-  boolean hasPctVDroop();
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-   */
-  com.google.protobuf.FloatValue getPctVDroop();
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-   */
-  com.google.protobuf.FloatValueOrBuilder getPctVDroopOrBuilder();
-
-  /**
-   * <pre>
-   * Ramp rates
-   * </pre>
-   *
-   * <code>.commonmodule.RampRate rampRates = 3;</code>
-   */
-  boolean hasRampRates();
-  /**
-   * <pre>
-   * Ramp rates
-   * </pre>
-   *
-   * <code>.commonmodule.RampRate rampRates = 3;</code>
-   */
-  openfmb.commonmodule.RampRate getRampRates();
-  /**
-   * <pre>
-   * Ramp rates
-   * </pre>
-   *
-   * <code>.commonmodule.RampRate rampRates = 3;</code>
-   */
-  openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder();
-
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-   */
-  boolean hasReactivePwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-   */
-  openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-   */
-  openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
-
-  /**
-   * <pre>
-   * Reset device
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reset = 5;</code>
-   */
-  boolean hasReset();
-  /**
-   * <pre>
-   * Reset device
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reset = 5;</code>
-   */
-  openfmb.commonmodule.ControlDPC getReset();
-  /**
-   * <pre>
-   * Reset device
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reset = 5;</code>
-   */
-  openfmb.commonmodule.ControlDPCOrBuilder getResetOrBuilder();
-
-  /**
-   * <pre>
-   * State
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_StateKind state = 6;</code>
-   */
-  boolean hasState();
-  /**
-   * <pre>
-   * State
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_StateKind state = 6;</code>
-   */
-  openfmb.commonmodule.Optional_StateKind getState();
-  /**
-   * <pre>
-   * State
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_StateKind state = 6;</code>
-   */
-  openfmb.commonmodule.Optional_StateKindOrBuilder getStateOrBuilder();
-
-  /**
-   * <pre>
-   * Enable voltage set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-   */
-  boolean hasVoltageSetPointEnabled();
-  /**
-   * <pre>
-   * Enable voltage set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-   */
-  openfmb.commonmodule.ControlDPC getVoltageSetPointEnabled();
-  /**
-   * <pre>
-   * Enable voltage set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-   */
-  openfmb.commonmodule.ControlDPCOrBuilder getVoltageSetPointEnabledOrBuilder();
-
-  /**
-   * <pre>
    * Start time
    * </pre>
    *
    * <code>.commonmodule.Timestamp startTime = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the startTime field is set.
    */
   boolean hasStartTime();
   /**
@@ -196,6 +49,7 @@ public interface RegulatorPointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.Timestamp startTime = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The startTime.
    */
   openfmb.commonmodule.Timestamp getStartTime();
   /**

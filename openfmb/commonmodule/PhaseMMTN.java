@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.PhaseMMTN}
  */
-public  final class PhaseMMTN extends
+public final class PhaseMMTN extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.PhaseMMTN)
     PhaseMMTNOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private PhaseMMTN() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new PhaseMMTN();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -164,7 +170,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsA = 1;</code>
+   * @return Whether the phsA field is set.
    */
+  @java.lang.Override
   public boolean hasPhsA() {
     return phsA_ != null;
   }
@@ -174,7 +182,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsA = 1;</code>
+   * @return The phsA.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTN getPhsA() {
     return phsA_ == null ? openfmb.commonmodule.ReadingMMTN.getDefaultInstance() : phsA_;
   }
@@ -185,6 +195,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMMTN phsA = 1;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTNOrBuilder getPhsAOrBuilder() {
     return getPhsA();
   }
@@ -197,7 +208,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsAB = 2;</code>
+   * @return Whether the phsAB field is set.
    */
+  @java.lang.Override
   public boolean hasPhsAB() {
     return phsAB_ != null;
   }
@@ -207,7 +220,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsAB = 2;</code>
+   * @return The phsAB.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTN getPhsAB() {
     return phsAB_ == null ? openfmb.commonmodule.ReadingMMTN.getDefaultInstance() : phsAB_;
   }
@@ -218,6 +233,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMMTN phsAB = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTNOrBuilder getPhsABOrBuilder() {
     return getPhsAB();
   }
@@ -230,7 +246,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsB = 3;</code>
+   * @return Whether the phsB field is set.
    */
+  @java.lang.Override
   public boolean hasPhsB() {
     return phsB_ != null;
   }
@@ -240,7 +258,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsB = 3;</code>
+   * @return The phsB.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTN getPhsB() {
     return phsB_ == null ? openfmb.commonmodule.ReadingMMTN.getDefaultInstance() : phsB_;
   }
@@ -251,6 +271,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMMTN phsB = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTNOrBuilder getPhsBOrBuilder() {
     return getPhsB();
   }
@@ -263,7 +284,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsBC = 4;</code>
+   * @return Whether the phsBC field is set.
    */
+  @java.lang.Override
   public boolean hasPhsBC() {
     return phsBC_ != null;
   }
@@ -273,7 +296,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsBC = 4;</code>
+   * @return The phsBC.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTN getPhsBC() {
     return phsBC_ == null ? openfmb.commonmodule.ReadingMMTN.getDefaultInstance() : phsBC_;
   }
@@ -284,6 +309,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMMTN phsBC = 4;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTNOrBuilder getPhsBCOrBuilder() {
     return getPhsBC();
   }
@@ -296,7 +322,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsC = 5;</code>
+   * @return Whether the phsC field is set.
    */
+  @java.lang.Override
   public boolean hasPhsC() {
     return phsC_ != null;
   }
@@ -306,7 +334,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsC = 5;</code>
+   * @return The phsC.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTN getPhsC() {
     return phsC_ == null ? openfmb.commonmodule.ReadingMMTN.getDefaultInstance() : phsC_;
   }
@@ -317,6 +347,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMMTN phsC = 5;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTNOrBuilder getPhsCOrBuilder() {
     return getPhsC();
   }
@@ -329,7 +360,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsCA = 6;</code>
+   * @return Whether the phsCA field is set.
    */
+  @java.lang.Override
   public boolean hasPhsCA() {
     return phsCA_ != null;
   }
@@ -339,7 +372,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ReadingMMTN phsCA = 6;</code>
+   * @return The phsCA.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTN getPhsCA() {
     return phsCA_ == null ? openfmb.commonmodule.ReadingMMTN.getDefaultInstance() : phsCA_;
   }
@@ -350,6 +385,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ReadingMMTN phsCA = 6;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ReadingMMTNOrBuilder getPhsCAOrBuilder() {
     return getPhsCA();
   }
@@ -832,6 +868,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsA = 1;</code>
+     * @return Whether the phsA field is set.
      */
     public boolean hasPhsA() {
       return phsABuilder_ != null || phsA_ != null;
@@ -842,6 +879,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsA = 1;</code>
+     * @return The phsA.
      */
     public openfmb.commonmodule.ReadingMMTN getPhsA() {
       if (phsABuilder_ == null) {
@@ -985,6 +1023,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsAB = 2;</code>
+     * @return Whether the phsAB field is set.
      */
     public boolean hasPhsAB() {
       return phsABBuilder_ != null || phsAB_ != null;
@@ -995,6 +1034,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsAB = 2;</code>
+     * @return The phsAB.
      */
     public openfmb.commonmodule.ReadingMMTN getPhsAB() {
       if (phsABBuilder_ == null) {
@@ -1138,6 +1178,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsB = 3;</code>
+     * @return Whether the phsB field is set.
      */
     public boolean hasPhsB() {
       return phsBBuilder_ != null || phsB_ != null;
@@ -1148,6 +1189,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsB = 3;</code>
+     * @return The phsB.
      */
     public openfmb.commonmodule.ReadingMMTN getPhsB() {
       if (phsBBuilder_ == null) {
@@ -1291,6 +1333,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsBC = 4;</code>
+     * @return Whether the phsBC field is set.
      */
     public boolean hasPhsBC() {
       return phsBCBuilder_ != null || phsBC_ != null;
@@ -1301,6 +1344,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsBC = 4;</code>
+     * @return The phsBC.
      */
     public openfmb.commonmodule.ReadingMMTN getPhsBC() {
       if (phsBCBuilder_ == null) {
@@ -1444,6 +1488,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsC = 5;</code>
+     * @return Whether the phsC field is set.
      */
     public boolean hasPhsC() {
       return phsCBuilder_ != null || phsC_ != null;
@@ -1454,6 +1499,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsC = 5;</code>
+     * @return The phsC.
      */
     public openfmb.commonmodule.ReadingMMTN getPhsC() {
       if (phsCBuilder_ == null) {
@@ -1597,6 +1643,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsCA = 6;</code>
+     * @return Whether the phsCA field is set.
      */
     public boolean hasPhsCA() {
       return phsCABuilder_ != null || phsCA_ != null;
@@ -1607,6 +1654,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ReadingMMTN phsCA = 6;</code>
+     * @return The phsCA.
      */
     public openfmb.commonmodule.ReadingMMTN getPhsCA() {
       if (phsCABuilder_ == null) {

@@ -14,6 +14,7 @@ public interface TimeQualityOrBuilder extends
    * </pre>
    *
    * <code>bool clockFailure = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The clockFailure.
    */
   boolean getClockFailure();
 
@@ -23,6 +24,7 @@ public interface TimeQualityOrBuilder extends
    * </pre>
    *
    * <code>bool clockNotSynchronized = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The clockNotSynchronized.
    */
   boolean getClockNotSynchronized();
 
@@ -36,6 +38,7 @@ public interface TimeQualityOrBuilder extends
    * </pre>
    *
    * <code>bool leapSecondsKnown = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The leapSecondsKnown.
    */
   boolean getLeapSecondsKnown();
 
@@ -45,6 +48,7 @@ public interface TimeQualityOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.TimeAccuracyKind timeAccuracy = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for timeAccuracy.
    */
   int getTimeAccuracyValue();
   /**
@@ -53,6 +57,7 @@ public interface TimeQualityOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.TimeAccuracyKind timeAccuracy = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The timeAccuracy.
    */
   openfmb.commonmodule.TimeAccuracyKind getTimeAccuracy();
 }

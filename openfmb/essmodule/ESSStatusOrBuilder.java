@@ -13,6 +13,7 @@ public interface ESSStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusValue field is set.
    */
   boolean hasStatusValue();
   /**
@@ -21,6 +22,7 @@ public interface ESSStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusValue.
    */
   openfmb.commonmodule.StatusValue getStatusValue();
   /**
@@ -38,6 +40,7 @@ public interface ESSStatusOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.EssStatusZBAT essStatusZBAT = 2;</code>
+   * @return Whether the essStatusZBAT field is set.
    */
   boolean hasEssStatusZBAT();
   /**
@@ -46,6 +49,7 @@ public interface ESSStatusOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.EssStatusZBAT essStatusZBAT = 2;</code>
+   * @return The essStatusZBAT.
    */
   openfmb.essmodule.EssStatusZBAT getEssStatusZBAT();
   /**
@@ -63,6 +67,7 @@ public interface ESSStatusOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSStatusZGEN essStatusZGEN = 3;</code>
+   * @return Whether the essStatusZGEN field is set.
    */
   boolean hasEssStatusZGEN();
   /**
@@ -71,6 +76,7 @@ public interface ESSStatusOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSStatusZGEN essStatusZGEN = 3;</code>
+   * @return The essStatusZGEN.
    */
   openfmb.essmodule.ESSStatusZGEN getEssStatusZGEN();
   /**

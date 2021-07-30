@@ -13,6 +13,7 @@ public interface ESSEventZGENOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSEventAndStatusZGEN eSSEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eSSEventAndStatusZGEN field is set.
    */
   boolean hasESSEventAndStatusZGEN();
   /**
@@ -21,6 +22,7 @@ public interface ESSEventZGENOrBuilder extends
    * </pre>
    *
    * <code>.essmodule.ESSEventAndStatusZGEN eSSEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eSSEventAndStatusZGEN.
    */
   openfmb.essmodule.ESSEventAndStatusZGEN getESSEventAndStatusZGEN();
   /**

@@ -50,6 +50,31 @@ public final class Generationmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_generationmodule_GenerationControlProfile_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_generationmodule_DroopParameter_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_generationmodule_DroopParameter_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_generationmodule_RealPowerControl_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_generationmodule_RealPowerControl_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_generationmodule_ReactivePowerControl_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_generationmodule_ReactivePowerControl_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_generationmodule_GenerationDiscreteControl_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_generationmodule_GenerationDiscreteControl_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_generationmodule_GenerationDiscreteControlProfile_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_generationmodule_GenerationDiscreteControlProfile_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_generationmodule_GenerationReading_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -113,21 +138,21 @@ public final class Generationmodule {
       "rotobuf/wrappers.proto\032\037commonmodule/com" +
       "monmodule.proto\"\312\005\n\017GenerationPoint\0223\n\021b" +
       "lackStartEnabled\030\001 \001(\0132\030.commonmodule.Co" +
-      "ntrolDPC\022:\n\030frequencySetPointEnabled\030\002 \001" +
-      "(\0132\030.commonmodule.ControlDPC\022/\n\npctHzDro" +
+      "ntrolSPC\022:\n\030frequencySetPointEnabled\030\002 \001" +
+      "(\0132\030.commonmodule.ControlSPC\022/\n\npctHzDro" +
       "op\030\003 \001(\0132\033.google.protobuf.FloatValue\022.\n" +
       "\tpctVDroop\030\004 \001(\0132\033.google.protobuf.Float" +
       "Value\022)\n\trampRates\030\005 \001(\0132\026.commonmodule." +
       "RampRate\022<\n\032reactivePwrSetPointEnabled\030\006" +
-      " \001(\0132\030.commonmodule.ControlDPC\0228\n\026realPw" +
+      " \001(\0132\030.commonmodule.ControlSPC\0228\n\026realPw" +
       "rSetPointEnabled\030\007 \001(\0132\030.commonmodule.Co" +
-      "ntrolDPC\022\'\n\005reset\030\010 \001(\0132\030.commonmodule.C" +
-      "ontrolDPC\022/\n\005state\030\t \001(\0132 .commonmodule." +
+      "ntrolSPC\022\'\n\005reset\030\010 \001(\0132\030.commonmodule.C" +
+      "ontrolSPC\022/\n\005state\030\t \001(\0132 .commonmodule." +
       "Optional_StateKind\0220\n\016syncBackToGrid\030\n \001" +
-      "(\0132\030.commonmodule.ControlDPC\022?\n\035transToI" +
+      "(\0132\030.commonmodule.ControlSPC\022?\n\035transToI" +
       "slndOnGridLossEnabled\030\013 \001(\0132\030.commonmodu" +
-      "le.ControlDPC\0228\n\026voltageSetPointEnabled\030" +
-      "\014 \001(\0132\030.commonmodule.ControlDPC\022;\n\tstart" +
+      "le.ControlSPC\0228\n\026voltageSetPointEnabled\030" +
+      "\014 \001(\0132\030.commonmodule.ControlSPC\022;\n\tstart" +
       "Time\030\r \001(\0132\036.commonmodule.ControlTimesta" +
       "mpB\010\210\265\030\001\220\265\030\001\"L\n\rGenerationCSG\022;\n\006crvPts\030" +
       "\001 \003(\0132!.generationmodule.GenerationPoint" +
@@ -137,109 +162,127 @@ public final class Generationmodule {
       "ntrolFSCC\0224\n\013controlFSCC\030\001 \001(\0132\031.commonm" +
       "odule.ControlFSCCB\004\200\265\030\001\022V\n\035GenerationCon" +
       "trolScheduleFSCH\030\002 \001(\0132/.generationmodul" +
-      "e.GenerationControlScheduleFSCH\"\313\001\n\021Gene" +
+      "e.GenerationControlScheduleFSCH\"\301\001\n\021Gene" +
       "rationControl\0226\n\014controlValue\030\001 \001(\0132\032.co" +
       "mmonmodule.ControlValueB\004\200\265\030\001\022,\n\005check\030\002" +
-      " \001(\0132\035.commonmodule.CheckConditions\022P\n\025g" +
+      " \001(\0132\035.commonmodule.CheckConditions\022F\n\025g" +
       "enerationControlFSCC\030\003 \001(\0132\'.generationm" +
-      "odule.GenerationControlFSCCB\010\210\265\030\001\220\265\030\001\"\210\001" +
-      "\n\016GeneratingUnit\022D\n\023conductingEquipment\030" +
-      "\001 \001(\0132!.commonmodule.ConductingEquipment" +
-      "B\004\200\265\030\001\0220\n\rmaxOperatingP\030\002 \001(\0132\031.commonmo" +
-      "dule.ActivePower\"\234\002\n\030GenerationControlPr" +
-      "ofile\022B\n\022controlMessageInfo\030\001 \001(\0132 .comm" +
-      "onmodule.ControlMessageInfoB\004\200\265\030\001\022B\n\016gen" +
-      "eratingUnit\030\002 \001(\0132 .generationmodule.Gen" +
-      "eratingUnitB\010\210\265\030\001\220\265\030\001\022H\n\021generationContr" +
-      "ol\030\003 \001(\0132#.generationmodule.GenerationCo" +
-      "ntrolB\010\210\265\030\001\220\265\030\001\022(\n\003ied\030\004 \001(\0132\021.commonmod" +
-      "ule.IEDB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\203\002\n\021GenerationRe" +
+      "odule.GenerationControlFSCC\"\210\001\n\016Generati" +
+      "ngUnit\022D\n\023conductingEquipment\030\001 \001(\0132!.co" +
+      "mmonmodule.ConductingEquipmentB\004\200\265\030\001\0220\n\r" +
+      "maxOperatingP\030\002 \001(\0132\031.commonmodule.Activ" +
+      "ePower\"\362\001\n\030GenerationControlProfile\022B\n\022c" +
+      "ontrolMessageInfo\030\001 \001(\0132 .commonmodule.C" +
+      "ontrolMessageInfoB\004\200\265\030\001\022B\n\016generatingUni" +
+      "t\030\002 \001(\0132 .generationmodule.GeneratingUni" +
+      "tB\010\210\265\030\001\220\265\030\001\022H\n\021generationControl\030\003 \001(\0132#" +
+      ".generationmodule.GenerationControlB\010\210\265\030" +
+      "\001\220\265\030\001:\004\300\363\030\001\"q\n\016DroopParameter\022*\n\005slope\030\001" +
+      " \001(\0132\033.google.protobuf.FloatValue\0223\n\016unl" +
+      "oadedOffset\030\002 \001(\0132\033.google.protobuf.Floa" +
+      "tValue\"\210\002\n\020RealPowerControl\0227\n\rdroopSetp" +
+      "oint\030\001 \001(\0132 .generationmodule.DroopParam" +
+      "eter\0228\n\023isochronousSetpoint\030\002 \001(\0132\033.goog" +
+      "le.protobuf.FloatValue\022I\n\024realPowerContr" +
+      "olMode\030\003 \001(\0132+.commonmodule.Optional_Rea" +
+      "lPowerControlKind\0226\n\021realPowerSetpoint\030\004" +
+      " \001(\0132\033.google.protobuf.FloatValue\"\316\002\n\024Re" +
+      "activePowerControl\0227\n\rdroopSetpoint\030\001 \001(" +
+      "\0132 .generationmodule.DroopParameter\0228\n\023p" +
+      "owerFactorSetpoint\030\002 \001(\0132\033.google.protob" +
+      "uf.FloatValue\022Q\n\030reactivePowerControlMod" +
+      "e\030\003 \001(\0132/.commonmodule.Optional_Reactive" +
+      "PowerControlKind\022:\n\025reactivePowerSetpoin" +
+      "t\030\004 \001(\0132\033.google.protobuf.FloatValue\0224\n\017" +
+      "voltageSetpoint\030\005 \001(\0132\033.google.protobuf." +
+      "FloatValue\"\205\002\n\031GenerationDiscreteControl" +
+      "\0226\n\014controlValue\030\001 \001(\0132\032.commonmodule.Co" +
+      "ntrolValueB\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.common" +
+      "module.CheckConditions\022D\n\024ReactivePowerC" +
+      "ontrol\030\003 \001(\0132&.generationmodule.Reactive" +
+      "PowerControl\022<\n\020RealPowerControl\030\004 \001(\0132\"" +
+      ".generationmodule.RealPowerControl\"\212\002\n G" +
+      "enerationDiscreteControlProfile\022B\n\022contr" +
+      "olMessageInfo\030\001 \001(\0132 .commonmodule.Contr" +
+      "olMessageInfoB\004\200\265\030\001\022B\n\016generatingUnit\030\002 " +
+      "\001(\0132 .generationmodule.GeneratingUnitB\010\210" +
+      "\265\030\001\220\265\030\001\022X\n\031generationDiscreteControl\030\003 \001" +
+      "(\0132+.generationmodule.GenerationDiscrete" +
+      "ControlB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\203\002\n\021GenerationRe" +
       "ading\022b\n\"conductingEquipmentTerminalRead" +
       "ing\030\001 \001(\01320.commonmodule.ConductingEquip" +
       "mentTerminalReadingB\004\200\265\030\001\022*\n\tphaseMMTN\030\002" +
       " \001(\0132\027.commonmodule.PhaseMMTN\022.\n\013reading" +
       "MMTR\030\003 \001(\0132\031.commonmodule.ReadingMMTR\022.\n" +
       "\013readingMMXU\030\004 \001(\0132\031.commonmodule.Readin" +
-      "gMMXU\"\234\002\n\030GenerationReadingProfile\022B\n\022re" +
+      "gMMXU\"\362\001\n\030GenerationReadingProfile\022B\n\022re" +
       "adingMessageInfo\030\001 \001(\0132 .commonmodule.Re" +
       "adingMessageInfoB\004\200\265\030\001\022B\n\016generatingUnit" +
       "\030\002 \001(\0132 .generationmodule.GeneratingUnit" +
       "B\010\210\265\030\001\220\265\030\001\022H\n\021generationReading\030\003 \001(\0132#." +
       "generationmodule.GenerationReadingB\010\210\265\030\001" +
-      "\220\265\030\001\022(\n\003ied\030\004 \001(\0132\021.commonmodule.IEDB\010\210\265" +
-      "\030\001\220\265\030\001:\004\300\363\030\001\"\352\004\n\025GenerationPointStatus\0223" +
-      "\n\021blackStartEnabled\030\001 \001(\0132\030.commonmodule" +
-      ".ControlDPC\022:\n\030frequencySetPointEnabled\030" +
-      "\002 \001(\0132\030.commonmodule.ControlDPC\022/\n\npctHz" +
-      "Droop\030\003 \001(\0132\033.google.protobuf.FloatValue" +
-      "\022.\n\tpctVDroop\030\004 \001(\0132\033.google.protobuf.Fl" +
-      "oatValue\022)\n\trampRates\030\005 \001(\0132\026.commonmodu" +
-      "le.RampRate\022<\n\032reactivePwrSetPointEnable" +
-      "d\030\006 \001(\0132\030.commonmodule.ControlDPC\0228\n\026rea" +
-      "lPwrSetPointEnabled\030\007 \001(\0132\030.commonmodule" +
-      ".ControlDPC\022/\n\005state\030\010 \001(\0132 .commonmodul" +
-      "e.Optional_StateKind\0220\n\016syncBackToGrid\030\t" +
-      " \001(\0132\030.commonmodule.ControlDPC\022?\n\035transT" +
-      "oIslndOnGridLossEnabled\030\n \001(\0132\030.commonmo" +
-      "dule.ControlDPC\0228\n\026voltageSetPointEnable" +
-      "d\030\013 \001(\0132\030.commonmodule.ControlDPC\"\353\002\n\034Ge" +
-      "nerationEventAndStatusZGEN\022V\n\034logicalNod" +
-      "eForEventAndStatus\030\001 \001(\0132*.commonmodule." +
-      "LogicalNodeForEventAndStatusB\004\200\265\030\001\022)\n\010Au" +
-      "xPwrSt\030\002 \001(\0132\027.commonmodule.StatusSPS\0226\n" +
-      "\013DynamicTest\030\003 \001(\0132!.commonmodule.ENS_Dy" +
-      "namicTestKind\022(\n\007EmgStop\030\004 \001(\0132\027.commonm" +
-      "odule.StatusSPS\022(\n\007GnSynSt\030\005 \001(\0132\027.commo" +
-      "nmodule.StatusSPS\022<\n\013PointStatus\030\006 \001(\0132\'" +
-      ".generationmodule.GenerationPointStatus\"" +
-      "q\n\023GenerationEventZGEN\022Z\n\034generationEven" +
-      "tAndStatusZGEN\030\001 \001(\0132..generationmodule." +
-      "GenerationEventAndStatusZGENB\004\200\265\030\001\"\223\001\n\017G" +
-      "enerationEvent\0222\n\neventValue\030\001 \001(\0132\030.com" +
-      "monmodule.EventValueB\004\200\265\030\001\022L\n\023generation" +
-      "EventZGEN\030\002 \001(\0132%.generationmodule.Gener" +
-      "ationEventZGENB\010\210\265\030\001\220\265\030\001\"\222\002\n\026GenerationE" +
-      "ventProfile\022>\n\020eventMessageInfo\030\001 \001(\0132\036." +
-      "commonmodule.EventMessageInfoB\004\200\265\030\001\022B\n\016g" +
+      "\220\265\030\001:\004\300\363\030\001\"\343\004\n\025GenerationPointStatus\0222\n\021" +
+      "blackStartEnabled\030\001 \001(\0132\027.commonmodule.S" +
+      "tatusSPS\0229\n\030frequencySetPointEnabled\030\002 \001" +
+      "(\0132\027.commonmodule.StatusSPS\022/\n\npctHzDroo" +
+      "p\030\003 \001(\0132\033.google.protobuf.FloatValue\022.\n\t" +
+      "pctVDroop\030\004 \001(\0132\033.google.protobuf.FloatV" +
+      "alue\022)\n\trampRates\030\005 \001(\0132\026.commonmodule.R" +
+      "ampRate\022;\n\032reactivePwrSetPointEnabled\030\006 " +
+      "\001(\0132\027.commonmodule.StatusSPS\0227\n\026realPwrS" +
+      "etPointEnabled\030\007 \001(\0132\027.commonmodule.Stat" +
+      "usSPS\022/\n\005state\030\010 \001(\0132 .commonmodule.Opti" +
+      "onal_StateKind\022/\n\016syncBackToGrid\030\t \001(\0132\027" +
+      ".commonmodule.StatusSPS\022>\n\035transToIslndO" +
+      "nGridLossEnabled\030\n \001(\0132\027.commonmodule.St" +
+      "atusSPS\0227\n\026voltageSetPointEnabled\030\013 \001(\0132" +
+      "\027.commonmodule.StatusSPS\"\353\002\n\034GenerationE" +
+      "ventAndStatusZGEN\022V\n\034logicalNodeForEvent" +
+      "AndStatus\030\001 \001(\0132*.commonmodule.LogicalNo" +
+      "deForEventAndStatusB\004\200\265\030\001\022)\n\010AuxPwrSt\030\002 " +
+      "\001(\0132\027.commonmodule.StatusSPS\0226\n\013DynamicT" +
+      "est\030\003 \001(\0132!.commonmodule.ENS_DynamicTest" +
+      "Kind\022(\n\007EmgStop\030\004 \001(\0132\027.commonmodule.Sta" +
+      "tusSPS\022(\n\007GnSynSt\030\005 \001(\0132\027.commonmodule.S" +
+      "tatusSPS\022<\n\013PointStatus\030\006 \001(\0132\'.generati" +
+      "onmodule.GenerationPointStatus\"q\n\023Genera" +
+      "tionEventZGEN\022Z\n\034generationEventAndStatu" +
+      "sZGEN\030\001 \001(\0132..generationmodule.Generatio" +
+      "nEventAndStatusZGENB\004\200\265\030\001\"\211\001\n\017Generation" +
+      "Event\0222\n\neventValue\030\001 \001(\0132\030.commonmodule" +
+      ".EventValueB\004\200\265\030\001\022B\n\023generationEventZGEN" +
+      "\030\002 \001(\0132%.generationmodule.GenerationEven" +
+      "tZGEN\"\350\001\n\026GenerationEventProfile\022>\n\020even" +
+      "tMessageInfo\030\001 \001(\0132\036.commonmodule.EventM" +
+      "essageInfoB\004\200\265\030\001\022B\n\016generatingUnit\030\002 \001(\013" +
+      "2 .generationmodule.GeneratingUnitB\010\210\265\030\001" +
+      "\220\265\030\001\022D\n\017generationEvent\030\003 \001(\0132!.generati" +
+      "onmodule.GenerationEventB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001" +
+      "\"r\n\024GenerationStatusZGEN\022Z\n\034generationEv" +
+      "entAndStatusZGEN\030\001 \001(\0132..generationmodul" +
+      "e.GenerationEventAndStatusZGENB\004\200\265\030\001\"\216\001\n" +
+      "\020GenerationStatus\0224\n\013statusValue\030\001 \001(\0132\031" +
+      ".commonmodule.StatusValueB\004\200\265\030\001\022D\n\024gener" +
+      "ationStatusZGEN\030\002 \001(\0132&.generationmodule" +
+      ".GenerationStatusZGEN\"\355\001\n\027GenerationStat" +
+      "usProfile\022@\n\021statusMessageInfo\030\001 \001(\0132\037.c" +
+      "ommonmodule.StatusMessageInfoB\004\200\265\030\001\022B\n\016g" +
       "eneratingUnit\030\002 \001(\0132 .generationmodule.G" +
-      "eneratingUnitB\010\210\265\030\001\220\265\030\001\022D\n\017generationEve" +
-      "nt\030\003 \001(\0132!.generationmodule.GenerationEv" +
-      "entB\010\210\265\030\001\220\265\030\001\022(\n\003ied\030\004 \001(\0132\021.commonmodul" +
-      "e.IEDB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"r\n\024GenerationStatu" +
-      "sZGEN\022Z\n\034generationEventAndStatusZGEN\030\001 " +
-      "\001(\0132..generationmodule.GenerationEventAn" +
-      "dStatusZGENB\004\200\265\030\001\"\230\001\n\020GenerationStatus\0224" +
-      "\n\013statusValue\030\001 \001(\0132\031.commonmodule.Statu" +
-      "sValueB\004\200\265\030\001\022N\n\024generationStatusZGEN\030\002 \001" +
-      "(\0132&.generationmodule.GenerationStatusZG" +
-      "ENB\010\210\265\030\001\220\265\030\001\"\227\002\n\027GenerationStatusProfile" +
-      "\022@\n\021statusMessageInfo\030\001 \001(\0132\037.commonmodu" +
-      "le.StatusMessageInfoB\004\200\265\030\001\022B\n\016generating" +
-      "Unit\030\002 \001(\0132 .generationmodule.Generating" +
-      "UnitB\010\210\265\030\001\220\265\030\001\022F\n\020generationStatus\030\003 \001(\013" +
-      "2\".generationmodule.GenerationStatusB\010\210\265" +
-      "\030\001\220\265\030\001\022(\n\003ied\030\004 \001(\0132\021.commonmodule.IEDB\010" +
-      "\210\265\030\001\220\265\030\001:\004\300\363\030\001B\215\001\n\030openfmb.generationmod" +
-      "uleP\001ZTgitlab.com/openfmb/psm/ops/protob" +
-      "uf/go-openfmb-ops-protobuf/openfmb/gener" +
-      "ationmodule\252\002\030openfmb.generationmoduleb\006" +
-      "proto3"
+      "eneratingUnitB\010\210\265\030\001\220\265\030\001\022F\n\020generationSta" +
+      "tus\030\003 \001(\0132\".generationmodule.GenerationS" +
+      "tatusB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\220\001\n\030openfmb.genera" +
+      "tionmoduleP\001ZWgitlab.com/openfmb/psm/ops" +
+      "/protobuf/go-openfmb-ops-protobuf/v2/ope" +
+      "nfmb/generationmodule\252\002\030openfmb.generati" +
+      "onmoduleb\006proto3"
     };
-    com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
-        new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
-          public com.google.protobuf.ExtensionRegistry assignDescriptors(
-              com.google.protobuf.Descriptors.FileDescriptor root) {
-            descriptor = root;
-            return null;
-          }
-        };
-    com.google.protobuf.Descriptors.FileDescriptor
+    descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           openfmb.Uml.getDescriptor(),
           com.google.protobuf.WrappersProto.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
-        }, assigner);
+        });
     internal_static_generationmodule_GenerationPoint_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_generationmodule_GenerationPoint_fieldAccessorTable = new
@@ -281,67 +324,97 @@ public final class Generationmodule {
     internal_static_generationmodule_GenerationControlProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationControlProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "GeneratingUnit", "GenerationControl", "Ied", });
-    internal_static_generationmodule_GenerationReading_descriptor =
+        new java.lang.String[] { "ControlMessageInfo", "GeneratingUnit", "GenerationControl", });
+    internal_static_generationmodule_DroopParameter_descriptor =
       getDescriptor().getMessageTypes().get(7);
+    internal_static_generationmodule_DroopParameter_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_generationmodule_DroopParameter_descriptor,
+        new java.lang.String[] { "Slope", "UnloadedOffset", });
+    internal_static_generationmodule_RealPowerControl_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_generationmodule_RealPowerControl_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_generationmodule_RealPowerControl_descriptor,
+        new java.lang.String[] { "DroopSetpoint", "IsochronousSetpoint", "RealPowerControlMode", "RealPowerSetpoint", });
+    internal_static_generationmodule_ReactivePowerControl_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_generationmodule_ReactivePowerControl_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_generationmodule_ReactivePowerControl_descriptor,
+        new java.lang.String[] { "DroopSetpoint", "PowerFactorSetpoint", "ReactivePowerControlMode", "ReactivePowerSetpoint", "VoltageSetpoint", });
+    internal_static_generationmodule_GenerationDiscreteControl_descriptor =
+      getDescriptor().getMessageTypes().get(10);
+    internal_static_generationmodule_GenerationDiscreteControl_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_generationmodule_GenerationDiscreteControl_descriptor,
+        new java.lang.String[] { "ControlValue", "Check", "ReactivePowerControl", "RealPowerControl", });
+    internal_static_generationmodule_GenerationDiscreteControlProfile_descriptor =
+      getDescriptor().getMessageTypes().get(11);
+    internal_static_generationmodule_GenerationDiscreteControlProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_generationmodule_GenerationDiscreteControlProfile_descriptor,
+        new java.lang.String[] { "ControlMessageInfo", "GeneratingUnit", "GenerationDiscreteControl", });
+    internal_static_generationmodule_GenerationReading_descriptor =
+      getDescriptor().getMessageTypes().get(12);
     internal_static_generationmodule_GenerationReading_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationReading_descriptor,
         new java.lang.String[] { "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", });
     internal_static_generationmodule_GenerationReadingProfile_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_generationmodule_GenerationReadingProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationReadingProfile_descriptor,
-        new java.lang.String[] { "ReadingMessageInfo", "GeneratingUnit", "GenerationReading", "Ied", });
+        new java.lang.String[] { "ReadingMessageInfo", "GeneratingUnit", "GenerationReading", });
     internal_static_generationmodule_GenerationPointStatus_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_generationmodule_GenerationPointStatus_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationPointStatus_descriptor,
         new java.lang.String[] { "BlackStartEnabled", "FrequencySetPointEnabled", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "State", "SyncBackToGrid", "TransToIslndOnGridLossEnabled", "VoltageSetPointEnabled", });
     internal_static_generationmodule_GenerationEventAndStatusZGEN_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_generationmodule_GenerationEventAndStatusZGEN_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationEventAndStatusZGEN_descriptor,
         new java.lang.String[] { "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "GnSynSt", "PointStatus", });
     internal_static_generationmodule_GenerationEventZGEN_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_generationmodule_GenerationEventZGEN_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationEventZGEN_descriptor,
         new java.lang.String[] { "GenerationEventAndStatusZGEN", });
     internal_static_generationmodule_GenerationEvent_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_generationmodule_GenerationEvent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationEvent_descriptor,
         new java.lang.String[] { "EventValue", "GenerationEventZGEN", });
     internal_static_generationmodule_GenerationEventProfile_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_generationmodule_GenerationEventProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationEventProfile_descriptor,
-        new java.lang.String[] { "EventMessageInfo", "GeneratingUnit", "GenerationEvent", "Ied", });
+        new java.lang.String[] { "EventMessageInfo", "GeneratingUnit", "GenerationEvent", });
     internal_static_generationmodule_GenerationStatusZGEN_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_generationmodule_GenerationStatusZGEN_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationStatusZGEN_descriptor,
         new java.lang.String[] { "GenerationEventAndStatusZGEN", });
     internal_static_generationmodule_GenerationStatus_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_generationmodule_GenerationStatus_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationStatus_descriptor,
         new java.lang.String[] { "StatusValue", "GenerationStatusZGEN", });
     internal_static_generationmodule_GenerationStatusProfile_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_generationmodule_GenerationStatusProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generationmodule_GenerationStatusProfile_descriptor,
-        new java.lang.String[] { "StatusMessageInfo", "GeneratingUnit", "GenerationStatus", "Ied", });
+        new java.lang.String[] { "StatusMessageInfo", "GeneratingUnit", "GenerationStatus", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMin);

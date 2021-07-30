@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.EventValue}
  */
-public  final class EventValue extends
+public final class EventValue extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.EventValue)
     EventValueOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private EventValue() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new EventValue();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -55,6 +61,19 @@ private static final long serialVersionUID = 0L;
             if (subBuilder != null) {
               subBuilder.mergeFrom(identifiedObject_);
               identifiedObject_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 18: {
+            com.google.protobuf.BoolValue.Builder subBuilder = null;
+            if (modBlk_ != null) {
+              subBuilder = modBlk_.toBuilder();
+            }
+            modBlk_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(modBlk_);
+              modBlk_ = subBuilder.buildPartial();
             }
 
             break;
@@ -99,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the identifiedObject field is set.
    */
+  @java.lang.Override
   public boolean hasIdentifiedObject() {
     return identifiedObject_ != null;
   }
@@ -109,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The identifiedObject.
    */
+  @java.lang.Override
   public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
     return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
   }
@@ -120,8 +143,47 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
     return getIdentifiedObject();
+  }
+
+  public static final int MODBLK_FIELD_NUMBER = 2;
+  private com.google.protobuf.BoolValue modBlk_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * @return Whether the modBlk field is set.
+   */
+  @java.lang.Override
+  public boolean hasModBlk() {
+    return modBlk_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   * @return The modBlk.
+   */
+  @java.lang.Override
+  public com.google.protobuf.BoolValue getModBlk() {
+    return modBlk_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : modBlk_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+   */
+  @java.lang.Override
+  public com.google.protobuf.BoolValueOrBuilder getModBlkOrBuilder() {
+    return getModBlk();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -141,6 +203,9 @@ private static final long serialVersionUID = 0L;
     if (identifiedObject_ != null) {
       output.writeMessage(1, getIdentifiedObject());
     }
+    if (modBlk_ != null) {
+      output.writeMessage(2, getModBlk());
+    }
     unknownFields.writeTo(output);
   }
 
@@ -153,6 +218,10 @@ private static final long serialVersionUID = 0L;
     if (identifiedObject_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getIdentifiedObject());
+    }
+    if (modBlk_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(2, getModBlk());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -174,6 +243,11 @@ private static final long serialVersionUID = 0L;
       if (!getIdentifiedObject()
           .equals(other.getIdentifiedObject())) return false;
     }
+    if (hasModBlk() != other.hasModBlk()) return false;
+    if (hasModBlk()) {
+      if (!getModBlk()
+          .equals(other.getModBlk())) return false;
+    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -188,6 +262,10 @@ private static final long serialVersionUID = 0L;
     if (hasIdentifiedObject()) {
       hash = (37 * hash) + IDENTIFIEDOBJECT_FIELD_NUMBER;
       hash = (53 * hash) + getIdentifiedObject().hashCode();
+    }
+    if (hasModBlk()) {
+      hash = (37 * hash) + MODBLK_FIELD_NUMBER;
+      hash = (53 * hash) + getModBlk().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -332,6 +410,12 @@ private static final long serialVersionUID = 0L;
         identifiedObject_ = null;
         identifiedObjectBuilder_ = null;
       }
+      if (modBlkBuilder_ == null) {
+        modBlk_ = null;
+      } else {
+        modBlk_ = null;
+        modBlkBuilder_ = null;
+      }
       return this;
     }
 
@@ -362,6 +446,11 @@ private static final long serialVersionUID = 0L;
         result.identifiedObject_ = identifiedObject_;
       } else {
         result.identifiedObject_ = identifiedObjectBuilder_.build();
+      }
+      if (modBlkBuilder_ == null) {
+        result.modBlk_ = modBlk_;
+      } else {
+        result.modBlk_ = modBlkBuilder_.build();
       }
       onBuilt();
       return result;
@@ -414,6 +503,9 @@ private static final long serialVersionUID = 0L;
       if (other.hasIdentifiedObject()) {
         mergeIdentifiedObject(other.getIdentifiedObject());
       }
+      if (other.hasModBlk()) {
+        mergeModBlk(other.getModBlk());
+      }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
       return this;
@@ -452,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the identifiedObject field is set.
      */
     public boolean hasIdentifiedObject() {
       return identifiedObjectBuilder_ != null || identifiedObject_ != null;
@@ -462,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The identifiedObject.
      */
     public openfmb.commonmodule.IdentifiedObject getIdentifiedObject() {
       if (identifiedObjectBuilder_ == null) {
@@ -594,6 +688,161 @@ private static final long serialVersionUID = 0L;
         identifiedObject_ = null;
       }
       return identifiedObjectBuilder_;
+    }
+
+    private com.google.protobuf.BoolValue modBlk_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> modBlkBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * @return Whether the modBlk field is set.
+     */
+    public boolean hasModBlk() {
+      return modBlkBuilder_ != null || modBlk_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     * @return The modBlk.
+     */
+    public com.google.protobuf.BoolValue getModBlk() {
+      if (modBlkBuilder_ == null) {
+        return modBlk_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : modBlk_;
+      } else {
+        return modBlkBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     */
+    public Builder setModBlk(com.google.protobuf.BoolValue value) {
+      if (modBlkBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        modBlk_ = value;
+        onChanged();
+      } else {
+        modBlkBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     */
+    public Builder setModBlk(
+        com.google.protobuf.BoolValue.Builder builderForValue) {
+      if (modBlkBuilder_ == null) {
+        modBlk_ = builderForValue.build();
+        onChanged();
+      } else {
+        modBlkBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     */
+    public Builder mergeModBlk(com.google.protobuf.BoolValue value) {
+      if (modBlkBuilder_ == null) {
+        if (modBlk_ != null) {
+          modBlk_ =
+            com.google.protobuf.BoolValue.newBuilder(modBlk_).mergeFrom(value).buildPartial();
+        } else {
+          modBlk_ = value;
+        }
+        onChanged();
+      } else {
+        modBlkBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     */
+    public Builder clearModBlk() {
+      if (modBlkBuilder_ == null) {
+        modBlk_ = null;
+        onChanged();
+      } else {
+        modBlk_ = null;
+        modBlkBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     */
+    public com.google.protobuf.BoolValue.Builder getModBlkBuilder() {
+      
+      onChanged();
+      return getModBlkFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     */
+    public com.google.protobuf.BoolValueOrBuilder getModBlkOrBuilder() {
+      if (modBlkBuilder_ != null) {
+        return modBlkBuilder_.getMessageOrBuilder();
+      } else {
+        return modBlk_ == null ?
+            com.google.protobuf.BoolValue.getDefaultInstance() : modBlk_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.google.protobuf.BoolValue modBlk = 2;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> 
+        getModBlkFieldBuilder() {
+      if (modBlkBuilder_ == null) {
+        modBlkBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder>(
+                getModBlk(),
+                getParentForChildren(),
+                isClean());
+        modBlk_ = null;
+      }
+      return modBlkBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

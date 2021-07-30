@@ -11,7 +11,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.Terminal}
  */
-public  final class Terminal extends
+public final class Terminal extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.Terminal)
     TerminalOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private Terminal() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new Terminal();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -113,7 +119,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ACDCTerminal aCDCTerminal = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the aCDCTerminal field is set.
    */
+  @java.lang.Override
   public boolean hasACDCTerminal() {
     return aCDCTerminal_ != null;
   }
@@ -123,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ACDCTerminal aCDCTerminal = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The aCDCTerminal.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ACDCTerminal getACDCTerminal() {
     return aCDCTerminal_ == null ? openfmb.commonmodule.ACDCTerminal.getDefaultInstance() : aCDCTerminal_;
   }
@@ -134,6 +144,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ACDCTerminal aCDCTerminal = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ACDCTerminalOrBuilder getACDCTerminalOrBuilder() {
     return getACDCTerminal();
   }
@@ -147,7 +158,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_PhaseCodeKind phases = 2;</code>
+   * @return Whether the phases field is set.
    */
+  @java.lang.Override
   public boolean hasPhases() {
     return phases_ != null;
   }
@@ -158,7 +171,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Optional_PhaseCodeKind phases = 2;</code>
+   * @return The phases.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_PhaseCodeKind getPhases() {
     return phases_ == null ? openfmb.commonmodule.Optional_PhaseCodeKind.getDefaultInstance() : phases_;
   }
@@ -170,6 +185,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Optional_PhaseCodeKind phases = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.Optional_PhaseCodeKindOrBuilder getPhasesOrBuilder() {
     return getPhases();
   }
@@ -533,6 +549,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ACDCTerminal aCDCTerminal = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the aCDCTerminal field is set.
      */
     public boolean hasACDCTerminal() {
       return aCDCTerminalBuilder_ != null || aCDCTerminal_ != null;
@@ -543,6 +560,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ACDCTerminal aCDCTerminal = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The aCDCTerminal.
      */
     public openfmb.commonmodule.ACDCTerminal getACDCTerminal() {
       if (aCDCTerminalBuilder_ == null) {
@@ -687,6 +705,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_PhaseCodeKind phases = 2;</code>
+     * @return Whether the phases field is set.
      */
     public boolean hasPhases() {
       return phasesBuilder_ != null || phases_ != null;
@@ -698,6 +717,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Optional_PhaseCodeKind phases = 2;</code>
+     * @return The phases.
      */
     public openfmb.commonmodule.Optional_PhaseCodeKind getPhases() {
       if (phasesBuilder_ == null) {

@@ -10,7 +10,7 @@ package openfmb.regulatormodule;
  *
  * Protobuf type {@code regulatormodule.RegulatorPoint}
  */
-public  final class RegulatorPoint extends
+public final class RegulatorPoint extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:regulatormodule.RegulatorPoint)
     RegulatorPointOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private RegulatorPoint() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new RegulatorPoint();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -55,84 +61,6 @@ private static final long serialVersionUID = 0L;
             if (subBuilder != null) {
               subBuilder.mergeFrom(control_);
               control_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (pctVDroop_ != null) {
-              subBuilder = pctVDroop_.toBuilder();
-            }
-            pctVDroop_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(pctVDroop_);
-              pctVDroop_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.RampRate.Builder subBuilder = null;
-            if (rampRates_ != null) {
-              subBuilder = rampRates_.toBuilder();
-            }
-            rampRates_ = input.readMessage(openfmb.commonmodule.RampRate.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(rampRates_);
-              rampRates_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
-            if (reactivePwrSetPointEnabled_ != null) {
-              subBuilder = reactivePwrSetPointEnabled_.toBuilder();
-            }
-            reactivePwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(reactivePwrSetPointEnabled_);
-              reactivePwrSetPointEnabled_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
-            if (reset_ != null) {
-              subBuilder = reset_.toBuilder();
-            }
-            reset_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(reset_);
-              reset_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 50: {
-            openfmb.commonmodule.Optional_StateKind.Builder subBuilder = null;
-            if (state_ != null) {
-              subBuilder = state_.toBuilder();
-            }
-            state_ = input.readMessage(openfmb.commonmodule.Optional_StateKind.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(state_);
-              state_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 58: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
-            if (voltageSetPointEnabled_ != null) {
-              subBuilder = voltageSetPointEnabled_.toBuilder();
-            }
-            voltageSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(voltageSetPointEnabled_);
-              voltageSetPointEnabled_ = subBuilder.buildPartial();
             }
 
             break;
@@ -190,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.regulatormodule.RegulatorControlATCC control = 1;</code>
+   * @return Whether the control field is set.
    */
+  @java.lang.Override
   public boolean hasControl() {
     return control_ != null;
   }
@@ -200,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.regulatormodule.RegulatorControlATCC control = 1;</code>
+   * @return The control.
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorControlATCC getControl() {
     return control_ == null ? openfmb.regulatormodule.RegulatorControlATCC.getDefaultInstance() : control_;
   }
@@ -211,206 +143,9 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.regulatormodule.RegulatorControlATCC control = 1;</code>
    */
+  @java.lang.Override
   public openfmb.regulatormodule.RegulatorControlATCCOrBuilder getControlOrBuilder() {
     return getControl();
-  }
-
-  public static final int PCTVDROOP_FIELD_NUMBER = 2;
-  private com.google.protobuf.FloatValue pctVDroop_;
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-   */
-  public boolean hasPctVDroop() {
-    return pctVDroop_ != null;
-  }
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-   */
-  public com.google.protobuf.FloatValue getPctVDroop() {
-    return pctVDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : pctVDroop_;
-  }
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-   */
-  public com.google.protobuf.FloatValueOrBuilder getPctVDroopOrBuilder() {
-    return getPctVDroop();
-  }
-
-  public static final int RAMPRATES_FIELD_NUMBER = 3;
-  private openfmb.commonmodule.RampRate rampRates_;
-  /**
-   * <pre>
-   * Ramp rates
-   * </pre>
-   *
-   * <code>.commonmodule.RampRate rampRates = 3;</code>
-   */
-  public boolean hasRampRates() {
-    return rampRates_ != null;
-  }
-  /**
-   * <pre>
-   * Ramp rates
-   * </pre>
-   *
-   * <code>.commonmodule.RampRate rampRates = 3;</code>
-   */
-  public openfmb.commonmodule.RampRate getRampRates() {
-    return rampRates_ == null ? openfmb.commonmodule.RampRate.getDefaultInstance() : rampRates_;
-  }
-  /**
-   * <pre>
-   * Ramp rates
-   * </pre>
-   *
-   * <code>.commonmodule.RampRate rampRates = 3;</code>
-   */
-  public openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder() {
-    return getRampRates();
-  }
-
-  public static final int REACTIVEPWRSETPOINTENABLED_FIELD_NUMBER = 4;
-  private openfmb.commonmodule.ControlDPC reactivePwrSetPointEnabled_;
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-   */
-  public boolean hasReactivePwrSetPointEnabled() {
-    return reactivePwrSetPointEnabled_ != null;
-  }
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-   */
-  public openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled() {
-    return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
-  }
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-   */
-  public openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
-    return getReactivePwrSetPointEnabled();
-  }
-
-  public static final int RESET_FIELD_NUMBER = 5;
-  private openfmb.commonmodule.ControlDPC reset_;
-  /**
-   * <pre>
-   * Reset device
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reset = 5;</code>
-   */
-  public boolean hasReset() {
-    return reset_ != null;
-  }
-  /**
-   * <pre>
-   * Reset device
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reset = 5;</code>
-   */
-  public openfmb.commonmodule.ControlDPC getReset() {
-    return reset_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reset_;
-  }
-  /**
-   * <pre>
-   * Reset device
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC reset = 5;</code>
-   */
-  public openfmb.commonmodule.ControlDPCOrBuilder getResetOrBuilder() {
-    return getReset();
-  }
-
-  public static final int STATE_FIELD_NUMBER = 6;
-  private openfmb.commonmodule.Optional_StateKind state_;
-  /**
-   * <pre>
-   * State
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_StateKind state = 6;</code>
-   */
-  public boolean hasState() {
-    return state_ != null;
-  }
-  /**
-   * <pre>
-   * State
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_StateKind state = 6;</code>
-   */
-  public openfmb.commonmodule.Optional_StateKind getState() {
-    return state_ == null ? openfmb.commonmodule.Optional_StateKind.getDefaultInstance() : state_;
-  }
-  /**
-   * <pre>
-   * State
-   * </pre>
-   *
-   * <code>.commonmodule.Optional_StateKind state = 6;</code>
-   */
-  public openfmb.commonmodule.Optional_StateKindOrBuilder getStateOrBuilder() {
-    return getState();
-  }
-
-  public static final int VOLTAGESETPOINTENABLED_FIELD_NUMBER = 7;
-  private openfmb.commonmodule.ControlDPC voltageSetPointEnabled_;
-  /**
-   * <pre>
-   * Enable voltage set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-   */
-  public boolean hasVoltageSetPointEnabled() {
-    return voltageSetPointEnabled_ != null;
-  }
-  /**
-   * <pre>
-   * Enable voltage set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-   */
-  public openfmb.commonmodule.ControlDPC getVoltageSetPointEnabled() {
-    return voltageSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : voltageSetPointEnabled_;
-  }
-  /**
-   * <pre>
-   * Enable voltage set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-   */
-  public openfmb.commonmodule.ControlDPCOrBuilder getVoltageSetPointEnabledOrBuilder() {
-    return getVoltageSetPointEnabled();
   }
 
   public static final int STARTTIME_FIELD_NUMBER = 8;
@@ -421,7 +156,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Timestamp startTime = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the startTime field is set.
    */
+  @java.lang.Override
   public boolean hasStartTime() {
     return startTime_ != null;
   }
@@ -431,7 +168,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.Timestamp startTime = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The startTime.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Timestamp getStartTime() {
     return startTime_ == null ? openfmb.commonmodule.Timestamp.getDefaultInstance() : startTime_;
   }
@@ -442,6 +181,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.Timestamp startTime = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.TimestampOrBuilder getStartTimeOrBuilder() {
     return getStartTime();
   }
@@ -463,24 +203,6 @@ private static final long serialVersionUID = 0L;
     if (control_ != null) {
       output.writeMessage(1, getControl());
     }
-    if (pctVDroop_ != null) {
-      output.writeMessage(2, getPctVDroop());
-    }
-    if (rampRates_ != null) {
-      output.writeMessage(3, getRampRates());
-    }
-    if (reactivePwrSetPointEnabled_ != null) {
-      output.writeMessage(4, getReactivePwrSetPointEnabled());
-    }
-    if (reset_ != null) {
-      output.writeMessage(5, getReset());
-    }
-    if (state_ != null) {
-      output.writeMessage(6, getState());
-    }
-    if (voltageSetPointEnabled_ != null) {
-      output.writeMessage(7, getVoltageSetPointEnabled());
-    }
     if (startTime_ != null) {
       output.writeMessage(8, getStartTime());
     }
@@ -496,30 +218,6 @@ private static final long serialVersionUID = 0L;
     if (control_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getControl());
-    }
-    if (pctVDroop_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getPctVDroop());
-    }
-    if (rampRates_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getRampRates());
-    }
-    if (reactivePwrSetPointEnabled_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getReactivePwrSetPointEnabled());
-    }
-    if (reset_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(5, getReset());
-    }
-    if (state_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(6, getState());
-    }
-    if (voltageSetPointEnabled_ != null) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(7, getVoltageSetPointEnabled());
     }
     if (startTime_ != null) {
       size += com.google.protobuf.CodedOutputStream
@@ -545,36 +243,6 @@ private static final long serialVersionUID = 0L;
       if (!getControl()
           .equals(other.getControl())) return false;
     }
-    if (hasPctVDroop() != other.hasPctVDroop()) return false;
-    if (hasPctVDroop()) {
-      if (!getPctVDroop()
-          .equals(other.getPctVDroop())) return false;
-    }
-    if (hasRampRates() != other.hasRampRates()) return false;
-    if (hasRampRates()) {
-      if (!getRampRates()
-          .equals(other.getRampRates())) return false;
-    }
-    if (hasReactivePwrSetPointEnabled() != other.hasReactivePwrSetPointEnabled()) return false;
-    if (hasReactivePwrSetPointEnabled()) {
-      if (!getReactivePwrSetPointEnabled()
-          .equals(other.getReactivePwrSetPointEnabled())) return false;
-    }
-    if (hasReset() != other.hasReset()) return false;
-    if (hasReset()) {
-      if (!getReset()
-          .equals(other.getReset())) return false;
-    }
-    if (hasState() != other.hasState()) return false;
-    if (hasState()) {
-      if (!getState()
-          .equals(other.getState())) return false;
-    }
-    if (hasVoltageSetPointEnabled() != other.hasVoltageSetPointEnabled()) return false;
-    if (hasVoltageSetPointEnabled()) {
-      if (!getVoltageSetPointEnabled()
-          .equals(other.getVoltageSetPointEnabled())) return false;
-    }
     if (hasStartTime() != other.hasStartTime()) return false;
     if (hasStartTime()) {
       if (!getStartTime()
@@ -594,30 +262,6 @@ private static final long serialVersionUID = 0L;
     if (hasControl()) {
       hash = (37 * hash) + CONTROL_FIELD_NUMBER;
       hash = (53 * hash) + getControl().hashCode();
-    }
-    if (hasPctVDroop()) {
-      hash = (37 * hash) + PCTVDROOP_FIELD_NUMBER;
-      hash = (53 * hash) + getPctVDroop().hashCode();
-    }
-    if (hasRampRates()) {
-      hash = (37 * hash) + RAMPRATES_FIELD_NUMBER;
-      hash = (53 * hash) + getRampRates().hashCode();
-    }
-    if (hasReactivePwrSetPointEnabled()) {
-      hash = (37 * hash) + REACTIVEPWRSETPOINTENABLED_FIELD_NUMBER;
-      hash = (53 * hash) + getReactivePwrSetPointEnabled().hashCode();
-    }
-    if (hasReset()) {
-      hash = (37 * hash) + RESET_FIELD_NUMBER;
-      hash = (53 * hash) + getReset().hashCode();
-    }
-    if (hasState()) {
-      hash = (37 * hash) + STATE_FIELD_NUMBER;
-      hash = (53 * hash) + getState().hashCode();
-    }
-    if (hasVoltageSetPointEnabled()) {
-      hash = (37 * hash) + VOLTAGESETPOINTENABLED_FIELD_NUMBER;
-      hash = (53 * hash) + getVoltageSetPointEnabled().hashCode();
     }
     if (hasStartTime()) {
       hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
@@ -766,42 +410,6 @@ private static final long serialVersionUID = 0L;
         control_ = null;
         controlBuilder_ = null;
       }
-      if (pctVDroopBuilder_ == null) {
-        pctVDroop_ = null;
-      } else {
-        pctVDroop_ = null;
-        pctVDroopBuilder_ = null;
-      }
-      if (rampRatesBuilder_ == null) {
-        rampRates_ = null;
-      } else {
-        rampRates_ = null;
-        rampRatesBuilder_ = null;
-      }
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        reactivePwrSetPointEnabled_ = null;
-      } else {
-        reactivePwrSetPointEnabled_ = null;
-        reactivePwrSetPointEnabledBuilder_ = null;
-      }
-      if (resetBuilder_ == null) {
-        reset_ = null;
-      } else {
-        reset_ = null;
-        resetBuilder_ = null;
-      }
-      if (stateBuilder_ == null) {
-        state_ = null;
-      } else {
-        state_ = null;
-        stateBuilder_ = null;
-      }
-      if (voltageSetPointEnabledBuilder_ == null) {
-        voltageSetPointEnabled_ = null;
-      } else {
-        voltageSetPointEnabled_ = null;
-        voltageSetPointEnabledBuilder_ = null;
-      }
       if (startTimeBuilder_ == null) {
         startTime_ = null;
       } else {
@@ -838,36 +446,6 @@ private static final long serialVersionUID = 0L;
         result.control_ = control_;
       } else {
         result.control_ = controlBuilder_.build();
-      }
-      if (pctVDroopBuilder_ == null) {
-        result.pctVDroop_ = pctVDroop_;
-      } else {
-        result.pctVDroop_ = pctVDroopBuilder_.build();
-      }
-      if (rampRatesBuilder_ == null) {
-        result.rampRates_ = rampRates_;
-      } else {
-        result.rampRates_ = rampRatesBuilder_.build();
-      }
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        result.reactivePwrSetPointEnabled_ = reactivePwrSetPointEnabled_;
-      } else {
-        result.reactivePwrSetPointEnabled_ = reactivePwrSetPointEnabledBuilder_.build();
-      }
-      if (resetBuilder_ == null) {
-        result.reset_ = reset_;
-      } else {
-        result.reset_ = resetBuilder_.build();
-      }
-      if (stateBuilder_ == null) {
-        result.state_ = state_;
-      } else {
-        result.state_ = stateBuilder_.build();
-      }
-      if (voltageSetPointEnabledBuilder_ == null) {
-        result.voltageSetPointEnabled_ = voltageSetPointEnabled_;
-      } else {
-        result.voltageSetPointEnabled_ = voltageSetPointEnabledBuilder_.build();
       }
       if (startTimeBuilder_ == null) {
         result.startTime_ = startTime_;
@@ -925,24 +503,6 @@ private static final long serialVersionUID = 0L;
       if (other.hasControl()) {
         mergeControl(other.getControl());
       }
-      if (other.hasPctVDroop()) {
-        mergePctVDroop(other.getPctVDroop());
-      }
-      if (other.hasRampRates()) {
-        mergeRampRates(other.getRampRates());
-      }
-      if (other.hasReactivePwrSetPointEnabled()) {
-        mergeReactivePwrSetPointEnabled(other.getReactivePwrSetPointEnabled());
-      }
-      if (other.hasReset()) {
-        mergeReset(other.getReset());
-      }
-      if (other.hasState()) {
-        mergeState(other.getState());
-      }
-      if (other.hasVoltageSetPointEnabled()) {
-        mergeVoltageSetPointEnabled(other.getVoltageSetPointEnabled());
-      }
       if (other.hasStartTime()) {
         mergeStartTime(other.getStartTime());
       }
@@ -984,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.regulatormodule.RegulatorControlATCC control = 1;</code>
+     * @return Whether the control field is set.
      */
     public boolean hasControl() {
       return controlBuilder_ != null || control_ != null;
@@ -994,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.regulatormodule.RegulatorControlATCC control = 1;</code>
+     * @return The control.
      */
     public openfmb.regulatormodule.RegulatorControlATCC getControl() {
       if (controlBuilder_ == null) {
@@ -1128,924 +690,6 @@ private static final long serialVersionUID = 0L;
       return controlBuilder_;
     }
 
-    private com.google.protobuf.FloatValue pctVDroop_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        com.google.protobuf.FloatValue, com.google.protobuf.FloatValue.Builder, com.google.protobuf.FloatValueOrBuilder> pctVDroopBuilder_;
-    /**
-     * <pre>
-     * Black start enable
-     * </pre>
-     *
-     * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-     */
-    public boolean hasPctVDroop() {
-      return pctVDroopBuilder_ != null || pctVDroop_ != null;
-    }
-    /**
-     * <pre>
-     * Black start enable
-     * </pre>
-     *
-     * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-     */
-    public com.google.protobuf.FloatValue getPctVDroop() {
-      if (pctVDroopBuilder_ == null) {
-        return pctVDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : pctVDroop_;
-      } else {
-        return pctVDroopBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Black start enable
-     * </pre>
-     *
-     * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-     */
-    public Builder setPctVDroop(com.google.protobuf.FloatValue value) {
-      if (pctVDroopBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        pctVDroop_ = value;
-        onChanged();
-      } else {
-        pctVDroopBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Black start enable
-     * </pre>
-     *
-     * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-     */
-    public Builder setPctVDroop(
-        com.google.protobuf.FloatValue.Builder builderForValue) {
-      if (pctVDroopBuilder_ == null) {
-        pctVDroop_ = builderForValue.build();
-        onChanged();
-      } else {
-        pctVDroopBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Black start enable
-     * </pre>
-     *
-     * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-     */
-    public Builder mergePctVDroop(com.google.protobuf.FloatValue value) {
-      if (pctVDroopBuilder_ == null) {
-        if (pctVDroop_ != null) {
-          pctVDroop_ =
-            com.google.protobuf.FloatValue.newBuilder(pctVDroop_).mergeFrom(value).buildPartial();
-        } else {
-          pctVDroop_ = value;
-        }
-        onChanged();
-      } else {
-        pctVDroopBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Black start enable
-     * </pre>
-     *
-     * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-     */
-    public Builder clearPctVDroop() {
-      if (pctVDroopBuilder_ == null) {
-        pctVDroop_ = null;
-        onChanged();
-      } else {
-        pctVDroop_ = null;
-        pctVDroopBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Black start enable
-     * </pre>
-     *
-     * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-     */
-    public com.google.protobuf.FloatValue.Builder getPctVDroopBuilder() {
-      
-      onChanged();
-      return getPctVDroopFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Black start enable
-     * </pre>
-     *
-     * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-     */
-    public com.google.protobuf.FloatValueOrBuilder getPctVDroopOrBuilder() {
-      if (pctVDroopBuilder_ != null) {
-        return pctVDroopBuilder_.getMessageOrBuilder();
-      } else {
-        return pctVDroop_ == null ?
-            com.google.protobuf.FloatValue.getDefaultInstance() : pctVDroop_;
-      }
-    }
-    /**
-     * <pre>
-     * Black start enable
-     * </pre>
-     *
-     * <code>.google.protobuf.FloatValue pctVDroop = 2;</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        com.google.protobuf.FloatValue, com.google.protobuf.FloatValue.Builder, com.google.protobuf.FloatValueOrBuilder> 
-        getPctVDroopFieldBuilder() {
-      if (pctVDroopBuilder_ == null) {
-        pctVDroopBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            com.google.protobuf.FloatValue, com.google.protobuf.FloatValue.Builder, com.google.protobuf.FloatValueOrBuilder>(
-                getPctVDroop(),
-                getParentForChildren(),
-                isClean());
-        pctVDroop_ = null;
-      }
-      return pctVDroopBuilder_;
-    }
-
-    private openfmb.commonmodule.RampRate rampRates_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.RampRate, openfmb.commonmodule.RampRate.Builder, openfmb.commonmodule.RampRateOrBuilder> rampRatesBuilder_;
-    /**
-     * <pre>
-     * Ramp rates
-     * </pre>
-     *
-     * <code>.commonmodule.RampRate rampRates = 3;</code>
-     */
-    public boolean hasRampRates() {
-      return rampRatesBuilder_ != null || rampRates_ != null;
-    }
-    /**
-     * <pre>
-     * Ramp rates
-     * </pre>
-     *
-     * <code>.commonmodule.RampRate rampRates = 3;</code>
-     */
-    public openfmb.commonmodule.RampRate getRampRates() {
-      if (rampRatesBuilder_ == null) {
-        return rampRates_ == null ? openfmb.commonmodule.RampRate.getDefaultInstance() : rampRates_;
-      } else {
-        return rampRatesBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Ramp rates
-     * </pre>
-     *
-     * <code>.commonmodule.RampRate rampRates = 3;</code>
-     */
-    public Builder setRampRates(openfmb.commonmodule.RampRate value) {
-      if (rampRatesBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        rampRates_ = value;
-        onChanged();
-      } else {
-        rampRatesBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Ramp rates
-     * </pre>
-     *
-     * <code>.commonmodule.RampRate rampRates = 3;</code>
-     */
-    public Builder setRampRates(
-        openfmb.commonmodule.RampRate.Builder builderForValue) {
-      if (rampRatesBuilder_ == null) {
-        rampRates_ = builderForValue.build();
-        onChanged();
-      } else {
-        rampRatesBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Ramp rates
-     * </pre>
-     *
-     * <code>.commonmodule.RampRate rampRates = 3;</code>
-     */
-    public Builder mergeRampRates(openfmb.commonmodule.RampRate value) {
-      if (rampRatesBuilder_ == null) {
-        if (rampRates_ != null) {
-          rampRates_ =
-            openfmb.commonmodule.RampRate.newBuilder(rampRates_).mergeFrom(value).buildPartial();
-        } else {
-          rampRates_ = value;
-        }
-        onChanged();
-      } else {
-        rampRatesBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Ramp rates
-     * </pre>
-     *
-     * <code>.commonmodule.RampRate rampRates = 3;</code>
-     */
-    public Builder clearRampRates() {
-      if (rampRatesBuilder_ == null) {
-        rampRates_ = null;
-        onChanged();
-      } else {
-        rampRates_ = null;
-        rampRatesBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Ramp rates
-     * </pre>
-     *
-     * <code>.commonmodule.RampRate rampRates = 3;</code>
-     */
-    public openfmb.commonmodule.RampRate.Builder getRampRatesBuilder() {
-      
-      onChanged();
-      return getRampRatesFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Ramp rates
-     * </pre>
-     *
-     * <code>.commonmodule.RampRate rampRates = 3;</code>
-     */
-    public openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder() {
-      if (rampRatesBuilder_ != null) {
-        return rampRatesBuilder_.getMessageOrBuilder();
-      } else {
-        return rampRates_ == null ?
-            openfmb.commonmodule.RampRate.getDefaultInstance() : rampRates_;
-      }
-    }
-    /**
-     * <pre>
-     * Ramp rates
-     * </pre>
-     *
-     * <code>.commonmodule.RampRate rampRates = 3;</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.RampRate, openfmb.commonmodule.RampRate.Builder, openfmb.commonmodule.RampRateOrBuilder> 
-        getRampRatesFieldBuilder() {
-      if (rampRatesBuilder_ == null) {
-        rampRatesBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.RampRate, openfmb.commonmodule.RampRate.Builder, openfmb.commonmodule.RampRateOrBuilder>(
-                getRampRates(),
-                getParentForChildren(),
-                isClean());
-        rampRates_ = null;
-      }
-      return rampRatesBuilder_;
-    }
-
-    private openfmb.commonmodule.ControlDPC reactivePwrSetPointEnabled_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> reactivePwrSetPointEnabledBuilder_;
-    /**
-     * <pre>
-     * Enable reactive power set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-     */
-    public boolean hasReactivePwrSetPointEnabled() {
-      return reactivePwrSetPointEnabledBuilder_ != null || reactivePwrSetPointEnabled_ != null;
-    }
-    /**
-     * <pre>
-     * Enable reactive power set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-     */
-    public openfmb.commonmodule.ControlDPC getReactivePwrSetPointEnabled() {
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
-      } else {
-        return reactivePwrSetPointEnabledBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Enable reactive power set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-     */
-    public Builder setReactivePwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        reactivePwrSetPointEnabled_ = value;
-        onChanged();
-      } else {
-        reactivePwrSetPointEnabledBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Enable reactive power set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-     */
-    public Builder setReactivePwrSetPointEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        reactivePwrSetPointEnabled_ = builderForValue.build();
-        onChanged();
-      } else {
-        reactivePwrSetPointEnabledBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Enable reactive power set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-     */
-    public Builder mergeReactivePwrSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        if (reactivePwrSetPointEnabled_ != null) {
-          reactivePwrSetPointEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(reactivePwrSetPointEnabled_).mergeFrom(value).buildPartial();
-        } else {
-          reactivePwrSetPointEnabled_ = value;
-        }
-        onChanged();
-      } else {
-        reactivePwrSetPointEnabledBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Enable reactive power set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-     */
-    public Builder clearReactivePwrSetPointEnabled() {
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        reactivePwrSetPointEnabled_ = null;
-        onChanged();
-      } else {
-        reactivePwrSetPointEnabled_ = null;
-        reactivePwrSetPointEnabledBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Enable reactive power set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-     */
-    public openfmb.commonmodule.ControlDPC.Builder getReactivePwrSetPointEnabledBuilder() {
-      
-      onChanged();
-      return getReactivePwrSetPointEnabledFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Enable reactive power set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-     */
-    public openfmb.commonmodule.ControlDPCOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
-      if (reactivePwrSetPointEnabledBuilder_ != null) {
-        return reactivePwrSetPointEnabledBuilder_.getMessageOrBuilder();
-      } else {
-        return reactivePwrSetPointEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
-      }
-    }
-    /**
-     * <pre>
-     * Enable reactive power set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reactivePwrSetPointEnabled = 4;</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
-        getReactivePwrSetPointEnabledFieldBuilder() {
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        reactivePwrSetPointEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
-                getReactivePwrSetPointEnabled(),
-                getParentForChildren(),
-                isClean());
-        reactivePwrSetPointEnabled_ = null;
-      }
-      return reactivePwrSetPointEnabledBuilder_;
-    }
-
-    private openfmb.commonmodule.ControlDPC reset_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> resetBuilder_;
-    /**
-     * <pre>
-     * Reset device
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reset = 5;</code>
-     */
-    public boolean hasReset() {
-      return resetBuilder_ != null || reset_ != null;
-    }
-    /**
-     * <pre>
-     * Reset device
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reset = 5;</code>
-     */
-    public openfmb.commonmodule.ControlDPC getReset() {
-      if (resetBuilder_ == null) {
-        return reset_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : reset_;
-      } else {
-        return resetBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Reset device
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reset = 5;</code>
-     */
-    public Builder setReset(openfmb.commonmodule.ControlDPC value) {
-      if (resetBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        reset_ = value;
-        onChanged();
-      } else {
-        resetBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Reset device
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reset = 5;</code>
-     */
-    public Builder setReset(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
-      if (resetBuilder_ == null) {
-        reset_ = builderForValue.build();
-        onChanged();
-      } else {
-        resetBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Reset device
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reset = 5;</code>
-     */
-    public Builder mergeReset(openfmb.commonmodule.ControlDPC value) {
-      if (resetBuilder_ == null) {
-        if (reset_ != null) {
-          reset_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(reset_).mergeFrom(value).buildPartial();
-        } else {
-          reset_ = value;
-        }
-        onChanged();
-      } else {
-        resetBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Reset device
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reset = 5;</code>
-     */
-    public Builder clearReset() {
-      if (resetBuilder_ == null) {
-        reset_ = null;
-        onChanged();
-      } else {
-        reset_ = null;
-        resetBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Reset device
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reset = 5;</code>
-     */
-    public openfmb.commonmodule.ControlDPC.Builder getResetBuilder() {
-      
-      onChanged();
-      return getResetFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Reset device
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reset = 5;</code>
-     */
-    public openfmb.commonmodule.ControlDPCOrBuilder getResetOrBuilder() {
-      if (resetBuilder_ != null) {
-        return resetBuilder_.getMessageOrBuilder();
-      } else {
-        return reset_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : reset_;
-      }
-    }
-    /**
-     * <pre>
-     * Reset device
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC reset = 5;</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
-        getResetFieldBuilder() {
-      if (resetBuilder_ == null) {
-        resetBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
-                getReset(),
-                getParentForChildren(),
-                isClean());
-        reset_ = null;
-      }
-      return resetBuilder_;
-    }
-
-    private openfmb.commonmodule.Optional_StateKind state_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.Optional_StateKind, openfmb.commonmodule.Optional_StateKind.Builder, openfmb.commonmodule.Optional_StateKindOrBuilder> stateBuilder_;
-    /**
-     * <pre>
-     * State
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_StateKind state = 6;</code>
-     */
-    public boolean hasState() {
-      return stateBuilder_ != null || state_ != null;
-    }
-    /**
-     * <pre>
-     * State
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_StateKind state = 6;</code>
-     */
-    public openfmb.commonmodule.Optional_StateKind getState() {
-      if (stateBuilder_ == null) {
-        return state_ == null ? openfmb.commonmodule.Optional_StateKind.getDefaultInstance() : state_;
-      } else {
-        return stateBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * State
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_StateKind state = 6;</code>
-     */
-    public Builder setState(openfmb.commonmodule.Optional_StateKind value) {
-      if (stateBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        state_ = value;
-        onChanged();
-      } else {
-        stateBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * State
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_StateKind state = 6;</code>
-     */
-    public Builder setState(
-        openfmb.commonmodule.Optional_StateKind.Builder builderForValue) {
-      if (stateBuilder_ == null) {
-        state_ = builderForValue.build();
-        onChanged();
-      } else {
-        stateBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * State
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_StateKind state = 6;</code>
-     */
-    public Builder mergeState(openfmb.commonmodule.Optional_StateKind value) {
-      if (stateBuilder_ == null) {
-        if (state_ != null) {
-          state_ =
-            openfmb.commonmodule.Optional_StateKind.newBuilder(state_).mergeFrom(value).buildPartial();
-        } else {
-          state_ = value;
-        }
-        onChanged();
-      } else {
-        stateBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * State
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_StateKind state = 6;</code>
-     */
-    public Builder clearState() {
-      if (stateBuilder_ == null) {
-        state_ = null;
-        onChanged();
-      } else {
-        state_ = null;
-        stateBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * State
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_StateKind state = 6;</code>
-     */
-    public openfmb.commonmodule.Optional_StateKind.Builder getStateBuilder() {
-      
-      onChanged();
-      return getStateFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * State
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_StateKind state = 6;</code>
-     */
-    public openfmb.commonmodule.Optional_StateKindOrBuilder getStateOrBuilder() {
-      if (stateBuilder_ != null) {
-        return stateBuilder_.getMessageOrBuilder();
-      } else {
-        return state_ == null ?
-            openfmb.commonmodule.Optional_StateKind.getDefaultInstance() : state_;
-      }
-    }
-    /**
-     * <pre>
-     * State
-     * </pre>
-     *
-     * <code>.commonmodule.Optional_StateKind state = 6;</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.Optional_StateKind, openfmb.commonmodule.Optional_StateKind.Builder, openfmb.commonmodule.Optional_StateKindOrBuilder> 
-        getStateFieldBuilder() {
-      if (stateBuilder_ == null) {
-        stateBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.Optional_StateKind, openfmb.commonmodule.Optional_StateKind.Builder, openfmb.commonmodule.Optional_StateKindOrBuilder>(
-                getState(),
-                getParentForChildren(),
-                isClean());
-        state_ = null;
-      }
-      return stateBuilder_;
-    }
-
-    private openfmb.commonmodule.ControlDPC voltageSetPointEnabled_;
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> voltageSetPointEnabledBuilder_;
-    /**
-     * <pre>
-     * Enable voltage set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-     */
-    public boolean hasVoltageSetPointEnabled() {
-      return voltageSetPointEnabledBuilder_ != null || voltageSetPointEnabled_ != null;
-    }
-    /**
-     * <pre>
-     * Enable voltage set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-     */
-    public openfmb.commonmodule.ControlDPC getVoltageSetPointEnabled() {
-      if (voltageSetPointEnabledBuilder_ == null) {
-        return voltageSetPointEnabled_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : voltageSetPointEnabled_;
-      } else {
-        return voltageSetPointEnabledBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * Enable voltage set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-     */
-    public Builder setVoltageSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
-      if (voltageSetPointEnabledBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        voltageSetPointEnabled_ = value;
-        onChanged();
-      } else {
-        voltageSetPointEnabledBuilder_.setMessage(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Enable voltage set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-     */
-    public Builder setVoltageSetPointEnabled(
-        openfmb.commonmodule.ControlDPC.Builder builderForValue) {
-      if (voltageSetPointEnabledBuilder_ == null) {
-        voltageSetPointEnabled_ = builderForValue.build();
-        onChanged();
-      } else {
-        voltageSetPointEnabledBuilder_.setMessage(builderForValue.build());
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Enable voltage set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-     */
-    public Builder mergeVoltageSetPointEnabled(openfmb.commonmodule.ControlDPC value) {
-      if (voltageSetPointEnabledBuilder_ == null) {
-        if (voltageSetPointEnabled_ != null) {
-          voltageSetPointEnabled_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(voltageSetPointEnabled_).mergeFrom(value).buildPartial();
-        } else {
-          voltageSetPointEnabled_ = value;
-        }
-        onChanged();
-      } else {
-        voltageSetPointEnabledBuilder_.mergeFrom(value);
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Enable voltage set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-     */
-    public Builder clearVoltageSetPointEnabled() {
-      if (voltageSetPointEnabledBuilder_ == null) {
-        voltageSetPointEnabled_ = null;
-        onChanged();
-      } else {
-        voltageSetPointEnabled_ = null;
-        voltageSetPointEnabledBuilder_ = null;
-      }
-
-      return this;
-    }
-    /**
-     * <pre>
-     * Enable voltage set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-     */
-    public openfmb.commonmodule.ControlDPC.Builder getVoltageSetPointEnabledBuilder() {
-      
-      onChanged();
-      return getVoltageSetPointEnabledFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * Enable voltage set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-     */
-    public openfmb.commonmodule.ControlDPCOrBuilder getVoltageSetPointEnabledOrBuilder() {
-      if (voltageSetPointEnabledBuilder_ != null) {
-        return voltageSetPointEnabledBuilder_.getMessageOrBuilder();
-      } else {
-        return voltageSetPointEnabled_ == null ?
-            openfmb.commonmodule.ControlDPC.getDefaultInstance() : voltageSetPointEnabled_;
-      }
-    }
-    /**
-     * <pre>
-     * Enable voltage set point
-     * </pre>
-     *
-     * <code>.commonmodule.ControlDPC voltageSetPointEnabled = 7;</code>
-     */
-    private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder> 
-        getVoltageSetPointEnabledFieldBuilder() {
-      if (voltageSetPointEnabledBuilder_ == null) {
-        voltageSetPointEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.ControlDPC, openfmb.commonmodule.ControlDPC.Builder, openfmb.commonmodule.ControlDPCOrBuilder>(
-                getVoltageSetPointEnabled(),
-                getParentForChildren(),
-                isClean());
-        voltageSetPointEnabled_ = null;
-      }
-      return voltageSetPointEnabledBuilder_;
-    }
-
     private openfmb.commonmodule.Timestamp startTime_;
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.Timestamp, openfmb.commonmodule.Timestamp.Builder, openfmb.commonmodule.TimestampOrBuilder> startTimeBuilder_;
@@ -2055,6 +699,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Timestamp startTime = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the startTime field is set.
      */
     public boolean hasStartTime() {
       return startTimeBuilder_ != null || startTime_ != null;
@@ -2065,6 +710,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.Timestamp startTime = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The startTime.
      */
     public openfmb.commonmodule.Timestamp getStartTime() {
       if (startTimeBuilder_ == null) {

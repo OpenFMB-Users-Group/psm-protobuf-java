@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.RampRate}
  */
-public  final class RampRate extends
+public final class RampRate extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.RampRate)
     RampRateOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private RampRate() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new RampRate();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -138,7 +144,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue negativeReactivePowerKVArPerMin = 1;</code>
+   * @return Whether the negativeReactivePowerKVArPerMin field is set.
    */
+  @java.lang.Override
   public boolean hasNegativeReactivePowerKVArPerMin() {
     return negativeReactivePowerKVArPerMin_ != null;
   }
@@ -148,7 +156,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue negativeReactivePowerKVArPerMin = 1;</code>
+   * @return The negativeReactivePowerKVArPerMin.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getNegativeReactivePowerKVArPerMin() {
     return negativeReactivePowerKVArPerMin_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : negativeReactivePowerKVArPerMin_;
   }
@@ -159,6 +169,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue negativeReactivePowerKVArPerMin = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getNegativeReactivePowerKVArPerMinOrBuilder() {
     return getNegativeReactivePowerKVArPerMin();
   }
@@ -171,7 +182,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue negativeRealPowerKWPerMin = 2;</code>
+   * @return Whether the negativeRealPowerKWPerMin field is set.
    */
+  @java.lang.Override
   public boolean hasNegativeRealPowerKWPerMin() {
     return negativeRealPowerKWPerMin_ != null;
   }
@@ -181,7 +194,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue negativeRealPowerKWPerMin = 2;</code>
+   * @return The negativeRealPowerKWPerMin.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getNegativeRealPowerKWPerMin() {
     return negativeRealPowerKWPerMin_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : negativeRealPowerKWPerMin_;
   }
@@ -192,6 +207,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue negativeRealPowerKWPerMin = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getNegativeRealPowerKWPerMinOrBuilder() {
     return getNegativeRealPowerKWPerMin();
   }
@@ -204,7 +220,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue positiveReactivePowerKVArPerMin = 3;</code>
+   * @return Whether the positiveReactivePowerKVArPerMin field is set.
    */
+  @java.lang.Override
   public boolean hasPositiveReactivePowerKVArPerMin() {
     return positiveReactivePowerKVArPerMin_ != null;
   }
@@ -214,7 +232,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue positiveReactivePowerKVArPerMin = 3;</code>
+   * @return The positiveReactivePowerKVArPerMin.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getPositiveReactivePowerKVArPerMin() {
     return positiveReactivePowerKVArPerMin_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : positiveReactivePowerKVArPerMin_;
   }
@@ -225,6 +245,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue positiveReactivePowerKVArPerMin = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPositiveReactivePowerKVArPerMinOrBuilder() {
     return getPositiveReactivePowerKVArPerMin();
   }
@@ -237,7 +258,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue positiveRealPowerKWPerMin = 4;</code>
+   * @return Whether the positiveRealPowerKWPerMin field is set.
    */
+  @java.lang.Override
   public boolean hasPositiveRealPowerKWPerMin() {
     return positiveRealPowerKWPerMin_ != null;
   }
@@ -247,7 +270,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue positiveRealPowerKWPerMin = 4;</code>
+   * @return The positiveRealPowerKWPerMin.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getPositiveRealPowerKWPerMin() {
     return positiveRealPowerKWPerMin_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : positiveRealPowerKWPerMin_;
   }
@@ -258,6 +283,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue positiveRealPowerKWPerMin = 4;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPositiveRealPowerKWPerMinOrBuilder() {
     return getPositiveRealPowerKWPerMin();
   }
@@ -680,6 +706,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue negativeReactivePowerKVArPerMin = 1;</code>
+     * @return Whether the negativeReactivePowerKVArPerMin field is set.
      */
     public boolean hasNegativeReactivePowerKVArPerMin() {
       return negativeReactivePowerKVArPerMinBuilder_ != null || negativeReactivePowerKVArPerMin_ != null;
@@ -690,6 +717,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue negativeReactivePowerKVArPerMin = 1;</code>
+     * @return The negativeReactivePowerKVArPerMin.
      */
     public com.google.protobuf.FloatValue getNegativeReactivePowerKVArPerMin() {
       if (negativeReactivePowerKVArPerMinBuilder_ == null) {
@@ -833,6 +861,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue negativeRealPowerKWPerMin = 2;</code>
+     * @return Whether the negativeRealPowerKWPerMin field is set.
      */
     public boolean hasNegativeRealPowerKWPerMin() {
       return negativeRealPowerKWPerMinBuilder_ != null || negativeRealPowerKWPerMin_ != null;
@@ -843,6 +872,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue negativeRealPowerKWPerMin = 2;</code>
+     * @return The negativeRealPowerKWPerMin.
      */
     public com.google.protobuf.FloatValue getNegativeRealPowerKWPerMin() {
       if (negativeRealPowerKWPerMinBuilder_ == null) {
@@ -986,6 +1016,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue positiveReactivePowerKVArPerMin = 3;</code>
+     * @return Whether the positiveReactivePowerKVArPerMin field is set.
      */
     public boolean hasPositiveReactivePowerKVArPerMin() {
       return positiveReactivePowerKVArPerMinBuilder_ != null || positiveReactivePowerKVArPerMin_ != null;
@@ -996,6 +1027,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue positiveReactivePowerKVArPerMin = 3;</code>
+     * @return The positiveReactivePowerKVArPerMin.
      */
     public com.google.protobuf.FloatValue getPositiveReactivePowerKVArPerMin() {
       if (positiveReactivePowerKVArPerMinBuilder_ == null) {
@@ -1139,6 +1171,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue positiveRealPowerKWPerMin = 4;</code>
+     * @return Whether the positiveRealPowerKWPerMin field is set.
      */
     public boolean hasPositiveRealPowerKWPerMin() {
       return positiveRealPowerKWPerMinBuilder_ != null || positiveRealPowerKWPerMin_ != null;
@@ -1149,6 +1182,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue positiveRealPowerKWPerMin = 4;</code>
+     * @return The positiveRealPowerKWPerMin.
      */
     public com.google.protobuf.FloatValue getPositiveRealPowerKWPerMin() {
       if (positiveRealPowerKWPerMinBuilder_ == null) {

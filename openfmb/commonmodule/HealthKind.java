@@ -14,73 +14,89 @@ public enum HealthKind
     implements com.google.protobuf.ProtocolMessageEnum {
   /**
    * <pre>
+   * No problems, normal operation ("green").
+   * </pre>
+   *
+   * <code>HealthKind_UNDEFINED = 0;</code>
+   */
+  HealthKind_UNDEFINED(0),
+  /**
+   * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>HealthKind_none = 0;</code>
+   * <code>HealthKind_none = 1;</code>
    */
-  HealthKind_none(0),
+  HealthKind_none(1),
   /**
    * <pre>
    * No problems, normal operation ("green").
    * </pre>
    *
-   * <code>HealthKind_OK = 1;</code>
+   * <code>HealthKind_OK = 2;</code>
    */
-  HealthKind_OK(1),
+  HealthKind_OK(2),
   /**
    * <pre>
    * Minor problems, but in safe operating mode ("yellow"). The exact meaning is a local issue,
    * depending on the dedicated function/device.
    * </pre>
    *
-   * <code>HealthKind_Warning = 2;</code>
+   * <code>HealthKind_Warning = 3;</code>
    */
-  HealthKind_Warning(2),
+  HealthKind_Warning(3),
   /**
    * <pre>
    * Severe problem, no operation possible ("red").
    * </pre>
    *
-   * <code>HealthKind_Alarm = 3;</code>
+   * <code>HealthKind_Alarm = 4;</code>
    */
-  HealthKind_Alarm(3),
+  HealthKind_Alarm(4),
   UNRECOGNIZED(-1),
   ;
 
   /**
    * <pre>
+   * No problems, normal operation ("green").
+   * </pre>
+   *
+   * <code>HealthKind_UNDEFINED = 0;</code>
+   */
+  public static final int HealthKind_UNDEFINED_VALUE = 0;
+  /**
+   * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>HealthKind_none = 0;</code>
+   * <code>HealthKind_none = 1;</code>
    */
-  public static final int HealthKind_none_VALUE = 0;
+  public static final int HealthKind_none_VALUE = 1;
   /**
    * <pre>
    * No problems, normal operation ("green").
    * </pre>
    *
-   * <code>HealthKind_OK = 1;</code>
+   * <code>HealthKind_OK = 2;</code>
    */
-  public static final int HealthKind_OK_VALUE = 1;
+  public static final int HealthKind_OK_VALUE = 2;
   /**
    * <pre>
    * Minor problems, but in safe operating mode ("yellow"). The exact meaning is a local issue,
    * depending on the dedicated function/device.
    * </pre>
    *
-   * <code>HealthKind_Warning = 2;</code>
+   * <code>HealthKind_Warning = 3;</code>
    */
-  public static final int HealthKind_Warning_VALUE = 2;
+  public static final int HealthKind_Warning_VALUE = 3;
   /**
    * <pre>
    * Severe problem, no operation possible ("red").
    * </pre>
    *
-   * <code>HealthKind_Alarm = 3;</code>
+   * <code>HealthKind_Alarm = 4;</code>
    */
-  public static final int HealthKind_Alarm_VALUE = 3;
+  public static final int HealthKind_Alarm_VALUE = 4;
 
 
   public final int getNumber() {
@@ -92,6 +108,8 @@ public enum HealthKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -99,12 +117,17 @@ public enum HealthKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static HealthKind forNumber(int value) {
     switch (value) {
-      case 0: return HealthKind_none;
-      case 1: return HealthKind_OK;
-      case 2: return HealthKind_Warning;
-      case 3: return HealthKind_Alarm;
+      case 0: return HealthKind_UNDEFINED;
+      case 1: return HealthKind_none;
+      case 2: return HealthKind_OK;
+      case 3: return HealthKind_Warning;
+      case 4: return HealthKind_Alarm;
       default: return null;
     }
   }
@@ -123,6 +146,10 @@ public enum HealthKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -131,7 +158,7 @@ public enum HealthKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(13);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(15);
   }
 
   private static final HealthKind[] VALUES = values();

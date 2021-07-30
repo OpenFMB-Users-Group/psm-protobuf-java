@@ -10,7 +10,7 @@ package openfmb.loadmodule;
  *
  * Protobuf type {@code loadmodule.LoadEvent}
  */
-public  final class LoadEvent extends
+public final class LoadEvent extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:loadmodule.LoadEvent)
     LoadEventOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private LoadEvent() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new LoadEvent();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventValue field is set.
    */
+  @java.lang.Override
   public boolean hasEventValue() {
     return eventValue_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventValue.
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventValue getEventValue() {
     return eventValue_ == null ? openfmb.commonmodule.EventValue.getDefaultInstance() : eventValue_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.EventValueOrBuilder getEventValueOrBuilder() {
     return getEventValue();
   }
@@ -144,8 +155,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
+   * @return Whether the loadEventZGLD field is set.
    */
+  @java.lang.Override
   public boolean hasLoadEventZGLD() {
     return loadEventZGLD_ != null;
   }
@@ -154,8 +167,10 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
+   * @return The loadEventZGLD.
    */
+  @java.lang.Override
   public openfmb.loadmodule.LoadEventZGLD getLoadEventZGLD() {
     return loadEventZGLD_ == null ? openfmb.loadmodule.LoadEventZGLD.getDefaultInstance() : loadEventZGLD_;
   }
@@ -164,8 +179,9 @@ private static final long serialVersionUID = 0L;
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
    */
+  @java.lang.Override
   public openfmb.loadmodule.LoadEventZGLDOrBuilder getLoadEventZGLDOrBuilder() {
     return getLoadEventZGLD();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the eventValue field is set.
      */
     public boolean hasEventValue() {
       return eventValueBuilder_ != null || eventValue_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The eventValue.
      */
     public openfmb.commonmodule.EventValue getEventValue() {
       if (eventValueBuilder_ == null) {
@@ -680,7 +698,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
+     * @return Whether the loadEventZGLD field is set.
      */
     public boolean hasLoadEventZGLD() {
       return loadEventZGLDBuilder_ != null || loadEventZGLD_ != null;
@@ -690,7 +709,8 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
+     * @return The loadEventZGLD.
      */
     public openfmb.loadmodule.LoadEventZGLD getLoadEventZGLD() {
       if (loadEventZGLDBuilder_ == null) {
@@ -704,7 +724,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
      */
     public Builder setLoadEventZGLD(openfmb.loadmodule.LoadEventZGLD value) {
       if (loadEventZGLDBuilder_ == null) {
@@ -724,7 +744,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
      */
     public Builder setLoadEventZGLD(
         openfmb.loadmodule.LoadEventZGLD.Builder builderForValue) {
@@ -742,7 +762,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
      */
     public Builder mergeLoadEventZGLD(openfmb.loadmodule.LoadEventZGLD value) {
       if (loadEventZGLDBuilder_ == null) {
@@ -764,7 +784,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
      */
     public Builder clearLoadEventZGLD() {
       if (loadEventZGLDBuilder_ == null) {
@@ -782,7 +802,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
      */
     public openfmb.loadmodule.LoadEventZGLD.Builder getLoadEventZGLDBuilder() {
       
@@ -794,7 +814,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
      */
     public openfmb.loadmodule.LoadEventZGLDOrBuilder getLoadEventZGLDOrBuilder() {
       if (loadEventZGLDBuilder_ != null) {
@@ -809,7 +829,7 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.loadmodule.LoadEventZGLD loadEventZGLD = 2;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.loadmodule.LoadEventZGLD, openfmb.loadmodule.LoadEventZGLD.Builder, openfmb.loadmodule.LoadEventZGLDOrBuilder> 

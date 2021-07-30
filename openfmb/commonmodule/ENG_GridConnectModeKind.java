@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ENG_GridConnectModeKind}
  */
-public  final class ENG_GridConnectModeKind extends
+public final class ENG_GridConnectModeKind extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ENG_GridConnectModeKind)
     ENG_GridConnectModeKindOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private ENG_GridConnectModeKind() {
     setVal_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ENG_GridConnectModeKind();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -106,8 +112,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.GridConnectModeKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for setVal.
    */
-  public int getSetValValue() {
+  @java.lang.Override public int getSetValValue() {
     return setVal_;
   }
   /**
@@ -116,8 +123,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.GridConnectModeKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The setVal.
    */
-  public openfmb.commonmodule.GridConnectModeKind getSetVal() {
+  @java.lang.Override public openfmb.commonmodule.GridConnectModeKind getSetVal() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.GridConnectModeKind result = openfmb.commonmodule.GridConnectModeKind.valueOf(setVal_);
     return result == null ? openfmb.commonmodule.GridConnectModeKind.UNRECOGNIZED : result;
@@ -131,7 +139,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.StringValue setValExtension = 2;</code>
+   * @return Whether the setValExtension field is set.
    */
+  @java.lang.Override
   public boolean hasSetValExtension() {
     return setValExtension_ != null;
   }
@@ -141,7 +151,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.StringValue setValExtension = 2;</code>
+   * @return The setValExtension.
    */
+  @java.lang.Override
   public com.google.protobuf.StringValue getSetValExtension() {
     return setValExtension_ == null ? com.google.protobuf.StringValue.getDefaultInstance() : setValExtension_;
   }
@@ -152,6 +164,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.StringValue setValExtension = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.StringValueOrBuilder getSetValExtensionOrBuilder() {
     return getSetValExtension();
   }
@@ -498,8 +511,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The enum numeric value on the wire for setVal.
      */
-    public int getSetValValue() {
+    @java.lang.Override public int getSetValValue() {
       return setVal_;
     }
     /**
@@ -508,8 +522,11 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The enum numeric value on the wire for setVal to set.
+     * @return This builder for chaining.
      */
     public Builder setSetValValue(int value) {
+      
       setVal_ = value;
       onChanged();
       return this;
@@ -520,7 +537,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The setVal.
      */
+    @java.lang.Override
     public openfmb.commonmodule.GridConnectModeKind getSetVal() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.GridConnectModeKind result = openfmb.commonmodule.GridConnectModeKind.valueOf(setVal_);
@@ -532,6 +551,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The setVal to set.
+     * @return This builder for chaining.
      */
     public Builder setSetVal(openfmb.commonmodule.GridConnectModeKind value) {
       if (value == null) {
@@ -548,6 +569,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.GridConnectModeKind setVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearSetVal() {
       
@@ -565,6 +587,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.StringValue setValExtension = 2;</code>
+     * @return Whether the setValExtension field is set.
      */
     public boolean hasSetValExtension() {
       return setValExtensionBuilder_ != null || setValExtension_ != null;
@@ -575,6 +598,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.StringValue setValExtension = 2;</code>
+     * @return The setValExtension.
      */
     public com.google.protobuf.StringValue getSetValExtension() {
       if (setValExtensionBuilder_ == null) {

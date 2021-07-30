@@ -12,48 +12,25 @@ public interface BreakerDiscreteControlXCBROrBuilder extends
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the discreteControlXCBR field is set.
    */
-  boolean hasLogicalNodeForControl();
+  boolean hasDiscreteControlXCBR();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The discreteControlXCBR.
    */
-  openfmb.commonmodule.LogicalNodeForControl getLogicalNodeForControl();
+  openfmb.commonmodule.DiscreteControlXCBR getDiscreteControlXCBR();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
    */
-  openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasPos();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.ControlDPC getPos();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.ControlDPC Pos = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.ControlDPCOrBuilder getPosOrBuilder();
+  openfmb.commonmodule.DiscreteControlXCBROrBuilder getDiscreteControlXCBROrBuilder();
 }

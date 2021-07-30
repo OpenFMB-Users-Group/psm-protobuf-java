@@ -10,7 +10,7 @@ package openfmb.essmodule;
  *
  * Protobuf type {@code essmodule.SOCManagement}
  */
-public  final class SOCManagement extends
+public final class SOCManagement extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:essmodule.SOCManagement)
     SOCManagementOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private SOCManagement() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SOCManagement();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -153,7 +159,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socDeadBandMinus = 1;</code>
+   * @return Whether the socDeadBandMinus field is set.
    */
+  @java.lang.Override
   public boolean hasSocDeadBandMinus() {
     return socDeadBandMinus_ != null;
   }
@@ -165,7 +173,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socDeadBandMinus = 1;</code>
+   * @return The socDeadBandMinus.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocDeadBandMinus() {
     return socDeadBandMinus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socDeadBandMinus_;
   }
@@ -178,6 +188,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socDeadBandMinus = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocDeadBandMinusOrBuilder() {
     return getSocDeadBandMinus();
   }
@@ -192,7 +203,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socDeadBandPlus = 2;</code>
+   * @return Whether the socDeadBandPlus field is set.
    */
+  @java.lang.Override
   public boolean hasSocDeadBandPlus() {
     return socDeadBandPlus_ != null;
   }
@@ -204,7 +217,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socDeadBandPlus = 2;</code>
+   * @return The socDeadBandPlus.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocDeadBandPlus() {
     return socDeadBandPlus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socDeadBandPlus_;
   }
@@ -217,6 +232,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socDeadBandPlus = 2;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocDeadBandPlusOrBuilder() {
     return getSocDeadBandPlus();
   }
@@ -229,7 +245,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue socManagementCtl = 3;</code>
+   * @return Whether the socManagementCtl field is set.
    */
+  @java.lang.Override
   public boolean hasSocManagementCtl() {
     return socManagementCtl_ != null;
   }
@@ -239,7 +257,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.BoolValue socManagementCtl = 3;</code>
+   * @return The socManagementCtl.
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValue getSocManagementCtl() {
     return socManagementCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : socManagementCtl_;
   }
@@ -250,6 +270,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.BoolValue socManagementCtl = 3;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getSocManagementCtlOrBuilder() {
     return getSocManagementCtl();
   }
@@ -262,7 +283,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socPowerSetPoint = 4;</code>
+   * @return Whether the socPowerSetPoint field is set.
    */
+  @java.lang.Override
   public boolean hasSocPowerSetPoint() {
     return socPowerSetPoint_ != null;
   }
@@ -272,7 +295,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socPowerSetPoint = 4;</code>
+   * @return The socPowerSetPoint.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocPowerSetPoint() {
     return socPowerSetPoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socPowerSetPoint_;
   }
@@ -283,6 +308,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socPowerSetPoint = 4;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocPowerSetPointOrBuilder() {
     return getSocPowerSetPoint();
   }
@@ -295,7 +321,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socSetPoint = 5;</code>
+   * @return Whether the socSetPoint field is set.
    */
+  @java.lang.Override
   public boolean hasSocSetPoint() {
     return socSetPoint_ != null;
   }
@@ -305,7 +333,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.FloatValue socSetPoint = 5;</code>
+   * @return The socSetPoint.
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValue getSocSetPoint() {
     return socSetPoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socSetPoint_;
   }
@@ -316,6 +346,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.FloatValue socSetPoint = 5;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocSetPointOrBuilder() {
     return getSocSetPoint();
   }
@@ -770,6 +801,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socDeadBandMinus = 1;</code>
+     * @return Whether the socDeadBandMinus field is set.
      */
     public boolean hasSocDeadBandMinus() {
       return socDeadBandMinusBuilder_ != null || socDeadBandMinus_ != null;
@@ -782,6 +814,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socDeadBandMinus = 1;</code>
+     * @return The socDeadBandMinus.
      */
     public com.google.protobuf.FloatValue getSocDeadBandMinus() {
       if (socDeadBandMinusBuilder_ == null) {
@@ -941,6 +974,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socDeadBandPlus = 2;</code>
+     * @return Whether the socDeadBandPlus field is set.
      */
     public boolean hasSocDeadBandPlus() {
       return socDeadBandPlusBuilder_ != null || socDeadBandPlus_ != null;
@@ -953,6 +987,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socDeadBandPlus = 2;</code>
+     * @return The socDeadBandPlus.
      */
     public com.google.protobuf.FloatValue getSocDeadBandPlus() {
       if (socDeadBandPlusBuilder_ == null) {
@@ -1110,6 +1145,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue socManagementCtl = 3;</code>
+     * @return Whether the socManagementCtl field is set.
      */
     public boolean hasSocManagementCtl() {
       return socManagementCtlBuilder_ != null || socManagementCtl_ != null;
@@ -1120,6 +1156,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.BoolValue socManagementCtl = 3;</code>
+     * @return The socManagementCtl.
      */
     public com.google.protobuf.BoolValue getSocManagementCtl() {
       if (socManagementCtlBuilder_ == null) {
@@ -1263,6 +1300,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socPowerSetPoint = 4;</code>
+     * @return Whether the socPowerSetPoint field is set.
      */
     public boolean hasSocPowerSetPoint() {
       return socPowerSetPointBuilder_ != null || socPowerSetPoint_ != null;
@@ -1273,6 +1311,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socPowerSetPoint = 4;</code>
+     * @return The socPowerSetPoint.
      */
     public com.google.protobuf.FloatValue getSocPowerSetPoint() {
       if (socPowerSetPointBuilder_ == null) {
@@ -1416,6 +1455,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socSetPoint = 5;</code>
+     * @return Whether the socSetPoint field is set.
      */
     public boolean hasSocSetPoint() {
       return socSetPointBuilder_ != null || socSetPoint_ != null;
@@ -1426,6 +1466,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.FloatValue socSetPoint = 5;</code>
+     * @return The socSetPoint.
      */
     public com.google.protobuf.FloatValue getSocSetPoint() {
       if (socSetPointBuilder_ == null) {

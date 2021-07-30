@@ -57,6 +57,7 @@ public interface SchedulePointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the startTime field is set.
    */
   boolean hasStartTime();
   /**
@@ -65,6 +66,7 @@ public interface SchedulePointOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ControlTimestamp startTime = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The startTime.
    */
   openfmb.commonmodule.ControlTimestamp getStartTime();
   /**

@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ReadingMessageInfo}
  */
-public  final class ReadingMessageInfo extends
+public final class ReadingMessageInfo extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ReadingMessageInfo)
     ReadingMessageInfoOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ReadingMessageInfo() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ReadingMessageInfo();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -99,7 +105,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.MessageInfo messageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the messageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasMessageInfo() {
     return messageInfo_ != null;
   }
@@ -109,7 +117,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.MessageInfo messageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The messageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.MessageInfo getMessageInfo() {
     return messageInfo_ == null ? openfmb.commonmodule.MessageInfo.getDefaultInstance() : messageInfo_;
   }
@@ -120,6 +130,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.MessageInfo messageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.MessageInfoOrBuilder getMessageInfoOrBuilder() {
     return getMessageInfo();
   }
@@ -452,6 +463,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.MessageInfo messageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the messageInfo field is set.
      */
     public boolean hasMessageInfo() {
       return messageInfoBuilder_ != null || messageInfo_ != null;
@@ -462,6 +474,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.MessageInfo messageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The messageInfo.
      */
     public openfmb.commonmodule.MessageInfo getMessageInfo() {
       if (messageInfoBuilder_ == null) {

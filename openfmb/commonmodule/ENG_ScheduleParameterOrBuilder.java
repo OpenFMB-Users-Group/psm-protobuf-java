@@ -13,6 +13,7 @@ public interface ENG_ScheduleParameterOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ScheduleParameterKind scheduleParameterType = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for scheduleParameterType.
    */
   int getScheduleParameterTypeValue();
   /**
@@ -21,6 +22,7 @@ public interface ENG_ScheduleParameterOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ScheduleParameterKind scheduleParameterType = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The scheduleParameterType.
    */
   openfmb.commonmodule.ScheduleParameterKind getScheduleParameterType();
 
@@ -29,7 +31,8 @@ public interface ENG_ScheduleParameterOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>float value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>double value = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The value.
    */
-  float getValue();
+  double getValue();
 }

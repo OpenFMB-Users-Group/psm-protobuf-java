@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ENS_HealthKind}
  */
-public  final class ENS_HealthKind extends
+public final class ENS_HealthKind extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ENS_HealthKind)
     ENS_HealthKindOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private ENS_HealthKind() {
     stVal_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ENS_HealthKind();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -107,7 +113,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.StringValue d = 1;</code>
+   * @return Whether the d field is set.
    */
+  @java.lang.Override
   public boolean hasD() {
     return d_ != null;
   }
@@ -118,7 +126,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.google.protobuf.StringValue d = 1;</code>
+   * @return The d.
    */
+  @java.lang.Override
   public com.google.protobuf.StringValue getD() {
     return d_ == null ? com.google.protobuf.StringValue.getDefaultInstance() : d_;
   }
@@ -130,6 +140,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.google.protobuf.StringValue d = 1;</code>
    */
+  @java.lang.Override
   public com.google.protobuf.StringValueOrBuilder getDOrBuilder() {
     return getD();
   }
@@ -142,8 +153,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.HealthKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for stVal.
    */
-  public int getStValValue() {
+  @java.lang.Override public int getStValValue() {
     return stVal_;
   }
   /**
@@ -152,8 +164,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.HealthKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
-  public openfmb.commonmodule.HealthKind getStVal() {
+  @java.lang.Override public openfmb.commonmodule.HealthKind getStVal() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.HealthKind result = openfmb.commonmodule.HealthKind.valueOf(stVal_);
     return result == null ? openfmb.commonmodule.HealthKind.UNRECOGNIZED : result;
@@ -176,7 +189,7 @@ private static final long serialVersionUID = 0L;
     if (d_ != null) {
       output.writeMessage(1, getD());
     }
-    if (stVal_ != openfmb.commonmodule.HealthKind.HealthKind_none.getNumber()) {
+    if (stVal_ != openfmb.commonmodule.HealthKind.HealthKind_UNDEFINED.getNumber()) {
       output.writeEnum(2, stVal_);
     }
     unknownFields.writeTo(output);
@@ -192,7 +205,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getD());
     }
-    if (stVal_ != openfmb.commonmodule.HealthKind.HealthKind_none.getNumber()) {
+    if (stVal_ != openfmb.commonmodule.HealthKind.HealthKind_UNDEFINED.getNumber()) {
       size += com.google.protobuf.CodedOutputStream
         .computeEnumSize(2, stVal_);
     }
@@ -504,6 +517,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.StringValue d = 1;</code>
+     * @return Whether the d field is set.
      */
     public boolean hasD() {
       return dBuilder_ != null || d_ != null;
@@ -515,6 +529,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.google.protobuf.StringValue d = 1;</code>
+     * @return The d.
      */
     public com.google.protobuf.StringValue getD() {
       if (dBuilder_ == null) {
@@ -663,8 +678,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.HealthKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The enum numeric value on the wire for stVal.
      */
-    public int getStValValue() {
+    @java.lang.Override public int getStValValue() {
       return stVal_;
     }
     /**
@@ -673,8 +689,11 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.HealthKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The enum numeric value on the wire for stVal to set.
+     * @return This builder for chaining.
      */
     public Builder setStValValue(int value) {
+      
       stVal_ = value;
       onChanged();
       return this;
@@ -685,7 +704,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.HealthKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The stVal.
      */
+    @java.lang.Override
     public openfmb.commonmodule.HealthKind getStVal() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.HealthKind result = openfmb.commonmodule.HealthKind.valueOf(stVal_);
@@ -697,6 +718,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.HealthKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The stVal to set.
+     * @return This builder for chaining.
      */
     public Builder setStVal(openfmb.commonmodule.HealthKind value) {
       if (value == null) {
@@ -713,6 +736,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.HealthKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearStVal() {
       

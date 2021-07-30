@@ -13,6 +13,7 @@ public interface SwitchStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusValue field is set.
    */
   boolean hasStatusValue();
   /**
@@ -21,6 +22,7 @@ public interface SwitchStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusValue.
    */
   openfmb.commonmodule.StatusValue getStatusValue();
   /**
@@ -37,7 +39,8 @@ public interface SwitchStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
+   * @return Whether the switchStatusXSWI field is set.
    */
   boolean hasSwitchStatusXSWI();
   /**
@@ -45,7 +48,8 @@ public interface SwitchStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
+   * @return The switchStatusXSWI.
    */
   openfmb.switchmodule.SwitchStatusXSWI getSwitchStatusXSWI();
   /**
@@ -53,7 +57,7 @@ public interface SwitchStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.switchmodule.SwitchStatusXSWI switchStatusXSWI = 2;</code>
    */
   openfmb.switchmodule.SwitchStatusXSWIOrBuilder getSwitchStatusXSWIOrBuilder();
 }

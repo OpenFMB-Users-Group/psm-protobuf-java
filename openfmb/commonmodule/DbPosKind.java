@@ -14,71 +14,87 @@ public enum DbPosKind
     implements com.google.protobuf.ProtocolMessageEnum {
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>DbPosKind_UNDEFINED = 0;</code>
+   */
+  DbPosKind_UNDEFINED(0),
+  /**
+   * <pre>
    * Transient status
    * </pre>
    *
-   * <code>DbPosKind_transient = 0;</code>
+   * <code>DbPosKind_transient = 1;</code>
    */
-  DbPosKind_transient(0),
+  DbPosKind_transient(1),
   /**
    * <pre>
    * Closed status
    * </pre>
    *
-   * <code>DbPosKind_closed = 1;</code>
+   * <code>DbPosKind_closed = 2;</code>
    */
-  DbPosKind_closed(1),
+  DbPosKind_closed(2),
   /**
    * <pre>
    * Open status
    * </pre>
    *
-   * <code>DbPosKind_open = 2;</code>
+   * <code>DbPosKind_open = 3;</code>
    */
-  DbPosKind_open(2),
+  DbPosKind_open(3),
   /**
    * <pre>
    * Invalid status
    * </pre>
    *
-   * <code>DbPosKind_invalid = 3;</code>
+   * <code>DbPosKind_invalid = 4;</code>
    */
-  DbPosKind_invalid(3),
+  DbPosKind_invalid(4),
   UNRECOGNIZED(-1),
   ;
 
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>DbPosKind_UNDEFINED = 0;</code>
+   */
+  public static final int DbPosKind_UNDEFINED_VALUE = 0;
+  /**
+   * <pre>
    * Transient status
    * </pre>
    *
-   * <code>DbPosKind_transient = 0;</code>
+   * <code>DbPosKind_transient = 1;</code>
    */
-  public static final int DbPosKind_transient_VALUE = 0;
+  public static final int DbPosKind_transient_VALUE = 1;
   /**
    * <pre>
    * Closed status
    * </pre>
    *
-   * <code>DbPosKind_closed = 1;</code>
+   * <code>DbPosKind_closed = 2;</code>
    */
-  public static final int DbPosKind_closed_VALUE = 1;
+  public static final int DbPosKind_closed_VALUE = 2;
   /**
    * <pre>
    * Open status
    * </pre>
    *
-   * <code>DbPosKind_open = 2;</code>
+   * <code>DbPosKind_open = 3;</code>
    */
-  public static final int DbPosKind_open_VALUE = 2;
+  public static final int DbPosKind_open_VALUE = 3;
   /**
    * <pre>
    * Invalid status
    * </pre>
    *
-   * <code>DbPosKind_invalid = 3;</code>
+   * <code>DbPosKind_invalid = 4;</code>
    */
-  public static final int DbPosKind_invalid_VALUE = 3;
+  public static final int DbPosKind_invalid_VALUE = 4;
 
 
   public final int getNumber() {
@@ -90,6 +106,8 @@ public enum DbPosKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -97,12 +115,17 @@ public enum DbPosKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static DbPosKind forNumber(int value) {
     switch (value) {
-      case 0: return DbPosKind_transient;
-      case 1: return DbPosKind_closed;
-      case 2: return DbPosKind_open;
-      case 3: return DbPosKind_invalid;
+      case 0: return DbPosKind_UNDEFINED;
+      case 1: return DbPosKind_transient;
+      case 2: return DbPosKind_closed;
+      case 3: return DbPosKind_open;
+      case 4: return DbPosKind_invalid;
       default: return null;
     }
   }
@@ -121,6 +144,10 @@ public enum DbPosKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -129,7 +156,7 @@ public enum DbPosKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(14);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(17);
   }
 
   private static final DbPosKind[] VALUES = values();

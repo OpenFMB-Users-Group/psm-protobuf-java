@@ -18,41 +18,57 @@ public enum SourceKind
     implements com.google.protobuf.ProtocolMessageEnum {
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>SourceKind_UNDEFINED = 0;</code>
+   */
+  SourceKind_UNDEFINED(0),
+  /**
+   * <pre>
    * The value is provided by an input function from the process I/O or is calculated from some
    * application function.
    * </pre>
    *
-   * <code>SourceKind_process = 0;</code>
+   * <code>SourceKind_process = 1;</code>
    */
-  SourceKind_process(0),
+  SourceKind_process(1),
   /**
    * <pre>
    * The value is provided by an operator input or by an automatic source.
    * </pre>
    *
-   * <code>SourceKind_substituted = 1;</code>
+   * <code>SourceKind_substituted = 2;</code>
    */
-  SourceKind_substituted(1),
+  SourceKind_substituted(2),
   UNRECOGNIZED(-1),
   ;
 
   /**
    * <pre>
+   * Undefined
+   * </pre>
+   *
+   * <code>SourceKind_UNDEFINED = 0;</code>
+   */
+  public static final int SourceKind_UNDEFINED_VALUE = 0;
+  /**
+   * <pre>
    * The value is provided by an input function from the process I/O or is calculated from some
    * application function.
    * </pre>
    *
-   * <code>SourceKind_process = 0;</code>
+   * <code>SourceKind_process = 1;</code>
    */
-  public static final int SourceKind_process_VALUE = 0;
+  public static final int SourceKind_process_VALUE = 1;
   /**
    * <pre>
    * The value is provided by an operator input or by an automatic source.
    * </pre>
    *
-   * <code>SourceKind_substituted = 1;</code>
+   * <code>SourceKind_substituted = 2;</code>
    */
-  public static final int SourceKind_substituted_VALUE = 1;
+  public static final int SourceKind_substituted_VALUE = 2;
 
 
   public final int getNumber() {
@@ -64,6 +80,8 @@ public enum SourceKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -71,10 +89,15 @@ public enum SourceKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static SourceKind forNumber(int value) {
     switch (value) {
-      case 0: return SourceKind_process;
-      case 1: return SourceKind_substituted;
+      case 0: return SourceKind_UNDEFINED;
+      case 1: return SourceKind_process;
+      case 2: return SourceKind_substituted;
       default: return null;
     }
   }
@@ -93,6 +116,10 @@ public enum SourceKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -101,7 +128,7 @@ public enum SourceKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(4);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(6);
   }
 
   private static final SourceKind[] VALUES = values();

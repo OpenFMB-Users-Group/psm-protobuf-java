@@ -10,7 +10,7 @@ package openfmb.solarmodule;
  *
  * Protobuf type {@code solarmodule.SolarEventZGEN}
  */
-public  final class SolarEventZGEN extends
+public final class SolarEventZGEN extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:solarmodule.SolarEventZGEN)
     SolarEventZGENOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private SolarEventZGEN() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new SolarEventZGEN();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the solarEventAndStatusZGEN field is set.
    */
+  @java.lang.Override
   public boolean hasSolarEventAndStatusZGEN() {
     return solarEventAndStatusZGEN_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The solarEventAndStatusZGEN.
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarEventAndStatusZGEN getSolarEventAndStatusZGEN() {
     return solarEventAndStatusZGEN_ == null ? openfmb.solarmodule.SolarEventAndStatusZGEN.getDefaultInstance() : solarEventAndStatusZGEN_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.solarmodule.SolarEventAndStatusZGENOrBuilder getSolarEventAndStatusZGENOrBuilder() {
     return getSolarEventAndStatusZGEN();
   }
@@ -145,7 +156,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 2;</code>
+   * @return Whether the griMod field is set.
    */
+  @java.lang.Override
   public boolean hasGriMod() {
     return griMod_ != null;
   }
@@ -155,7 +168,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 2;</code>
+   * @return The griMod.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_GridConnectModeKind getGriMod() {
     return griMod_ == null ? openfmb.commonmodule.ENG_GridConnectModeKind.getDefaultInstance() : griMod_;
   }
@@ -166,6 +181,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ENG_GridConnectModeKindOrBuilder getGriModOrBuilder() {
     return getGriMod();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the solarEventAndStatusZGEN field is set.
      */
     public boolean hasSolarEventAndStatusZGEN() {
       return solarEventAndStatusZGENBuilder_ != null || solarEventAndStatusZGEN_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The solarEventAndStatusZGEN.
      */
     public openfmb.solarmodule.SolarEventAndStatusZGEN getSolarEventAndStatusZGEN() {
       if (solarEventAndStatusZGENBuilder_ == null) {
@@ -681,6 +699,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 2;</code>
+     * @return Whether the griMod field is set.
      */
     public boolean hasGriMod() {
       return griModBuilder_ != null || griMod_ != null;
@@ -691,6 +710,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 2;</code>
+     * @return The griMod.
      */
     public openfmb.commonmodule.ENG_GridConnectModeKind getGriMod() {
       if (griModBuilder_ == null) {

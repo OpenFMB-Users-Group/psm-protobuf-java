@@ -12,7 +12,8 @@ public interface VSSOrBuilder extends
    * Quality of the value in 'stVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
+   * @return Whether the q field is set.
    */
   boolean hasQ();
   /**
@@ -20,7 +21,8 @@ public interface VSSOrBuilder extends
    * Quality of the value in 'stVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
+   * @return The q.
    */
   openfmb.commonmodule.Quality getQ();
   /**
@@ -28,7 +30,7 @@ public interface VSSOrBuilder extends
    * Quality of the value in 'stVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
    */
   openfmb.commonmodule.QualityOrBuilder getQOrBuilder();
 
@@ -38,6 +40,7 @@ public interface VSSOrBuilder extends
    * </pre>
    *
    * <code>string stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
   java.lang.String getStVal();
   /**
@@ -46,6 +49,7 @@ public interface VSSOrBuilder extends
    * </pre>
    *
    * <code>string stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The bytes for stVal.
    */
   com.google.protobuf.ByteString
       getStValBytes();
@@ -55,7 +59,8 @@ public interface VSSOrBuilder extends
    * Timestamp of the last change of the value in any of 'stVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
   boolean hasT();
   /**
@@ -63,7 +68,8 @@ public interface VSSOrBuilder extends
    * Timestamp of the last change of the value in any of 'stVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
   openfmb.commonmodule.Timestamp getT();
   /**
@@ -71,7 +77,7 @@ public interface VSSOrBuilder extends
    * Timestamp of the last change of the value in any of 'stVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
    */
   openfmb.commonmodule.TimestampOrBuilder getTOrBuilder();
 }

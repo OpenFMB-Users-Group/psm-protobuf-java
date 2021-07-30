@@ -13,6 +13,7 @@ public interface RecloserEventOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventValue field is set.
    */
   boolean hasEventValue();
   /**
@@ -21,6 +22,7 @@ public interface RecloserEventOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventValue eventValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventValue.
    */
   openfmb.commonmodule.EventValue getEventValue();
   /**
@@ -37,7 +39,8 @@ public interface RecloserEventOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2;</code>
+   * @return Whether the statusAndEventXCBR field is set.
    */
   boolean hasStatusAndEventXCBR();
   /**
@@ -45,7 +48,8 @@ public interface RecloserEventOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2;</code>
+   * @return The statusAndEventXCBR.
    */
   openfmb.commonmodule.StatusAndEventXCBR getStatusAndEventXCBR();
   /**
@@ -53,7 +57,7 @@ public interface RecloserEventOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.StatusAndEventXCBR statusAndEventXCBR = 2;</code>
    */
   openfmb.commonmodule.StatusAndEventXCBROrBuilder getStatusAndEventXCBROrBuilder();
 }

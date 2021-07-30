@@ -13,6 +13,7 @@ public interface GenerationEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the eventMessageInfo field is set.
    */
   boolean hasEventMessageInfo();
   /**
@@ -21,6 +22,7 @@ public interface GenerationEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The eventMessageInfo.
    */
   openfmb.commonmodule.EventMessageInfo getEventMessageInfo();
   /**
@@ -38,6 +40,7 @@ public interface GenerationEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generatingUnit field is set.
    */
   boolean hasGeneratingUnit();
   /**
@@ -46,6 +49,7 @@ public interface GenerationEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generatingUnit.
    */
   openfmb.generationmodule.GeneratingUnit getGeneratingUnit();
   /**
@@ -63,6 +67,7 @@ public interface GenerationEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationEvent generationEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the generationEvent field is set.
    */
   boolean hasGenerationEvent();
   /**
@@ -71,6 +76,7 @@ public interface GenerationEventProfileOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationEvent generationEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The generationEvent.
    */
   openfmb.generationmodule.GenerationEvent getGenerationEvent();
   /**
@@ -81,29 +87,4 @@ public interface GenerationEventProfileOrBuilder extends
    * <code>.generationmodule.GenerationEvent generationEvent = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   openfmb.generationmodule.GenerationEventOrBuilder getGenerationEventOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  boolean hasIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IED getIed();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.commonmodule.IED ied = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.IEDOrBuilder getIedOrBuilder();
 }

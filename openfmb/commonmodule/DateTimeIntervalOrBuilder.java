@@ -13,6 +13,7 @@ public interface DateTimeIntervalOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.Int64Value end = 1;</code>
+   * @return Whether the end field is set.
    */
   boolean hasEnd();
   /**
@@ -21,6 +22,7 @@ public interface DateTimeIntervalOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.Int64Value end = 1;</code>
+   * @return The end.
    */
   com.google.protobuf.Int64Value getEnd();
   /**
@@ -38,6 +40,7 @@ public interface DateTimeIntervalOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.Int64Value start = 2;</code>
+   * @return Whether the start field is set.
    */
   boolean hasStart();
   /**
@@ -46,6 +49,7 @@ public interface DateTimeIntervalOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.Int64Value start = 2;</code>
+   * @return The start.
    */
   com.google.protobuf.Int64Value getStart();
   /**

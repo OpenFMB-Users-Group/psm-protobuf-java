@@ -10,7 +10,7 @@ package openfmb.generationmodule;
  *
  * Protobuf type {@code generationmodule.GenerationControlFSCC}
  */
-public  final class GenerationControlFSCC extends
+public final class GenerationControlFSCC extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:generationmodule.GenerationControlFSCC)
     GenerationControlFSCCOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private GenerationControlFSCC() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new GenerationControlFSCC();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -112,7 +118,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlFSCC field is set.
    */
+  @java.lang.Override
   public boolean hasControlFSCC() {
     return controlFSCC_ != null;
   }
@@ -122,7 +130,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlFSCC.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlFSCC getControlFSCC() {
     return controlFSCC_ == null ? openfmb.commonmodule.ControlFSCC.getDefaultInstance() : controlFSCC_;
   }
@@ -133,6 +143,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlFSCCOrBuilder getControlFSCCOrBuilder() {
     return getControlFSCC();
   }
@@ -145,7 +156,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GenerationControlScheduleFSCH GenerationControlScheduleFSCH = 2;</code>
+   * @return Whether the generationControlScheduleFSCH field is set.
    */
+  @java.lang.Override
   public boolean hasGenerationControlScheduleFSCH() {
     return generationControlScheduleFSCH_ != null;
   }
@@ -155,7 +168,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.generationmodule.GenerationControlScheduleFSCH GenerationControlScheduleFSCH = 2;</code>
+   * @return The generationControlScheduleFSCH.
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationControlScheduleFSCH getGenerationControlScheduleFSCH() {
     return generationControlScheduleFSCH_ == null ? openfmb.generationmodule.GenerationControlScheduleFSCH.getDefaultInstance() : generationControlScheduleFSCH_;
   }
@@ -166,6 +181,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.generationmodule.GenerationControlScheduleFSCH GenerationControlScheduleFSCH = 2;</code>
    */
+  @java.lang.Override
   public openfmb.generationmodule.GenerationControlScheduleFSCHOrBuilder getGenerationControlScheduleFSCHOrBuilder() {
     return getGenerationControlScheduleFSCH();
   }
@@ -528,6 +544,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the controlFSCC field is set.
      */
     public boolean hasControlFSCC() {
       return controlFSCCBuilder_ != null || controlFSCC_ != null;
@@ -538,6 +555,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The controlFSCC.
      */
     public openfmb.commonmodule.ControlFSCC getControlFSCC() {
       if (controlFSCCBuilder_ == null) {
@@ -681,6 +699,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GenerationControlScheduleFSCH GenerationControlScheduleFSCH = 2;</code>
+     * @return Whether the generationControlScheduleFSCH field is set.
      */
     public boolean hasGenerationControlScheduleFSCH() {
       return generationControlScheduleFSCHBuilder_ != null || generationControlScheduleFSCH_ != null;
@@ -691,6 +710,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.generationmodule.GenerationControlScheduleFSCH GenerationControlScheduleFSCH = 2;</code>
+     * @return The generationControlScheduleFSCH.
      */
     public openfmb.generationmodule.GenerationControlScheduleFSCH getGenerationControlScheduleFSCH() {
       if (generationControlScheduleFSCHBuilder_ == null) {

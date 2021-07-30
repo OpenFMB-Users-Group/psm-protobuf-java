@@ -10,7 +10,7 @@ package openfmb.interconnectionmodule;
  *
  * Protobuf type {@code interconnectionmodule.RequestedInterconnectionScheduleProfile}
  */
-public  final class RequestedInterconnectionScheduleProfile extends
+public final class RequestedInterconnectionScheduleProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:interconnectionmodule.RequestedInterconnectionScheduleProfile)
     RequestedInterconnectionScheduleProfileOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private RequestedInterconnectionScheduleProfile() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new RequestedInterconnectionScheduleProfile();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -61,13 +67,13 @@ private static final long serialVersionUID = 0L;
           }
           case 18: {
             openfmb.commonmodule.ApplicationSystem.Builder subBuilder = null;
-            if (applicationSystem_ != null) {
-              subBuilder = applicationSystem_.toBuilder();
+            if (requesterCircuitSegmentService_ != null) {
+              subBuilder = requesterCircuitSegmentService_.toBuilder();
             }
-            applicationSystem_ = input.readMessage(openfmb.commonmodule.ApplicationSystem.parser(), extensionRegistry);
+            requesterCircuitSegmentService_ = input.readMessage(openfmb.commonmodule.ApplicationSystem.parser(), extensionRegistry);
             if (subBuilder != null) {
-              subBuilder.mergeFrom(applicationSystem_);
-              applicationSystem_ = subBuilder.buildPartial();
+              subBuilder.mergeFrom(requesterCircuitSegmentService_);
+              requesterCircuitSegmentService_ = subBuilder.buildPartial();
             }
 
             break;
@@ -81,6 +87,32 @@ private static final long serialVersionUID = 0L;
             if (subBuilder != null) {
               subBuilder.mergeFrom(interconnectionSchedule_);
               interconnectionSchedule_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 34: {
+            openfmb.commonmodule.ConductingEquipment.Builder subBuilder = null;
+            if (tiePoint_ != null) {
+              subBuilder = tiePoint_.toBuilder();
+            }
+            tiePoint_ = input.readMessage(openfmb.commonmodule.ConductingEquipment.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(tiePoint_);
+              tiePoint_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 42: {
+            openfmb.commonmodule.ApplicationSystem.Builder subBuilder = null;
+            if (responderCircuitSegmentService_ != null) {
+              subBuilder = responderCircuitSegmentService_.toBuilder();
+            }
+            responderCircuitSegmentService_ = input.readMessage(openfmb.commonmodule.ApplicationSystem.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(responderCircuitSegmentService_);
+              responderCircuitSegmentService_ = subBuilder.buildPartial();
             }
 
             break;
@@ -125,7 +157,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlMessageInfo field is set.
    */
+  @java.lang.Override
   public boolean hasControlMessageInfo() {
     return controlMessageInfo_ != null;
   }
@@ -135,7 +169,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlMessageInfo.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlMessageInfo getControlMessageInfo() {
     return controlMessageInfo_ == null ? openfmb.commonmodule.ControlMessageInfo.getDefaultInstance() : controlMessageInfo_;
   }
@@ -146,41 +182,47 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlMessageInfoOrBuilder getControlMessageInfoOrBuilder() {
     return getControlMessageInfo();
   }
 
-  public static final int APPLICATIONSYSTEM_FIELD_NUMBER = 2;
-  private openfmb.commonmodule.ApplicationSystem applicationSystem_;
+  public static final int REQUESTERCIRCUITSEGMENTSERVICE_FIELD_NUMBER = 2;
+  private openfmb.commonmodule.ApplicationSystem requesterCircuitSegmentService_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the requesterCircuitSegmentService field is set.
    */
-  public boolean hasApplicationSystem() {
-    return applicationSystem_ != null;
+  @java.lang.Override
+  public boolean hasRequesterCircuitSegmentService() {
+    return requesterCircuitSegmentService_ != null;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The requesterCircuitSegmentService.
    */
-  public openfmb.commonmodule.ApplicationSystem getApplicationSystem() {
-    return applicationSystem_ == null ? openfmb.commonmodule.ApplicationSystem.getDefaultInstance() : applicationSystem_;
+  @java.lang.Override
+  public openfmb.commonmodule.ApplicationSystem getRequesterCircuitSegmentService() {
+    return requesterCircuitSegmentService_ == null ? openfmb.commonmodule.ApplicationSystem.getDefaultInstance() : requesterCircuitSegmentService_;
   }
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  public openfmb.commonmodule.ApplicationSystemOrBuilder getApplicationSystemOrBuilder() {
-    return getApplicationSystem();
+  @java.lang.Override
+  public openfmb.commonmodule.ApplicationSystemOrBuilder getRequesterCircuitSegmentServiceOrBuilder() {
+    return getRequesterCircuitSegmentService();
   }
 
   public static final int INTERCONNECTIONSCHEDULE_FIELD_NUMBER = 3;
@@ -191,7 +233,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.interconnectionmodule.InterconnectionSchedule interconnectionSchedule = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the interconnectionSchedule field is set.
    */
+  @java.lang.Override
   public boolean hasInterconnectionSchedule() {
     return interconnectionSchedule_ != null;
   }
@@ -201,7 +245,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.interconnectionmodule.InterconnectionSchedule interconnectionSchedule = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The interconnectionSchedule.
    */
+  @java.lang.Override
   public openfmb.interconnectionmodule.InterconnectionSchedule getInterconnectionSchedule() {
     return interconnectionSchedule_ == null ? openfmb.interconnectionmodule.InterconnectionSchedule.getDefaultInstance() : interconnectionSchedule_;
   }
@@ -212,8 +258,85 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.interconnectionmodule.InterconnectionSchedule interconnectionSchedule = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
+  @java.lang.Override
   public openfmb.interconnectionmodule.InterconnectionScheduleOrBuilder getInterconnectionScheduleOrBuilder() {
     return getInterconnectionSchedule();
+  }
+
+  public static final int TIEPOINT_FIELD_NUMBER = 4;
+  private openfmb.commonmodule.ConductingEquipment tiePoint_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the tiePoint field is set.
+   */
+  @java.lang.Override
+  public boolean hasTiePoint() {
+    return tiePoint_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The tiePoint.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ConductingEquipment getTiePoint() {
+    return tiePoint_ == null ? openfmb.commonmodule.ConductingEquipment.getDefaultInstance() : tiePoint_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ConductingEquipmentOrBuilder getTiePointOrBuilder() {
+    return getTiePoint();
+  }
+
+  public static final int RESPONDERCIRCUITSEGMENTSERVICE_FIELD_NUMBER = 5;
+  private openfmb.commonmodule.ApplicationSystem responderCircuitSegmentService_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the responderCircuitSegmentService field is set.
+   */
+  @java.lang.Override
+  public boolean hasResponderCircuitSegmentService() {
+    return responderCircuitSegmentService_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The responderCircuitSegmentService.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ApplicationSystem getResponderCircuitSegmentService() {
+    return responderCircuitSegmentService_ == null ? openfmb.commonmodule.ApplicationSystem.getDefaultInstance() : responderCircuitSegmentService_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ApplicationSystemOrBuilder getResponderCircuitSegmentServiceOrBuilder() {
+    return getResponderCircuitSegmentService();
   }
 
   private byte memoizedIsInitialized = -1;
@@ -233,11 +356,17 @@ private static final long serialVersionUID = 0L;
     if (controlMessageInfo_ != null) {
       output.writeMessage(1, getControlMessageInfo());
     }
-    if (applicationSystem_ != null) {
-      output.writeMessage(2, getApplicationSystem());
+    if (requesterCircuitSegmentService_ != null) {
+      output.writeMessage(2, getRequesterCircuitSegmentService());
     }
     if (interconnectionSchedule_ != null) {
       output.writeMessage(3, getInterconnectionSchedule());
+    }
+    if (tiePoint_ != null) {
+      output.writeMessage(4, getTiePoint());
+    }
+    if (responderCircuitSegmentService_ != null) {
+      output.writeMessage(5, getResponderCircuitSegmentService());
     }
     unknownFields.writeTo(output);
   }
@@ -252,13 +381,21 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getControlMessageInfo());
     }
-    if (applicationSystem_ != null) {
+    if (requesterCircuitSegmentService_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getApplicationSystem());
+        .computeMessageSize(2, getRequesterCircuitSegmentService());
     }
     if (interconnectionSchedule_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getInterconnectionSchedule());
+    }
+    if (tiePoint_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(4, getTiePoint());
+    }
+    if (responderCircuitSegmentService_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(5, getResponderCircuitSegmentService());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -280,15 +417,25 @@ private static final long serialVersionUID = 0L;
       if (!getControlMessageInfo()
           .equals(other.getControlMessageInfo())) return false;
     }
-    if (hasApplicationSystem() != other.hasApplicationSystem()) return false;
-    if (hasApplicationSystem()) {
-      if (!getApplicationSystem()
-          .equals(other.getApplicationSystem())) return false;
+    if (hasRequesterCircuitSegmentService() != other.hasRequesterCircuitSegmentService()) return false;
+    if (hasRequesterCircuitSegmentService()) {
+      if (!getRequesterCircuitSegmentService()
+          .equals(other.getRequesterCircuitSegmentService())) return false;
     }
     if (hasInterconnectionSchedule() != other.hasInterconnectionSchedule()) return false;
     if (hasInterconnectionSchedule()) {
       if (!getInterconnectionSchedule()
           .equals(other.getInterconnectionSchedule())) return false;
+    }
+    if (hasTiePoint() != other.hasTiePoint()) return false;
+    if (hasTiePoint()) {
+      if (!getTiePoint()
+          .equals(other.getTiePoint())) return false;
+    }
+    if (hasResponderCircuitSegmentService() != other.hasResponderCircuitSegmentService()) return false;
+    if (hasResponderCircuitSegmentService()) {
+      if (!getResponderCircuitSegmentService()
+          .equals(other.getResponderCircuitSegmentService())) return false;
     }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
@@ -305,13 +452,21 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + CONTROLMESSAGEINFO_FIELD_NUMBER;
       hash = (53 * hash) + getControlMessageInfo().hashCode();
     }
-    if (hasApplicationSystem()) {
-      hash = (37 * hash) + APPLICATIONSYSTEM_FIELD_NUMBER;
-      hash = (53 * hash) + getApplicationSystem().hashCode();
+    if (hasRequesterCircuitSegmentService()) {
+      hash = (37 * hash) + REQUESTERCIRCUITSEGMENTSERVICE_FIELD_NUMBER;
+      hash = (53 * hash) + getRequesterCircuitSegmentService().hashCode();
     }
     if (hasInterconnectionSchedule()) {
       hash = (37 * hash) + INTERCONNECTIONSCHEDULE_FIELD_NUMBER;
       hash = (53 * hash) + getInterconnectionSchedule().hashCode();
+    }
+    if (hasTiePoint()) {
+      hash = (37 * hash) + TIEPOINT_FIELD_NUMBER;
+      hash = (53 * hash) + getTiePoint().hashCode();
+    }
+    if (hasResponderCircuitSegmentService()) {
+      hash = (37 * hash) + RESPONDERCIRCUITSEGMENTSERVICE_FIELD_NUMBER;
+      hash = (53 * hash) + getResponderCircuitSegmentService().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -456,17 +611,29 @@ private static final long serialVersionUID = 0L;
         controlMessageInfo_ = null;
         controlMessageInfoBuilder_ = null;
       }
-      if (applicationSystemBuilder_ == null) {
-        applicationSystem_ = null;
+      if (requesterCircuitSegmentServiceBuilder_ == null) {
+        requesterCircuitSegmentService_ = null;
       } else {
-        applicationSystem_ = null;
-        applicationSystemBuilder_ = null;
+        requesterCircuitSegmentService_ = null;
+        requesterCircuitSegmentServiceBuilder_ = null;
       }
       if (interconnectionScheduleBuilder_ == null) {
         interconnectionSchedule_ = null;
       } else {
         interconnectionSchedule_ = null;
         interconnectionScheduleBuilder_ = null;
+      }
+      if (tiePointBuilder_ == null) {
+        tiePoint_ = null;
+      } else {
+        tiePoint_ = null;
+        tiePointBuilder_ = null;
+      }
+      if (responderCircuitSegmentServiceBuilder_ == null) {
+        responderCircuitSegmentService_ = null;
+      } else {
+        responderCircuitSegmentService_ = null;
+        responderCircuitSegmentServiceBuilder_ = null;
       }
       return this;
     }
@@ -499,15 +666,25 @@ private static final long serialVersionUID = 0L;
       } else {
         result.controlMessageInfo_ = controlMessageInfoBuilder_.build();
       }
-      if (applicationSystemBuilder_ == null) {
-        result.applicationSystem_ = applicationSystem_;
+      if (requesterCircuitSegmentServiceBuilder_ == null) {
+        result.requesterCircuitSegmentService_ = requesterCircuitSegmentService_;
       } else {
-        result.applicationSystem_ = applicationSystemBuilder_.build();
+        result.requesterCircuitSegmentService_ = requesterCircuitSegmentServiceBuilder_.build();
       }
       if (interconnectionScheduleBuilder_ == null) {
         result.interconnectionSchedule_ = interconnectionSchedule_;
       } else {
         result.interconnectionSchedule_ = interconnectionScheduleBuilder_.build();
+      }
+      if (tiePointBuilder_ == null) {
+        result.tiePoint_ = tiePoint_;
+      } else {
+        result.tiePoint_ = tiePointBuilder_.build();
+      }
+      if (responderCircuitSegmentServiceBuilder_ == null) {
+        result.responderCircuitSegmentService_ = responderCircuitSegmentService_;
+      } else {
+        result.responderCircuitSegmentService_ = responderCircuitSegmentServiceBuilder_.build();
       }
       onBuilt();
       return result;
@@ -560,11 +737,17 @@ private static final long serialVersionUID = 0L;
       if (other.hasControlMessageInfo()) {
         mergeControlMessageInfo(other.getControlMessageInfo());
       }
-      if (other.hasApplicationSystem()) {
-        mergeApplicationSystem(other.getApplicationSystem());
+      if (other.hasRequesterCircuitSegmentService()) {
+        mergeRequesterCircuitSegmentService(other.getRequesterCircuitSegmentService());
       }
       if (other.hasInterconnectionSchedule()) {
         mergeInterconnectionSchedule(other.getInterconnectionSchedule());
+      }
+      if (other.hasTiePoint()) {
+        mergeTiePoint(other.getTiePoint());
+      }
+      if (other.hasResponderCircuitSegmentService()) {
+        mergeResponderCircuitSegmentService(other.getResponderCircuitSegmentService());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -604,6 +787,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the controlMessageInfo field is set.
      */
     public boolean hasControlMessageInfo() {
       return controlMessageInfoBuilder_ != null || controlMessageInfo_ != null;
@@ -614,6 +798,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The controlMessageInfo.
      */
     public openfmb.commonmodule.ControlMessageInfo getControlMessageInfo() {
       if (controlMessageInfoBuilder_ == null) {
@@ -748,31 +933,33 @@ private static final long serialVersionUID = 0L;
       return controlMessageInfoBuilder_;
     }
 
-    private openfmb.commonmodule.ApplicationSystem applicationSystem_;
+    private openfmb.commonmodule.ApplicationSystem requesterCircuitSegmentService_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.ApplicationSystem, openfmb.commonmodule.ApplicationSystem.Builder, openfmb.commonmodule.ApplicationSystemOrBuilder> applicationSystemBuilder_;
+        openfmb.commonmodule.ApplicationSystem, openfmb.commonmodule.ApplicationSystem.Builder, openfmb.commonmodule.ApplicationSystemOrBuilder> requesterCircuitSegmentServiceBuilder_;
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the requesterCircuitSegmentService field is set.
      */
-    public boolean hasApplicationSystem() {
-      return applicationSystemBuilder_ != null || applicationSystem_ != null;
+    public boolean hasRequesterCircuitSegmentService() {
+      return requesterCircuitSegmentServiceBuilder_ != null || requesterCircuitSegmentService_ != null;
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The requesterCircuitSegmentService.
      */
-    public openfmb.commonmodule.ApplicationSystem getApplicationSystem() {
-      if (applicationSystemBuilder_ == null) {
-        return applicationSystem_ == null ? openfmb.commonmodule.ApplicationSystem.getDefaultInstance() : applicationSystem_;
+    public openfmb.commonmodule.ApplicationSystem getRequesterCircuitSegmentService() {
+      if (requesterCircuitSegmentServiceBuilder_ == null) {
+        return requesterCircuitSegmentService_ == null ? openfmb.commonmodule.ApplicationSystem.getDefaultInstance() : requesterCircuitSegmentService_;
       } else {
-        return applicationSystemBuilder_.getMessage();
+        return requesterCircuitSegmentServiceBuilder_.getMessage();
       }
     }
     /**
@@ -780,17 +967,17 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder setApplicationSystem(openfmb.commonmodule.ApplicationSystem value) {
-      if (applicationSystemBuilder_ == null) {
+    public Builder setRequesterCircuitSegmentService(openfmb.commonmodule.ApplicationSystem value) {
+      if (requesterCircuitSegmentServiceBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        applicationSystem_ = value;
+        requesterCircuitSegmentService_ = value;
         onChanged();
       } else {
-        applicationSystemBuilder_.setMessage(value);
+        requesterCircuitSegmentServiceBuilder_.setMessage(value);
       }
 
       return this;
@@ -800,15 +987,15 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder setApplicationSystem(
+    public Builder setRequesterCircuitSegmentService(
         openfmb.commonmodule.ApplicationSystem.Builder builderForValue) {
-      if (applicationSystemBuilder_ == null) {
-        applicationSystem_ = builderForValue.build();
+      if (requesterCircuitSegmentServiceBuilder_ == null) {
+        requesterCircuitSegmentService_ = builderForValue.build();
         onChanged();
       } else {
-        applicationSystemBuilder_.setMessage(builderForValue.build());
+        requesterCircuitSegmentServiceBuilder_.setMessage(builderForValue.build());
       }
 
       return this;
@@ -818,19 +1005,19 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder mergeApplicationSystem(openfmb.commonmodule.ApplicationSystem value) {
-      if (applicationSystemBuilder_ == null) {
-        if (applicationSystem_ != null) {
-          applicationSystem_ =
-            openfmb.commonmodule.ApplicationSystem.newBuilder(applicationSystem_).mergeFrom(value).buildPartial();
+    public Builder mergeRequesterCircuitSegmentService(openfmb.commonmodule.ApplicationSystem value) {
+      if (requesterCircuitSegmentServiceBuilder_ == null) {
+        if (requesterCircuitSegmentService_ != null) {
+          requesterCircuitSegmentService_ =
+            openfmb.commonmodule.ApplicationSystem.newBuilder(requesterCircuitSegmentService_).mergeFrom(value).buildPartial();
         } else {
-          applicationSystem_ = value;
+          requesterCircuitSegmentService_ = value;
         }
         onChanged();
       } else {
-        applicationSystemBuilder_.mergeFrom(value);
+        requesterCircuitSegmentServiceBuilder_.mergeFrom(value);
       }
 
       return this;
@@ -840,15 +1027,15 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder clearApplicationSystem() {
-      if (applicationSystemBuilder_ == null) {
-        applicationSystem_ = null;
+    public Builder clearRequesterCircuitSegmentService() {
+      if (requesterCircuitSegmentServiceBuilder_ == null) {
+        requesterCircuitSegmentService_ = null;
         onChanged();
       } else {
-        applicationSystem_ = null;
-        applicationSystemBuilder_ = null;
+        requesterCircuitSegmentService_ = null;
+        requesterCircuitSegmentServiceBuilder_ = null;
       }
 
       return this;
@@ -858,26 +1045,26 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.commonmodule.ApplicationSystem.Builder getApplicationSystemBuilder() {
+    public openfmb.commonmodule.ApplicationSystem.Builder getRequesterCircuitSegmentServiceBuilder() {
       
       onChanged();
-      return getApplicationSystemFieldBuilder().getBuilder();
+      return getRequesterCircuitSegmentServiceFieldBuilder().getBuilder();
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.commonmodule.ApplicationSystemOrBuilder getApplicationSystemOrBuilder() {
-      if (applicationSystemBuilder_ != null) {
-        return applicationSystemBuilder_.getMessageOrBuilder();
+    public openfmb.commonmodule.ApplicationSystemOrBuilder getRequesterCircuitSegmentServiceOrBuilder() {
+      if (requesterCircuitSegmentServiceBuilder_ != null) {
+        return requesterCircuitSegmentServiceBuilder_.getMessageOrBuilder();
       } else {
-        return applicationSystem_ == null ?
-            openfmb.commonmodule.ApplicationSystem.getDefaultInstance() : applicationSystem_;
+        return requesterCircuitSegmentService_ == null ?
+            openfmb.commonmodule.ApplicationSystem.getDefaultInstance() : requesterCircuitSegmentService_;
       }
     }
     /**
@@ -885,20 +1072,20 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>.commonmodule.ApplicationSystem applicationSystem = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.ApplicationSystem requesterCircuitSegmentService = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.ApplicationSystem, openfmb.commonmodule.ApplicationSystem.Builder, openfmb.commonmodule.ApplicationSystemOrBuilder> 
-        getApplicationSystemFieldBuilder() {
-      if (applicationSystemBuilder_ == null) {
-        applicationSystemBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+        getRequesterCircuitSegmentServiceFieldBuilder() {
+      if (requesterCircuitSegmentServiceBuilder_ == null) {
+        requesterCircuitSegmentServiceBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
             openfmb.commonmodule.ApplicationSystem, openfmb.commonmodule.ApplicationSystem.Builder, openfmb.commonmodule.ApplicationSystemOrBuilder>(
-                getApplicationSystem(),
+                getRequesterCircuitSegmentService(),
                 getParentForChildren(),
                 isClean());
-        applicationSystem_ = null;
+        requesterCircuitSegmentService_ = null;
       }
-      return applicationSystemBuilder_;
+      return requesterCircuitSegmentServiceBuilder_;
     }
 
     private openfmb.interconnectionmodule.InterconnectionSchedule interconnectionSchedule_;
@@ -910,6 +1097,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.interconnectionmodule.InterconnectionSchedule interconnectionSchedule = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the interconnectionSchedule field is set.
      */
     public boolean hasInterconnectionSchedule() {
       return interconnectionScheduleBuilder_ != null || interconnectionSchedule_ != null;
@@ -920,6 +1108,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.interconnectionmodule.InterconnectionSchedule interconnectionSchedule = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The interconnectionSchedule.
      */
     public openfmb.interconnectionmodule.InterconnectionSchedule getInterconnectionSchedule() {
       if (interconnectionScheduleBuilder_ == null) {
@@ -1052,6 +1241,316 @@ private static final long serialVersionUID = 0L;
         interconnectionSchedule_ = null;
       }
       return interconnectionScheduleBuilder_;
+    }
+
+    private openfmb.commonmodule.ConductingEquipment tiePoint_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ConductingEquipment, openfmb.commonmodule.ConductingEquipment.Builder, openfmb.commonmodule.ConductingEquipmentOrBuilder> tiePointBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the tiePoint field is set.
+     */
+    public boolean hasTiePoint() {
+      return tiePointBuilder_ != null || tiePoint_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The tiePoint.
+     */
+    public openfmb.commonmodule.ConductingEquipment getTiePoint() {
+      if (tiePointBuilder_ == null) {
+        return tiePoint_ == null ? openfmb.commonmodule.ConductingEquipment.getDefaultInstance() : tiePoint_;
+      } else {
+        return tiePointBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setTiePoint(openfmb.commonmodule.ConductingEquipment value) {
+      if (tiePointBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        tiePoint_ = value;
+        onChanged();
+      } else {
+        tiePointBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setTiePoint(
+        openfmb.commonmodule.ConductingEquipment.Builder builderForValue) {
+      if (tiePointBuilder_ == null) {
+        tiePoint_ = builderForValue.build();
+        onChanged();
+      } else {
+        tiePointBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder mergeTiePoint(openfmb.commonmodule.ConductingEquipment value) {
+      if (tiePointBuilder_ == null) {
+        if (tiePoint_ != null) {
+          tiePoint_ =
+            openfmb.commonmodule.ConductingEquipment.newBuilder(tiePoint_).mergeFrom(value).buildPartial();
+        } else {
+          tiePoint_ = value;
+        }
+        onChanged();
+      } else {
+        tiePointBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder clearTiePoint() {
+      if (tiePointBuilder_ == null) {
+        tiePoint_ = null;
+        onChanged();
+      } else {
+        tiePoint_ = null;
+        tiePointBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ConductingEquipment.Builder getTiePointBuilder() {
+      
+      onChanged();
+      return getTiePointFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ConductingEquipmentOrBuilder getTiePointOrBuilder() {
+      if (tiePointBuilder_ != null) {
+        return tiePointBuilder_.getMessageOrBuilder();
+      } else {
+        return tiePoint_ == null ?
+            openfmb.commonmodule.ConductingEquipment.getDefaultInstance() : tiePoint_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ConductingEquipment tiePoint = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ConductingEquipment, openfmb.commonmodule.ConductingEquipment.Builder, openfmb.commonmodule.ConductingEquipmentOrBuilder> 
+        getTiePointFieldBuilder() {
+      if (tiePointBuilder_ == null) {
+        tiePointBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ConductingEquipment, openfmb.commonmodule.ConductingEquipment.Builder, openfmb.commonmodule.ConductingEquipmentOrBuilder>(
+                getTiePoint(),
+                getParentForChildren(),
+                isClean());
+        tiePoint_ = null;
+      }
+      return tiePointBuilder_;
+    }
+
+    private openfmb.commonmodule.ApplicationSystem responderCircuitSegmentService_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ApplicationSystem, openfmb.commonmodule.ApplicationSystem.Builder, openfmb.commonmodule.ApplicationSystemOrBuilder> responderCircuitSegmentServiceBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the responderCircuitSegmentService field is set.
+     */
+    public boolean hasResponderCircuitSegmentService() {
+      return responderCircuitSegmentServiceBuilder_ != null || responderCircuitSegmentService_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The responderCircuitSegmentService.
+     */
+    public openfmb.commonmodule.ApplicationSystem getResponderCircuitSegmentService() {
+      if (responderCircuitSegmentServiceBuilder_ == null) {
+        return responderCircuitSegmentService_ == null ? openfmb.commonmodule.ApplicationSystem.getDefaultInstance() : responderCircuitSegmentService_;
+      } else {
+        return responderCircuitSegmentServiceBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setResponderCircuitSegmentService(openfmb.commonmodule.ApplicationSystem value) {
+      if (responderCircuitSegmentServiceBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        responderCircuitSegmentService_ = value;
+        onChanged();
+      } else {
+        responderCircuitSegmentServiceBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setResponderCircuitSegmentService(
+        openfmb.commonmodule.ApplicationSystem.Builder builderForValue) {
+      if (responderCircuitSegmentServiceBuilder_ == null) {
+        responderCircuitSegmentService_ = builderForValue.build();
+        onChanged();
+      } else {
+        responderCircuitSegmentServiceBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder mergeResponderCircuitSegmentService(openfmb.commonmodule.ApplicationSystem value) {
+      if (responderCircuitSegmentServiceBuilder_ == null) {
+        if (responderCircuitSegmentService_ != null) {
+          responderCircuitSegmentService_ =
+            openfmb.commonmodule.ApplicationSystem.newBuilder(responderCircuitSegmentService_).mergeFrom(value).buildPartial();
+        } else {
+          responderCircuitSegmentService_ = value;
+        }
+        onChanged();
+      } else {
+        responderCircuitSegmentServiceBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder clearResponderCircuitSegmentService() {
+      if (responderCircuitSegmentServiceBuilder_ == null) {
+        responderCircuitSegmentService_ = null;
+        onChanged();
+      } else {
+        responderCircuitSegmentService_ = null;
+        responderCircuitSegmentServiceBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ApplicationSystem.Builder getResponderCircuitSegmentServiceBuilder() {
+      
+      onChanged();
+      return getResponderCircuitSegmentServiceFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ApplicationSystemOrBuilder getResponderCircuitSegmentServiceOrBuilder() {
+      if (responderCircuitSegmentServiceBuilder_ != null) {
+        return responderCircuitSegmentServiceBuilder_.getMessageOrBuilder();
+      } else {
+        return responderCircuitSegmentService_ == null ?
+            openfmb.commonmodule.ApplicationSystem.getDefaultInstance() : responderCircuitSegmentService_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ApplicationSystem responderCircuitSegmentService = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ApplicationSystem, openfmb.commonmodule.ApplicationSystem.Builder, openfmb.commonmodule.ApplicationSystemOrBuilder> 
+        getResponderCircuitSegmentServiceFieldBuilder() {
+      if (responderCircuitSegmentServiceBuilder_ == null) {
+        responderCircuitSegmentServiceBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ApplicationSystem, openfmb.commonmodule.ApplicationSystem.Builder, openfmb.commonmodule.ApplicationSystemOrBuilder>(
+                getResponderCircuitSegmentService(),
+                getParentForChildren(),
+                isClean());
+        responderCircuitSegmentService_ = null;
+      }
+      return responderCircuitSegmentServiceBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

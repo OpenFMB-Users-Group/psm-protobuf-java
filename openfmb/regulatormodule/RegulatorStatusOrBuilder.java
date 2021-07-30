@@ -13,6 +13,7 @@ public interface RegulatorStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusValue field is set.
    */
   boolean hasStatusValue();
   /**
@@ -21,6 +22,7 @@ public interface RegulatorStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusValue.
    */
   openfmb.commonmodule.StatusValue getStatusValue();
   /**
@@ -37,7 +39,8 @@ public interface RegulatorStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
+   * @return Whether the regulatorEventAndStatusANCR field is set.
    */
   boolean hasRegulatorEventAndStatusANCR();
   /**
@@ -45,7 +48,8 @@ public interface RegulatorStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
+   * @return The regulatorEventAndStatusANCR.
    */
   openfmb.regulatormodule.RegulatorEventAndStatusANCR getRegulatorEventAndStatusANCR();
   /**
@@ -53,7 +57,7 @@ public interface RegulatorStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
    */
   openfmb.regulatormodule.RegulatorEventAndStatusANCROrBuilder getRegulatorEventAndStatusANCROrBuilder();
 }

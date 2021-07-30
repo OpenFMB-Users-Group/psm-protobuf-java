@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.VSS}
  */
-public  final class VSS extends
+public final class VSS extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.VSS)
     VSSOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private VSS() {
     stVal_ = "";
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new VSS();
   }
 
   @java.lang.Override
@@ -36,7 +43,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -118,8 +124,10 @@ private static final long serialVersionUID = 0L;
    * Quality of the value in 'stVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
+   * @return Whether the q field is set.
    */
+  @java.lang.Override
   public boolean hasQ() {
     return q_ != null;
   }
@@ -128,8 +136,10 @@ private static final long serialVersionUID = 0L;
    * Quality of the value in 'stVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
+   * @return The q.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Quality getQ() {
     return q_ == null ? openfmb.commonmodule.Quality.getDefaultInstance() : q_;
   }
@@ -138,8 +148,9 @@ private static final long serialVersionUID = 0L;
    * Quality of the value in 'stVal'.
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.QualityOrBuilder getQOrBuilder() {
     return getQ();
   }
@@ -152,7 +163,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>string stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
+  @java.lang.Override
   public java.lang.String getStVal() {
     java.lang.Object ref = stVal_;
     if (ref instanceof java.lang.String) {
@@ -171,7 +184,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>string stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The bytes for stVal.
    */
+  @java.lang.Override
   public com.google.protobuf.ByteString
       getStValBytes() {
     java.lang.Object ref = stVal_;
@@ -193,8 +208,10 @@ private static final long serialVersionUID = 0L;
    * Timestamp of the last change of the value in any of 'stVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
+  @java.lang.Override
   public boolean hasT() {
     return t_ != null;
   }
@@ -203,8 +220,10 @@ private static final long serialVersionUID = 0L;
    * Timestamp of the last change of the value in any of 'stVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
+  @java.lang.Override
   public openfmb.commonmodule.Timestamp getT() {
     return t_ == null ? openfmb.commonmodule.Timestamp.getDefaultInstance() : t_;
   }
@@ -213,8 +232,9 @@ private static final long serialVersionUID = 0L;
    * Timestamp of the last change of the value in any of 'stVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.TimestampOrBuilder getTOrBuilder() {
     return getT();
   }
@@ -593,7 +613,8 @@ private static final long serialVersionUID = 0L;
      * Quality of the value in 'stVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 1;</code>
+     * @return Whether the q field is set.
      */
     public boolean hasQ() {
       return qBuilder_ != null || q_ != null;
@@ -603,7 +624,8 @@ private static final long serialVersionUID = 0L;
      * Quality of the value in 'stVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 1;</code>
+     * @return The q.
      */
     public openfmb.commonmodule.Quality getQ() {
       if (qBuilder_ == null) {
@@ -617,7 +639,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the value in 'stVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 1;</code>
      */
     public Builder setQ(openfmb.commonmodule.Quality value) {
       if (qBuilder_ == null) {
@@ -637,7 +659,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the value in 'stVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 1;</code>
      */
     public Builder setQ(
         openfmb.commonmodule.Quality.Builder builderForValue) {
@@ -655,7 +677,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the value in 'stVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 1;</code>
      */
     public Builder mergeQ(openfmb.commonmodule.Quality value) {
       if (qBuilder_ == null) {
@@ -677,7 +699,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the value in 'stVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 1;</code>
      */
     public Builder clearQ() {
       if (qBuilder_ == null) {
@@ -695,7 +717,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the value in 'stVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 1;</code>
      */
     public openfmb.commonmodule.Quality.Builder getQBuilder() {
       
@@ -707,7 +729,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the value in 'stVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 1;</code>
      */
     public openfmb.commonmodule.QualityOrBuilder getQOrBuilder() {
       if (qBuilder_ != null) {
@@ -722,7 +744,7 @@ private static final long serialVersionUID = 0L;
      * Quality of the value in 'stVal'.
      * </pre>
      *
-     * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Quality q = 1;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.Quality, openfmb.commonmodule.Quality.Builder, openfmb.commonmodule.QualityOrBuilder> 
@@ -745,6 +767,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The stVal.
      */
     public java.lang.String getStVal() {
       java.lang.Object ref = stVal_;
@@ -764,6 +787,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The bytes for stVal.
      */
     public com.google.protobuf.ByteString
         getStValBytes() {
@@ -784,6 +808,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The stVal to set.
+     * @return This builder for chaining.
      */
     public Builder setStVal(
         java.lang.String value) {
@@ -801,6 +827,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearStVal() {
       
@@ -814,6 +841,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>string stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The bytes for stVal to set.
+     * @return This builder for chaining.
      */
     public Builder setStValBytes(
         com.google.protobuf.ByteString value) {
@@ -835,7 +864,8 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of the value in any of 'stVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
+     * @return Whether the t field is set.
      */
     public boolean hasT() {
       return tBuilder_ != null || t_ != null;
@@ -845,7 +875,8 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of the value in any of 'stVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
+     * @return The t.
      */
     public openfmb.commonmodule.Timestamp getT() {
       if (tBuilder_ == null) {
@@ -859,7 +890,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of the value in any of 'stVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder setT(openfmb.commonmodule.Timestamp value) {
       if (tBuilder_ == null) {
@@ -879,7 +910,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of the value in any of 'stVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder setT(
         openfmb.commonmodule.Timestamp.Builder builderForValue) {
@@ -897,7 +928,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of the value in any of 'stVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder mergeT(openfmb.commonmodule.Timestamp value) {
       if (tBuilder_ == null) {
@@ -919,7 +950,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of the value in any of 'stVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public Builder clearT() {
       if (tBuilder_ == null) {
@@ -937,7 +968,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of the value in any of 'stVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public openfmb.commonmodule.Timestamp.Builder getTBuilder() {
       
@@ -949,7 +980,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of the value in any of 'stVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     public openfmb.commonmodule.TimestampOrBuilder getTOrBuilder() {
       if (tBuilder_ != null) {
@@ -964,7 +995,7 @@ private static final long serialVersionUID = 0L;
      * Timestamp of the last change of the value in any of 'stVal' or 'q'.
      * </pre>
      *
-     * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>.commonmodule.Timestamp t = 3;</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
         openfmb.commonmodule.Timestamp, openfmb.commonmodule.Timestamp.Builder, openfmb.commonmodule.TimestampOrBuilder> 

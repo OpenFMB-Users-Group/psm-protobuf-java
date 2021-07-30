@@ -10,7 +10,7 @@ package openfmb.interconnectionmodule;
  *
  * Protobuf type {@code interconnectionmodule.InterconnectionScheduleFSCC}
  */
-public  final class InterconnectionScheduleFSCC extends
+public final class InterconnectionScheduleFSCC extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:interconnectionmodule.InterconnectionScheduleFSCC)
     InterconnectionScheduleFSCCOrBuilder {
@@ -21,6 +21,13 @@ private static final long serialVersionUID = 0L;
   }
   private InterconnectionScheduleFSCC() {
     interconnectionControlScheduleFSCH_ = java.util.Collections.emptyList();
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new InterconnectionScheduleFSCC();
   }
 
   @java.lang.Override
@@ -61,9 +68,9 @@ private static final long serialVersionUID = 0L;
             break;
           }
           case 18: {
-            if (!((mutable_bitField0_ & 0x00000002) != 0)) {
+            if (!((mutable_bitField0_ & 0x00000001) != 0)) {
               interconnectionControlScheduleFSCH_ = new java.util.ArrayList<openfmb.interconnectionmodule.InterconnectionControlScheduleFSCH>();
-              mutable_bitField0_ |= 0x00000002;
+              mutable_bitField0_ |= 0x00000001;
             }
             interconnectionControlScheduleFSCH_.add(
                 input.readMessage(openfmb.interconnectionmodule.InterconnectionControlScheduleFSCH.parser(), extensionRegistry));
@@ -84,7 +91,7 @@ private static final long serialVersionUID = 0L;
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
     } finally {
-      if (((mutable_bitField0_ & 0x00000002) != 0)) {
+      if (((mutable_bitField0_ & 0x00000001) != 0)) {
         interconnectionControlScheduleFSCH_ = java.util.Collections.unmodifiableList(interconnectionControlScheduleFSCH_);
       }
       this.unknownFields = unknownFields.build();
@@ -104,7 +111,6 @@ private static final long serialVersionUID = 0L;
             openfmb.interconnectionmodule.InterconnectionScheduleFSCC.class, openfmb.interconnectionmodule.InterconnectionScheduleFSCC.Builder.class);
   }
 
-  private int bitField0_;
   public static final int CONTROLFSCC_FIELD_NUMBER = 1;
   private openfmb.commonmodule.ControlFSCC controlFSCC_;
   /**
@@ -113,7 +119,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the controlFSCC field is set.
    */
+  @java.lang.Override
   public boolean hasControlFSCC() {
     return controlFSCC_ != null;
   }
@@ -123,7 +131,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The controlFSCC.
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlFSCC getControlFSCC() {
     return controlFSCC_ == null ? openfmb.commonmodule.ControlFSCC.getDefaultInstance() : controlFSCC_;
   }
@@ -134,6 +144,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.ControlFSCCOrBuilder getControlFSCCOrBuilder() {
     return getControlFSCC();
   }
@@ -147,6 +158,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .interconnectionmodule.InterconnectionControlScheduleFSCH interconnectionControlScheduleFSCH = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
+  @java.lang.Override
   public java.util.List<openfmb.interconnectionmodule.InterconnectionControlScheduleFSCH> getInterconnectionControlScheduleFSCHList() {
     return interconnectionControlScheduleFSCH_;
   }
@@ -157,6 +169,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .interconnectionmodule.InterconnectionControlScheduleFSCH interconnectionControlScheduleFSCH = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
+  @java.lang.Override
   public java.util.List<? extends openfmb.interconnectionmodule.InterconnectionControlScheduleFSCHOrBuilder> 
       getInterconnectionControlScheduleFSCHOrBuilderList() {
     return interconnectionControlScheduleFSCH_;
@@ -168,6 +181,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .interconnectionmodule.InterconnectionControlScheduleFSCH interconnectionControlScheduleFSCH = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
+  @java.lang.Override
   public int getInterconnectionControlScheduleFSCHCount() {
     return interconnectionControlScheduleFSCH_.size();
   }
@@ -178,6 +192,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .interconnectionmodule.InterconnectionControlScheduleFSCH interconnectionControlScheduleFSCH = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
+  @java.lang.Override
   public openfmb.interconnectionmodule.InterconnectionControlScheduleFSCH getInterconnectionControlScheduleFSCH(int index) {
     return interconnectionControlScheduleFSCH_.get(index);
   }
@@ -188,6 +203,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>repeated .interconnectionmodule.InterconnectionControlScheduleFSCH interconnectionControlScheduleFSCH = 2 [(.uml.option_multiplicity_min) = 0];</code>
    */
+  @java.lang.Override
   public openfmb.interconnectionmodule.InterconnectionControlScheduleFSCHOrBuilder getInterconnectionControlScheduleFSCHOrBuilder(
       int index) {
     return interconnectionControlScheduleFSCH_.get(index);
@@ -417,7 +433,7 @@ private static final long serialVersionUID = 0L;
       }
       if (interconnectionControlScheduleFSCHBuilder_ == null) {
         interconnectionControlScheduleFSCH_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
       } else {
         interconnectionControlScheduleFSCHBuilder_.clear();
       }
@@ -448,22 +464,20 @@ private static final long serialVersionUID = 0L;
     public openfmb.interconnectionmodule.InterconnectionScheduleFSCC buildPartial() {
       openfmb.interconnectionmodule.InterconnectionScheduleFSCC result = new openfmb.interconnectionmodule.InterconnectionScheduleFSCC(this);
       int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
       if (controlFSCCBuilder_ == null) {
         result.controlFSCC_ = controlFSCC_;
       } else {
         result.controlFSCC_ = controlFSCCBuilder_.build();
       }
       if (interconnectionControlScheduleFSCHBuilder_ == null) {
-        if (((bitField0_ & 0x00000002) != 0)) {
+        if (((bitField0_ & 0x00000001) != 0)) {
           interconnectionControlScheduleFSCH_ = java.util.Collections.unmodifiableList(interconnectionControlScheduleFSCH_);
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
         }
         result.interconnectionControlScheduleFSCH_ = interconnectionControlScheduleFSCH_;
       } else {
         result.interconnectionControlScheduleFSCH_ = interconnectionControlScheduleFSCHBuilder_.build();
       }
-      result.bitField0_ = to_bitField0_;
       onBuilt();
       return result;
     }
@@ -519,7 +533,7 @@ private static final long serialVersionUID = 0L;
         if (!other.interconnectionControlScheduleFSCH_.isEmpty()) {
           if (interconnectionControlScheduleFSCH_.isEmpty()) {
             interconnectionControlScheduleFSCH_ = other.interconnectionControlScheduleFSCH_;
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           } else {
             ensureInterconnectionControlScheduleFSCHIsMutable();
             interconnectionControlScheduleFSCH_.addAll(other.interconnectionControlScheduleFSCH_);
@@ -532,7 +546,7 @@ private static final long serialVersionUID = 0L;
             interconnectionControlScheduleFSCHBuilder_.dispose();
             interconnectionControlScheduleFSCHBuilder_ = null;
             interconnectionControlScheduleFSCH_ = other.interconnectionControlScheduleFSCH_;
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
             interconnectionControlScheduleFSCHBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getInterconnectionControlScheduleFSCHFieldBuilder() : null;
@@ -580,6 +594,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the controlFSCC field is set.
      */
     public boolean hasControlFSCC() {
       return controlFSCCBuilder_ != null || controlFSCC_ != null;
@@ -590,6 +605,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The controlFSCC.
      */
     public openfmb.commonmodule.ControlFSCC getControlFSCC() {
       if (controlFSCCBuilder_ == null) {
@@ -727,9 +743,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.interconnectionmodule.InterconnectionControlScheduleFSCH> interconnectionControlScheduleFSCH_ =
       java.util.Collections.emptyList();
     private void ensureInterconnectionControlScheduleFSCHIsMutable() {
-      if (!((bitField0_ & 0x00000002) != 0)) {
+      if (!((bitField0_ & 0x00000001) != 0)) {
         interconnectionControlScheduleFSCH_ = new java.util.ArrayList<openfmb.interconnectionmodule.InterconnectionControlScheduleFSCH>(interconnectionControlScheduleFSCH_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
        }
     }
 
@@ -923,7 +939,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearInterconnectionControlScheduleFSCH() {
       if (interconnectionControlScheduleFSCHBuilder_ == null) {
         interconnectionControlScheduleFSCH_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
       } else {
         interconnectionControlScheduleFSCHBuilder_.clear();
@@ -1028,7 +1044,7 @@ private static final long serialVersionUID = 0L;
         interconnectionControlScheduleFSCHBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.interconnectionmodule.InterconnectionControlScheduleFSCH, openfmb.interconnectionmodule.InterconnectionControlScheduleFSCH.Builder, openfmb.interconnectionmodule.InterconnectionControlScheduleFSCHOrBuilder>(
                 interconnectionControlScheduleFSCH_,
-                ((bitField0_ & 0x00000002) != 0),
+                ((bitField0_ & 0x00000001) != 0),
                 getParentForChildren(),
                 isClean());
         interconnectionControlScheduleFSCH_ = null;

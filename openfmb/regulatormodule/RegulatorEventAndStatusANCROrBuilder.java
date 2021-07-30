@@ -13,6 +13,7 @@ public interface RegulatorEventAndStatusANCROrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNodeForEventAndStatus field is set.
    */
   boolean hasLogicalNodeForEventAndStatus();
   /**
@@ -21,6 +22,7 @@ public interface RegulatorEventAndStatusANCROrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNodeForEventAndStatus logicalNodeForEventAndStatus = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNodeForEventAndStatus.
    */
   openfmb.commonmodule.LogicalNodeForEventAndStatus getLogicalNodeForEventAndStatus();
   /**
@@ -38,6 +40,7 @@ public interface RegulatorEventAndStatusANCROrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return Whether the dynamicTest field is set.
    */
   boolean hasDynamicTest();
   /**
@@ -46,6 +49,7 @@ public interface RegulatorEventAndStatusANCROrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.ENS_DynamicTestKind DynamicTest = 2;</code>
+   * @return The dynamicTest.
    */
   openfmb.commonmodule.ENS_DynamicTestKind getDynamicTest();
   /**
@@ -62,7 +66,8 @@ public interface RegulatorEventAndStatusANCROrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
+   * @return Whether the pointStatus field is set.
    */
   boolean hasPointStatus();
   /**
@@ -70,15 +75,16 @@ public interface RegulatorEventAndStatusANCROrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
+   * @return The pointStatus.
    */
-  openfmb.regulatormodule.RegulatorEventAndStatusPoint getPointStatus();
+  openfmb.regulatormodule.RegulatorEventAndStatusATCC getPointStatus();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.regulatormodule.RegulatorEventAndStatusPoint PointStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.regulatormodule.RegulatorEventAndStatusATCC PointStatus = 3;</code>
    */
-  openfmb.regulatormodule.RegulatorEventAndStatusPointOrBuilder getPointStatusOrBuilder();
+  openfmb.regulatormodule.RegulatorEventAndStatusATCCOrBuilder getPointStatusOrBuilder();
 }

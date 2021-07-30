@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ReadingMMTN}
  */
-public  final class ReadingMMTN extends
+public final class ReadingMMTN extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ReadingMMTN)
     ReadingMMTNOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ReadingMMTN() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ReadingMMTN();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -216,7 +222,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNode field is set.
    */
+  @java.lang.Override
   public boolean hasLogicalNode() {
     return logicalNode_ != null;
   }
@@ -226,7 +234,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNode.
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNode getLogicalNode() {
     return logicalNode_ == null ? openfmb.commonmodule.LogicalNode.getDefaultInstance() : logicalNode_;
   }
@@ -237,6 +247,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.LogicalNodeOrBuilder getLogicalNodeOrBuilder() {
     return getLogicalNode();
   }
@@ -249,7 +260,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR DmdVAh = 2;</code>
+   * @return Whether the dmdVAh field is set.
    */
+  @java.lang.Override
   public boolean hasDmdVAh() {
     return dmdVAh_ != null;
   }
@@ -259,7 +272,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR DmdVAh = 2;</code>
+   * @return The dmdVAh.
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCR getDmdVAh() {
     return dmdVAh_ == null ? openfmb.commonmodule.BCR.getDefaultInstance() : dmdVAh_;
   }
@@ -270,6 +285,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.BCR DmdVAh = 2;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCROrBuilder getDmdVAhOrBuilder() {
     return getDmdVAh();
   }
@@ -282,7 +298,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR DmdVArh = 3;</code>
+   * @return Whether the dmdVArh field is set.
    */
+  @java.lang.Override
   public boolean hasDmdVArh() {
     return dmdVArh_ != null;
   }
@@ -292,7 +310,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR DmdVArh = 3;</code>
+   * @return The dmdVArh.
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCR getDmdVArh() {
     return dmdVArh_ == null ? openfmb.commonmodule.BCR.getDefaultInstance() : dmdVArh_;
   }
@@ -303,6 +323,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.BCR DmdVArh = 3;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCROrBuilder getDmdVArhOrBuilder() {
     return getDmdVArh();
   }
@@ -315,7 +336,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR DmdWh = 4;</code>
+   * @return Whether the dmdWh field is set.
    */
+  @java.lang.Override
   public boolean hasDmdWh() {
     return dmdWh_ != null;
   }
@@ -325,7 +348,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR DmdWh = 4;</code>
+   * @return The dmdWh.
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCR getDmdWh() {
     return dmdWh_ == null ? openfmb.commonmodule.BCR.getDefaultInstance() : dmdWh_;
   }
@@ -336,6 +361,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.BCR DmdWh = 4;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCROrBuilder getDmdWhOrBuilder() {
     return getDmdWh();
   }
@@ -348,7 +374,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR SupVAh = 5;</code>
+   * @return Whether the supVAh field is set.
    */
+  @java.lang.Override
   public boolean hasSupVAh() {
     return supVAh_ != null;
   }
@@ -358,7 +386,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR SupVAh = 5;</code>
+   * @return The supVAh.
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCR getSupVAh() {
     return supVAh_ == null ? openfmb.commonmodule.BCR.getDefaultInstance() : supVAh_;
   }
@@ -369,6 +399,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.BCR SupVAh = 5;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCROrBuilder getSupVAhOrBuilder() {
     return getSupVAh();
   }
@@ -381,7 +412,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR SupVArh = 6;</code>
+   * @return Whether the supVArh field is set.
    */
+  @java.lang.Override
   public boolean hasSupVArh() {
     return supVArh_ != null;
   }
@@ -391,7 +424,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR SupVArh = 6;</code>
+   * @return The supVArh.
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCR getSupVArh() {
     return supVArh_ == null ? openfmb.commonmodule.BCR.getDefaultInstance() : supVArh_;
   }
@@ -402,6 +437,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.BCR SupVArh = 6;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCROrBuilder getSupVArhOrBuilder() {
     return getSupVArh();
   }
@@ -414,7 +450,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR SupWh = 7;</code>
+   * @return Whether the supWh field is set.
    */
+  @java.lang.Override
   public boolean hasSupWh() {
     return supWh_ != null;
   }
@@ -424,7 +462,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR SupWh = 7;</code>
+   * @return The supWh.
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCR getSupWh() {
     return supWh_ == null ? openfmb.commonmodule.BCR.getDefaultInstance() : supWh_;
   }
@@ -435,6 +475,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.BCR SupWh = 7;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCROrBuilder getSupWhOrBuilder() {
     return getSupWh();
   }
@@ -447,7 +488,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR TotVAh = 8;</code>
+   * @return Whether the totVAh field is set.
    */
+  @java.lang.Override
   public boolean hasTotVAh() {
     return totVAh_ != null;
   }
@@ -457,7 +500,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR TotVAh = 8;</code>
+   * @return The totVAh.
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCR getTotVAh() {
     return totVAh_ == null ? openfmb.commonmodule.BCR.getDefaultInstance() : totVAh_;
   }
@@ -468,6 +513,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.BCR TotVAh = 8;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCROrBuilder getTotVAhOrBuilder() {
     return getTotVAh();
   }
@@ -480,7 +526,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR TotVArh = 9;</code>
+   * @return Whether the totVArh field is set.
    */
+  @java.lang.Override
   public boolean hasTotVArh() {
     return totVArh_ != null;
   }
@@ -490,7 +538,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR TotVArh = 9;</code>
+   * @return The totVArh.
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCR getTotVArh() {
     return totVArh_ == null ? openfmb.commonmodule.BCR.getDefaultInstance() : totVArh_;
   }
@@ -501,6 +551,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.BCR TotVArh = 9;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCROrBuilder getTotVArhOrBuilder() {
     return getTotVArh();
   }
@@ -513,7 +564,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR TotWh = 10;</code>
+   * @return Whether the totWh field is set.
    */
+  @java.lang.Override
   public boolean hasTotWh() {
     return totWh_ != null;
   }
@@ -523,7 +576,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>.commonmodule.BCR TotWh = 10;</code>
+   * @return The totWh.
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCR getTotWh() {
     return totWh_ == null ? openfmb.commonmodule.BCR.getDefaultInstance() : totWh_;
   }
@@ -534,6 +589,7 @@ private static final long serialVersionUID = 0L;
    *
    * <code>.commonmodule.BCR TotWh = 10;</code>
    */
+  @java.lang.Override
   public openfmb.commonmodule.BCROrBuilder getTotWhOrBuilder() {
     return getTotWh();
   }
@@ -1136,6 +1192,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the logicalNode field is set.
      */
     public boolean hasLogicalNode() {
       return logicalNodeBuilder_ != null || logicalNode_ != null;
@@ -1146,6 +1203,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The logicalNode.
      */
     public openfmb.commonmodule.LogicalNode getLogicalNode() {
       if (logicalNodeBuilder_ == null) {
@@ -1289,6 +1347,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR DmdVAh = 2;</code>
+     * @return Whether the dmdVAh field is set.
      */
     public boolean hasDmdVAh() {
       return dmdVAhBuilder_ != null || dmdVAh_ != null;
@@ -1299,6 +1358,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR DmdVAh = 2;</code>
+     * @return The dmdVAh.
      */
     public openfmb.commonmodule.BCR getDmdVAh() {
       if (dmdVAhBuilder_ == null) {
@@ -1442,6 +1502,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR DmdVArh = 3;</code>
+     * @return Whether the dmdVArh field is set.
      */
     public boolean hasDmdVArh() {
       return dmdVArhBuilder_ != null || dmdVArh_ != null;
@@ -1452,6 +1513,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR DmdVArh = 3;</code>
+     * @return The dmdVArh.
      */
     public openfmb.commonmodule.BCR getDmdVArh() {
       if (dmdVArhBuilder_ == null) {
@@ -1595,6 +1657,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR DmdWh = 4;</code>
+     * @return Whether the dmdWh field is set.
      */
     public boolean hasDmdWh() {
       return dmdWhBuilder_ != null || dmdWh_ != null;
@@ -1605,6 +1668,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR DmdWh = 4;</code>
+     * @return The dmdWh.
      */
     public openfmb.commonmodule.BCR getDmdWh() {
       if (dmdWhBuilder_ == null) {
@@ -1748,6 +1812,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR SupVAh = 5;</code>
+     * @return Whether the supVAh field is set.
      */
     public boolean hasSupVAh() {
       return supVAhBuilder_ != null || supVAh_ != null;
@@ -1758,6 +1823,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR SupVAh = 5;</code>
+     * @return The supVAh.
      */
     public openfmb.commonmodule.BCR getSupVAh() {
       if (supVAhBuilder_ == null) {
@@ -1901,6 +1967,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR SupVArh = 6;</code>
+     * @return Whether the supVArh field is set.
      */
     public boolean hasSupVArh() {
       return supVArhBuilder_ != null || supVArh_ != null;
@@ -1911,6 +1978,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR SupVArh = 6;</code>
+     * @return The supVArh.
      */
     public openfmb.commonmodule.BCR getSupVArh() {
       if (supVArhBuilder_ == null) {
@@ -2054,6 +2122,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR SupWh = 7;</code>
+     * @return Whether the supWh field is set.
      */
     public boolean hasSupWh() {
       return supWhBuilder_ != null || supWh_ != null;
@@ -2064,6 +2133,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR SupWh = 7;</code>
+     * @return The supWh.
      */
     public openfmb.commonmodule.BCR getSupWh() {
       if (supWhBuilder_ == null) {
@@ -2207,6 +2277,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR TotVAh = 8;</code>
+     * @return Whether the totVAh field is set.
      */
     public boolean hasTotVAh() {
       return totVAhBuilder_ != null || totVAh_ != null;
@@ -2217,6 +2288,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR TotVAh = 8;</code>
+     * @return The totVAh.
      */
     public openfmb.commonmodule.BCR getTotVAh() {
       if (totVAhBuilder_ == null) {
@@ -2360,6 +2432,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR TotVArh = 9;</code>
+     * @return Whether the totVArh field is set.
      */
     public boolean hasTotVArh() {
       return totVArhBuilder_ != null || totVArh_ != null;
@@ -2370,6 +2443,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR TotVArh = 9;</code>
+     * @return The totVArh.
      */
     public openfmb.commonmodule.BCR getTotVArh() {
       if (totVArhBuilder_ == null) {
@@ -2513,6 +2587,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR TotWh = 10;</code>
+     * @return Whether the totWh field is set.
      */
     public boolean hasTotWh() {
       return totWhBuilder_ != null || totWh_ != null;
@@ -2523,6 +2598,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>.commonmodule.BCR TotWh = 10;</code>
+     * @return The totWh.
      */
     public openfmb.commonmodule.BCR getTotWh() {
       if (totWhBuilder_ == null) {

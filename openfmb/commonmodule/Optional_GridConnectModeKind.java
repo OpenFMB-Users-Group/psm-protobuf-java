@@ -6,7 +6,7 @@ package openfmb.commonmodule;
 /**
  * Protobuf type {@code commonmodule.Optional_GridConnectModeKind}
  */
-public  final class Optional_GridConnectModeKind extends
+public final class Optional_GridConnectModeKind extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.Optional_GridConnectModeKind)
     Optional_GridConnectModeKindOrBuilder {
@@ -17,6 +17,13 @@ private static final long serialVersionUID = 0L;
   }
   private Optional_GridConnectModeKind() {
     value_ = 0;
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new Optional_GridConnectModeKind();
   }
 
   @java.lang.Override
@@ -32,7 +39,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -85,14 +91,16 @@ private static final long serialVersionUID = 0L;
   private int value_;
   /**
    * <code>.commonmodule.GridConnectModeKind value = 1;</code>
+   * @return The enum numeric value on the wire for value.
    */
-  public int getValueValue() {
+  @java.lang.Override public int getValueValue() {
     return value_;
   }
   /**
    * <code>.commonmodule.GridConnectModeKind value = 1;</code>
+   * @return The value.
    */
-  public openfmb.commonmodule.GridConnectModeKind getValue() {
+  @java.lang.Override public openfmb.commonmodule.GridConnectModeKind getValue() {
     @SuppressWarnings("deprecation")
     openfmb.commonmodule.GridConnectModeKind result = openfmb.commonmodule.GridConnectModeKind.valueOf(value_);
     return result == null ? openfmb.commonmodule.GridConnectModeKind.UNRECOGNIZED : result;
@@ -402,21 +410,27 @@ private static final long serialVersionUID = 0L;
     private int value_ = 0;
     /**
      * <code>.commonmodule.GridConnectModeKind value = 1;</code>
+     * @return The enum numeric value on the wire for value.
      */
-    public int getValueValue() {
+    @java.lang.Override public int getValueValue() {
       return value_;
     }
     /**
      * <code>.commonmodule.GridConnectModeKind value = 1;</code>
+     * @param value The enum numeric value on the wire for value to set.
+     * @return This builder for chaining.
      */
     public Builder setValueValue(int value) {
+      
       value_ = value;
       onChanged();
       return this;
     }
     /**
      * <code>.commonmodule.GridConnectModeKind value = 1;</code>
+     * @return The value.
      */
+    @java.lang.Override
     public openfmb.commonmodule.GridConnectModeKind getValue() {
       @SuppressWarnings("deprecation")
       openfmb.commonmodule.GridConnectModeKind result = openfmb.commonmodule.GridConnectModeKind.valueOf(value_);
@@ -424,6 +438,8 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <code>.commonmodule.GridConnectModeKind value = 1;</code>
+     * @param value The value to set.
+     * @return This builder for chaining.
      */
     public Builder setValue(openfmb.commonmodule.GridConnectModeKind value) {
       if (value == null) {
@@ -436,6 +452,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <code>.commonmodule.GridConnectModeKind value = 1;</code>
+     * @return This builder for chaining.
      */
     public Builder clearValue() {
       

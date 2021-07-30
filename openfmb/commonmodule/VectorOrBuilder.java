@@ -13,7 +13,8 @@ public interface VectorOrBuilder extends
    * angle reference is defined in the context where this type is used.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue ang = 1;</code>
+   * <code>.google.protobuf.DoubleValue ang = 1;</code>
+   * @return Whether the ang field is set.
    */
   boolean hasAng();
   /**
@@ -22,41 +23,27 @@ public interface VectorOrBuilder extends
    * angle reference is defined in the context where this type is used.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue ang = 1;</code>
+   * <code>.google.protobuf.DoubleValue ang = 1;</code>
+   * @return The ang.
    */
-  openfmb.commonmodule.AnalogueValue getAng();
+  com.google.protobuf.DoubleValue getAng();
   /**
    * <pre>
    * (range=[-180...180]) Angle of the complex value (Unit.SIUnit='deg' and Unit.multiplier='');
    * angle reference is defined in the context where this type is used.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue ang = 1;</code>
+   * <code>.google.protobuf.DoubleValue ang = 1;</code>
    */
-  openfmb.commonmodule.AnalogueValueOrBuilder getAngOrBuilder();
+  com.google.protobuf.DoubleValueOrBuilder getAngOrBuilder();
 
   /**
    * <pre>
    * Magnitude of the complex value.
    * </pre>
    *
-   * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>double mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The mag.
    */
-  boolean hasMag();
-  /**
-   * <pre>
-   * Magnitude of the complex value.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.AnalogueValue getMag();
-  /**
-   * <pre>
-   * Magnitude of the complex value.
-   * </pre>
-   *
-   * <code>.commonmodule.AnalogueValue mag = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.AnalogueValueOrBuilder getMagOrBuilder();
+  double getMag();
 }

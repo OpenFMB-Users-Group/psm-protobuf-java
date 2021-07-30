@@ -63,18 +63,18 @@ public final class Interconnectionmodule {
       "proto\032\036google/protobuf/wrappers.proto\032\037c" +
       "ommonmodule/commonmodule.proto\"\245\004\n\024Inter" +
       "connectionPoint\0223\n\021blackStartEnabled\030\001 \001" +
-      "(\0132\030.commonmodule.ControlDPC\022:\n\030frequenc" +
+      "(\0132\030.commonmodule.ControlSPC\022:\n\030frequenc" +
       "ySetPointEnabled\030\002 \001(\0132\030.commonmodule.Co" +
-      "ntrolDPC\022(\n\006island\030\003 \001(\0132\030.commonmodule." +
-      "ControlDPC\022/\n\npctHzDroop\030\004 \001(\0132\033.google." +
+      "ntrolSPC\022(\n\006island\030\003 \001(\0132\030.commonmodule." +
+      "ControlSPC\022/\n\npctHzDroop\030\004 \001(\0132\033.google." +
       "protobuf.FloatValue\022.\n\tpctVDroop\030\005 \001(\0132\033" +
       ".google.protobuf.FloatValue\022)\n\trampRates" +
       "\030\006 \001(\0132\026.commonmodule.RampRate\022<\n\032reacti" +
       "vePwrSetPointEnabled\030\007 \001(\0132\030.commonmodul" +
-      "e.ControlDPC\0228\n\026realPwrSetPointEnabled\030\010" +
-      " \001(\0132\030.commonmodule.ControlDPC\0228\n\026voltag" +
+      "e.ControlSPC\0228\n\026realPwrSetPointEnabled\030\010" +
+      " \001(\0132\030.commonmodule.ControlSPC\0228\n\026voltag" +
       "eSetPointEnabled\030\t \001(\0132\030.commonmodule.Co" +
-      "ntrolDPC\0224\n\tstartTime\030\n \001(\0132\027.commonmodu" +
+      "ntrolSPC\0224\n\tstartTime\030\n \001(\0132\027.commonmodu" +
       "le.TimestampB\010\210\265\030\001\220\265\030\001\"[\n\022Interconnectio" +
       "nCSG\022E\n\006crvPts\030\001 \003(\0132+.interconnectionmo" +
       "dule.InterconnectionPointB\010\210\265\030\001\220\265\030\001\"j\n\"I" +
@@ -85,47 +85,47 @@ public final class Interconnectionmodule {
       "ommonmodule.ControlFSCCB\004\200\265\030\001\022k\n\"interco" +
       "nnectionControlScheduleFSCH\030\002 \003(\01329.inte" +
       "rconnectionmodule.InterconnectionControl" +
-      "ScheduleFSCHB\004\220\265\030\000\"\342\001\n\027InterconnectionSc" +
-      "hedule\0226\n\014controlValue\030\001 \001(\0132\032.commonmod" +
-      "ule.ControlValueB\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035." +
-      "commonmodule.CheckConditions\022a\n\033intercon" +
-      "nectionScheduleFSCC\030\003 \001(\01322.interconnect" +
-      "ionmodule.InterconnectionScheduleFSCCB\010\210" +
-      "\265\030\001\220\265\030\001\"\222\002\n%PlannedInterconnectionSchedu" +
-      "leProfile\022B\n\022controlMessageInfo\030\001 \001(\0132 ." +
-      "commonmodule.ControlMessageInfoB\004\200\265\030\001\022D\n" +
-      "\021applicationSystem\030\002 \001(\0132\037.commonmodule." +
-      "ApplicationSystemB\010\210\265\030\001\220\265\030\001\022Y\n\027interconn" +
-      "ectionSchedule\030\003 \001(\0132..interconnectionmo" +
-      "dule.InterconnectionScheduleB\010\210\265\030\001\220\265\030\001:\004" +
-      "\300\363\030\001\"\224\002\n\'RequestedInterconnectionSchedul" +
-      "eProfile\022B\n\022controlMessageInfo\030\001 \001(\0132 .c" +
-      "ommonmodule.ControlMessageInfoB\004\200\265\030\001\022D\n\021" +
-      "applicationSystem\030\002 \001(\0132\037.commonmodule.A" +
-      "pplicationSystemB\010\210\265\030\001\220\265\030\001\022Y\n\027interconne" +
-      "ctionSchedule\030\003 \001(\0132..interconnectionmod" +
-      "ule.InterconnectionScheduleB\010\210\265\030\001\220\265\030\001:\004\300" +
-      "\363\030\001B\234\001\n\035openfmb.interconnectionmoduleP\001Z" +
-      "Ygitlab.com/openfmb/psm/ops/protobuf/go-" +
-      "openfmb-ops-protobuf/openfmb/interconnec" +
-      "tionmodule\252\002\035openfmb.interconnectionmodu" +
-      "leb\006proto3"
+      "ScheduleFSCHB\004\220\265\030\000\"\352\001\n\027InterconnectionSc" +
+      "hedule\022>\n\020identifiedObject\030\001 \001(\0132\036.commo" +
+      "nmodule.IdentifiedObjectB\004\200\265\030\001\022,\n\005check\030" +
+      "\002 \001(\0132\035.commonmodule.CheckConditions\022a\n\033" +
+      "interconnectionScheduleFSCC\030\003 \001(\01322.inte" +
+      "rconnectionmodule.InterconnectionSchedul" +
+      "eFSCCB\010\210\265\030\001\220\265\030\001\"\261\003\n%PlannedInterconnecti" +
+      "onScheduleProfile\022B\n\022controlMessageInfo\030" +
+      "\001 \001(\0132 .commonmodule.ControlMessageInfoB" +
+      "\004\200\265\030\001\022Q\n\036requesterCircuitSegmentService\030" +
+      "\002 \001(\0132\037.commonmodule.ApplicationSystemB\010" +
+      "\210\265\030\001\220\265\030\001\022Y\n\027interconnectionSchedule\030\003 \001(" +
+      "\0132..interconnectionmodule.Interconnectio" +
+      "nScheduleB\010\210\265\030\001\220\265\030\001\022=\n\010tiePoint\030\004 \001(\0132!." +
+      "commonmodule.ConductingEquipmentB\010\210\265\030\001\220\265" +
+      "\030\001\022Q\n\036responderCircuitSegmentService\030\005 \001" +
+      "(\0132\037.commonmodule.ApplicationSystemB\010\210\265\030" +
+      "\001\220\265\030\001:\004\300\363\030\001\"\263\003\n\'RequestedInterconnection" +
+      "ScheduleProfile\022B\n\022controlMessageInfo\030\001 " +
+      "\001(\0132 .commonmodule.ControlMessageInfoB\004\200" +
+      "\265\030\001\022Q\n\036requesterCircuitSegmentService\030\002 " +
+      "\001(\0132\037.commonmodule.ApplicationSystemB\010\210\265" +
+      "\030\001\220\265\030\001\022Y\n\027interconnectionSchedule\030\003 \001(\0132" +
+      "..interconnectionmodule.InterconnectionS" +
+      "cheduleB\010\210\265\030\001\220\265\030\001\022=\n\010tiePoint\030\004 \001(\0132!.co" +
+      "mmonmodule.ConductingEquipmentB\010\210\265\030\001\220\265\030\001" +
+      "\022Q\n\036responderCircuitSegmentService\030\005 \001(\013" +
+      "2\037.commonmodule.ApplicationSystemB\010\210\265\030\001\220" +
+      "\265\030\001:\004\300\363\030\001B\237\001\n\035openfmb.interconnectionmod" +
+      "uleP\001Z\\gitlab.com/openfmb/psm/ops/protob" +
+      "uf/go-openfmb-ops-protobuf/v2/openfmb/in" +
+      "terconnectionmodule\252\002\035openfmb.interconne" +
+      "ctionmoduleb\006proto3"
     };
-    com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
-        new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
-          public com.google.protobuf.ExtensionRegistry assignDescriptors(
-              com.google.protobuf.Descriptors.FileDescriptor root) {
-            descriptor = root;
-            return null;
-          }
-        };
-    com.google.protobuf.Descriptors.FileDescriptor
+    descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           openfmb.Uml.getDescriptor(),
           com.google.protobuf.WrappersProto.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
-        }, assigner);
+        });
     internal_static_interconnectionmodule_InterconnectionPoint_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_interconnectionmodule_InterconnectionPoint_fieldAccessorTable = new
@@ -155,19 +155,19 @@ public final class Interconnectionmodule {
     internal_static_interconnectionmodule_InterconnectionSchedule_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_interconnectionmodule_InterconnectionSchedule_descriptor,
-        new java.lang.String[] { "ControlValue", "Check", "InterconnectionScheduleFSCC", });
+        new java.lang.String[] { "IdentifiedObject", "Check", "InterconnectionScheduleFSCC", });
     internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "ApplicationSystem", "InterconnectionSchedule", });
+        new java.lang.String[] { "ControlMessageInfo", "RequesterCircuitSegmentService", "InterconnectionSchedule", "TiePoint", "ResponderCircuitSegmentService", });
     internal_static_interconnectionmodule_RequestedInterconnectionScheduleProfile_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_interconnectionmodule_RequestedInterconnectionScheduleProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_interconnectionmodule_RequestedInterconnectionScheduleProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "ApplicationSystem", "InterconnectionSchedule", });
+        new java.lang.String[] { "ControlMessageInfo", "RequesterCircuitSegmentService", "InterconnectionSchedule", "TiePoint", "ResponderCircuitSegmentService", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMin);

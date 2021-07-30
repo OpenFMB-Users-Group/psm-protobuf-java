@@ -41,32 +41,23 @@ public final class Metermodule {
       "\004\200\265\030\001\022*\n\tphaseMMTN\030\002 \001(\0132\027.commonmodule." +
       "PhaseMMTN\022.\n\013readingMMTR\030\003 \001(\0132\031.commonm" +
       "odule.ReadingMMTR\022.\n\013readingMMXU\030\004 \001(\0132\031" +
-      ".commonmodule.ReadingMMXU\"\362\001\n\023MeterReadi" +
+      ".commonmodule.ReadingMMXU\"\310\001\n\023MeterReadi" +
       "ngProfile\022B\n\022readingMessageInfo\030\001 \001(\0132 ." +
-      "commonmodule.ReadingMessageInfoB\004\200\265\030\001\022(\n" +
-      "\003ied\030\002 \001(\0132\021.commonmodule.IEDB\010\210\265\030\001\220\265\030\001\022" +
-      ",\n\005meter\030\003 \001(\0132\023.commonmodule.MeterB\010\210\265\030" +
-      "\001\220\265\030\001\0229\n\014meterReading\030\004 \001(\0132\031.metermodul" +
-      "e.MeterReadingB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B~\n\023openfm" +
-      "b.metermoduleP\001ZOgitlab.com/openfmb/psm/" +
-      "ops/protobuf/go-openfmb-ops-protobuf/ope" +
-      "nfmb/metermodule\252\002\023openfmb.metermoduleb\006" +
-      "proto3"
+      "commonmodule.ReadingMessageInfoB\004\200\265\030\001\022,\n" +
+      "\005meter\030\002 \001(\0132\023.commonmodule.MeterB\010\210\265\030\001\220" +
+      "\265\030\001\0229\n\014meterReading\030\003 \001(\0132\031.metermodule." +
+      "MeterReadingB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\201\001\n\023openfmb" +
+      ".metermoduleP\001ZRgitlab.com/openfmb/psm/o" +
+      "ps/protobuf/go-openfmb-ops-protobuf/v2/o" +
+      "penfmb/metermodule\252\002\023openfmb.metermodule" +
+      "b\006proto3"
     };
-    com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
-        new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
-          public com.google.protobuf.ExtensionRegistry assignDescriptors(
-              com.google.protobuf.Descriptors.FileDescriptor root) {
-            descriptor = root;
-            return null;
-          }
-        };
-    com.google.protobuf.Descriptors.FileDescriptor
+    descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           openfmb.Uml.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
-        }, assigner);
+        });
     internal_static_metermodule_MeterReading_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_metermodule_MeterReading_fieldAccessorTable = new
@@ -78,7 +69,7 @@ public final class Metermodule {
     internal_static_metermodule_MeterReadingProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_metermodule_MeterReadingProfile_descriptor,
-        new java.lang.String[] { "ReadingMessageInfo", "Ied", "Meter", "MeterReading", });
+        new java.lang.String[] { "ReadingMessageInfo", "Meter", "MeterReading", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMin);

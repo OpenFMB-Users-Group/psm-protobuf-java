@@ -10,7 +10,7 @@ package openfmb.commonmodule;
  *
  * Protobuf type {@code commonmodule.ControlSPC}
  */
-public  final class ControlSPC extends
+public final class ControlSPC extends
     com.google.protobuf.GeneratedMessageV3 implements
     // @@protoc_insertion_point(message_implements:commonmodule.ControlSPC)
     ControlSPCOrBuilder {
@@ -20,6 +20,13 @@ private static final long serialVersionUID = 0L;
     super(builder);
   }
   private ControlSPC() {
+  }
+
+  @java.lang.Override
+  @SuppressWarnings({"unused"})
+  protected java.lang.Object newInstance(
+      UnusedPrivateParameter unused) {
+    return new ControlSPC();
   }
 
   @java.lang.Override
@@ -35,7 +42,6 @@ private static final long serialVersionUID = 0L;
     if (extensionRegistry == null) {
       throw new java.lang.NullPointerException();
     }
-    int mutable_bitField0_ = 0;
     com.google.protobuf.UnknownFieldSet.Builder unknownFields =
         com.google.protobuf.UnknownFieldSet.newBuilder();
     try {
@@ -92,7 +98,9 @@ private static final long serialVersionUID = 0L;
    * </pre>
    *
    * <code>bool ctlVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The ctlVal.
    */
+  @java.lang.Override
   public boolean getCtlVal() {
     return ctlVal_;
   }
@@ -412,7 +420,9 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool ctlVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The ctlVal.
      */
+    @java.lang.Override
     public boolean getCtlVal() {
       return ctlVal_;
     }
@@ -423,6 +433,8 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool ctlVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @param value The ctlVal to set.
+     * @return This builder for chaining.
      */
     public Builder setCtlVal(boolean value) {
       
@@ -437,6 +449,7 @@ private static final long serialVersionUID = 0L;
      * </pre>
      *
      * <code>bool ctlVal = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return This builder for chaining.
      */
     public Builder clearCtlVal() {
       

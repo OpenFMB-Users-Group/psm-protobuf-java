@@ -13,6 +13,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNode field is set.
    */
   boolean hasLogicalNode();
   /**
@@ -21,6 +22,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNode.
    */
   openfmb.commonmodule.LogicalNode getLogicalNode();
   /**
@@ -38,6 +40,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR DmdVAh = 2;</code>
+   * @return Whether the dmdVAh field is set.
    */
   boolean hasDmdVAh();
   /**
@@ -46,6 +49,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR DmdVAh = 2;</code>
+   * @return The dmdVAh.
    */
   openfmb.commonmodule.BCR getDmdVAh();
   /**
@@ -63,6 +67,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR DmdVArh = 3;</code>
+   * @return Whether the dmdVArh field is set.
    */
   boolean hasDmdVArh();
   /**
@@ -71,6 +76,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR DmdVArh = 3;</code>
+   * @return The dmdVArh.
    */
   openfmb.commonmodule.BCR getDmdVArh();
   /**
@@ -88,6 +94,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR DmdWh = 4;</code>
+   * @return Whether the dmdWh field is set.
    */
   boolean hasDmdWh();
   /**
@@ -96,6 +103,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR DmdWh = 4;</code>
+   * @return The dmdWh.
    */
   openfmb.commonmodule.BCR getDmdWh();
   /**
@@ -113,6 +121,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR SupVAh = 5;</code>
+   * @return Whether the supVAh field is set.
    */
   boolean hasSupVAh();
   /**
@@ -121,6 +130,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR SupVAh = 5;</code>
+   * @return The supVAh.
    */
   openfmb.commonmodule.BCR getSupVAh();
   /**
@@ -138,6 +148,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR SupVArh = 6;</code>
+   * @return Whether the supVArh field is set.
    */
   boolean hasSupVArh();
   /**
@@ -146,6 +157,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR SupVArh = 6;</code>
+   * @return The supVArh.
    */
   openfmb.commonmodule.BCR getSupVArh();
   /**
@@ -163,6 +175,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR SupWh = 7;</code>
+   * @return Whether the supWh field is set.
    */
   boolean hasSupWh();
   /**
@@ -171,6 +184,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR SupWh = 7;</code>
+   * @return The supWh.
    */
   openfmb.commonmodule.BCR getSupWh();
   /**
@@ -188,6 +202,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR TotVAh = 8;</code>
+   * @return Whether the totVAh field is set.
    */
   boolean hasTotVAh();
   /**
@@ -196,6 +211,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR TotVAh = 8;</code>
+   * @return The totVAh.
    */
   openfmb.commonmodule.BCR getTotVAh();
   /**
@@ -213,6 +229,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR TotVArh = 9;</code>
+   * @return Whether the totVArh field is set.
    */
   boolean hasTotVArh();
   /**
@@ -221,6 +238,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR TotVArh = 9;</code>
+   * @return The totVArh.
    */
   openfmb.commonmodule.BCR getTotVArh();
   /**
@@ -238,6 +256,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR TotWh = 10;</code>
+   * @return Whether the totWh field is set.
    */
   boolean hasTotWh();
   /**
@@ -246,6 +265,7 @@ public interface ReadingMMTNOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.BCR TotWh = 10;</code>
+   * @return The totWh.
    */
   openfmb.commonmodule.BCR getTotWh();
   /**

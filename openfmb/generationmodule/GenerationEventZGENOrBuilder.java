@@ -13,6 +13,7 @@ public interface GenerationEventZGENOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationEventAndStatusZGEN generationEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the generationEventAndStatusZGEN field is set.
    */
   boolean hasGenerationEventAndStatusZGEN();
   /**
@@ -21,6 +22,7 @@ public interface GenerationEventZGENOrBuilder extends
    * </pre>
    *
    * <code>.generationmodule.GenerationEventAndStatusZGEN generationEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The generationEventAndStatusZGEN.
    */
   openfmb.generationmodule.GenerationEventAndStatusZGEN getGenerationEventAndStatusZGEN();
   /**

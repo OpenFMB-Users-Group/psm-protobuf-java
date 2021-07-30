@@ -13,6 +13,7 @@ public interface GenerationStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusValue field is set.
    */
   boolean hasStatusValue();
   /**
@@ -21,6 +22,7 @@ public interface GenerationStatusOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusValue.
    */
   openfmb.commonmodule.StatusValue getStatusValue();
   /**
@@ -37,7 +39,8 @@ public interface GenerationStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.generationmodule.GenerationStatusZGEN generationStatusZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.generationmodule.GenerationStatusZGEN generationStatusZGEN = 2;</code>
+   * @return Whether the generationStatusZGEN field is set.
    */
   boolean hasGenerationStatusZGEN();
   /**
@@ -45,7 +48,8 @@ public interface GenerationStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.generationmodule.GenerationStatusZGEN generationStatusZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.generationmodule.GenerationStatusZGEN generationStatusZGEN = 2;</code>
+   * @return The generationStatusZGEN.
    */
   openfmb.generationmodule.GenerationStatusZGEN getGenerationStatusZGEN();
   /**
@@ -53,7 +57,7 @@ public interface GenerationStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.generationmodule.GenerationStatusZGEN generationStatusZGEN = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.generationmodule.GenerationStatusZGEN generationStatusZGEN = 2;</code>
    */
   openfmb.generationmodule.GenerationStatusZGENOrBuilder getGenerationStatusZGENOrBuilder();
 }

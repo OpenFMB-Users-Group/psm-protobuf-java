@@ -13,6 +13,7 @@ public interface DELOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsAB = 1;</code>
+   * @return Whether the phsAB field is set.
    */
   boolean hasPhsAB();
   /**
@@ -21,6 +22,7 @@ public interface DELOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsAB = 1;</code>
+   * @return The phsAB.
    */
   openfmb.commonmodule.CMV getPhsAB();
   /**
@@ -38,6 +40,7 @@ public interface DELOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsBC = 2;</code>
+   * @return Whether the phsBC field is set.
    */
   boolean hasPhsBC();
   /**
@@ -46,6 +49,7 @@ public interface DELOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsBC = 2;</code>
+   * @return The phsBC.
    */
   openfmb.commonmodule.CMV getPhsBC();
   /**
@@ -63,6 +67,7 @@ public interface DELOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsCA = 3;</code>
+   * @return Whether the phsCA field is set.
    */
   boolean hasPhsCA();
   /**
@@ -71,6 +76,7 @@ public interface DELOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.CMV phsCA = 3;</code>
+   * @return The phsCA.
    */
   openfmb.commonmodule.CMV getPhsCA();
   /**

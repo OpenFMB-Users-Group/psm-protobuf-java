@@ -13,6 +13,7 @@ public interface LogicalNodeForControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the logicalNode field is set.
    */
   boolean hasLogicalNode();
   /**
@@ -21,6 +22,7 @@ public interface LogicalNodeForControlOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The logicalNode.
    */
   openfmb.commonmodule.LogicalNode getLogicalNode();
   /**

@@ -9,26 +9,28 @@ public interface StatusDPSOrBuilder extends
 
   /**
    * <pre>
-   * Quality of the value in 'stVal'.
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
+   * @return Whether the q field is set.
    */
   boolean hasQ();
   /**
    * <pre>
-   * Quality of the value in 'stVal'.
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
+   * @return The q.
    */
   openfmb.commonmodule.Quality getQ();
   /**
    * <pre>
-   * Quality of the value in 'stVal'.
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.Quality q = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Quality q = 1;</code>
    */
   openfmb.commonmodule.QualityOrBuilder getQOrBuilder();
 
@@ -38,6 +40,7 @@ public interface StatusDPSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.DbPosKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The enum numeric value on the wire for stVal.
    */
   int getStValValue();
   /**
@@ -46,6 +49,7 @@ public interface StatusDPSOrBuilder extends
    * </pre>
    *
    * <code>.commonmodule.DbPosKind stVal = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return The stVal.
    */
   openfmb.commonmodule.DbPosKind getStVal();
 
@@ -54,7 +58,8 @@ public interface StatusDPSOrBuilder extends
    * Timestamp of the last change of the value in any of 'stVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return Whether the t field is set.
    */
   boolean hasT();
   /**
@@ -62,7 +67,8 @@ public interface StatusDPSOrBuilder extends
    * Timestamp of the last change of the value in any of 'stVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
+   * @return The t.
    */
   openfmb.commonmodule.Timestamp getT();
   /**
@@ -70,7 +76,7 @@ public interface StatusDPSOrBuilder extends
    * Timestamp of the last change of the value in any of 'stVal' or 'q'.
    * </pre>
    *
-   * <code>.commonmodule.Timestamp t = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.Timestamp t = 3;</code>
    */
   openfmb.commonmodule.TimestampOrBuilder getTOrBuilder();
 }

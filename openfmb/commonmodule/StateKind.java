@@ -17,25 +17,33 @@ public enum StateKind
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>StateKind_off = 0;</code>
+   * <code>StateKind_UNDEFINED = 0;</code>
    */
-  StateKind_off(0),
+  StateKind_UNDEFINED(0),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>StateKind_on = 1;</code>
+   * <code>StateKind_off = 1;</code>
    */
-  StateKind_on(1),
+  StateKind_off(1),
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>StateKind_standby = 2;</code>
+   * <code>StateKind_on = 2;</code>
    */
-  StateKind_standby(2),
+  StateKind_on(2),
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>StateKind_standby = 3;</code>
+   */
+  StateKind_standby(3),
   UNRECOGNIZED(-1),
   ;
 
@@ -44,25 +52,33 @@ public enum StateKind
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>StateKind_off = 0;</code>
+   * <code>StateKind_UNDEFINED = 0;</code>
    */
-  public static final int StateKind_off_VALUE = 0;
+  public static final int StateKind_UNDEFINED_VALUE = 0;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>StateKind_on = 1;</code>
+   * <code>StateKind_off = 1;</code>
    */
-  public static final int StateKind_on_VALUE = 1;
+  public static final int StateKind_off_VALUE = 1;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>StateKind_standby = 2;</code>
+   * <code>StateKind_on = 2;</code>
    */
-  public static final int StateKind_standby_VALUE = 2;
+  public static final int StateKind_on_VALUE = 2;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>StateKind_standby = 3;</code>
+   */
+  public static final int StateKind_standby_VALUE = 3;
 
 
   public final int getNumber() {
@@ -74,6 +90,8 @@ public enum StateKind
   }
 
   /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
    * @deprecated Use {@link #forNumber(int)} instead.
    */
   @java.lang.Deprecated
@@ -81,11 +99,16 @@ public enum StateKind
     return forNumber(value);
   }
 
+  /**
+   * @param value The numeric wire value of the corresponding enum entry.
+   * @return The enum associated with the given numeric wire value.
+   */
   public static StateKind forNumber(int value) {
     switch (value) {
-      case 0: return StateKind_off;
-      case 1: return StateKind_on;
-      case 2: return StateKind_standby;
+      case 0: return StateKind_UNDEFINED;
+      case 1: return StateKind_off;
+      case 2: return StateKind_on;
+      case 3: return StateKind_standby;
       default: return null;
     }
   }
@@ -104,6 +127,10 @@ public enum StateKind
 
   public final com.google.protobuf.Descriptors.EnumValueDescriptor
       getValueDescriptor() {
+    if (this == UNRECOGNIZED) {
+      throw new java.lang.IllegalStateException(
+          "Can't get the descriptor of an unrecognized enum value.");
+    }
     return getDescriptor().getValues().get(ordinal());
   }
   public final com.google.protobuf.Descriptors.EnumDescriptor
@@ -112,7 +139,7 @@ public enum StateKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(15);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(23);
   }
 
   private static final StateKind[] VALUES = values();

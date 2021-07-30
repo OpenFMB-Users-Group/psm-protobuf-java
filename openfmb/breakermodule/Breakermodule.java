@@ -75,84 +75,70 @@ public final class Breakermodule {
     java.lang.String[] descriptorData = {
       "\n!breakermodule/breakermodule.proto\022\rbre" +
       "akermodule\032\tuml.proto\032\037commonmodule/comm" +
-      "onmodule.proto\"\227\001\n\032BreakerDiscreteContro" +
-      "lXCBR\022H\n\025logicalNodeForControl\030\001 \001(\0132#.c" +
-      "ommonmodule.LogicalNodeForControlB\004\200\265\030\001\022" +
-      "/\n\003Pos\030\002 \001(\0132\030.commonmodule.ControlDPCB\010" +
-      "\210\265\030\001\220\265\030\001\"\327\001\n\026BreakerDiscreteControl\0226\n\014c" +
-      "ontrolValue\030\001 \001(\0132\032.commonmodule.Control" +
-      "ValueB\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.commonmodul" +
-      "e.CheckConditions\022W\n\032breakerDiscreteCont" +
-      "rolXCBR\030\003 \001(\0132).breakermodule.BreakerDis" +
-      "creteControlXCBRB\010\210\265\030\001\220\265\030\001\"O\n\007Breaker\022D\n" +
-      "\023conductingEquipment\030\001 \001(\0132!.commonmodul" +
-      "e.ConductingEquipmentB\004\200\265\030\001\"\227\002\n\035BreakerD" +
-      "iscreteControlProfile\022B\n\022controlMessageI" +
-      "nfo\030\001 \001(\0132 .commonmodule.ControlMessageI" +
-      "nfoB\004\200\265\030\001\0221\n\007breaker\030\002 \001(\0132\026.breakermodu" +
-      "le.BreakerB\010\210\265\030\001\220\265\030\001\022O\n\026breakerDiscreteC" +
-      "ontrol\030\003 \001(\0132%.breakermodule.BreakerDisc" +
-      "reteControlB\010\210\265\030\001\220\265\030\001\022(\n\003ied\030\004 \001(\0132\021.com" +
-      "monmodule.IEDB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\212\001\n\014Breake" +
-      "rEvent\0222\n\neventValue\030\001 \001(\0132\030.commonmodul" +
-      "e.EventValueB\004\200\265\030\001\022F\n\022statusAndEventXCBR" +
-      "\030\002 \001(\0132 .commonmodule.StatusAndEventXCBR" +
-      "B\010\210\265\030\001\220\265\030\001\"\365\001\n\023BreakerEventProfile\022>\n\020ev" +
-      "entMessageInfo\030\001 \001(\0132\036.commonmodule.Even" +
-      "tMessageInfoB\004\200\265\030\001\0221\n\007breaker\030\002 \001(\0132\026.br" +
-      "eakermodule.BreakerB\010\210\265\030\001\220\265\030\001\022;\n\014breaker" +
-      "Event\030\003 \001(\0132\033.breakermodule.BreakerEvent" +
-      "B\010\210\265\030\001\220\265\030\001\022(\n\003ied\030\004 \001(\0132\021.commonmodule.I" +
-      "EDB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\264\002\n\016BreakerReading\022b\n" +
-      "\"conductingEquipmentTerminalReading\030\001 \001(" +
-      "\01320.commonmodule.ConductingEquipmentTerm" +
-      "inalReadingB\004\200\265\030\001\0222\n\017diffReadingMMXU\030\002 \001" +
-      "(\0132\031.commonmodule.ReadingMMXU\022*\n\tphaseMM" +
-      "TN\030\003 \001(\0132\027.commonmodule.PhaseMMTN\022.\n\013rea" +
-      "dingMMTR\030\004 \001(\0132\031.commonmodule.ReadingMMT" +
-      "R\022.\n\013readingMMXU\030\005 \001(\0132\031.commonmodule.Re" +
-      "adingMMXU\"\203\002\n\025BreakerReadingProfile\022B\n\022r" +
-      "eadingMessageInfo\030\001 \001(\0132 .commonmodule.R" +
-      "eadingMessageInfoB\004\200\265\030\001\0221\n\007breaker\030\002 \001(\013" +
-      "2\026.breakermodule.BreakerB\010\210\265\030\001\220\265\030\001\022C\n\016br" +
-      "eakerReading\030\003 \003(\0132\035.breakermodule.Break" +
-      "erReadingB\014\210\265\030\001\220\265\030\001\230\265\030\002\022(\n\003ied\030\004 \001(\0132\021.c" +
-      "ommonmodule.IEDB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\215\001\n\rBrea" +
+      "onmodule.proto\"b\n\032BreakerDiscreteControl" +
+      "XCBR\022D\n\023discreteControlXCBR\030\001 \001(\0132!.comm" +
+      "onmodule.DiscreteControlXCBRB\004\200\265\030\001\"\315\001\n\026B" +
+      "reakerDiscreteControl\0226\n\014controlValue\030\001 " +
+      "\001(\0132\032.commonmodule.ControlValueB\004\200\265\030\001\022,\n" +
+      "\005check\030\002 \001(\0132\035.commonmodule.CheckConditi" +
+      "ons\022M\n\032breakerDiscreteControlXCBR\030\003 \001(\0132" +
+      ").breakermodule.BreakerDiscreteControlXC" +
+      "BR\"O\n\007Breaker\022D\n\023conductingEquipment\030\001 \001" +
+      "(\0132!.commonmodule.ConductingEquipmentB\004\200" +
+      "\265\030\001\"\355\001\n\035BreakerDiscreteControlProfile\022B\n" +
+      "\022controlMessageInfo\030\001 \001(\0132 .commonmodule" +
+      ".ControlMessageInfoB\004\200\265\030\001\0221\n\007breaker\030\002 \001" +
+      "(\0132\026.breakermodule.BreakerB\010\210\265\030\001\220\265\030\001\022O\n\026" +
+      "breakerDiscreteControl\030\003 \001(\0132%.breakermo" +
+      "dule.BreakerDiscreteControlB\010\210\265\030\001\220\265\030\001:\004\300" +
+      "\363\030\001\"\200\001\n\014BreakerEvent\0222\n\neventValue\030\001 \001(\013" +
+      "2\030.commonmodule.EventValueB\004\200\265\030\001\022<\n\022stat" +
+      "usAndEventXCBR\030\002 \001(\0132 .commonmodule.Stat" +
+      "usAndEventXCBR\"\313\001\n\023BreakerEventProfile\022>" +
+      "\n\020eventMessageInfo\030\001 \001(\0132\036.commonmodule." +
+      "EventMessageInfoB\004\200\265\030\001\0221\n\007breaker\030\002 \001(\0132" +
+      "\026.breakermodule.BreakerB\010\210\265\030\001\220\265\030\001\022;\n\014bre" +
+      "akerEvent\030\003 \001(\0132\033.breakermodule.BreakerE" +
+      "ventB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\264\002\n\016BreakerReading\022" +
+      "b\n\"conductingEquipmentTerminalReading\030\001 " +
+      "\001(\01320.commonmodule.ConductingEquipmentTe" +
+      "rminalReadingB\004\200\265\030\001\0222\n\017diffReadingMMXU\030\002" +
+      " \001(\0132\031.commonmodule.ReadingMMXU\022*\n\tphase" +
+      "MMTN\030\003 \001(\0132\027.commonmodule.PhaseMMTN\022.\n\013r" +
+      "eadingMMTR\030\004 \001(\0132\031.commonmodule.ReadingM" +
+      "MTR\022.\n\013readingMMXU\030\005 \001(\0132\031.commonmodule." +
+      "ReadingMMXU\"\331\001\n\025BreakerReadingProfile\022B\n" +
+      "\022readingMessageInfo\030\001 \001(\0132 .commonmodule" +
+      ".ReadingMessageInfoB\004\200\265\030\001\0221\n\007breaker\030\002 \001" +
+      "(\0132\026.breakermodule.BreakerB\010\210\265\030\001\220\265\030\001\022C\n\016" +
+      "breakerReading\030\003 \003(\0132\035.breakermodule.Bre" +
+      "akerReadingB\014\210\265\030\001\220\265\030\001\230\265\030\002:\004\300\363\030\001\"\203\001\n\rBrea" +
       "kerStatus\0224\n\013statusValue\030\001 \001(\0132\031.commonm" +
-      "odule.StatusValueB\004\200\265\030\001\022F\n\022statusAndEven" +
+      "odule.StatusValueB\004\200\265\030\001\022<\n\022statusAndEven" +
       "tXCBR\030\002 \001(\0132 .commonmodule.StatusAndEven" +
-      "tXCBRB\010\210\265\030\001\220\265\030\001\"\372\001\n\024BreakerStatusProfile" +
-      "\022@\n\021statusMessageInfo\030\001 \001(\0132\037.commonmodu" +
-      "le.StatusMessageInfoB\004\200\265\030\001\0221\n\007breaker\030\002 " +
-      "\001(\0132\026.breakermodule.BreakerB\010\210\265\030\001\220\265\030\001\022=\n" +
-      "\rbreakerStatus\030\003 \001(\0132\034.breakermodule.Bre" +
-      "akerStatusB\010\210\265\030\001\220\265\030\001\022(\n\003ied\030\004 \001(\0132\021.comm" +
-      "onmodule.IEDB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\204\001\n\025openfmb" +
-      ".breakermoduleP\001ZQgitlab.com/openfmb/psm" +
-      "/ops/protobuf/go-openfmb-ops-protobuf/op" +
-      "enfmb/breakermodule\252\002\025openfmb.breakermod" +
-      "uleb\006proto3"
+      "tXCBR\"\320\001\n\024BreakerStatusProfile\022@\n\021status" +
+      "MessageInfo\030\001 \001(\0132\037.commonmodule.StatusM" +
+      "essageInfoB\004\200\265\030\001\0221\n\007breaker\030\002 \001(\0132\026.brea" +
+      "kermodule.BreakerB\010\210\265\030\001\220\265\030\001\022=\n\rbreakerSt" +
+      "atus\030\003 \001(\0132\034.breakermodule.BreakerStatus" +
+      "B\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\207\001\n\025openfmb.breakermodu" +
+      "leP\001ZTgitlab.com/openfmb/psm/ops/protobu" +
+      "f/go-openfmb-ops-protobuf/v2/openfmb/bre" +
+      "akermodule\252\002\025openfmb.breakermoduleb\006prot" +
+      "o3"
     };
-    com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
-        new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
-          public com.google.protobuf.ExtensionRegistry assignDescriptors(
-              com.google.protobuf.Descriptors.FileDescriptor root) {
-            descriptor = root;
-            return null;
-          }
-        };
-    com.google.protobuf.Descriptors.FileDescriptor
+    descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           openfmb.Uml.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
-        }, assigner);
+        });
     internal_static_breakermodule_BreakerDiscreteControlXCBR_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_breakermodule_BreakerDiscreteControlXCBR_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_breakermodule_BreakerDiscreteControlXCBR_descriptor,
-        new java.lang.String[] { "LogicalNodeForControl", "Pos", });
+        new java.lang.String[] { "DiscreteControlXCBR", });
     internal_static_breakermodule_BreakerDiscreteControl_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_breakermodule_BreakerDiscreteControl_fieldAccessorTable = new
@@ -170,7 +156,7 @@ public final class Breakermodule {
     internal_static_breakermodule_BreakerDiscreteControlProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_breakermodule_BreakerDiscreteControlProfile_descriptor,
-        new java.lang.String[] { "ControlMessageInfo", "Breaker", "BreakerDiscreteControl", "Ied", });
+        new java.lang.String[] { "ControlMessageInfo", "Breaker", "BreakerDiscreteControl", });
     internal_static_breakermodule_BreakerEvent_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_breakermodule_BreakerEvent_fieldAccessorTable = new
@@ -182,7 +168,7 @@ public final class Breakermodule {
     internal_static_breakermodule_BreakerEventProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_breakermodule_BreakerEventProfile_descriptor,
-        new java.lang.String[] { "EventMessageInfo", "Breaker", "BreakerEvent", "Ied", });
+        new java.lang.String[] { "EventMessageInfo", "Breaker", "BreakerEvent", });
     internal_static_breakermodule_BreakerReading_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_breakermodule_BreakerReading_fieldAccessorTable = new
@@ -194,7 +180,7 @@ public final class Breakermodule {
     internal_static_breakermodule_BreakerReadingProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_breakermodule_BreakerReadingProfile_descriptor,
-        new java.lang.String[] { "ReadingMessageInfo", "Breaker", "BreakerReading", "Ied", });
+        new java.lang.String[] { "ReadingMessageInfo", "Breaker", "BreakerReading", });
     internal_static_breakermodule_BreakerStatus_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_breakermodule_BreakerStatus_fieldAccessorTable = new
@@ -206,7 +192,7 @@ public final class Breakermodule {
     internal_static_breakermodule_BreakerStatusProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_breakermodule_BreakerStatusProfile_descriptor,
-        new java.lang.String[] { "StatusMessageInfo", "Breaker", "BreakerStatus", "Ied", });
+        new java.lang.String[] { "StatusMessageInfo", "Breaker", "BreakerStatus", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMax);

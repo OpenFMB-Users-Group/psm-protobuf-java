@@ -13,6 +13,7 @@ public interface CapacityFirmingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue capacityFirmingCtl = 1;</code>
+   * @return Whether the capacityFirmingCtl field is set.
    */
   boolean hasCapacityFirmingCtl();
   /**
@@ -21,6 +22,7 @@ public interface CapacityFirmingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.BoolValue capacityFirmingCtl = 1;</code>
+   * @return The capacityFirmingCtl.
    */
   com.google.protobuf.BoolValue getCapacityFirmingCtl();
   /**
@@ -40,6 +42,7 @@ public interface CapacityFirmingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue limitNegative_dp_dt = 2;</code>
+   * @return Whether the limitNegativeDpDt field is set.
    */
   boolean hasLimitNegativeDpDt();
   /**
@@ -50,6 +53,7 @@ public interface CapacityFirmingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue limitNegative_dp_dt = 2;</code>
+   * @return The limitNegativeDpDt.
    */
   com.google.protobuf.FloatValue getLimitNegativeDpDt();
   /**
@@ -71,6 +75,7 @@ public interface CapacityFirmingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue limitPositive_dp_dt = 3;</code>
+   * @return Whether the limitPositiveDpDt field is set.
    */
   boolean hasLimitPositiveDpDt();
   /**
@@ -81,6 +86,7 @@ public interface CapacityFirmingOrBuilder extends
    * </pre>
    *
    * <code>.google.protobuf.FloatValue limitPositive_dp_dt = 3;</code>
+   * @return The limitPositiveDpDt.
    */
   com.google.protobuf.FloatValue getLimitPositiveDpDt();
   /**
