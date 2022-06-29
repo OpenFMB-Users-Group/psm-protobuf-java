@@ -77,6 +77,8 @@ private static final long serialVersionUID = 0L;
       }
     } catch (com.google.protobuf.InvalidProtocolBufferException e) {
       throw e.setUnfinishedMessage(this);
+    } catch (com.google.protobuf.UninitializedMessageException e) {
+      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
     } catch (java.io.IOException e) {
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
@@ -188,7 +190,7 @@ private static final long serialVersionUID = 0L;
     if (stVal_ != openfmb.commonmodule.GridConnectModeKind.GridConnectModeKind_UNDEFINED.getNumber()) {
       output.writeEnum(1, stVal_);
     }
-    if (!getStValExtensionBytes().isEmpty()) {
+    if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(stValExtension_)) {
       com.google.protobuf.GeneratedMessageV3.writeString(output, 2, stValExtension_);
     }
     unknownFields.writeTo(output);
@@ -204,7 +206,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeEnumSize(1, stVal_);
     }
-    if (!getStValExtensionBytes().isEmpty()) {
+    if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(stValExtension_)) {
       size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, stValExtension_);
     }
     size += unknownFields.getSerializedSize();

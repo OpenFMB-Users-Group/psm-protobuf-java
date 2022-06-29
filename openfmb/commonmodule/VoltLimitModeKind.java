@@ -207,7 +207,7 @@ public enum VoltLimitModeKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(24);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(29);
   }
 
   private static final VoltLimitModeKind[] VALUES = values();

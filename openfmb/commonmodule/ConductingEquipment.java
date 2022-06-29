@@ -83,6 +83,8 @@ private static final long serialVersionUID = 0L;
       }
     } catch (com.google.protobuf.InvalidProtocolBufferException e) {
       throw e.setUnfinishedMessage(this);
+    } catch (com.google.protobuf.UninitializedMessageException e) {
+      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
     } catch (java.io.IOException e) {
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
@@ -205,7 +207,7 @@ private static final long serialVersionUID = 0L;
     if (namedObject_ != null) {
       output.writeMessage(1, getNamedObject());
     }
-    if (!getMRIDBytes().isEmpty()) {
+    if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mRID_)) {
       com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mRID_);
     }
     unknownFields.writeTo(output);
@@ -221,7 +223,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getNamedObject());
     }
-    if (!getMRIDBytes().isEmpty()) {
+    if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mRID_)) {
       size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mRID_);
     }
     size += unknownFields.getSerializedSize();

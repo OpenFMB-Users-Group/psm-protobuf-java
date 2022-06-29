@@ -95,6 +95,8 @@ private static final long serialVersionUID = 0L;
       }
     } catch (com.google.protobuf.InvalidProtocolBufferException e) {
       throw e.setUnfinishedMessage(this);
+    } catch (com.google.protobuf.UninitializedMessageException e) {
+      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
     } catch (java.io.IOException e) {
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
@@ -234,7 +236,7 @@ private static final long serialVersionUID = 0L;
     if (forecastValueSource_ != null) {
       output.writeMessage(1, getForecastValueSource());
     }
-    if (!getSourceApplicationIDBytes().isEmpty()) {
+    if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sourceApplicationID_)) {
       com.google.protobuf.GeneratedMessageV3.writeString(output, 2, sourceApplicationID_);
     }
     if (sourceDateTime_ != 0L) {
@@ -253,7 +255,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getForecastValueSource());
     }
-    if (!getSourceApplicationIDBytes().isEmpty()) {
+    if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sourceApplicationID_)) {
       size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, sourceApplicationID_);
     }
     if (sourceDateTime_ != 0L) {

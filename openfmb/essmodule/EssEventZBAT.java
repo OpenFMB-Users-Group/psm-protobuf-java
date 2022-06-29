@@ -130,6 +130,32 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
+          case 58: {
+            openfmb.commonmodule.MV.Builder subBuilder = null;
+            if (soH_ != null) {
+              subBuilder = soH_.toBuilder();
+            }
+            soH_ = input.readMessage(openfmb.commonmodule.MV.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(soH_);
+              soH_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 66: {
+            openfmb.commonmodule.MV.Builder subBuilder = null;
+            if (wHAvail_ != null) {
+              subBuilder = wHAvail_.toBuilder();
+            }
+            wHAvail_ = input.readMessage(openfmb.commonmodule.MV.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(wHAvail_);
+              wHAvail_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
           default: {
             if (!parseUnknownField(
                 input, unknownFields, extensionRegistry, tag)) {
@@ -141,6 +167,8 @@ private static final long serialVersionUID = 0L;
       }
     } catch (com.google.protobuf.InvalidProtocolBufferException e) {
       throw e.setUnfinishedMessage(this);
+    } catch (com.google.protobuf.UninitializedMessageException e) {
+      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
     } catch (java.io.IOException e) {
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
@@ -390,6 +418,82 @@ private static final long serialVersionUID = 0L;
     return getStdby();
   }
 
+  public static final int SOH_FIELD_NUMBER = 7;
+  private openfmb.commonmodule.MV soH_;
+  /**
+   * <pre>
+   * State of health of the DER storage.
+   * </pre>
+   *
+   * <code>.commonmodule.MV SoH = 7;</code>
+   * @return Whether the soH field is set.
+   */
+  @java.lang.Override
+  public boolean hasSoH() {
+    return soH_ != null;
+  }
+  /**
+   * <pre>
+   * State of health of the DER storage.
+   * </pre>
+   *
+   * <code>.commonmodule.MV SoH = 7;</code>
+   * @return The soH.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.MV getSoH() {
+    return soH_ == null ? openfmb.commonmodule.MV.getDefaultInstance() : soH_;
+  }
+  /**
+   * <pre>
+   * State of health of the DER storage.
+   * </pre>
+   *
+   * <code>.commonmodule.MV SoH = 7;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.MVOrBuilder getSoHOrBuilder() {
+    return getSoH();
+  }
+
+  public static final int WHAVAIL_FIELD_NUMBER = 8;
+  private openfmb.commonmodule.MV wHAvail_;
+  /**
+   * <pre>
+   * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+   * </pre>
+   *
+   * <code>.commonmodule.MV WHAvail = 8;</code>
+   * @return Whether the wHAvail field is set.
+   */
+  @java.lang.Override
+  public boolean hasWHAvail() {
+    return wHAvail_ != null;
+  }
+  /**
+   * <pre>
+   * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+   * </pre>
+   *
+   * <code>.commonmodule.MV WHAvail = 8;</code>
+   * @return The wHAvail.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.MV getWHAvail() {
+    return wHAvail_ == null ? openfmb.commonmodule.MV.getDefaultInstance() : wHAvail_;
+  }
+  /**
+   * <pre>
+   * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+   * </pre>
+   *
+   * <code>.commonmodule.MV WHAvail = 8;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.MVOrBuilder getWHAvailOrBuilder() {
+    return getWHAvail();
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -421,6 +525,12 @@ private static final long serialVersionUID = 0L;
     }
     if (stdby_ != null) {
       output.writeMessage(6, getStdby());
+    }
+    if (soH_ != null) {
+      output.writeMessage(7, getSoH());
+    }
+    if (wHAvail_ != null) {
+      output.writeMessage(8, getWHAvail());
     }
     unknownFields.writeTo(output);
   }
@@ -454,6 +564,14 @@ private static final long serialVersionUID = 0L;
     if (stdby_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(6, getStdby());
+    }
+    if (soH_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(7, getSoH());
+    }
+    if (wHAvail_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(8, getWHAvail());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -500,6 +618,16 @@ private static final long serialVersionUID = 0L;
       if (!getStdby()
           .equals(other.getStdby())) return false;
     }
+    if (hasSoH() != other.hasSoH()) return false;
+    if (hasSoH()) {
+      if (!getSoH()
+          .equals(other.getSoH())) return false;
+    }
+    if (hasWHAvail() != other.hasWHAvail()) return false;
+    if (hasWHAvail()) {
+      if (!getWHAvail()
+          .equals(other.getWHAvail())) return false;
+    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -534,6 +662,14 @@ private static final long serialVersionUID = 0L;
     if (hasStdby()) {
       hash = (37 * hash) + STDBY_FIELD_NUMBER;
       hash = (53 * hash) + getStdby().hashCode();
+    }
+    if (hasSoH()) {
+      hash = (37 * hash) + SOH_FIELD_NUMBER;
+      hash = (53 * hash) + getSoH().hashCode();
+    }
+    if (hasWHAvail()) {
+      hash = (37 * hash) + WHAVAIL_FIELD_NUMBER;
+      hash = (53 * hash) + getWHAvail().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -708,6 +844,18 @@ private static final long serialVersionUID = 0L;
         stdby_ = null;
         stdbyBuilder_ = null;
       }
+      if (soHBuilder_ == null) {
+        soH_ = null;
+      } else {
+        soH_ = null;
+        soHBuilder_ = null;
+      }
+      if (wHAvailBuilder_ == null) {
+        wHAvail_ = null;
+      } else {
+        wHAvail_ = null;
+        wHAvailBuilder_ = null;
+      }
       return this;
     }
 
@@ -763,6 +911,16 @@ private static final long serialVersionUID = 0L;
         result.stdby_ = stdby_;
       } else {
         result.stdby_ = stdbyBuilder_.build();
+      }
+      if (soHBuilder_ == null) {
+        result.soH_ = soH_;
+      } else {
+        result.soH_ = soHBuilder_.build();
+      }
+      if (wHAvailBuilder_ == null) {
+        result.wHAvail_ = wHAvail_;
+      } else {
+        result.wHAvail_ = wHAvailBuilder_.build();
       }
       onBuilt();
       return result;
@@ -829,6 +987,12 @@ private static final long serialVersionUID = 0L;
       }
       if (other.hasStdby()) {
         mergeStdby(other.getStdby());
+      }
+      if (other.hasSoH()) {
+        mergeSoH(other.getSoH());
+      }
+      if (other.hasWHAvail()) {
+        mergeWHAvail(other.getWHAvail());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -1787,6 +1951,316 @@ private static final long serialVersionUID = 0L;
         stdby_ = null;
       }
       return stdbyBuilder_;
+    }
+
+    private openfmb.commonmodule.MV soH_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.MV, openfmb.commonmodule.MV.Builder, openfmb.commonmodule.MVOrBuilder> soHBuilder_;
+    /**
+     * <pre>
+     * State of health of the DER storage.
+     * </pre>
+     *
+     * <code>.commonmodule.MV SoH = 7;</code>
+     * @return Whether the soH field is set.
+     */
+    public boolean hasSoH() {
+      return soHBuilder_ != null || soH_ != null;
+    }
+    /**
+     * <pre>
+     * State of health of the DER storage.
+     * </pre>
+     *
+     * <code>.commonmodule.MV SoH = 7;</code>
+     * @return The soH.
+     */
+    public openfmb.commonmodule.MV getSoH() {
+      if (soHBuilder_ == null) {
+        return soH_ == null ? openfmb.commonmodule.MV.getDefaultInstance() : soH_;
+      } else {
+        return soHBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * State of health of the DER storage.
+     * </pre>
+     *
+     * <code>.commonmodule.MV SoH = 7;</code>
+     */
+    public Builder setSoH(openfmb.commonmodule.MV value) {
+      if (soHBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        soH_ = value;
+        onChanged();
+      } else {
+        soHBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * State of health of the DER storage.
+     * </pre>
+     *
+     * <code>.commonmodule.MV SoH = 7;</code>
+     */
+    public Builder setSoH(
+        openfmb.commonmodule.MV.Builder builderForValue) {
+      if (soHBuilder_ == null) {
+        soH_ = builderForValue.build();
+        onChanged();
+      } else {
+        soHBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * State of health of the DER storage.
+     * </pre>
+     *
+     * <code>.commonmodule.MV SoH = 7;</code>
+     */
+    public Builder mergeSoH(openfmb.commonmodule.MV value) {
+      if (soHBuilder_ == null) {
+        if (soH_ != null) {
+          soH_ =
+            openfmb.commonmodule.MV.newBuilder(soH_).mergeFrom(value).buildPartial();
+        } else {
+          soH_ = value;
+        }
+        onChanged();
+      } else {
+        soHBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * State of health of the DER storage.
+     * </pre>
+     *
+     * <code>.commonmodule.MV SoH = 7;</code>
+     */
+    public Builder clearSoH() {
+      if (soHBuilder_ == null) {
+        soH_ = null;
+        onChanged();
+      } else {
+        soH_ = null;
+        soHBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * State of health of the DER storage.
+     * </pre>
+     *
+     * <code>.commonmodule.MV SoH = 7;</code>
+     */
+    public openfmb.commonmodule.MV.Builder getSoHBuilder() {
+      
+      onChanged();
+      return getSoHFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * State of health of the DER storage.
+     * </pre>
+     *
+     * <code>.commonmodule.MV SoH = 7;</code>
+     */
+    public openfmb.commonmodule.MVOrBuilder getSoHOrBuilder() {
+      if (soHBuilder_ != null) {
+        return soHBuilder_.getMessageOrBuilder();
+      } else {
+        return soH_ == null ?
+            openfmb.commonmodule.MV.getDefaultInstance() : soH_;
+      }
+    }
+    /**
+     * <pre>
+     * State of health of the DER storage.
+     * </pre>
+     *
+     * <code>.commonmodule.MV SoH = 7;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.MV, openfmb.commonmodule.MV.Builder, openfmb.commonmodule.MVOrBuilder> 
+        getSoHFieldBuilder() {
+      if (soHBuilder_ == null) {
+        soHBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.MV, openfmb.commonmodule.MV.Builder, openfmb.commonmodule.MVOrBuilder>(
+                getSoH(),
+                getParentForChildren(),
+                isClean());
+        soH_ = null;
+      }
+      return soHBuilder_;
+    }
+
+    private openfmb.commonmodule.MV wHAvail_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.MV, openfmb.commonmodule.MV.Builder, openfmb.commonmodule.MVOrBuilder> wHAvailBuilder_;
+    /**
+     * <pre>
+     * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+     * </pre>
+     *
+     * <code>.commonmodule.MV WHAvail = 8;</code>
+     * @return Whether the wHAvail field is set.
+     */
+    public boolean hasWHAvail() {
+      return wHAvailBuilder_ != null || wHAvail_ != null;
+    }
+    /**
+     * <pre>
+     * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+     * </pre>
+     *
+     * <code>.commonmodule.MV WHAvail = 8;</code>
+     * @return The wHAvail.
+     */
+    public openfmb.commonmodule.MV getWHAvail() {
+      if (wHAvailBuilder_ == null) {
+        return wHAvail_ == null ? openfmb.commonmodule.MV.getDefaultInstance() : wHAvail_;
+      } else {
+        return wHAvailBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+     * </pre>
+     *
+     * <code>.commonmodule.MV WHAvail = 8;</code>
+     */
+    public Builder setWHAvail(openfmb.commonmodule.MV value) {
+      if (wHAvailBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        wHAvail_ = value;
+        onChanged();
+      } else {
+        wHAvailBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+     * </pre>
+     *
+     * <code>.commonmodule.MV WHAvail = 8;</code>
+     */
+    public Builder setWHAvail(
+        openfmb.commonmodule.MV.Builder builderForValue) {
+      if (wHAvailBuilder_ == null) {
+        wHAvail_ = builderForValue.build();
+        onChanged();
+      } else {
+        wHAvailBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+     * </pre>
+     *
+     * <code>.commonmodule.MV WHAvail = 8;</code>
+     */
+    public Builder mergeWHAvail(openfmb.commonmodule.MV value) {
+      if (wHAvailBuilder_ == null) {
+        if (wHAvail_ != null) {
+          wHAvail_ =
+            openfmb.commonmodule.MV.newBuilder(wHAvail_).mergeFrom(value).buildPartial();
+        } else {
+          wHAvail_ = value;
+        }
+        onChanged();
+      } else {
+        wHAvailBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+     * </pre>
+     *
+     * <code>.commonmodule.MV WHAvail = 8;</code>
+     */
+    public Builder clearWHAvail() {
+      if (wHAvailBuilder_ == null) {
+        wHAvail_ = null;
+        onChanged();
+      } else {
+        wHAvail_ = null;
+        wHAvailBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+     * </pre>
+     *
+     * <code>.commonmodule.MV WHAvail = 8;</code>
+     */
+    public openfmb.commonmodule.MV.Builder getWHAvailBuilder() {
+      
+      onChanged();
+      return getWHAvailFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+     * </pre>
+     *
+     * <code>.commonmodule.MV WHAvail = 8;</code>
+     */
+    public openfmb.commonmodule.MVOrBuilder getWHAvailOrBuilder() {
+      if (wHAvailBuilder_ != null) {
+        return wHAvailBuilder_.getMessageOrBuilder();
+      } else {
+        return wHAvail_ == null ?
+            openfmb.commonmodule.MV.getDefaultInstance() : wHAvail_;
+      }
+    }
+    /**
+     * <pre>
+     * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+     * </pre>
+     *
+     * <code>.commonmodule.MV WHAvail = 8;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.MV, openfmb.commonmodule.MV.Builder, openfmb.commonmodule.MVOrBuilder> 
+        getWHAvailFieldBuilder() {
+      if (wHAvailBuilder_ == null) {
+        wHAvailBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.MV, openfmb.commonmodule.MV.Builder, openfmb.commonmodule.MVOrBuilder>(
+                getWHAvail(),
+                getParentForChildren(),
+                isClean());
+        wHAvail_ = null;
+      }
+      return wHAvailBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

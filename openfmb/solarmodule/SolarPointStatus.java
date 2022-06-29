@@ -169,6 +169,162 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
+          case 82: {
+            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
+            if (blackStartEnabled_ != null) {
+              subBuilder = blackStartEnabled_.toBuilder();
+            }
+            blackStartEnabled_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(blackStartEnabled_);
+              blackStartEnabled_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 90: {
+            openfmb.commonmodule.EnterServiceAPC.Builder subBuilder = null;
+            if (enterServiceOperation_ != null) {
+              subBuilder = enterServiceOperation_.toBuilder();
+            }
+            enterServiceOperation_ = input.readMessage(openfmb.commonmodule.EnterServiceAPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(enterServiceOperation_);
+              enterServiceOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 98: {
+            openfmb.commonmodule.HzWPoint.Builder subBuilder = null;
+            if (hzWOperation_ != null) {
+              subBuilder = hzWOperation_.toBuilder();
+            }
+            hzWOperation_ = input.readMessage(openfmb.commonmodule.HzWPoint.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(hzWOperation_);
+              hzWOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 106: {
+            openfmb.commonmodule.LimitWAPC.Builder subBuilder = null;
+            if (limitWOperation_ != null) {
+              subBuilder = limitWOperation_.toBuilder();
+            }
+            limitWOperation_ = input.readMessage(openfmb.commonmodule.LimitWAPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(limitWOperation_);
+              limitWOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 114: {
+            openfmb.commonmodule.PFSPC.Builder subBuilder = null;
+            if (pFOperation_ != null) {
+              subBuilder = pFOperation_.toBuilder();
+            }
+            pFOperation_ = input.readMessage(openfmb.commonmodule.PFSPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(pFOperation_);
+              pFOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 122: {
+            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
+            if (syncBackToGrid_ != null) {
+              subBuilder = syncBackToGrid_.toBuilder();
+            }
+            syncBackToGrid_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(syncBackToGrid_);
+              syncBackToGrid_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 130: {
+            openfmb.commonmodule.TmHzCSG.Builder subBuilder = null;
+            if (tmHzTripOperation_ != null) {
+              subBuilder = tmHzTripOperation_.toBuilder();
+            }
+            tmHzTripOperation_ = input.readMessage(openfmb.commonmodule.TmHzCSG.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(tmHzTripOperation_);
+              tmHzTripOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 138: {
+            openfmb.commonmodule.TmVoltCSG.Builder subBuilder = null;
+            if (tmVoltTripOperation_ != null) {
+              subBuilder = tmVoltTripOperation_.toBuilder();
+            }
+            tmVoltTripOperation_ = input.readMessage(openfmb.commonmodule.TmVoltCSG.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(tmVoltTripOperation_);
+              tmVoltTripOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 146: {
+            openfmb.commonmodule.VarSPC.Builder subBuilder = null;
+            if (vArOperation_ != null) {
+              subBuilder = vArOperation_.toBuilder();
+            }
+            vArOperation_ = input.readMessage(openfmb.commonmodule.VarSPC.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(vArOperation_);
+              vArOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 154: {
+            openfmb.commonmodule.VoltVarCSG.Builder subBuilder = null;
+            if (voltVarOperation_ != null) {
+              subBuilder = voltVarOperation_.toBuilder();
+            }
+            voltVarOperation_ = input.readMessage(openfmb.commonmodule.VoltVarCSG.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(voltVarOperation_);
+              voltVarOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 162: {
+            openfmb.commonmodule.VoltWCSG.Builder subBuilder = null;
+            if (voltWOperation_ != null) {
+              subBuilder = voltWOperation_.toBuilder();
+            }
+            voltWOperation_ = input.readMessage(openfmb.commonmodule.VoltWCSG.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(voltWOperation_);
+              voltWOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 170: {
+            openfmb.commonmodule.WVarCSG.Builder subBuilder = null;
+            if (wVarOperation_ != null) {
+              subBuilder = wVarOperation_.toBuilder();
+            }
+            wVarOperation_ = input.readMessage(openfmb.commonmodule.WVarCSG.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(wVarOperation_);
+              wVarOperation_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
           default: {
             if (!parseUnknownField(
                 input, unknownFields, extensionRegistry, tag)) {
@@ -180,6 +336,8 @@ private static final long serialVersionUID = 0L;
       }
     } catch (com.google.protobuf.InvalidProtocolBufferException e) {
       throw e.setUnfinishedMessage(this);
+    } catch (com.google.protobuf.UninitializedMessageException e) {
+      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
     } catch (java.io.IOException e) {
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
@@ -281,7 +439,7 @@ private static final long serialVersionUID = 0L;
   private com.google.protobuf.FloatValue pctHzDroop_;
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -293,7 +451,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -305,7 +463,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -319,7 +477,7 @@ private static final long serialVersionUID = 0L;
   private com.google.protobuf.FloatValue pctVDroop_;
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -331,7 +489,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -343,7 +501,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -471,7 +629,7 @@ private static final long serialVersionUID = 0L;
   private openfmb.commonmodule.Optional_StateKind state_;
   /**
    * <pre>
-   * ESS state
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -483,7 +641,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * ESS state
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -495,7 +653,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * ESS state
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -543,6 +701,462 @@ private static final long serialVersionUID = 0L;
     return getVoltageSetPointEnabled();
   }
 
+  public static final int BLACKSTARTENABLED_FIELD_NUMBER = 10;
+  private openfmb.commonmodule.ControlSPC blackStartEnabled_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+   * @return Whether the blackStartEnabled field is set.
+   */
+  @java.lang.Override
+  public boolean hasBlackStartEnabled() {
+    return blackStartEnabled_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+   * @return The blackStartEnabled.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPC getBlackStartEnabled() {
+    return blackStartEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : blackStartEnabled_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPCOrBuilder getBlackStartEnabledOrBuilder() {
+    return getBlackStartEnabled();
+  }
+
+  public static final int ENTERSERVICEOPERATION_FIELD_NUMBER = 11;
+  private openfmb.commonmodule.EnterServiceAPC enterServiceOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+   * @return Whether the enterServiceOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasEnterServiceOperation() {
+    return enterServiceOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+   * @return The enterServiceOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.EnterServiceAPC getEnterServiceOperation() {
+    return enterServiceOperation_ == null ? openfmb.commonmodule.EnterServiceAPC.getDefaultInstance() : enterServiceOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.EnterServiceAPCOrBuilder getEnterServiceOperationOrBuilder() {
+    return getEnterServiceOperation();
+  }
+
+  public static final int HZWOPERATION_FIELD_NUMBER = 12;
+  private openfmb.commonmodule.HzWPoint hzWOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+   * @return Whether the hzWOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasHzWOperation() {
+    return hzWOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+   * @return The hzWOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.HzWPoint getHzWOperation() {
+    return hzWOperation_ == null ? openfmb.commonmodule.HzWPoint.getDefaultInstance() : hzWOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.HzWPointOrBuilder getHzWOperationOrBuilder() {
+    return getHzWOperation();
+  }
+
+  public static final int LIMITWOPERATION_FIELD_NUMBER = 13;
+  private openfmb.commonmodule.LimitWAPC limitWOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+   * @return Whether the limitWOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasLimitWOperation() {
+    return limitWOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+   * @return The limitWOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.LimitWAPC getLimitWOperation() {
+    return limitWOperation_ == null ? openfmb.commonmodule.LimitWAPC.getDefaultInstance() : limitWOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.LimitWAPCOrBuilder getLimitWOperationOrBuilder() {
+    return getLimitWOperation();
+  }
+
+  public static final int PFOPERATION_FIELD_NUMBER = 14;
+  private openfmb.commonmodule.PFSPC pFOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+   * @return Whether the pFOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasPFOperation() {
+    return pFOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+   * @return The pFOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PFSPC getPFOperation() {
+    return pFOperation_ == null ? openfmb.commonmodule.PFSPC.getDefaultInstance() : pFOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.PFSPCOrBuilder getPFOperationOrBuilder() {
+    return getPFOperation();
+  }
+
+  public static final int SYNCBACKTOGRID_FIELD_NUMBER = 15;
+  private openfmb.commonmodule.ControlSPC syncBackToGrid_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+   * @return Whether the syncBackToGrid field is set.
+   */
+  @java.lang.Override
+  public boolean hasSyncBackToGrid() {
+    return syncBackToGrid_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+   * @return The syncBackToGrid.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPC getSyncBackToGrid() {
+    return syncBackToGrid_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : syncBackToGrid_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlSPCOrBuilder getSyncBackToGridOrBuilder() {
+    return getSyncBackToGrid();
+  }
+
+  public static final int TMHZTRIPOPERATION_FIELD_NUMBER = 16;
+  private openfmb.commonmodule.TmHzCSG tmHzTripOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+   * @return Whether the tmHzTripOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasTmHzTripOperation() {
+    return tmHzTripOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+   * @return The tmHzTripOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.TmHzCSG getTmHzTripOperation() {
+    return tmHzTripOperation_ == null ? openfmb.commonmodule.TmHzCSG.getDefaultInstance() : tmHzTripOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.TmHzCSGOrBuilder getTmHzTripOperationOrBuilder() {
+    return getTmHzTripOperation();
+  }
+
+  public static final int TMVOLTTRIPOPERATION_FIELD_NUMBER = 17;
+  private openfmb.commonmodule.TmVoltCSG tmVoltTripOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+   * @return Whether the tmVoltTripOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasTmVoltTripOperation() {
+    return tmVoltTripOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+   * @return The tmVoltTripOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.TmVoltCSG getTmVoltTripOperation() {
+    return tmVoltTripOperation_ == null ? openfmb.commonmodule.TmVoltCSG.getDefaultInstance() : tmVoltTripOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.TmVoltCSGOrBuilder getTmVoltTripOperationOrBuilder() {
+    return getTmVoltTripOperation();
+  }
+
+  public static final int VAROPERATION_FIELD_NUMBER = 18;
+  private openfmb.commonmodule.VarSPC vArOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+   * @return Whether the vArOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasVArOperation() {
+    return vArOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+   * @return The vArOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.VarSPC getVArOperation() {
+    return vArOperation_ == null ? openfmb.commonmodule.VarSPC.getDefaultInstance() : vArOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.VarSPCOrBuilder getVArOperationOrBuilder() {
+    return getVArOperation();
+  }
+
+  public static final int VOLTVAROPERATION_FIELD_NUMBER = 19;
+  private openfmb.commonmodule.VoltVarCSG voltVarOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+   * @return Whether the voltVarOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasVoltVarOperation() {
+    return voltVarOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+   * @return The voltVarOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.VoltVarCSG getVoltVarOperation() {
+    return voltVarOperation_ == null ? openfmb.commonmodule.VoltVarCSG.getDefaultInstance() : voltVarOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.VoltVarCSGOrBuilder getVoltVarOperationOrBuilder() {
+    return getVoltVarOperation();
+  }
+
+  public static final int VOLTWOPERATION_FIELD_NUMBER = 20;
+  private openfmb.commonmodule.VoltWCSG voltWOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+   * @return Whether the voltWOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasVoltWOperation() {
+    return voltWOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+   * @return The voltWOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.VoltWCSG getVoltWOperation() {
+    return voltWOperation_ == null ? openfmb.commonmodule.VoltWCSG.getDefaultInstance() : voltWOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.VoltWCSGOrBuilder getVoltWOperationOrBuilder() {
+    return getVoltWOperation();
+  }
+
+  public static final int WVAROPERATION_FIELD_NUMBER = 21;
+  private openfmb.commonmodule.WVarCSG wVarOperation_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+   * @return Whether the wVarOperation field is set.
+   */
+  @java.lang.Override
+  public boolean hasWVarOperation() {
+    return wVarOperation_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+   * @return The wVarOperation.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.WVarCSG getWVarOperation() {
+    return wVarOperation_ == null ? openfmb.commonmodule.WVarCSG.getDefaultInstance() : wVarOperation_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.WVarCSGOrBuilder getWVarOperationOrBuilder() {
+    return getWVarOperation();
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -583,6 +1197,42 @@ private static final long serialVersionUID = 0L;
     }
     if (voltageSetPointEnabled_ != null) {
       output.writeMessage(9, getVoltageSetPointEnabled());
+    }
+    if (blackStartEnabled_ != null) {
+      output.writeMessage(10, getBlackStartEnabled());
+    }
+    if (enterServiceOperation_ != null) {
+      output.writeMessage(11, getEnterServiceOperation());
+    }
+    if (hzWOperation_ != null) {
+      output.writeMessage(12, getHzWOperation());
+    }
+    if (limitWOperation_ != null) {
+      output.writeMessage(13, getLimitWOperation());
+    }
+    if (pFOperation_ != null) {
+      output.writeMessage(14, getPFOperation());
+    }
+    if (syncBackToGrid_ != null) {
+      output.writeMessage(15, getSyncBackToGrid());
+    }
+    if (tmHzTripOperation_ != null) {
+      output.writeMessage(16, getTmHzTripOperation());
+    }
+    if (tmVoltTripOperation_ != null) {
+      output.writeMessage(17, getTmVoltTripOperation());
+    }
+    if (vArOperation_ != null) {
+      output.writeMessage(18, getVArOperation());
+    }
+    if (voltVarOperation_ != null) {
+      output.writeMessage(19, getVoltVarOperation());
+    }
+    if (voltWOperation_ != null) {
+      output.writeMessage(20, getVoltWOperation());
+    }
+    if (wVarOperation_ != null) {
+      output.writeMessage(21, getWVarOperation());
     }
     unknownFields.writeTo(output);
   }
@@ -628,6 +1278,54 @@ private static final long serialVersionUID = 0L;
     if (voltageSetPointEnabled_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(9, getVoltageSetPointEnabled());
+    }
+    if (blackStartEnabled_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(10, getBlackStartEnabled());
+    }
+    if (enterServiceOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(11, getEnterServiceOperation());
+    }
+    if (hzWOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(12, getHzWOperation());
+    }
+    if (limitWOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(13, getLimitWOperation());
+    }
+    if (pFOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(14, getPFOperation());
+    }
+    if (syncBackToGrid_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(15, getSyncBackToGrid());
+    }
+    if (tmHzTripOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(16, getTmHzTripOperation());
+    }
+    if (tmVoltTripOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(17, getTmVoltTripOperation());
+    }
+    if (vArOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(18, getVArOperation());
+    }
+    if (voltVarOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(19, getVoltVarOperation());
+    }
+    if (voltWOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(20, getVoltWOperation());
+    }
+    if (wVarOperation_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(21, getWVarOperation());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -689,6 +1387,66 @@ private static final long serialVersionUID = 0L;
       if (!getVoltageSetPointEnabled()
           .equals(other.getVoltageSetPointEnabled())) return false;
     }
+    if (hasBlackStartEnabled() != other.hasBlackStartEnabled()) return false;
+    if (hasBlackStartEnabled()) {
+      if (!getBlackStartEnabled()
+          .equals(other.getBlackStartEnabled())) return false;
+    }
+    if (hasEnterServiceOperation() != other.hasEnterServiceOperation()) return false;
+    if (hasEnterServiceOperation()) {
+      if (!getEnterServiceOperation()
+          .equals(other.getEnterServiceOperation())) return false;
+    }
+    if (hasHzWOperation() != other.hasHzWOperation()) return false;
+    if (hasHzWOperation()) {
+      if (!getHzWOperation()
+          .equals(other.getHzWOperation())) return false;
+    }
+    if (hasLimitWOperation() != other.hasLimitWOperation()) return false;
+    if (hasLimitWOperation()) {
+      if (!getLimitWOperation()
+          .equals(other.getLimitWOperation())) return false;
+    }
+    if (hasPFOperation() != other.hasPFOperation()) return false;
+    if (hasPFOperation()) {
+      if (!getPFOperation()
+          .equals(other.getPFOperation())) return false;
+    }
+    if (hasSyncBackToGrid() != other.hasSyncBackToGrid()) return false;
+    if (hasSyncBackToGrid()) {
+      if (!getSyncBackToGrid()
+          .equals(other.getSyncBackToGrid())) return false;
+    }
+    if (hasTmHzTripOperation() != other.hasTmHzTripOperation()) return false;
+    if (hasTmHzTripOperation()) {
+      if (!getTmHzTripOperation()
+          .equals(other.getTmHzTripOperation())) return false;
+    }
+    if (hasTmVoltTripOperation() != other.hasTmVoltTripOperation()) return false;
+    if (hasTmVoltTripOperation()) {
+      if (!getTmVoltTripOperation()
+          .equals(other.getTmVoltTripOperation())) return false;
+    }
+    if (hasVArOperation() != other.hasVArOperation()) return false;
+    if (hasVArOperation()) {
+      if (!getVArOperation()
+          .equals(other.getVArOperation())) return false;
+    }
+    if (hasVoltVarOperation() != other.hasVoltVarOperation()) return false;
+    if (hasVoltVarOperation()) {
+      if (!getVoltVarOperation()
+          .equals(other.getVoltVarOperation())) return false;
+    }
+    if (hasVoltWOperation() != other.hasVoltWOperation()) return false;
+    if (hasVoltWOperation()) {
+      if (!getVoltWOperation()
+          .equals(other.getVoltWOperation())) return false;
+    }
+    if (hasWVarOperation() != other.hasWVarOperation()) return false;
+    if (hasWVarOperation()) {
+      if (!getWVarOperation()
+          .equals(other.getWVarOperation())) return false;
+    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -735,6 +1493,54 @@ private static final long serialVersionUID = 0L;
     if (hasVoltageSetPointEnabled()) {
       hash = (37 * hash) + VOLTAGESETPOINTENABLED_FIELD_NUMBER;
       hash = (53 * hash) + getVoltageSetPointEnabled().hashCode();
+    }
+    if (hasBlackStartEnabled()) {
+      hash = (37 * hash) + BLACKSTARTENABLED_FIELD_NUMBER;
+      hash = (53 * hash) + getBlackStartEnabled().hashCode();
+    }
+    if (hasEnterServiceOperation()) {
+      hash = (37 * hash) + ENTERSERVICEOPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getEnterServiceOperation().hashCode();
+    }
+    if (hasHzWOperation()) {
+      hash = (37 * hash) + HZWOPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getHzWOperation().hashCode();
+    }
+    if (hasLimitWOperation()) {
+      hash = (37 * hash) + LIMITWOPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getLimitWOperation().hashCode();
+    }
+    if (hasPFOperation()) {
+      hash = (37 * hash) + PFOPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getPFOperation().hashCode();
+    }
+    if (hasSyncBackToGrid()) {
+      hash = (37 * hash) + SYNCBACKTOGRID_FIELD_NUMBER;
+      hash = (53 * hash) + getSyncBackToGrid().hashCode();
+    }
+    if (hasTmHzTripOperation()) {
+      hash = (37 * hash) + TMHZTRIPOPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getTmHzTripOperation().hashCode();
+    }
+    if (hasTmVoltTripOperation()) {
+      hash = (37 * hash) + TMVOLTTRIPOPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getTmVoltTripOperation().hashCode();
+    }
+    if (hasVArOperation()) {
+      hash = (37 * hash) + VAROPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getVArOperation().hashCode();
+    }
+    if (hasVoltVarOperation()) {
+      hash = (37 * hash) + VOLTVAROPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getVoltVarOperation().hashCode();
+    }
+    if (hasVoltWOperation()) {
+      hash = (37 * hash) + VOLTWOPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getVoltWOperation().hashCode();
+    }
+    if (hasWVarOperation()) {
+      hash = (37 * hash) + WVAROPERATION_FIELD_NUMBER;
+      hash = (53 * hash) + getWVarOperation().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -927,6 +1733,78 @@ private static final long serialVersionUID = 0L;
         voltageSetPointEnabled_ = null;
         voltageSetPointEnabledBuilder_ = null;
       }
+      if (blackStartEnabledBuilder_ == null) {
+        blackStartEnabled_ = null;
+      } else {
+        blackStartEnabled_ = null;
+        blackStartEnabledBuilder_ = null;
+      }
+      if (enterServiceOperationBuilder_ == null) {
+        enterServiceOperation_ = null;
+      } else {
+        enterServiceOperation_ = null;
+        enterServiceOperationBuilder_ = null;
+      }
+      if (hzWOperationBuilder_ == null) {
+        hzWOperation_ = null;
+      } else {
+        hzWOperation_ = null;
+        hzWOperationBuilder_ = null;
+      }
+      if (limitWOperationBuilder_ == null) {
+        limitWOperation_ = null;
+      } else {
+        limitWOperation_ = null;
+        limitWOperationBuilder_ = null;
+      }
+      if (pFOperationBuilder_ == null) {
+        pFOperation_ = null;
+      } else {
+        pFOperation_ = null;
+        pFOperationBuilder_ = null;
+      }
+      if (syncBackToGridBuilder_ == null) {
+        syncBackToGrid_ = null;
+      } else {
+        syncBackToGrid_ = null;
+        syncBackToGridBuilder_ = null;
+      }
+      if (tmHzTripOperationBuilder_ == null) {
+        tmHzTripOperation_ = null;
+      } else {
+        tmHzTripOperation_ = null;
+        tmHzTripOperationBuilder_ = null;
+      }
+      if (tmVoltTripOperationBuilder_ == null) {
+        tmVoltTripOperation_ = null;
+      } else {
+        tmVoltTripOperation_ = null;
+        tmVoltTripOperationBuilder_ = null;
+      }
+      if (vArOperationBuilder_ == null) {
+        vArOperation_ = null;
+      } else {
+        vArOperation_ = null;
+        vArOperationBuilder_ = null;
+      }
+      if (voltVarOperationBuilder_ == null) {
+        voltVarOperation_ = null;
+      } else {
+        voltVarOperation_ = null;
+        voltVarOperationBuilder_ = null;
+      }
+      if (voltWOperationBuilder_ == null) {
+        voltWOperation_ = null;
+      } else {
+        voltWOperation_ = null;
+        voltWOperationBuilder_ = null;
+      }
+      if (wVarOperationBuilder_ == null) {
+        wVarOperation_ = null;
+      } else {
+        wVarOperation_ = null;
+        wVarOperationBuilder_ = null;
+      }
       return this;
     }
 
@@ -997,6 +1875,66 @@ private static final long serialVersionUID = 0L;
         result.voltageSetPointEnabled_ = voltageSetPointEnabled_;
       } else {
         result.voltageSetPointEnabled_ = voltageSetPointEnabledBuilder_.build();
+      }
+      if (blackStartEnabledBuilder_ == null) {
+        result.blackStartEnabled_ = blackStartEnabled_;
+      } else {
+        result.blackStartEnabled_ = blackStartEnabledBuilder_.build();
+      }
+      if (enterServiceOperationBuilder_ == null) {
+        result.enterServiceOperation_ = enterServiceOperation_;
+      } else {
+        result.enterServiceOperation_ = enterServiceOperationBuilder_.build();
+      }
+      if (hzWOperationBuilder_ == null) {
+        result.hzWOperation_ = hzWOperation_;
+      } else {
+        result.hzWOperation_ = hzWOperationBuilder_.build();
+      }
+      if (limitWOperationBuilder_ == null) {
+        result.limitWOperation_ = limitWOperation_;
+      } else {
+        result.limitWOperation_ = limitWOperationBuilder_.build();
+      }
+      if (pFOperationBuilder_ == null) {
+        result.pFOperation_ = pFOperation_;
+      } else {
+        result.pFOperation_ = pFOperationBuilder_.build();
+      }
+      if (syncBackToGridBuilder_ == null) {
+        result.syncBackToGrid_ = syncBackToGrid_;
+      } else {
+        result.syncBackToGrid_ = syncBackToGridBuilder_.build();
+      }
+      if (tmHzTripOperationBuilder_ == null) {
+        result.tmHzTripOperation_ = tmHzTripOperation_;
+      } else {
+        result.tmHzTripOperation_ = tmHzTripOperationBuilder_.build();
+      }
+      if (tmVoltTripOperationBuilder_ == null) {
+        result.tmVoltTripOperation_ = tmVoltTripOperation_;
+      } else {
+        result.tmVoltTripOperation_ = tmVoltTripOperationBuilder_.build();
+      }
+      if (vArOperationBuilder_ == null) {
+        result.vArOperation_ = vArOperation_;
+      } else {
+        result.vArOperation_ = vArOperationBuilder_.build();
+      }
+      if (voltVarOperationBuilder_ == null) {
+        result.voltVarOperation_ = voltVarOperation_;
+      } else {
+        result.voltVarOperation_ = voltVarOperationBuilder_.build();
+      }
+      if (voltWOperationBuilder_ == null) {
+        result.voltWOperation_ = voltWOperation_;
+      } else {
+        result.voltWOperation_ = voltWOperationBuilder_.build();
+      }
+      if (wVarOperationBuilder_ == null) {
+        result.wVarOperation_ = wVarOperation_;
+      } else {
+        result.wVarOperation_ = wVarOperationBuilder_.build();
       }
       onBuilt();
       return result;
@@ -1072,6 +2010,42 @@ private static final long serialVersionUID = 0L;
       }
       if (other.hasVoltageSetPointEnabled()) {
         mergeVoltageSetPointEnabled(other.getVoltageSetPointEnabled());
+      }
+      if (other.hasBlackStartEnabled()) {
+        mergeBlackStartEnabled(other.getBlackStartEnabled());
+      }
+      if (other.hasEnterServiceOperation()) {
+        mergeEnterServiceOperation(other.getEnterServiceOperation());
+      }
+      if (other.hasHzWOperation()) {
+        mergeHzWOperation(other.getHzWOperation());
+      }
+      if (other.hasLimitWOperation()) {
+        mergeLimitWOperation(other.getLimitWOperation());
+      }
+      if (other.hasPFOperation()) {
+        mergePFOperation(other.getPFOperation());
+      }
+      if (other.hasSyncBackToGrid()) {
+        mergeSyncBackToGrid(other.getSyncBackToGrid());
+      }
+      if (other.hasTmHzTripOperation()) {
+        mergeTmHzTripOperation(other.getTmHzTripOperation());
+      }
+      if (other.hasTmVoltTripOperation()) {
+        mergeTmVoltTripOperation(other.getTmVoltTripOperation());
+      }
+      if (other.hasVArOperation()) {
+        mergeVArOperation(other.getVArOperation());
+      }
+      if (other.hasVoltVarOperation()) {
+        mergeVoltVarOperation(other.getVoltVarOperation());
+      }
+      if (other.hasVoltWOperation()) {
+        mergeVoltWOperation(other.getVoltWOperation());
+      }
+      if (other.hasWVarOperation()) {
+        mergeWVarOperation(other.getWVarOperation());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -1417,7 +2391,7 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue, com.google.protobuf.FloatValue.Builder, com.google.protobuf.FloatValueOrBuilder> pctHzDroopBuilder_;
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -1428,7 +2402,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -1443,7 +2417,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -1463,7 +2437,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -1481,7 +2455,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -1503,7 +2477,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -1521,7 +2495,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -1533,7 +2507,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -1548,7 +2522,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
@@ -1572,7 +2546,7 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue, com.google.protobuf.FloatValue.Builder, com.google.protobuf.FloatValueOrBuilder> pctVDroopBuilder_;
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -1583,7 +2557,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -1598,7 +2572,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -1618,7 +2592,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -1636,7 +2610,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -1658,7 +2632,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -1676,7 +2650,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -1688,7 +2662,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -1703,7 +2677,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Black start enable
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
@@ -2192,7 +3166,7 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.Optional_StateKind, openfmb.commonmodule.Optional_StateKind.Builder, openfmb.commonmodule.Optional_StateKindOrBuilder> stateBuilder_;
     /**
      * <pre>
-     * ESS state
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -2203,7 +3177,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * ESS state
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -2218,7 +3192,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * ESS state
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -2238,7 +3212,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * ESS state
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -2256,7 +3230,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * ESS state
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -2278,7 +3252,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * ESS state
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -2296,7 +3270,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * ESS state
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -2308,7 +3282,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * ESS state
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -2323,7 +3297,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * ESS state
+     * MISSING DOCUMENTATION!!!
      * </pre>
      *
      * <code>.commonmodule.Optional_StateKind state = 8;</code>
@@ -2495,6 +3469,1866 @@ private static final long serialVersionUID = 0L;
         voltageSetPointEnabled_ = null;
       }
       return voltageSetPointEnabledBuilder_;
+    }
+
+    private openfmb.commonmodule.ControlSPC blackStartEnabled_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> blackStartEnabledBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+     * @return Whether the blackStartEnabled field is set.
+     */
+    public boolean hasBlackStartEnabled() {
+      return blackStartEnabledBuilder_ != null || blackStartEnabled_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+     * @return The blackStartEnabled.
+     */
+    public openfmb.commonmodule.ControlSPC getBlackStartEnabled() {
+      if (blackStartEnabledBuilder_ == null) {
+        return blackStartEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : blackStartEnabled_;
+      } else {
+        return blackStartEnabledBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+     */
+    public Builder setBlackStartEnabled(openfmb.commonmodule.ControlSPC value) {
+      if (blackStartEnabledBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        blackStartEnabled_ = value;
+        onChanged();
+      } else {
+        blackStartEnabledBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+     */
+    public Builder setBlackStartEnabled(
+        openfmb.commonmodule.ControlSPC.Builder builderForValue) {
+      if (blackStartEnabledBuilder_ == null) {
+        blackStartEnabled_ = builderForValue.build();
+        onChanged();
+      } else {
+        blackStartEnabledBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+     */
+    public Builder mergeBlackStartEnabled(openfmb.commonmodule.ControlSPC value) {
+      if (blackStartEnabledBuilder_ == null) {
+        if (blackStartEnabled_ != null) {
+          blackStartEnabled_ =
+            openfmb.commonmodule.ControlSPC.newBuilder(blackStartEnabled_).mergeFrom(value).buildPartial();
+        } else {
+          blackStartEnabled_ = value;
+        }
+        onChanged();
+      } else {
+        blackStartEnabledBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+     */
+    public Builder clearBlackStartEnabled() {
+      if (blackStartEnabledBuilder_ == null) {
+        blackStartEnabled_ = null;
+        onChanged();
+      } else {
+        blackStartEnabled_ = null;
+        blackStartEnabledBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+     */
+    public openfmb.commonmodule.ControlSPC.Builder getBlackStartEnabledBuilder() {
+      
+      onChanged();
+      return getBlackStartEnabledFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+     */
+    public openfmb.commonmodule.ControlSPCOrBuilder getBlackStartEnabledOrBuilder() {
+      if (blackStartEnabledBuilder_ != null) {
+        return blackStartEnabledBuilder_.getMessageOrBuilder();
+      } else {
+        return blackStartEnabled_ == null ?
+            openfmb.commonmodule.ControlSPC.getDefaultInstance() : blackStartEnabled_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC blackStartEnabled = 10;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> 
+        getBlackStartEnabledFieldBuilder() {
+      if (blackStartEnabledBuilder_ == null) {
+        blackStartEnabledBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder>(
+                getBlackStartEnabled(),
+                getParentForChildren(),
+                isClean());
+        blackStartEnabled_ = null;
+      }
+      return blackStartEnabledBuilder_;
+    }
+
+    private openfmb.commonmodule.EnterServiceAPC enterServiceOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.EnterServiceAPC, openfmb.commonmodule.EnterServiceAPC.Builder, openfmb.commonmodule.EnterServiceAPCOrBuilder> enterServiceOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+     * @return Whether the enterServiceOperation field is set.
+     */
+    public boolean hasEnterServiceOperation() {
+      return enterServiceOperationBuilder_ != null || enterServiceOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+     * @return The enterServiceOperation.
+     */
+    public openfmb.commonmodule.EnterServiceAPC getEnterServiceOperation() {
+      if (enterServiceOperationBuilder_ == null) {
+        return enterServiceOperation_ == null ? openfmb.commonmodule.EnterServiceAPC.getDefaultInstance() : enterServiceOperation_;
+      } else {
+        return enterServiceOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+     */
+    public Builder setEnterServiceOperation(openfmb.commonmodule.EnterServiceAPC value) {
+      if (enterServiceOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        enterServiceOperation_ = value;
+        onChanged();
+      } else {
+        enterServiceOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+     */
+    public Builder setEnterServiceOperation(
+        openfmb.commonmodule.EnterServiceAPC.Builder builderForValue) {
+      if (enterServiceOperationBuilder_ == null) {
+        enterServiceOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        enterServiceOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+     */
+    public Builder mergeEnterServiceOperation(openfmb.commonmodule.EnterServiceAPC value) {
+      if (enterServiceOperationBuilder_ == null) {
+        if (enterServiceOperation_ != null) {
+          enterServiceOperation_ =
+            openfmb.commonmodule.EnterServiceAPC.newBuilder(enterServiceOperation_).mergeFrom(value).buildPartial();
+        } else {
+          enterServiceOperation_ = value;
+        }
+        onChanged();
+      } else {
+        enterServiceOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+     */
+    public Builder clearEnterServiceOperation() {
+      if (enterServiceOperationBuilder_ == null) {
+        enterServiceOperation_ = null;
+        onChanged();
+      } else {
+        enterServiceOperation_ = null;
+        enterServiceOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+     */
+    public openfmb.commonmodule.EnterServiceAPC.Builder getEnterServiceOperationBuilder() {
+      
+      onChanged();
+      return getEnterServiceOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+     */
+    public openfmb.commonmodule.EnterServiceAPCOrBuilder getEnterServiceOperationOrBuilder() {
+      if (enterServiceOperationBuilder_ != null) {
+        return enterServiceOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return enterServiceOperation_ == null ?
+            openfmb.commonmodule.EnterServiceAPC.getDefaultInstance() : enterServiceOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 11;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.EnterServiceAPC, openfmb.commonmodule.EnterServiceAPC.Builder, openfmb.commonmodule.EnterServiceAPCOrBuilder> 
+        getEnterServiceOperationFieldBuilder() {
+      if (enterServiceOperationBuilder_ == null) {
+        enterServiceOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.EnterServiceAPC, openfmb.commonmodule.EnterServiceAPC.Builder, openfmb.commonmodule.EnterServiceAPCOrBuilder>(
+                getEnterServiceOperation(),
+                getParentForChildren(),
+                isClean());
+        enterServiceOperation_ = null;
+      }
+      return enterServiceOperationBuilder_;
+    }
+
+    private openfmb.commonmodule.HzWPoint hzWOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.HzWPoint, openfmb.commonmodule.HzWPoint.Builder, openfmb.commonmodule.HzWPointOrBuilder> hzWOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+     * @return Whether the hzWOperation field is set.
+     */
+    public boolean hasHzWOperation() {
+      return hzWOperationBuilder_ != null || hzWOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+     * @return The hzWOperation.
+     */
+    public openfmb.commonmodule.HzWPoint getHzWOperation() {
+      if (hzWOperationBuilder_ == null) {
+        return hzWOperation_ == null ? openfmb.commonmodule.HzWPoint.getDefaultInstance() : hzWOperation_;
+      } else {
+        return hzWOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+     */
+    public Builder setHzWOperation(openfmb.commonmodule.HzWPoint value) {
+      if (hzWOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        hzWOperation_ = value;
+        onChanged();
+      } else {
+        hzWOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+     */
+    public Builder setHzWOperation(
+        openfmb.commonmodule.HzWPoint.Builder builderForValue) {
+      if (hzWOperationBuilder_ == null) {
+        hzWOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        hzWOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+     */
+    public Builder mergeHzWOperation(openfmb.commonmodule.HzWPoint value) {
+      if (hzWOperationBuilder_ == null) {
+        if (hzWOperation_ != null) {
+          hzWOperation_ =
+            openfmb.commonmodule.HzWPoint.newBuilder(hzWOperation_).mergeFrom(value).buildPartial();
+        } else {
+          hzWOperation_ = value;
+        }
+        onChanged();
+      } else {
+        hzWOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+     */
+    public Builder clearHzWOperation() {
+      if (hzWOperationBuilder_ == null) {
+        hzWOperation_ = null;
+        onChanged();
+      } else {
+        hzWOperation_ = null;
+        hzWOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+     */
+    public openfmb.commonmodule.HzWPoint.Builder getHzWOperationBuilder() {
+      
+      onChanged();
+      return getHzWOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+     */
+    public openfmb.commonmodule.HzWPointOrBuilder getHzWOperationOrBuilder() {
+      if (hzWOperationBuilder_ != null) {
+        return hzWOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return hzWOperation_ == null ?
+            openfmb.commonmodule.HzWPoint.getDefaultInstance() : hzWOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.HzWPoint hzWOperation = 12;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.HzWPoint, openfmb.commonmodule.HzWPoint.Builder, openfmb.commonmodule.HzWPointOrBuilder> 
+        getHzWOperationFieldBuilder() {
+      if (hzWOperationBuilder_ == null) {
+        hzWOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.HzWPoint, openfmb.commonmodule.HzWPoint.Builder, openfmb.commonmodule.HzWPointOrBuilder>(
+                getHzWOperation(),
+                getParentForChildren(),
+                isClean());
+        hzWOperation_ = null;
+      }
+      return hzWOperationBuilder_;
+    }
+
+    private openfmb.commonmodule.LimitWAPC limitWOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.LimitWAPC, openfmb.commonmodule.LimitWAPC.Builder, openfmb.commonmodule.LimitWAPCOrBuilder> limitWOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+     * @return Whether the limitWOperation field is set.
+     */
+    public boolean hasLimitWOperation() {
+      return limitWOperationBuilder_ != null || limitWOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+     * @return The limitWOperation.
+     */
+    public openfmb.commonmodule.LimitWAPC getLimitWOperation() {
+      if (limitWOperationBuilder_ == null) {
+        return limitWOperation_ == null ? openfmb.commonmodule.LimitWAPC.getDefaultInstance() : limitWOperation_;
+      } else {
+        return limitWOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+     */
+    public Builder setLimitWOperation(openfmb.commonmodule.LimitWAPC value) {
+      if (limitWOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        limitWOperation_ = value;
+        onChanged();
+      } else {
+        limitWOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+     */
+    public Builder setLimitWOperation(
+        openfmb.commonmodule.LimitWAPC.Builder builderForValue) {
+      if (limitWOperationBuilder_ == null) {
+        limitWOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        limitWOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+     */
+    public Builder mergeLimitWOperation(openfmb.commonmodule.LimitWAPC value) {
+      if (limitWOperationBuilder_ == null) {
+        if (limitWOperation_ != null) {
+          limitWOperation_ =
+            openfmb.commonmodule.LimitWAPC.newBuilder(limitWOperation_).mergeFrom(value).buildPartial();
+        } else {
+          limitWOperation_ = value;
+        }
+        onChanged();
+      } else {
+        limitWOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+     */
+    public Builder clearLimitWOperation() {
+      if (limitWOperationBuilder_ == null) {
+        limitWOperation_ = null;
+        onChanged();
+      } else {
+        limitWOperation_ = null;
+        limitWOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+     */
+    public openfmb.commonmodule.LimitWAPC.Builder getLimitWOperationBuilder() {
+      
+      onChanged();
+      return getLimitWOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+     */
+    public openfmb.commonmodule.LimitWAPCOrBuilder getLimitWOperationOrBuilder() {
+      if (limitWOperationBuilder_ != null) {
+        return limitWOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return limitWOperation_ == null ?
+            openfmb.commonmodule.LimitWAPC.getDefaultInstance() : limitWOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.LimitWAPC limitWOperation = 13;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.LimitWAPC, openfmb.commonmodule.LimitWAPC.Builder, openfmb.commonmodule.LimitWAPCOrBuilder> 
+        getLimitWOperationFieldBuilder() {
+      if (limitWOperationBuilder_ == null) {
+        limitWOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.LimitWAPC, openfmb.commonmodule.LimitWAPC.Builder, openfmb.commonmodule.LimitWAPCOrBuilder>(
+                getLimitWOperation(),
+                getParentForChildren(),
+                isClean());
+        limitWOperation_ = null;
+      }
+      return limitWOperationBuilder_;
+    }
+
+    private openfmb.commonmodule.PFSPC pFOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PFSPC, openfmb.commonmodule.PFSPC.Builder, openfmb.commonmodule.PFSPCOrBuilder> pFOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+     * @return Whether the pFOperation field is set.
+     */
+    public boolean hasPFOperation() {
+      return pFOperationBuilder_ != null || pFOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+     * @return The pFOperation.
+     */
+    public openfmb.commonmodule.PFSPC getPFOperation() {
+      if (pFOperationBuilder_ == null) {
+        return pFOperation_ == null ? openfmb.commonmodule.PFSPC.getDefaultInstance() : pFOperation_;
+      } else {
+        return pFOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+     */
+    public Builder setPFOperation(openfmb.commonmodule.PFSPC value) {
+      if (pFOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        pFOperation_ = value;
+        onChanged();
+      } else {
+        pFOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+     */
+    public Builder setPFOperation(
+        openfmb.commonmodule.PFSPC.Builder builderForValue) {
+      if (pFOperationBuilder_ == null) {
+        pFOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        pFOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+     */
+    public Builder mergePFOperation(openfmb.commonmodule.PFSPC value) {
+      if (pFOperationBuilder_ == null) {
+        if (pFOperation_ != null) {
+          pFOperation_ =
+            openfmb.commonmodule.PFSPC.newBuilder(pFOperation_).mergeFrom(value).buildPartial();
+        } else {
+          pFOperation_ = value;
+        }
+        onChanged();
+      } else {
+        pFOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+     */
+    public Builder clearPFOperation() {
+      if (pFOperationBuilder_ == null) {
+        pFOperation_ = null;
+        onChanged();
+      } else {
+        pFOperation_ = null;
+        pFOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+     */
+    public openfmb.commonmodule.PFSPC.Builder getPFOperationBuilder() {
+      
+      onChanged();
+      return getPFOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+     */
+    public openfmb.commonmodule.PFSPCOrBuilder getPFOperationOrBuilder() {
+      if (pFOperationBuilder_ != null) {
+        return pFOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return pFOperation_ == null ?
+            openfmb.commonmodule.PFSPC.getDefaultInstance() : pFOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.PFSPC pFOperation = 14;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.PFSPC, openfmb.commonmodule.PFSPC.Builder, openfmb.commonmodule.PFSPCOrBuilder> 
+        getPFOperationFieldBuilder() {
+      if (pFOperationBuilder_ == null) {
+        pFOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.PFSPC, openfmb.commonmodule.PFSPC.Builder, openfmb.commonmodule.PFSPCOrBuilder>(
+                getPFOperation(),
+                getParentForChildren(),
+                isClean());
+        pFOperation_ = null;
+      }
+      return pFOperationBuilder_;
+    }
+
+    private openfmb.commonmodule.ControlSPC syncBackToGrid_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> syncBackToGridBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+     * @return Whether the syncBackToGrid field is set.
+     */
+    public boolean hasSyncBackToGrid() {
+      return syncBackToGridBuilder_ != null || syncBackToGrid_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+     * @return The syncBackToGrid.
+     */
+    public openfmb.commonmodule.ControlSPC getSyncBackToGrid() {
+      if (syncBackToGridBuilder_ == null) {
+        return syncBackToGrid_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : syncBackToGrid_;
+      } else {
+        return syncBackToGridBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+     */
+    public Builder setSyncBackToGrid(openfmb.commonmodule.ControlSPC value) {
+      if (syncBackToGridBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        syncBackToGrid_ = value;
+        onChanged();
+      } else {
+        syncBackToGridBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+     */
+    public Builder setSyncBackToGrid(
+        openfmb.commonmodule.ControlSPC.Builder builderForValue) {
+      if (syncBackToGridBuilder_ == null) {
+        syncBackToGrid_ = builderForValue.build();
+        onChanged();
+      } else {
+        syncBackToGridBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+     */
+    public Builder mergeSyncBackToGrid(openfmb.commonmodule.ControlSPC value) {
+      if (syncBackToGridBuilder_ == null) {
+        if (syncBackToGrid_ != null) {
+          syncBackToGrid_ =
+            openfmb.commonmodule.ControlSPC.newBuilder(syncBackToGrid_).mergeFrom(value).buildPartial();
+        } else {
+          syncBackToGrid_ = value;
+        }
+        onChanged();
+      } else {
+        syncBackToGridBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+     */
+    public Builder clearSyncBackToGrid() {
+      if (syncBackToGridBuilder_ == null) {
+        syncBackToGrid_ = null;
+        onChanged();
+      } else {
+        syncBackToGrid_ = null;
+        syncBackToGridBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+     */
+    public openfmb.commonmodule.ControlSPC.Builder getSyncBackToGridBuilder() {
+      
+      onChanged();
+      return getSyncBackToGridFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+     */
+    public openfmb.commonmodule.ControlSPCOrBuilder getSyncBackToGridOrBuilder() {
+      if (syncBackToGridBuilder_ != null) {
+        return syncBackToGridBuilder_.getMessageOrBuilder();
+      } else {
+        return syncBackToGrid_ == null ?
+            openfmb.commonmodule.ControlSPC.getDefaultInstance() : syncBackToGrid_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlSPC syncBackToGrid = 15;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder> 
+        getSyncBackToGridFieldBuilder() {
+      if (syncBackToGridBuilder_ == null) {
+        syncBackToGridBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ControlSPC, openfmb.commonmodule.ControlSPC.Builder, openfmb.commonmodule.ControlSPCOrBuilder>(
+                getSyncBackToGrid(),
+                getParentForChildren(),
+                isClean());
+        syncBackToGrid_ = null;
+      }
+      return syncBackToGridBuilder_;
+    }
+
+    private openfmb.commonmodule.TmHzCSG tmHzTripOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.TmHzCSG, openfmb.commonmodule.TmHzCSG.Builder, openfmb.commonmodule.TmHzCSGOrBuilder> tmHzTripOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+     * @return Whether the tmHzTripOperation field is set.
+     */
+    public boolean hasTmHzTripOperation() {
+      return tmHzTripOperationBuilder_ != null || tmHzTripOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+     * @return The tmHzTripOperation.
+     */
+    public openfmb.commonmodule.TmHzCSG getTmHzTripOperation() {
+      if (tmHzTripOperationBuilder_ == null) {
+        return tmHzTripOperation_ == null ? openfmb.commonmodule.TmHzCSG.getDefaultInstance() : tmHzTripOperation_;
+      } else {
+        return tmHzTripOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+     */
+    public Builder setTmHzTripOperation(openfmb.commonmodule.TmHzCSG value) {
+      if (tmHzTripOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        tmHzTripOperation_ = value;
+        onChanged();
+      } else {
+        tmHzTripOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+     */
+    public Builder setTmHzTripOperation(
+        openfmb.commonmodule.TmHzCSG.Builder builderForValue) {
+      if (tmHzTripOperationBuilder_ == null) {
+        tmHzTripOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        tmHzTripOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+     */
+    public Builder mergeTmHzTripOperation(openfmb.commonmodule.TmHzCSG value) {
+      if (tmHzTripOperationBuilder_ == null) {
+        if (tmHzTripOperation_ != null) {
+          tmHzTripOperation_ =
+            openfmb.commonmodule.TmHzCSG.newBuilder(tmHzTripOperation_).mergeFrom(value).buildPartial();
+        } else {
+          tmHzTripOperation_ = value;
+        }
+        onChanged();
+      } else {
+        tmHzTripOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+     */
+    public Builder clearTmHzTripOperation() {
+      if (tmHzTripOperationBuilder_ == null) {
+        tmHzTripOperation_ = null;
+        onChanged();
+      } else {
+        tmHzTripOperation_ = null;
+        tmHzTripOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+     */
+    public openfmb.commonmodule.TmHzCSG.Builder getTmHzTripOperationBuilder() {
+      
+      onChanged();
+      return getTmHzTripOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+     */
+    public openfmb.commonmodule.TmHzCSGOrBuilder getTmHzTripOperationOrBuilder() {
+      if (tmHzTripOperationBuilder_ != null) {
+        return tmHzTripOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return tmHzTripOperation_ == null ?
+            openfmb.commonmodule.TmHzCSG.getDefaultInstance() : tmHzTripOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.TmHzCSG, openfmb.commonmodule.TmHzCSG.Builder, openfmb.commonmodule.TmHzCSGOrBuilder> 
+        getTmHzTripOperationFieldBuilder() {
+      if (tmHzTripOperationBuilder_ == null) {
+        tmHzTripOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.TmHzCSG, openfmb.commonmodule.TmHzCSG.Builder, openfmb.commonmodule.TmHzCSGOrBuilder>(
+                getTmHzTripOperation(),
+                getParentForChildren(),
+                isClean());
+        tmHzTripOperation_ = null;
+      }
+      return tmHzTripOperationBuilder_;
+    }
+
+    private openfmb.commonmodule.TmVoltCSG tmVoltTripOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.TmVoltCSG, openfmb.commonmodule.TmVoltCSG.Builder, openfmb.commonmodule.TmVoltCSGOrBuilder> tmVoltTripOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+     * @return Whether the tmVoltTripOperation field is set.
+     */
+    public boolean hasTmVoltTripOperation() {
+      return tmVoltTripOperationBuilder_ != null || tmVoltTripOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+     * @return The tmVoltTripOperation.
+     */
+    public openfmb.commonmodule.TmVoltCSG getTmVoltTripOperation() {
+      if (tmVoltTripOperationBuilder_ == null) {
+        return tmVoltTripOperation_ == null ? openfmb.commonmodule.TmVoltCSG.getDefaultInstance() : tmVoltTripOperation_;
+      } else {
+        return tmVoltTripOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+     */
+    public Builder setTmVoltTripOperation(openfmb.commonmodule.TmVoltCSG value) {
+      if (tmVoltTripOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        tmVoltTripOperation_ = value;
+        onChanged();
+      } else {
+        tmVoltTripOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+     */
+    public Builder setTmVoltTripOperation(
+        openfmb.commonmodule.TmVoltCSG.Builder builderForValue) {
+      if (tmVoltTripOperationBuilder_ == null) {
+        tmVoltTripOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        tmVoltTripOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+     */
+    public Builder mergeTmVoltTripOperation(openfmb.commonmodule.TmVoltCSG value) {
+      if (tmVoltTripOperationBuilder_ == null) {
+        if (tmVoltTripOperation_ != null) {
+          tmVoltTripOperation_ =
+            openfmb.commonmodule.TmVoltCSG.newBuilder(tmVoltTripOperation_).mergeFrom(value).buildPartial();
+        } else {
+          tmVoltTripOperation_ = value;
+        }
+        onChanged();
+      } else {
+        tmVoltTripOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+     */
+    public Builder clearTmVoltTripOperation() {
+      if (tmVoltTripOperationBuilder_ == null) {
+        tmVoltTripOperation_ = null;
+        onChanged();
+      } else {
+        tmVoltTripOperation_ = null;
+        tmVoltTripOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+     */
+    public openfmb.commonmodule.TmVoltCSG.Builder getTmVoltTripOperationBuilder() {
+      
+      onChanged();
+      return getTmVoltTripOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+     */
+    public openfmb.commonmodule.TmVoltCSGOrBuilder getTmVoltTripOperationOrBuilder() {
+      if (tmVoltTripOperationBuilder_ != null) {
+        return tmVoltTripOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return tmVoltTripOperation_ == null ?
+            openfmb.commonmodule.TmVoltCSG.getDefaultInstance() : tmVoltTripOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.TmVoltCSG, openfmb.commonmodule.TmVoltCSG.Builder, openfmb.commonmodule.TmVoltCSGOrBuilder> 
+        getTmVoltTripOperationFieldBuilder() {
+      if (tmVoltTripOperationBuilder_ == null) {
+        tmVoltTripOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.TmVoltCSG, openfmb.commonmodule.TmVoltCSG.Builder, openfmb.commonmodule.TmVoltCSGOrBuilder>(
+                getTmVoltTripOperation(),
+                getParentForChildren(),
+                isClean());
+        tmVoltTripOperation_ = null;
+      }
+      return tmVoltTripOperationBuilder_;
+    }
+
+    private openfmb.commonmodule.VarSPC vArOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.VarSPC, openfmb.commonmodule.VarSPC.Builder, openfmb.commonmodule.VarSPCOrBuilder> vArOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+     * @return Whether the vArOperation field is set.
+     */
+    public boolean hasVArOperation() {
+      return vArOperationBuilder_ != null || vArOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+     * @return The vArOperation.
+     */
+    public openfmb.commonmodule.VarSPC getVArOperation() {
+      if (vArOperationBuilder_ == null) {
+        return vArOperation_ == null ? openfmb.commonmodule.VarSPC.getDefaultInstance() : vArOperation_;
+      } else {
+        return vArOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+     */
+    public Builder setVArOperation(openfmb.commonmodule.VarSPC value) {
+      if (vArOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        vArOperation_ = value;
+        onChanged();
+      } else {
+        vArOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+     */
+    public Builder setVArOperation(
+        openfmb.commonmodule.VarSPC.Builder builderForValue) {
+      if (vArOperationBuilder_ == null) {
+        vArOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        vArOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+     */
+    public Builder mergeVArOperation(openfmb.commonmodule.VarSPC value) {
+      if (vArOperationBuilder_ == null) {
+        if (vArOperation_ != null) {
+          vArOperation_ =
+            openfmb.commonmodule.VarSPC.newBuilder(vArOperation_).mergeFrom(value).buildPartial();
+        } else {
+          vArOperation_ = value;
+        }
+        onChanged();
+      } else {
+        vArOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+     */
+    public Builder clearVArOperation() {
+      if (vArOperationBuilder_ == null) {
+        vArOperation_ = null;
+        onChanged();
+      } else {
+        vArOperation_ = null;
+        vArOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+     */
+    public openfmb.commonmodule.VarSPC.Builder getVArOperationBuilder() {
+      
+      onChanged();
+      return getVArOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+     */
+    public openfmb.commonmodule.VarSPCOrBuilder getVArOperationOrBuilder() {
+      if (vArOperationBuilder_ != null) {
+        return vArOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return vArOperation_ == null ?
+            openfmb.commonmodule.VarSPC.getDefaultInstance() : vArOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.VarSPC, openfmb.commonmodule.VarSPC.Builder, openfmb.commonmodule.VarSPCOrBuilder> 
+        getVArOperationFieldBuilder() {
+      if (vArOperationBuilder_ == null) {
+        vArOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.VarSPC, openfmb.commonmodule.VarSPC.Builder, openfmb.commonmodule.VarSPCOrBuilder>(
+                getVArOperation(),
+                getParentForChildren(),
+                isClean());
+        vArOperation_ = null;
+      }
+      return vArOperationBuilder_;
+    }
+
+    private openfmb.commonmodule.VoltVarCSG voltVarOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.VoltVarCSG, openfmb.commonmodule.VoltVarCSG.Builder, openfmb.commonmodule.VoltVarCSGOrBuilder> voltVarOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+     * @return Whether the voltVarOperation field is set.
+     */
+    public boolean hasVoltVarOperation() {
+      return voltVarOperationBuilder_ != null || voltVarOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+     * @return The voltVarOperation.
+     */
+    public openfmb.commonmodule.VoltVarCSG getVoltVarOperation() {
+      if (voltVarOperationBuilder_ == null) {
+        return voltVarOperation_ == null ? openfmb.commonmodule.VoltVarCSG.getDefaultInstance() : voltVarOperation_;
+      } else {
+        return voltVarOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+     */
+    public Builder setVoltVarOperation(openfmb.commonmodule.VoltVarCSG value) {
+      if (voltVarOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        voltVarOperation_ = value;
+        onChanged();
+      } else {
+        voltVarOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+     */
+    public Builder setVoltVarOperation(
+        openfmb.commonmodule.VoltVarCSG.Builder builderForValue) {
+      if (voltVarOperationBuilder_ == null) {
+        voltVarOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        voltVarOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+     */
+    public Builder mergeVoltVarOperation(openfmb.commonmodule.VoltVarCSG value) {
+      if (voltVarOperationBuilder_ == null) {
+        if (voltVarOperation_ != null) {
+          voltVarOperation_ =
+            openfmb.commonmodule.VoltVarCSG.newBuilder(voltVarOperation_).mergeFrom(value).buildPartial();
+        } else {
+          voltVarOperation_ = value;
+        }
+        onChanged();
+      } else {
+        voltVarOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+     */
+    public Builder clearVoltVarOperation() {
+      if (voltVarOperationBuilder_ == null) {
+        voltVarOperation_ = null;
+        onChanged();
+      } else {
+        voltVarOperation_ = null;
+        voltVarOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+     */
+    public openfmb.commonmodule.VoltVarCSG.Builder getVoltVarOperationBuilder() {
+      
+      onChanged();
+      return getVoltVarOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+     */
+    public openfmb.commonmodule.VoltVarCSGOrBuilder getVoltVarOperationOrBuilder() {
+      if (voltVarOperationBuilder_ != null) {
+        return voltVarOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return voltVarOperation_ == null ?
+            openfmb.commonmodule.VoltVarCSG.getDefaultInstance() : voltVarOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.VoltVarCSG, openfmb.commonmodule.VoltVarCSG.Builder, openfmb.commonmodule.VoltVarCSGOrBuilder> 
+        getVoltVarOperationFieldBuilder() {
+      if (voltVarOperationBuilder_ == null) {
+        voltVarOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.VoltVarCSG, openfmb.commonmodule.VoltVarCSG.Builder, openfmb.commonmodule.VoltVarCSGOrBuilder>(
+                getVoltVarOperation(),
+                getParentForChildren(),
+                isClean());
+        voltVarOperation_ = null;
+      }
+      return voltVarOperationBuilder_;
+    }
+
+    private openfmb.commonmodule.VoltWCSG voltWOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.VoltWCSG, openfmb.commonmodule.VoltWCSG.Builder, openfmb.commonmodule.VoltWCSGOrBuilder> voltWOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+     * @return Whether the voltWOperation field is set.
+     */
+    public boolean hasVoltWOperation() {
+      return voltWOperationBuilder_ != null || voltWOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+     * @return The voltWOperation.
+     */
+    public openfmb.commonmodule.VoltWCSG getVoltWOperation() {
+      if (voltWOperationBuilder_ == null) {
+        return voltWOperation_ == null ? openfmb.commonmodule.VoltWCSG.getDefaultInstance() : voltWOperation_;
+      } else {
+        return voltWOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+     */
+    public Builder setVoltWOperation(openfmb.commonmodule.VoltWCSG value) {
+      if (voltWOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        voltWOperation_ = value;
+        onChanged();
+      } else {
+        voltWOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+     */
+    public Builder setVoltWOperation(
+        openfmb.commonmodule.VoltWCSG.Builder builderForValue) {
+      if (voltWOperationBuilder_ == null) {
+        voltWOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        voltWOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+     */
+    public Builder mergeVoltWOperation(openfmb.commonmodule.VoltWCSG value) {
+      if (voltWOperationBuilder_ == null) {
+        if (voltWOperation_ != null) {
+          voltWOperation_ =
+            openfmb.commonmodule.VoltWCSG.newBuilder(voltWOperation_).mergeFrom(value).buildPartial();
+        } else {
+          voltWOperation_ = value;
+        }
+        onChanged();
+      } else {
+        voltWOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+     */
+    public Builder clearVoltWOperation() {
+      if (voltWOperationBuilder_ == null) {
+        voltWOperation_ = null;
+        onChanged();
+      } else {
+        voltWOperation_ = null;
+        voltWOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+     */
+    public openfmb.commonmodule.VoltWCSG.Builder getVoltWOperationBuilder() {
+      
+      onChanged();
+      return getVoltWOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+     */
+    public openfmb.commonmodule.VoltWCSGOrBuilder getVoltWOperationOrBuilder() {
+      if (voltWOperationBuilder_ != null) {
+        return voltWOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return voltWOperation_ == null ?
+            openfmb.commonmodule.VoltWCSG.getDefaultInstance() : voltWOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.VoltWCSG, openfmb.commonmodule.VoltWCSG.Builder, openfmb.commonmodule.VoltWCSGOrBuilder> 
+        getVoltWOperationFieldBuilder() {
+      if (voltWOperationBuilder_ == null) {
+        voltWOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.VoltWCSG, openfmb.commonmodule.VoltWCSG.Builder, openfmb.commonmodule.VoltWCSGOrBuilder>(
+                getVoltWOperation(),
+                getParentForChildren(),
+                isClean());
+        voltWOperation_ = null;
+      }
+      return voltWOperationBuilder_;
+    }
+
+    private openfmb.commonmodule.WVarCSG wVarOperation_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.WVarCSG, openfmb.commonmodule.WVarCSG.Builder, openfmb.commonmodule.WVarCSGOrBuilder> wVarOperationBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+     * @return Whether the wVarOperation field is set.
+     */
+    public boolean hasWVarOperation() {
+      return wVarOperationBuilder_ != null || wVarOperation_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+     * @return The wVarOperation.
+     */
+    public openfmb.commonmodule.WVarCSG getWVarOperation() {
+      if (wVarOperationBuilder_ == null) {
+        return wVarOperation_ == null ? openfmb.commonmodule.WVarCSG.getDefaultInstance() : wVarOperation_;
+      } else {
+        return wVarOperationBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+     */
+    public Builder setWVarOperation(openfmb.commonmodule.WVarCSG value) {
+      if (wVarOperationBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        wVarOperation_ = value;
+        onChanged();
+      } else {
+        wVarOperationBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+     */
+    public Builder setWVarOperation(
+        openfmb.commonmodule.WVarCSG.Builder builderForValue) {
+      if (wVarOperationBuilder_ == null) {
+        wVarOperation_ = builderForValue.build();
+        onChanged();
+      } else {
+        wVarOperationBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+     */
+    public Builder mergeWVarOperation(openfmb.commonmodule.WVarCSG value) {
+      if (wVarOperationBuilder_ == null) {
+        if (wVarOperation_ != null) {
+          wVarOperation_ =
+            openfmb.commonmodule.WVarCSG.newBuilder(wVarOperation_).mergeFrom(value).buildPartial();
+        } else {
+          wVarOperation_ = value;
+        }
+        onChanged();
+      } else {
+        wVarOperationBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+     */
+    public Builder clearWVarOperation() {
+      if (wVarOperationBuilder_ == null) {
+        wVarOperation_ = null;
+        onChanged();
+      } else {
+        wVarOperation_ = null;
+        wVarOperationBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+     */
+    public openfmb.commonmodule.WVarCSG.Builder getWVarOperationBuilder() {
+      
+      onChanged();
+      return getWVarOperationFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+     */
+    public openfmb.commonmodule.WVarCSGOrBuilder getWVarOperationOrBuilder() {
+      if (wVarOperationBuilder_ != null) {
+        return wVarOperationBuilder_.getMessageOrBuilder();
+      } else {
+        return wVarOperation_ == null ?
+            openfmb.commonmodule.WVarCSG.getDefaultInstance() : wVarOperation_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.WVarCSG, openfmb.commonmodule.WVarCSG.Builder, openfmb.commonmodule.WVarCSGOrBuilder> 
+        getWVarOperationFieldBuilder() {
+      if (wVarOperationBuilder_ == null) {
+        wVarOperationBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.WVarCSG, openfmb.commonmodule.WVarCSG.Builder, openfmb.commonmodule.WVarCSGOrBuilder>(
+                getWVarOperation(),
+                getParentForChildren(),
+                isClean());
+        wVarOperation_ = null;
+      }
+      return wVarOperationBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

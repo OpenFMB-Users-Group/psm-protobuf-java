@@ -117,6 +117,71 @@ private static final long serialVersionUID = 0L;
 
             break;
           }
+          case 50: {
+            openfmb.commonmodule.Optional_AlrmKind.Builder subBuilder = null;
+            if (alrm_ != null) {
+              subBuilder = alrm_.toBuilder();
+            }
+            alrm_ = input.readMessage(openfmb.commonmodule.Optional_AlrmKind.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(alrm_);
+              alrm_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 58: {
+            openfmb.commonmodule.StatusSPS.Builder subBuilder = null;
+            if (gnSynSt_ != null) {
+              subBuilder = gnSynSt_.toBuilder();
+            }
+            gnSynSt_ = input.readMessage(openfmb.commonmodule.StatusSPS.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(gnSynSt_);
+              gnSynSt_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 66: {
+            openfmb.commonmodule.Optional_GridConnectionStateKind.Builder subBuilder = null;
+            if (gridConnectionState_ != null) {
+              subBuilder = gridConnectionState_.toBuilder();
+            }
+            gridConnectionState_ = input.readMessage(openfmb.commonmodule.Optional_GridConnectionStateKind.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(gridConnectionState_);
+              gridConnectionState_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 74: {
+            com.google.protobuf.StringValue.Builder subBuilder = null;
+            if (manAlrmInfo_ != null) {
+              subBuilder = manAlrmInfo_.toBuilder();
+            }
+            manAlrmInfo_ = input.readMessage(com.google.protobuf.StringValue.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(manAlrmInfo_);
+              manAlrmInfo_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
+          case 82: {
+            openfmb.commonmodule.Optional_OperatingStateKind.Builder subBuilder = null;
+            if (operatingState_ != null) {
+              subBuilder = operatingState_.toBuilder();
+            }
+            operatingState_ = input.readMessage(openfmb.commonmodule.Optional_OperatingStateKind.parser(), extensionRegistry);
+            if (subBuilder != null) {
+              subBuilder.mergeFrom(operatingState_);
+              operatingState_ = subBuilder.buildPartial();
+            }
+
+            break;
+          }
           default: {
             if (!parseUnknownField(
                 input, unknownFields, extensionRegistry, tag)) {
@@ -128,6 +193,8 @@ private static final long serialVersionUID = 0L;
       }
     } catch (com.google.protobuf.InvalidProtocolBufferException e) {
       throw e.setUnfinishedMessage(this);
+    } catch (com.google.protobuf.UninitializedMessageException e) {
+      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
     } catch (java.io.IOException e) {
       throw new com.google.protobuf.InvalidProtocolBufferException(
           e).setUnfinishedMessage(this);
@@ -339,6 +406,196 @@ private static final long serialVersionUID = 0L;
     return getPointStatus();
   }
 
+  public static final int ALRM_FIELD_NUMBER = 6;
+  private openfmb.commonmodule.Optional_AlrmKind alrm_;
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+   * @return Whether the alrm field is set.
+   */
+  @java.lang.Override
+  public boolean hasAlrm() {
+    return alrm_ != null;
+  }
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+   * @return The alrm.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_AlrmKind getAlrm() {
+    return alrm_ == null ? openfmb.commonmodule.Optional_AlrmKind.getDefaultInstance() : alrm_;
+  }
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_AlrmKindOrBuilder getAlrmOrBuilder() {
+    return getAlrm();
+  }
+
+  public static final int GNSYNST_FIELD_NUMBER = 7;
+  private openfmb.commonmodule.StatusSPS gnSynSt_;
+  /**
+   * <pre>
+   * Emergency stop
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+   * @return Whether the gnSynSt field is set.
+   */
+  @java.lang.Override
+  public boolean hasGnSynSt() {
+    return gnSynSt_ != null;
+  }
+  /**
+   * <pre>
+   * Emergency stop
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+   * @return The gnSynSt.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPS getGnSynSt() {
+    return gnSynSt_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : gnSynSt_;
+  }
+  /**
+   * <pre>
+   * Emergency stop
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.StatusSPSOrBuilder getGnSynStOrBuilder() {
+    return getGnSynSt();
+  }
+
+  public static final int GRIDCONNECTIONSTATE_FIELD_NUMBER = 8;
+  private openfmb.commonmodule.Optional_GridConnectionStateKind gridConnectionState_;
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+   * @return Whether the gridConnectionState field is set.
+   */
+  @java.lang.Override
+  public boolean hasGridConnectionState() {
+    return gridConnectionState_ != null;
+  }
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+   * @return The gridConnectionState.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_GridConnectionStateKind getGridConnectionState() {
+    return gridConnectionState_ == null ? openfmb.commonmodule.Optional_GridConnectionStateKind.getDefaultInstance() : gridConnectionState_;
+  }
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_GridConnectionStateKindOrBuilder getGridConnectionStateOrBuilder() {
+    return getGridConnectionState();
+  }
+
+  public static final int MANALRMINFO_FIELD_NUMBER = 9;
+  private com.google.protobuf.StringValue manAlrmInfo_;
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+   * @return Whether the manAlrmInfo field is set.
+   */
+  @java.lang.Override
+  public boolean hasManAlrmInfo() {
+    return manAlrmInfo_ != null;
+  }
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+   * @return The manAlrmInfo.
+   */
+  @java.lang.Override
+  public com.google.protobuf.StringValue getManAlrmInfo() {
+    return manAlrmInfo_ == null ? com.google.protobuf.StringValue.getDefaultInstance() : manAlrmInfo_;
+  }
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+   */
+  @java.lang.Override
+  public com.google.protobuf.StringValueOrBuilder getManAlrmInfoOrBuilder() {
+    return getManAlrmInfo();
+  }
+
+  public static final int OPERATINGSTATE_FIELD_NUMBER = 10;
+  private openfmb.commonmodule.Optional_OperatingStateKind operatingState_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+   * @return Whether the operatingState field is set.
+   */
+  @java.lang.Override
+  public boolean hasOperatingState() {
+    return operatingState_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+   * @return The operatingState.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_OperatingStateKind getOperatingState() {
+    return operatingState_ == null ? openfmb.commonmodule.Optional_OperatingStateKind.getDefaultInstance() : operatingState_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.Optional_OperatingStateKindOrBuilder getOperatingStateOrBuilder() {
+    return getOperatingState();
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -368,6 +625,21 @@ private static final long serialVersionUID = 0L;
     if (pointStatus_ != null) {
       output.writeMessage(5, getPointStatus());
     }
+    if (alrm_ != null) {
+      output.writeMessage(6, getAlrm());
+    }
+    if (gnSynSt_ != null) {
+      output.writeMessage(7, getGnSynSt());
+    }
+    if (gridConnectionState_ != null) {
+      output.writeMessage(8, getGridConnectionState());
+    }
+    if (manAlrmInfo_ != null) {
+      output.writeMessage(9, getManAlrmInfo());
+    }
+    if (operatingState_ != null) {
+      output.writeMessage(10, getOperatingState());
+    }
     unknownFields.writeTo(output);
   }
 
@@ -396,6 +668,26 @@ private static final long serialVersionUID = 0L;
     if (pointStatus_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(5, getPointStatus());
+    }
+    if (alrm_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(6, getAlrm());
+    }
+    if (gnSynSt_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(7, getGnSynSt());
+    }
+    if (gridConnectionState_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(8, getGridConnectionState());
+    }
+    if (manAlrmInfo_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(9, getManAlrmInfo());
+    }
+    if (operatingState_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(10, getOperatingState());
     }
     size += unknownFields.getSerializedSize();
     memoizedSize = size;
@@ -437,6 +729,31 @@ private static final long serialVersionUID = 0L;
       if (!getPointStatus()
           .equals(other.getPointStatus())) return false;
     }
+    if (hasAlrm() != other.hasAlrm()) return false;
+    if (hasAlrm()) {
+      if (!getAlrm()
+          .equals(other.getAlrm())) return false;
+    }
+    if (hasGnSynSt() != other.hasGnSynSt()) return false;
+    if (hasGnSynSt()) {
+      if (!getGnSynSt()
+          .equals(other.getGnSynSt())) return false;
+    }
+    if (hasGridConnectionState() != other.hasGridConnectionState()) return false;
+    if (hasGridConnectionState()) {
+      if (!getGridConnectionState()
+          .equals(other.getGridConnectionState())) return false;
+    }
+    if (hasManAlrmInfo() != other.hasManAlrmInfo()) return false;
+    if (hasManAlrmInfo()) {
+      if (!getManAlrmInfo()
+          .equals(other.getManAlrmInfo())) return false;
+    }
+    if (hasOperatingState() != other.hasOperatingState()) return false;
+    if (hasOperatingState()) {
+      if (!getOperatingState()
+          .equals(other.getOperatingState())) return false;
+    }
     if (!unknownFields.equals(other.unknownFields)) return false;
     return true;
   }
@@ -467,6 +784,26 @@ private static final long serialVersionUID = 0L;
     if (hasPointStatus()) {
       hash = (37 * hash) + POINTSTATUS_FIELD_NUMBER;
       hash = (53 * hash) + getPointStatus().hashCode();
+    }
+    if (hasAlrm()) {
+      hash = (37 * hash) + ALRM_FIELD_NUMBER;
+      hash = (53 * hash) + getAlrm().hashCode();
+    }
+    if (hasGnSynSt()) {
+      hash = (37 * hash) + GNSYNST_FIELD_NUMBER;
+      hash = (53 * hash) + getGnSynSt().hashCode();
+    }
+    if (hasGridConnectionState()) {
+      hash = (37 * hash) + GRIDCONNECTIONSTATE_FIELD_NUMBER;
+      hash = (53 * hash) + getGridConnectionState().hashCode();
+    }
+    if (hasManAlrmInfo()) {
+      hash = (37 * hash) + MANALRMINFO_FIELD_NUMBER;
+      hash = (53 * hash) + getManAlrmInfo().hashCode();
+    }
+    if (hasOperatingState()) {
+      hash = (37 * hash) + OPERATINGSTATE_FIELD_NUMBER;
+      hash = (53 * hash) + getOperatingState().hashCode();
     }
     hash = (29 * hash) + unknownFields.hashCode();
     memoizedHashCode = hash;
@@ -635,6 +972,36 @@ private static final long serialVersionUID = 0L;
         pointStatus_ = null;
         pointStatusBuilder_ = null;
       }
+      if (alrmBuilder_ == null) {
+        alrm_ = null;
+      } else {
+        alrm_ = null;
+        alrmBuilder_ = null;
+      }
+      if (gnSynStBuilder_ == null) {
+        gnSynSt_ = null;
+      } else {
+        gnSynSt_ = null;
+        gnSynStBuilder_ = null;
+      }
+      if (gridConnectionStateBuilder_ == null) {
+        gridConnectionState_ = null;
+      } else {
+        gridConnectionState_ = null;
+        gridConnectionStateBuilder_ = null;
+      }
+      if (manAlrmInfoBuilder_ == null) {
+        manAlrmInfo_ = null;
+      } else {
+        manAlrmInfo_ = null;
+        manAlrmInfoBuilder_ = null;
+      }
+      if (operatingStateBuilder_ == null) {
+        operatingState_ = null;
+      } else {
+        operatingState_ = null;
+        operatingStateBuilder_ = null;
+      }
       return this;
     }
 
@@ -685,6 +1052,31 @@ private static final long serialVersionUID = 0L;
         result.pointStatus_ = pointStatus_;
       } else {
         result.pointStatus_ = pointStatusBuilder_.build();
+      }
+      if (alrmBuilder_ == null) {
+        result.alrm_ = alrm_;
+      } else {
+        result.alrm_ = alrmBuilder_.build();
+      }
+      if (gnSynStBuilder_ == null) {
+        result.gnSynSt_ = gnSynSt_;
+      } else {
+        result.gnSynSt_ = gnSynStBuilder_.build();
+      }
+      if (gridConnectionStateBuilder_ == null) {
+        result.gridConnectionState_ = gridConnectionState_;
+      } else {
+        result.gridConnectionState_ = gridConnectionStateBuilder_.build();
+      }
+      if (manAlrmInfoBuilder_ == null) {
+        result.manAlrmInfo_ = manAlrmInfo_;
+      } else {
+        result.manAlrmInfo_ = manAlrmInfoBuilder_.build();
+      }
+      if (operatingStateBuilder_ == null) {
+        result.operatingState_ = operatingState_;
+      } else {
+        result.operatingState_ = operatingStateBuilder_.build();
       }
       onBuilt();
       return result;
@@ -748,6 +1140,21 @@ private static final long serialVersionUID = 0L;
       }
       if (other.hasPointStatus()) {
         mergePointStatus(other.getPointStatus());
+      }
+      if (other.hasAlrm()) {
+        mergeAlrm(other.getAlrm());
+      }
+      if (other.hasGnSynSt()) {
+        mergeGnSynSt(other.getGnSynSt());
+      }
+      if (other.hasGridConnectionState()) {
+        mergeGridConnectionState(other.getGridConnectionState());
+      }
+      if (other.hasManAlrmInfo()) {
+        mergeManAlrmInfo(other.getManAlrmInfo());
+      }
+      if (other.hasOperatingState()) {
+        mergeOperatingState(other.getOperatingState());
       }
       this.mergeUnknownFields(other.unknownFields);
       onChanged();
@@ -1551,6 +1958,781 @@ private static final long serialVersionUID = 0L;
         pointStatus_ = null;
       }
       return pointStatusBuilder_;
+    }
+
+    private openfmb.commonmodule.Optional_AlrmKind alrm_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.Optional_AlrmKind, openfmb.commonmodule.Optional_AlrmKind.Builder, openfmb.commonmodule.Optional_AlrmKindOrBuilder> alrmBuilder_;
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+     * @return Whether the alrm field is set.
+     */
+    public boolean hasAlrm() {
+      return alrmBuilder_ != null || alrm_ != null;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+     * @return The alrm.
+     */
+    public openfmb.commonmodule.Optional_AlrmKind getAlrm() {
+      if (alrmBuilder_ == null) {
+        return alrm_ == null ? openfmb.commonmodule.Optional_AlrmKind.getDefaultInstance() : alrm_;
+      } else {
+        return alrmBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+     */
+    public Builder setAlrm(openfmb.commonmodule.Optional_AlrmKind value) {
+      if (alrmBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        alrm_ = value;
+        onChanged();
+      } else {
+        alrmBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+     */
+    public Builder setAlrm(
+        openfmb.commonmodule.Optional_AlrmKind.Builder builderForValue) {
+      if (alrmBuilder_ == null) {
+        alrm_ = builderForValue.build();
+        onChanged();
+      } else {
+        alrmBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+     */
+    public Builder mergeAlrm(openfmb.commonmodule.Optional_AlrmKind value) {
+      if (alrmBuilder_ == null) {
+        if (alrm_ != null) {
+          alrm_ =
+            openfmb.commonmodule.Optional_AlrmKind.newBuilder(alrm_).mergeFrom(value).buildPartial();
+        } else {
+          alrm_ = value;
+        }
+        onChanged();
+      } else {
+        alrmBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+     */
+    public Builder clearAlrm() {
+      if (alrmBuilder_ == null) {
+        alrm_ = null;
+        onChanged();
+      } else {
+        alrm_ = null;
+        alrmBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+     */
+    public openfmb.commonmodule.Optional_AlrmKind.Builder getAlrmBuilder() {
+      
+      onChanged();
+      return getAlrmFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+     */
+    public openfmb.commonmodule.Optional_AlrmKindOrBuilder getAlrmOrBuilder() {
+      if (alrmBuilder_ != null) {
+        return alrmBuilder_.getMessageOrBuilder();
+      } else {
+        return alrm_ == null ?
+            openfmb.commonmodule.Optional_AlrmKind.getDefaultInstance() : alrm_;
+      }
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.Optional_AlrmKind, openfmb.commonmodule.Optional_AlrmKind.Builder, openfmb.commonmodule.Optional_AlrmKindOrBuilder> 
+        getAlrmFieldBuilder() {
+      if (alrmBuilder_ == null) {
+        alrmBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.Optional_AlrmKind, openfmb.commonmodule.Optional_AlrmKind.Builder, openfmb.commonmodule.Optional_AlrmKindOrBuilder>(
+                getAlrm(),
+                getParentForChildren(),
+                isClean());
+        alrm_ = null;
+      }
+      return alrmBuilder_;
+    }
+
+    private openfmb.commonmodule.StatusSPS gnSynSt_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> gnSynStBuilder_;
+    /**
+     * <pre>
+     * Emergency stop
+     * </pre>
+     *
+     * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+     * @return Whether the gnSynSt field is set.
+     */
+    public boolean hasGnSynSt() {
+      return gnSynStBuilder_ != null || gnSynSt_ != null;
+    }
+    /**
+     * <pre>
+     * Emergency stop
+     * </pre>
+     *
+     * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+     * @return The gnSynSt.
+     */
+    public openfmb.commonmodule.StatusSPS getGnSynSt() {
+      if (gnSynStBuilder_ == null) {
+        return gnSynSt_ == null ? openfmb.commonmodule.StatusSPS.getDefaultInstance() : gnSynSt_;
+      } else {
+        return gnSynStBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Emergency stop
+     * </pre>
+     *
+     * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+     */
+    public Builder setGnSynSt(openfmb.commonmodule.StatusSPS value) {
+      if (gnSynStBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        gnSynSt_ = value;
+        onChanged();
+      } else {
+        gnSynStBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Emergency stop
+     * </pre>
+     *
+     * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+     */
+    public Builder setGnSynSt(
+        openfmb.commonmodule.StatusSPS.Builder builderForValue) {
+      if (gnSynStBuilder_ == null) {
+        gnSynSt_ = builderForValue.build();
+        onChanged();
+      } else {
+        gnSynStBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Emergency stop
+     * </pre>
+     *
+     * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+     */
+    public Builder mergeGnSynSt(openfmb.commonmodule.StatusSPS value) {
+      if (gnSynStBuilder_ == null) {
+        if (gnSynSt_ != null) {
+          gnSynSt_ =
+            openfmb.commonmodule.StatusSPS.newBuilder(gnSynSt_).mergeFrom(value).buildPartial();
+        } else {
+          gnSynSt_ = value;
+        }
+        onChanged();
+      } else {
+        gnSynStBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Emergency stop
+     * </pre>
+     *
+     * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+     */
+    public Builder clearGnSynSt() {
+      if (gnSynStBuilder_ == null) {
+        gnSynSt_ = null;
+        onChanged();
+      } else {
+        gnSynSt_ = null;
+        gnSynStBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * Emergency stop
+     * </pre>
+     *
+     * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+     */
+    public openfmb.commonmodule.StatusSPS.Builder getGnSynStBuilder() {
+      
+      onChanged();
+      return getGnSynStFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Emergency stop
+     * </pre>
+     *
+     * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+     */
+    public openfmb.commonmodule.StatusSPSOrBuilder getGnSynStOrBuilder() {
+      if (gnSynStBuilder_ != null) {
+        return gnSynStBuilder_.getMessageOrBuilder();
+      } else {
+        return gnSynSt_ == null ?
+            openfmb.commonmodule.StatusSPS.getDefaultInstance() : gnSynSt_;
+      }
+    }
+    /**
+     * <pre>
+     * Emergency stop
+     * </pre>
+     *
+     * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder> 
+        getGnSynStFieldBuilder() {
+      if (gnSynStBuilder_ == null) {
+        gnSynStBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.StatusSPS, openfmb.commonmodule.StatusSPS.Builder, openfmb.commonmodule.StatusSPSOrBuilder>(
+                getGnSynSt(),
+                getParentForChildren(),
+                isClean());
+        gnSynSt_ = null;
+      }
+      return gnSynStBuilder_;
+    }
+
+    private openfmb.commonmodule.Optional_GridConnectionStateKind gridConnectionState_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.Optional_GridConnectionStateKind, openfmb.commonmodule.Optional_GridConnectionStateKind.Builder, openfmb.commonmodule.Optional_GridConnectionStateKindOrBuilder> gridConnectionStateBuilder_;
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+     * @return Whether the gridConnectionState field is set.
+     */
+    public boolean hasGridConnectionState() {
+      return gridConnectionStateBuilder_ != null || gridConnectionState_ != null;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+     * @return The gridConnectionState.
+     */
+    public openfmb.commonmodule.Optional_GridConnectionStateKind getGridConnectionState() {
+      if (gridConnectionStateBuilder_ == null) {
+        return gridConnectionState_ == null ? openfmb.commonmodule.Optional_GridConnectionStateKind.getDefaultInstance() : gridConnectionState_;
+      } else {
+        return gridConnectionStateBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+     */
+    public Builder setGridConnectionState(openfmb.commonmodule.Optional_GridConnectionStateKind value) {
+      if (gridConnectionStateBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        gridConnectionState_ = value;
+        onChanged();
+      } else {
+        gridConnectionStateBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+     */
+    public Builder setGridConnectionState(
+        openfmb.commonmodule.Optional_GridConnectionStateKind.Builder builderForValue) {
+      if (gridConnectionStateBuilder_ == null) {
+        gridConnectionState_ = builderForValue.build();
+        onChanged();
+      } else {
+        gridConnectionStateBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+     */
+    public Builder mergeGridConnectionState(openfmb.commonmodule.Optional_GridConnectionStateKind value) {
+      if (gridConnectionStateBuilder_ == null) {
+        if (gridConnectionState_ != null) {
+          gridConnectionState_ =
+            openfmb.commonmodule.Optional_GridConnectionStateKind.newBuilder(gridConnectionState_).mergeFrom(value).buildPartial();
+        } else {
+          gridConnectionState_ = value;
+        }
+        onChanged();
+      } else {
+        gridConnectionStateBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+     */
+    public Builder clearGridConnectionState() {
+      if (gridConnectionStateBuilder_ == null) {
+        gridConnectionState_ = null;
+        onChanged();
+      } else {
+        gridConnectionState_ = null;
+        gridConnectionStateBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+     */
+    public openfmb.commonmodule.Optional_GridConnectionStateKind.Builder getGridConnectionStateBuilder() {
+      
+      onChanged();
+      return getGridConnectionStateFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+     */
+    public openfmb.commonmodule.Optional_GridConnectionStateKindOrBuilder getGridConnectionStateOrBuilder() {
+      if (gridConnectionStateBuilder_ != null) {
+        return gridConnectionStateBuilder_.getMessageOrBuilder();
+      } else {
+        return gridConnectionState_ == null ?
+            openfmb.commonmodule.Optional_GridConnectionStateKind.getDefaultInstance() : gridConnectionState_;
+      }
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.Optional_GridConnectionStateKind, openfmb.commonmodule.Optional_GridConnectionStateKind.Builder, openfmb.commonmodule.Optional_GridConnectionStateKindOrBuilder> 
+        getGridConnectionStateFieldBuilder() {
+      if (gridConnectionStateBuilder_ == null) {
+        gridConnectionStateBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.Optional_GridConnectionStateKind, openfmb.commonmodule.Optional_GridConnectionStateKind.Builder, openfmb.commonmodule.Optional_GridConnectionStateKindOrBuilder>(
+                getGridConnectionState(),
+                getParentForChildren(),
+                isClean());
+        gridConnectionState_ = null;
+      }
+      return gridConnectionStateBuilder_;
+    }
+
+    private com.google.protobuf.StringValue manAlrmInfo_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.protobuf.StringValue, com.google.protobuf.StringValue.Builder, com.google.protobuf.StringValueOrBuilder> manAlrmInfoBuilder_;
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+     * @return Whether the manAlrmInfo field is set.
+     */
+    public boolean hasManAlrmInfo() {
+      return manAlrmInfoBuilder_ != null || manAlrmInfo_ != null;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+     * @return The manAlrmInfo.
+     */
+    public com.google.protobuf.StringValue getManAlrmInfo() {
+      if (manAlrmInfoBuilder_ == null) {
+        return manAlrmInfo_ == null ? com.google.protobuf.StringValue.getDefaultInstance() : manAlrmInfo_;
+      } else {
+        return manAlrmInfoBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+     */
+    public Builder setManAlrmInfo(com.google.protobuf.StringValue value) {
+      if (manAlrmInfoBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        manAlrmInfo_ = value;
+        onChanged();
+      } else {
+        manAlrmInfoBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+     */
+    public Builder setManAlrmInfo(
+        com.google.protobuf.StringValue.Builder builderForValue) {
+      if (manAlrmInfoBuilder_ == null) {
+        manAlrmInfo_ = builderForValue.build();
+        onChanged();
+      } else {
+        manAlrmInfoBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+     */
+    public Builder mergeManAlrmInfo(com.google.protobuf.StringValue value) {
+      if (manAlrmInfoBuilder_ == null) {
+        if (manAlrmInfo_ != null) {
+          manAlrmInfo_ =
+            com.google.protobuf.StringValue.newBuilder(manAlrmInfo_).mergeFrom(value).buildPartial();
+        } else {
+          manAlrmInfo_ = value;
+        }
+        onChanged();
+      } else {
+        manAlrmInfoBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+     */
+    public Builder clearManAlrmInfo() {
+      if (manAlrmInfoBuilder_ == null) {
+        manAlrmInfo_ = null;
+        onChanged();
+      } else {
+        manAlrmInfo_ = null;
+        manAlrmInfoBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+     */
+    public com.google.protobuf.StringValue.Builder getManAlrmInfoBuilder() {
+      
+      onChanged();
+      return getManAlrmInfoFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+     */
+    public com.google.protobuf.StringValueOrBuilder getManAlrmInfoOrBuilder() {
+      if (manAlrmInfoBuilder_ != null) {
+        return manAlrmInfoBuilder_.getMessageOrBuilder();
+      } else {
+        return manAlrmInfo_ == null ?
+            com.google.protobuf.StringValue.getDefaultInstance() : manAlrmInfo_;
+      }
+    }
+    /**
+     * <pre>
+     * DC Power On/Off Status; True = DC power on
+     * </pre>
+     *
+     * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.protobuf.StringValue, com.google.protobuf.StringValue.Builder, com.google.protobuf.StringValueOrBuilder> 
+        getManAlrmInfoFieldBuilder() {
+      if (manAlrmInfoBuilder_ == null) {
+        manAlrmInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.protobuf.StringValue, com.google.protobuf.StringValue.Builder, com.google.protobuf.StringValueOrBuilder>(
+                getManAlrmInfo(),
+                getParentForChildren(),
+                isClean());
+        manAlrmInfo_ = null;
+      }
+      return manAlrmInfoBuilder_;
+    }
+
+    private openfmb.commonmodule.Optional_OperatingStateKind operatingState_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.Optional_OperatingStateKind, openfmb.commonmodule.Optional_OperatingStateKind.Builder, openfmb.commonmodule.Optional_OperatingStateKindOrBuilder> operatingStateBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+     * @return Whether the operatingState field is set.
+     */
+    public boolean hasOperatingState() {
+      return operatingStateBuilder_ != null || operatingState_ != null;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+     * @return The operatingState.
+     */
+    public openfmb.commonmodule.Optional_OperatingStateKind getOperatingState() {
+      if (operatingStateBuilder_ == null) {
+        return operatingState_ == null ? openfmb.commonmodule.Optional_OperatingStateKind.getDefaultInstance() : operatingState_;
+      } else {
+        return operatingStateBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+     */
+    public Builder setOperatingState(openfmb.commonmodule.Optional_OperatingStateKind value) {
+      if (operatingStateBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        operatingState_ = value;
+        onChanged();
+      } else {
+        operatingStateBuilder_.setMessage(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+     */
+    public Builder setOperatingState(
+        openfmb.commonmodule.Optional_OperatingStateKind.Builder builderForValue) {
+      if (operatingStateBuilder_ == null) {
+        operatingState_ = builderForValue.build();
+        onChanged();
+      } else {
+        operatingStateBuilder_.setMessage(builderForValue.build());
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+     */
+    public Builder mergeOperatingState(openfmb.commonmodule.Optional_OperatingStateKind value) {
+      if (operatingStateBuilder_ == null) {
+        if (operatingState_ != null) {
+          operatingState_ =
+            openfmb.commonmodule.Optional_OperatingStateKind.newBuilder(operatingState_).mergeFrom(value).buildPartial();
+        } else {
+          operatingState_ = value;
+        }
+        onChanged();
+      } else {
+        operatingStateBuilder_.mergeFrom(value);
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+     */
+    public Builder clearOperatingState() {
+      if (operatingStateBuilder_ == null) {
+        operatingState_ = null;
+        onChanged();
+      } else {
+        operatingState_ = null;
+        operatingStateBuilder_ = null;
+      }
+
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+     */
+    public openfmb.commonmodule.Optional_OperatingStateKind.Builder getOperatingStateBuilder() {
+      
+      onChanged();
+      return getOperatingStateFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+     */
+    public openfmb.commonmodule.Optional_OperatingStateKindOrBuilder getOperatingStateOrBuilder() {
+      if (operatingStateBuilder_ != null) {
+        return operatingStateBuilder_.getMessageOrBuilder();
+      } else {
+        return operatingState_ == null ?
+            openfmb.commonmodule.Optional_OperatingStateKind.getDefaultInstance() : operatingState_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.Optional_OperatingStateKind, openfmb.commonmodule.Optional_OperatingStateKind.Builder, openfmb.commonmodule.Optional_OperatingStateKindOrBuilder> 
+        getOperatingStateFieldBuilder() {
+      if (operatingStateBuilder_ == null) {
+        operatingStateBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.Optional_OperatingStateKind, openfmb.commonmodule.Optional_OperatingStateKind.Builder, openfmb.commonmodule.Optional_OperatingStateKindOrBuilder>(
+                getOperatingState(),
+                getParentForChildren(),
+                isClean());
+        operatingState_ = null;
+      }
+      return operatingStateBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(
