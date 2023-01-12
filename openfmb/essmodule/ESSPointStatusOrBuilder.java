@@ -444,27 +444,27 @@ public interface ESSPointStatusOrBuilder extends
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.PFStorageSPC pFStorageOperation = 17;</code>
-   * @return Whether the pFStorageOperation field is set.
+   * <code>.commonmodule.PFSPC pFOperation = 17;</code>
+   * @return Whether the pFOperation field is set.
    */
-  boolean hasPFStorageOperation();
+  boolean hasPFOperation();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.PFStorageSPC pFStorageOperation = 17;</code>
-   * @return The pFStorageOperation.
+   * <code>.commonmodule.PFSPC pFOperation = 17;</code>
+   * @return The pFOperation.
    */
-  openfmb.commonmodule.PFStorageSPC getPFStorageOperation();
+  openfmb.commonmodule.PFSPC getPFOperation();
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.PFStorageSPC pFStorageOperation = 17;</code>
+   * <code>.commonmodule.PFSPC pFOperation = 17;</code>
    */
-  openfmb.commonmodule.PFStorageSPCOrBuilder getPFStorageOperationOrBuilder();
+  openfmb.commonmodule.PFSPCOrBuilder getPFOperationOrBuilder();
 
   /**
    * <pre>

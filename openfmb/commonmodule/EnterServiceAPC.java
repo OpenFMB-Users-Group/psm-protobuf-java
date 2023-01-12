@@ -34,83 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private EnterServiceAPC(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.OperationDCTE.Builder subBuilder = null;
-            if (enterServiceParameter_ != null) {
-              subBuilder = enterServiceParameter_.toBuilder();
-            }
-            enterServiceParameter_ = input.readMessage(openfmb.commonmodule.OperationDCTE.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(enterServiceParameter_);
-              enterServiceParameter_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 21: {
-
-            hzHiLim_ = input.readFloat();
-            break;
-          }
-          case 29: {
-
-            hzLoLim_ = input.readFloat();
-            break;
-          }
-          case 32: {
-
-            rtnSrvAuto_ = input.readBool();
-            break;
-          }
-          case 45: {
-
-            vHiLim_ = input.readFloat();
-            break;
-          }
-          case 53: {
-
-            vLoLim_ = input.readFloat();
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_EnterServiceAPC_descriptor;
@@ -159,11 +82,11 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.OperationDCTEOrBuilder getEnterServiceParameterOrBuilder() {
-    return getEnterServiceParameter();
+    return enterServiceParameter_ == null ? openfmb.commonmodule.OperationDCTE.getDefaultInstance() : enterServiceParameter_;
   }
 
   public static final int HZHILIM_FIELD_NUMBER = 2;
-  private float hzHiLim_;
+  private float hzHiLim_ = 0F;
   /**
    * <pre>
    * This field is for an absolute value. ES Frequency High
@@ -178,7 +101,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int HZLOLIM_FIELD_NUMBER = 3;
-  private float hzLoLim_;
+  private float hzLoLim_ = 0F;
   /**
    * <pre>
    * This field is for an absolute value. ES Frequency Low
@@ -193,7 +116,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int RTNSRVAUTO_FIELD_NUMBER = 4;
-  private boolean rtnSrvAuto_;
+  private boolean rtnSrvAuto_ = false;
   /**
    * <pre>
    * Permit service. If (RtnSrvAuto) true, the DER is authorized to automatically return to service;
@@ -210,7 +133,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int VHILIM_FIELD_NUMBER = 5;
-  private float vHiLim_;
+  private float vHiLim_ = 0F;
   /**
    * <pre>
    * This is an absolute value field.  ES Voltage High
@@ -225,7 +148,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int VLOLIM_FIELD_NUMBER = 6;
-  private float vLoLim_;
+  private float vLoLim_ = 0F;
   /**
    * <pre>
    * This is an absolute value field.  ES Voltage Low
@@ -271,7 +194,7 @@ private static final long serialVersionUID = 0L;
     if (java.lang.Float.floatToRawIntBits(vLoLim_) != 0) {
       output.writeFloat(6, vLoLim_);
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -304,7 +227,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeFloatSize(6, vLoLim_);
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -338,7 +261,7 @@ private static final long serialVersionUID = 0L;
     if (java.lang.Float.floatToIntBits(getVLoLim())
         != java.lang.Float.floatToIntBits(
             other.getVLoLim())) return false;
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -368,7 +291,7 @@ private static final long serialVersionUID = 0L;
     hash = (37 * hash) + VLOLIM_FIELD_NUMBER;
     hash = (53 * hash) + java.lang.Float.floatToIntBits(
         getVLoLim());
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -489,38 +412,28 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.EnterServiceAPC.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (enterServiceParameterBuilder_ == null) {
-        enterServiceParameter_ = null;
-      } else {
-        enterServiceParameter_ = null;
+      bitField0_ = 0;
+      enterServiceParameter_ = null;
+      if (enterServiceParameterBuilder_ != null) {
+        enterServiceParameterBuilder_.dispose();
         enterServiceParameterBuilder_ = null;
       }
       hzHiLim_ = 0F;
-
       hzLoLim_ = 0F;
-
       rtnSrvAuto_ = false;
-
       vHiLim_ = 0F;
-
       vLoLim_ = 0F;
-
       return this;
     }
 
@@ -547,18 +460,33 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.EnterServiceAPC buildPartial() {
       openfmb.commonmodule.EnterServiceAPC result = new openfmb.commonmodule.EnterServiceAPC(this);
-      if (enterServiceParameterBuilder_ == null) {
-        result.enterServiceParameter_ = enterServiceParameter_;
-      } else {
-        result.enterServiceParameter_ = enterServiceParameterBuilder_.build();
-      }
-      result.hzHiLim_ = hzHiLim_;
-      result.hzLoLim_ = hzLoLim_;
-      result.rtnSrvAuto_ = rtnSrvAuto_;
-      result.vHiLim_ = vHiLim_;
-      result.vLoLim_ = vLoLim_;
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.commonmodule.EnterServiceAPC result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.enterServiceParameter_ = enterServiceParameterBuilder_ == null
+            ? enterServiceParameter_
+            : enterServiceParameterBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.hzHiLim_ = hzHiLim_;
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.hzLoLim_ = hzLoLim_;
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.rtnSrvAuto_ = rtnSrvAuto_;
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.vHiLim_ = vHiLim_;
+      }
+      if (((from_bitField0_ & 0x00000020) != 0)) {
+        result.vLoLim_ = vLoLim_;
+      }
     }
 
     @java.lang.Override
@@ -623,7 +551,7 @@ private static final long serialVersionUID = 0L;
       if (other.getVLoLim() != 0F) {
         setVLoLim(other.getVLoLim());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -638,19 +566,65 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.EnterServiceAPC parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getEnterServiceParameterFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 21: {
+              hzHiLim_ = input.readFloat();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 21
+            case 29: {
+              hzLoLim_ = input.readFloat();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 29
+            case 32: {
+              rtnSrvAuto_ = input.readBool();
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 32
+            case 45: {
+              vHiLim_ = input.readFloat();
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 45
+            case 53: {
+              vLoLim_ = input.readFloat();
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 53
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.EnterServiceAPC) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.OperationDCTE enterServiceParameter_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -664,7 +638,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the enterServiceParameter field is set.
      */
     public boolean hasEnterServiceParameter() {
-      return enterServiceParameterBuilder_ != null || enterServiceParameter_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -694,11 +668,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         enterServiceParameter_ = value;
-        onChanged();
       } else {
         enterServiceParameterBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -712,11 +686,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.OperationDCTE.Builder builderForValue) {
       if (enterServiceParameterBuilder_ == null) {
         enterServiceParameter_ = builderForValue.build();
-        onChanged();
       } else {
         enterServiceParameterBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -728,17 +702,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeEnterServiceParameter(openfmb.commonmodule.OperationDCTE value) {
       if (enterServiceParameterBuilder_ == null) {
-        if (enterServiceParameter_ != null) {
-          enterServiceParameter_ =
-            openfmb.commonmodule.OperationDCTE.newBuilder(enterServiceParameter_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          enterServiceParameter_ != null &&
+          enterServiceParameter_ != openfmb.commonmodule.OperationDCTE.getDefaultInstance()) {
+          getEnterServiceParameterBuilder().mergeFrom(value);
         } else {
           enterServiceParameter_ = value;
         }
-        onChanged();
       } else {
         enterServiceParameterBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -749,14 +724,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDCTE enterServiceParameter = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearEnterServiceParameter() {
-      if (enterServiceParameterBuilder_ == null) {
-        enterServiceParameter_ = null;
-        onChanged();
-      } else {
-        enterServiceParameter_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      enterServiceParameter_ = null;
+      if (enterServiceParameterBuilder_ != null) {
+        enterServiceParameterBuilder_.dispose();
         enterServiceParameterBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -767,7 +741,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDCTE enterServiceParameter = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.OperationDCTE.Builder getEnterServiceParameterBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getEnterServiceParameterFieldBuilder().getBuilder();
     }
@@ -832,6 +806,7 @@ private static final long serialVersionUID = 0L;
     public Builder setHzHiLim(float value) {
       
       hzHiLim_ = value;
+      bitField0_ |= 0x00000002;
       onChanged();
       return this;
     }
@@ -844,7 +819,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearHzHiLim() {
-      
+      bitField0_ = (bitField0_ & ~0x00000002);
       hzHiLim_ = 0F;
       onChanged();
       return this;
@@ -875,6 +850,7 @@ private static final long serialVersionUID = 0L;
     public Builder setHzLoLim(float value) {
       
       hzLoLim_ = value;
+      bitField0_ |= 0x00000004;
       onChanged();
       return this;
     }
@@ -887,7 +863,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearHzLoLim() {
-      
+      bitField0_ = (bitField0_ & ~0x00000004);
       hzLoLim_ = 0F;
       onChanged();
       return this;
@@ -922,6 +898,7 @@ private static final long serialVersionUID = 0L;
     public Builder setRtnSrvAuto(boolean value) {
       
       rtnSrvAuto_ = value;
+      bitField0_ |= 0x00000008;
       onChanged();
       return this;
     }
@@ -936,7 +913,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearRtnSrvAuto() {
-      
+      bitField0_ = (bitField0_ & ~0x00000008);
       rtnSrvAuto_ = false;
       onChanged();
       return this;
@@ -967,6 +944,7 @@ private static final long serialVersionUID = 0L;
     public Builder setVHiLim(float value) {
       
       vHiLim_ = value;
+      bitField0_ |= 0x00000010;
       onChanged();
       return this;
     }
@@ -979,7 +957,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearVHiLim() {
-      
+      bitField0_ = (bitField0_ & ~0x00000010);
       vHiLim_ = 0F;
       onChanged();
       return this;
@@ -1010,6 +988,7 @@ private static final long serialVersionUID = 0L;
     public Builder setVLoLim(float value) {
       
       vLoLim_ = value;
+      bitField0_ |= 0x00000020;
       onChanged();
       return this;
     }
@@ -1022,7 +1001,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearVLoLim() {
-      
+      bitField0_ = (bitField0_ & ~0x00000020);
       vLoLim_ = 0F;
       onChanged();
       return this;
@@ -1060,7 +1039,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new EnterServiceAPC(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

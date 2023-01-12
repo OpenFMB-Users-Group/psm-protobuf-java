@@ -34,84 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private BreakerDiscreteControlProfile(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ControlMessageInfo.Builder subBuilder = null;
-            if (controlMessageInfo_ != null) {
-              subBuilder = controlMessageInfo_.toBuilder();
-            }
-            controlMessageInfo_ = input.readMessage(openfmb.commonmodule.ControlMessageInfo.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(controlMessageInfo_);
-              controlMessageInfo_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.breakermodule.Breaker.Builder subBuilder = null;
-            if (breaker_ != null) {
-              subBuilder = breaker_.toBuilder();
-            }
-            breaker_ = input.readMessage(openfmb.breakermodule.Breaker.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(breaker_);
-              breaker_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.breakermodule.BreakerDiscreteControl.Builder subBuilder = null;
-            if (breakerDiscreteControl_ != null) {
-              subBuilder = breakerDiscreteControl_.toBuilder();
-            }
-            breakerDiscreteControl_ = input.readMessage(openfmb.breakermodule.BreakerDiscreteControl.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(breakerDiscreteControl_);
-              breakerDiscreteControl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.breakermodule.Breakermodule.internal_static_breakermodule_BreakerDiscreteControlProfile_descriptor;
@@ -160,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlMessageInfoOrBuilder getControlMessageInfoOrBuilder() {
-    return getControlMessageInfo();
+    return controlMessageInfo_ == null ? openfmb.commonmodule.ControlMessageInfo.getDefaultInstance() : controlMessageInfo_;
   }
 
   public static final int BREAKER_FIELD_NUMBER = 2;
@@ -198,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.breakermodule.BreakerOrBuilder getBreakerOrBuilder() {
-    return getBreaker();
+    return breaker_ == null ? openfmb.breakermodule.Breaker.getDefaultInstance() : breaker_;
   }
 
   public static final int BREAKERDISCRETECONTROL_FIELD_NUMBER = 3;
@@ -236,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.breakermodule.BreakerDiscreteControlOrBuilder getBreakerDiscreteControlOrBuilder() {
-    return getBreakerDiscreteControl();
+    return breakerDiscreteControl_ == null ? openfmb.breakermodule.BreakerDiscreteControl.getDefaultInstance() : breakerDiscreteControl_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -262,7 +184,7 @@ private static final long serialVersionUID = 0L;
     if (breakerDiscreteControl_ != null) {
       output.writeMessage(3, getBreakerDiscreteControl());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -283,7 +205,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getBreakerDiscreteControl());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -313,7 +235,7 @@ private static final long serialVersionUID = 0L;
       if (!getBreakerDiscreteControl()
           .equals(other.getBreakerDiscreteControl())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -336,7 +258,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + BREAKERDISCRETECONTROL_FIELD_NUMBER;
       hash = (53 * hash) + getBreakerDiscreteControl().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -457,38 +379,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.breakermodule.BreakerDiscreteControlProfile.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (controlMessageInfoBuilder_ == null) {
-        controlMessageInfo_ = null;
-      } else {
-        controlMessageInfo_ = null;
+      bitField0_ = 0;
+      controlMessageInfo_ = null;
+      if (controlMessageInfoBuilder_ != null) {
+        controlMessageInfoBuilder_.dispose();
         controlMessageInfoBuilder_ = null;
       }
-      if (breakerBuilder_ == null) {
-        breaker_ = null;
-      } else {
-        breaker_ = null;
+      breaker_ = null;
+      if (breakerBuilder_ != null) {
+        breakerBuilder_.dispose();
         breakerBuilder_ = null;
       }
-      if (breakerDiscreteControlBuilder_ == null) {
-        breakerDiscreteControl_ = null;
-      } else {
-        breakerDiscreteControl_ = null;
+      breakerDiscreteControl_ = null;
+      if (breakerDiscreteControlBuilder_ != null) {
+        breakerDiscreteControlBuilder_.dispose();
         breakerDiscreteControlBuilder_ = null;
       }
       return this;
@@ -517,23 +432,28 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.breakermodule.BreakerDiscreteControlProfile buildPartial() {
       openfmb.breakermodule.BreakerDiscreteControlProfile result = new openfmb.breakermodule.BreakerDiscreteControlProfile(this);
-      if (controlMessageInfoBuilder_ == null) {
-        result.controlMessageInfo_ = controlMessageInfo_;
-      } else {
-        result.controlMessageInfo_ = controlMessageInfoBuilder_.build();
-      }
-      if (breakerBuilder_ == null) {
-        result.breaker_ = breaker_;
-      } else {
-        result.breaker_ = breakerBuilder_.build();
-      }
-      if (breakerDiscreteControlBuilder_ == null) {
-        result.breakerDiscreteControl_ = breakerDiscreteControl_;
-      } else {
-        result.breakerDiscreteControl_ = breakerDiscreteControlBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.breakermodule.BreakerDiscreteControlProfile result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.controlMessageInfo_ = controlMessageInfoBuilder_ == null
+            ? controlMessageInfo_
+            : controlMessageInfoBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.breaker_ = breakerBuilder_ == null
+            ? breaker_
+            : breakerBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.breakerDiscreteControl_ = breakerDiscreteControlBuilder_ == null
+            ? breakerDiscreteControl_
+            : breakerDiscreteControlBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -589,7 +509,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasBreakerDiscreteControl()) {
         mergeBreakerDiscreteControl(other.getBreakerDiscreteControl());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -604,19 +524,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.breakermodule.BreakerDiscreteControlProfile parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getControlMessageInfoFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getBreakerFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getBreakerDiscreteControlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.breakermodule.BreakerDiscreteControlProfile) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ControlMessageInfo controlMessageInfo_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -630,7 +585,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the controlMessageInfo field is set.
      */
     public boolean hasControlMessageInfo() {
-      return controlMessageInfoBuilder_ != null || controlMessageInfo_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -660,11 +615,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         controlMessageInfo_ = value;
-        onChanged();
       } else {
         controlMessageInfoBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -678,11 +633,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlMessageInfo.Builder builderForValue) {
       if (controlMessageInfoBuilder_ == null) {
         controlMessageInfo_ = builderForValue.build();
-        onChanged();
       } else {
         controlMessageInfoBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -694,17 +649,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeControlMessageInfo(openfmb.commonmodule.ControlMessageInfo value) {
       if (controlMessageInfoBuilder_ == null) {
-        if (controlMessageInfo_ != null) {
-          controlMessageInfo_ =
-            openfmb.commonmodule.ControlMessageInfo.newBuilder(controlMessageInfo_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          controlMessageInfo_ != null &&
+          controlMessageInfo_ != openfmb.commonmodule.ControlMessageInfo.getDefaultInstance()) {
+          getControlMessageInfoBuilder().mergeFrom(value);
         } else {
           controlMessageInfo_ = value;
         }
-        onChanged();
       } else {
         controlMessageInfoBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -715,14 +671,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearControlMessageInfo() {
-      if (controlMessageInfoBuilder_ == null) {
-        controlMessageInfo_ = null;
-        onChanged();
-      } else {
-        controlMessageInfo_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      controlMessageInfo_ = null;
+      if (controlMessageInfoBuilder_ != null) {
+        controlMessageInfoBuilder_.dispose();
         controlMessageInfoBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -733,7 +688,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.ControlMessageInfo.Builder getControlMessageInfoBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getControlMessageInfoFieldBuilder().getBuilder();
     }
@@ -785,7 +740,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the breaker field is set.
      */
     public boolean hasBreaker() {
-      return breakerBuilder_ != null || breaker_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -815,11 +770,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         breaker_ = value;
-        onChanged();
       } else {
         breakerBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -833,11 +788,11 @@ private static final long serialVersionUID = 0L;
         openfmb.breakermodule.Breaker.Builder builderForValue) {
       if (breakerBuilder_ == null) {
         breaker_ = builderForValue.build();
-        onChanged();
       } else {
         breakerBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -849,17 +804,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeBreaker(openfmb.breakermodule.Breaker value) {
       if (breakerBuilder_ == null) {
-        if (breaker_ != null) {
-          breaker_ =
-            openfmb.breakermodule.Breaker.newBuilder(breaker_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          breaker_ != null &&
+          breaker_ != openfmb.breakermodule.Breaker.getDefaultInstance()) {
+          getBreakerBuilder().mergeFrom(value);
         } else {
           breaker_ = value;
         }
-        onChanged();
       } else {
         breakerBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -870,14 +826,13 @@ private static final long serialVersionUID = 0L;
      * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearBreaker() {
-      if (breakerBuilder_ == null) {
-        breaker_ = null;
-        onChanged();
-      } else {
-        breaker_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      breaker_ = null;
+      if (breakerBuilder_ != null) {
+        breakerBuilder_.dispose();
         breakerBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -888,7 +843,7 @@ private static final long serialVersionUID = 0L;
      * <code>.breakermodule.Breaker breaker = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.breakermodule.Breaker.Builder getBreakerBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getBreakerFieldBuilder().getBuilder();
     }
@@ -940,7 +895,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the breakerDiscreteControl field is set.
      */
     public boolean hasBreakerDiscreteControl() {
-      return breakerDiscreteControlBuilder_ != null || breakerDiscreteControl_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -970,11 +925,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         breakerDiscreteControl_ = value;
-        onChanged();
       } else {
         breakerDiscreteControlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -988,11 +943,11 @@ private static final long serialVersionUID = 0L;
         openfmb.breakermodule.BreakerDiscreteControl.Builder builderForValue) {
       if (breakerDiscreteControlBuilder_ == null) {
         breakerDiscreteControl_ = builderForValue.build();
-        onChanged();
       } else {
         breakerDiscreteControlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1004,17 +959,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeBreakerDiscreteControl(openfmb.breakermodule.BreakerDiscreteControl value) {
       if (breakerDiscreteControlBuilder_ == null) {
-        if (breakerDiscreteControl_ != null) {
-          breakerDiscreteControl_ =
-            openfmb.breakermodule.BreakerDiscreteControl.newBuilder(breakerDiscreteControl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          breakerDiscreteControl_ != null &&
+          breakerDiscreteControl_ != openfmb.breakermodule.BreakerDiscreteControl.getDefaultInstance()) {
+          getBreakerDiscreteControlBuilder().mergeFrom(value);
         } else {
           breakerDiscreteControl_ = value;
         }
-        onChanged();
       } else {
         breakerDiscreteControlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1025,14 +981,13 @@ private static final long serialVersionUID = 0L;
      * <code>.breakermodule.BreakerDiscreteControl breakerDiscreteControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearBreakerDiscreteControl() {
-      if (breakerDiscreteControlBuilder_ == null) {
-        breakerDiscreteControl_ = null;
-        onChanged();
-      } else {
-        breakerDiscreteControl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      breakerDiscreteControl_ = null;
+      if (breakerDiscreteControlBuilder_ != null) {
+        breakerDiscreteControlBuilder_.dispose();
         breakerDiscreteControlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1043,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * <code>.breakermodule.BreakerDiscreteControl breakerDiscreteControl = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.breakermodule.BreakerDiscreteControl.Builder getBreakerDiscreteControlBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getBreakerDiscreteControlFieldBuilder().getBuilder();
     }
@@ -1115,7 +1070,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new BreakerDiscreteControlProfile(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

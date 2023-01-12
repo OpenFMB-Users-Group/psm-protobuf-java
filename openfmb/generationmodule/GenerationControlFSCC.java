@@ -34,71 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private GenerationControlFSCC(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ControlFSCC.Builder subBuilder = null;
-            if (controlFSCC_ != null) {
-              subBuilder = controlFSCC_.toBuilder();
-            }
-            controlFSCC_ = input.readMessage(openfmb.commonmodule.ControlFSCC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(controlFSCC_);
-              controlFSCC_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.generationmodule.GenerationControlScheduleFSCH.Builder subBuilder = null;
-            if (generationControlScheduleFSCH_ != null) {
-              subBuilder = generationControlScheduleFSCH_.toBuilder();
-            }
-            generationControlScheduleFSCH_ = input.readMessage(openfmb.generationmodule.GenerationControlScheduleFSCH.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(generationControlScheduleFSCH_);
-              generationControlScheduleFSCH_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.generationmodule.Generationmodule.internal_static_generationmodule_GenerationControlFSCC_descriptor;
@@ -147,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlFSCCOrBuilder getControlFSCCOrBuilder() {
-    return getControlFSCC();
+    return controlFSCC_ == null ? openfmb.commonmodule.ControlFSCC.getDefaultInstance() : controlFSCC_;
   }
 
   public static final int GENERATIONCONTROLSCHEDULEFSCH_FIELD_NUMBER = 2;
@@ -185,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.generationmodule.GenerationControlScheduleFSCHOrBuilder getGenerationControlScheduleFSCHOrBuilder() {
-    return getGenerationControlScheduleFSCH();
+    return generationControlScheduleFSCH_ == null ? openfmb.generationmodule.GenerationControlScheduleFSCH.getDefaultInstance() : generationControlScheduleFSCH_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -208,7 +143,7 @@ private static final long serialVersionUID = 0L;
     if (generationControlScheduleFSCH_ != null) {
       output.writeMessage(2, getGenerationControlScheduleFSCH());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -225,7 +160,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getGenerationControlScheduleFSCH());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -250,7 +185,7 @@ private static final long serialVersionUID = 0L;
       if (!getGenerationControlScheduleFSCH()
           .equals(other.getGenerationControlScheduleFSCH())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -269,7 +204,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + GENERATIONCONTROLSCHEDULEFSCH_FIELD_NUMBER;
       hash = (53 * hash) + getGenerationControlScheduleFSCH().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -390,32 +325,26 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.generationmodule.GenerationControlFSCC.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (controlFSCCBuilder_ == null) {
-        controlFSCC_ = null;
-      } else {
-        controlFSCC_ = null;
+      bitField0_ = 0;
+      controlFSCC_ = null;
+      if (controlFSCCBuilder_ != null) {
+        controlFSCCBuilder_.dispose();
         controlFSCCBuilder_ = null;
       }
-      if (generationControlScheduleFSCHBuilder_ == null) {
-        generationControlScheduleFSCH_ = null;
-      } else {
-        generationControlScheduleFSCH_ = null;
+      generationControlScheduleFSCH_ = null;
+      if (generationControlScheduleFSCHBuilder_ != null) {
+        generationControlScheduleFSCHBuilder_.dispose();
         generationControlScheduleFSCHBuilder_ = null;
       }
       return this;
@@ -444,18 +373,23 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.generationmodule.GenerationControlFSCC buildPartial() {
       openfmb.generationmodule.GenerationControlFSCC result = new openfmb.generationmodule.GenerationControlFSCC(this);
-      if (controlFSCCBuilder_ == null) {
-        result.controlFSCC_ = controlFSCC_;
-      } else {
-        result.controlFSCC_ = controlFSCCBuilder_.build();
-      }
-      if (generationControlScheduleFSCHBuilder_ == null) {
-        result.generationControlScheduleFSCH_ = generationControlScheduleFSCH_;
-      } else {
-        result.generationControlScheduleFSCH_ = generationControlScheduleFSCHBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.generationmodule.GenerationControlFSCC result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.controlFSCC_ = controlFSCCBuilder_ == null
+            ? controlFSCC_
+            : controlFSCCBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.generationControlScheduleFSCH_ = generationControlScheduleFSCHBuilder_ == null
+            ? generationControlScheduleFSCH_
+            : generationControlScheduleFSCHBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -508,7 +442,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasGenerationControlScheduleFSCH()) {
         mergeGenerationControlScheduleFSCH(other.getGenerationControlScheduleFSCH());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -523,19 +457,47 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.generationmodule.GenerationControlFSCC parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getControlFSCCFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getGenerationControlScheduleFSCHFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.generationmodule.GenerationControlFSCC) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ControlFSCC controlFSCC_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -549,7 +511,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the controlFSCC field is set.
      */
     public boolean hasControlFSCC() {
-      return controlFSCCBuilder_ != null || controlFSCC_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -579,11 +541,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         controlFSCC_ = value;
-        onChanged();
       } else {
         controlFSCCBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -597,11 +559,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlFSCC.Builder builderForValue) {
       if (controlFSCCBuilder_ == null) {
         controlFSCC_ = builderForValue.build();
-        onChanged();
       } else {
         controlFSCCBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -613,17 +575,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeControlFSCC(openfmb.commonmodule.ControlFSCC value) {
       if (controlFSCCBuilder_ == null) {
-        if (controlFSCC_ != null) {
-          controlFSCC_ =
-            openfmb.commonmodule.ControlFSCC.newBuilder(controlFSCC_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          controlFSCC_ != null &&
+          controlFSCC_ != openfmb.commonmodule.ControlFSCC.getDefaultInstance()) {
+          getControlFSCCBuilder().mergeFrom(value);
         } else {
           controlFSCC_ = value;
         }
-        onChanged();
       } else {
         controlFSCCBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -634,14 +597,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearControlFSCC() {
-      if (controlFSCCBuilder_ == null) {
-        controlFSCC_ = null;
-        onChanged();
-      } else {
-        controlFSCC_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      controlFSCC_ = null;
+      if (controlFSCCBuilder_ != null) {
+        controlFSCCBuilder_.dispose();
         controlFSCCBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -652,7 +614,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.ControlFSCC.Builder getControlFSCCBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getControlFSCCFieldBuilder().getBuilder();
     }
@@ -704,7 +666,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the generationControlScheduleFSCH field is set.
      */
     public boolean hasGenerationControlScheduleFSCH() {
-      return generationControlScheduleFSCHBuilder_ != null || generationControlScheduleFSCH_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -734,11 +696,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         generationControlScheduleFSCH_ = value;
-        onChanged();
       } else {
         generationControlScheduleFSCHBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -752,11 +714,11 @@ private static final long serialVersionUID = 0L;
         openfmb.generationmodule.GenerationControlScheduleFSCH.Builder builderForValue) {
       if (generationControlScheduleFSCHBuilder_ == null) {
         generationControlScheduleFSCH_ = builderForValue.build();
-        onChanged();
       } else {
         generationControlScheduleFSCHBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -768,17 +730,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeGenerationControlScheduleFSCH(openfmb.generationmodule.GenerationControlScheduleFSCH value) {
       if (generationControlScheduleFSCHBuilder_ == null) {
-        if (generationControlScheduleFSCH_ != null) {
-          generationControlScheduleFSCH_ =
-            openfmb.generationmodule.GenerationControlScheduleFSCH.newBuilder(generationControlScheduleFSCH_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          generationControlScheduleFSCH_ != null &&
+          generationControlScheduleFSCH_ != openfmb.generationmodule.GenerationControlScheduleFSCH.getDefaultInstance()) {
+          getGenerationControlScheduleFSCHBuilder().mergeFrom(value);
         } else {
           generationControlScheduleFSCH_ = value;
         }
-        onChanged();
       } else {
         generationControlScheduleFSCHBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -789,14 +752,13 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.GenerationControlScheduleFSCH GenerationControlScheduleFSCH = 2;</code>
      */
     public Builder clearGenerationControlScheduleFSCH() {
-      if (generationControlScheduleFSCHBuilder_ == null) {
-        generationControlScheduleFSCH_ = null;
-        onChanged();
-      } else {
-        generationControlScheduleFSCH_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      generationControlScheduleFSCH_ = null;
+      if (generationControlScheduleFSCHBuilder_ != null) {
+        generationControlScheduleFSCHBuilder_.dispose();
         generationControlScheduleFSCHBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -807,7 +769,7 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.GenerationControlScheduleFSCH GenerationControlScheduleFSCH = 2;</code>
      */
     public openfmb.generationmodule.GenerationControlScheduleFSCH.Builder getGenerationControlScheduleFSCHBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getGenerationControlScheduleFSCHFieldBuilder().getBuilder();
     }
@@ -879,7 +841,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new GenerationControlFSCC(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

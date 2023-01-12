@@ -34,84 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private ESSStatusProfile(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.StatusMessageInfo.Builder subBuilder = null;
-            if (statusMessageInfo_ != null) {
-              subBuilder = statusMessageInfo_.toBuilder();
-            }
-            statusMessageInfo_ = input.readMessage(openfmb.commonmodule.StatusMessageInfo.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(statusMessageInfo_);
-              statusMessageInfo_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.ESS.Builder subBuilder = null;
-            if (ess_ != null) {
-              subBuilder = ess_.toBuilder();
-            }
-            ess_ = input.readMessage(openfmb.commonmodule.ESS.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(ess_);
-              ess_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.essmodule.ESSStatus.Builder subBuilder = null;
-            if (essStatus_ != null) {
-              subBuilder = essStatus_.toBuilder();
-            }
-            essStatus_ = input.readMessage(openfmb.essmodule.ESSStatus.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(essStatus_);
-              essStatus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_ESSStatusProfile_descriptor;
@@ -160,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.StatusMessageInfoOrBuilder getStatusMessageInfoOrBuilder() {
-    return getStatusMessageInfo();
+    return statusMessageInfo_ == null ? openfmb.commonmodule.StatusMessageInfo.getDefaultInstance() : statusMessageInfo_;
   }
 
   public static final int ESS_FIELD_NUMBER = 2;
@@ -198,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ESSOrBuilder getEssOrBuilder() {
-    return getEss();
+    return ess_ == null ? openfmb.commonmodule.ESS.getDefaultInstance() : ess_;
   }
 
   public static final int ESSSTATUS_FIELD_NUMBER = 3;
@@ -236,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.essmodule.ESSStatusOrBuilder getEssStatusOrBuilder() {
-    return getEssStatus();
+    return essStatus_ == null ? openfmb.essmodule.ESSStatus.getDefaultInstance() : essStatus_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -262,7 +184,7 @@ private static final long serialVersionUID = 0L;
     if (essStatus_ != null) {
       output.writeMessage(3, getEssStatus());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -283,7 +205,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getEssStatus());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -313,7 +235,7 @@ private static final long serialVersionUID = 0L;
       if (!getEssStatus()
           .equals(other.getEssStatus())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -336,7 +258,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + ESSSTATUS_FIELD_NUMBER;
       hash = (53 * hash) + getEssStatus().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -457,38 +379,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.ESSStatusProfile.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (statusMessageInfoBuilder_ == null) {
-        statusMessageInfo_ = null;
-      } else {
-        statusMessageInfo_ = null;
+      bitField0_ = 0;
+      statusMessageInfo_ = null;
+      if (statusMessageInfoBuilder_ != null) {
+        statusMessageInfoBuilder_.dispose();
         statusMessageInfoBuilder_ = null;
       }
-      if (essBuilder_ == null) {
-        ess_ = null;
-      } else {
-        ess_ = null;
+      ess_ = null;
+      if (essBuilder_ != null) {
+        essBuilder_.dispose();
         essBuilder_ = null;
       }
-      if (essStatusBuilder_ == null) {
-        essStatus_ = null;
-      } else {
-        essStatus_ = null;
+      essStatus_ = null;
+      if (essStatusBuilder_ != null) {
+        essStatusBuilder_.dispose();
         essStatusBuilder_ = null;
       }
       return this;
@@ -517,23 +432,28 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.ESSStatusProfile buildPartial() {
       openfmb.essmodule.ESSStatusProfile result = new openfmb.essmodule.ESSStatusProfile(this);
-      if (statusMessageInfoBuilder_ == null) {
-        result.statusMessageInfo_ = statusMessageInfo_;
-      } else {
-        result.statusMessageInfo_ = statusMessageInfoBuilder_.build();
-      }
-      if (essBuilder_ == null) {
-        result.ess_ = ess_;
-      } else {
-        result.ess_ = essBuilder_.build();
-      }
-      if (essStatusBuilder_ == null) {
-        result.essStatus_ = essStatus_;
-      } else {
-        result.essStatus_ = essStatusBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.essmodule.ESSStatusProfile result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.statusMessageInfo_ = statusMessageInfoBuilder_ == null
+            ? statusMessageInfo_
+            : statusMessageInfoBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.ess_ = essBuilder_ == null
+            ? ess_
+            : essBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.essStatus_ = essStatusBuilder_ == null
+            ? essStatus_
+            : essStatusBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -589,7 +509,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasEssStatus()) {
         mergeEssStatus(other.getEssStatus());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -604,19 +524,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.ESSStatusProfile parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getStatusMessageInfoFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getEssFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getEssStatusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.ESSStatusProfile) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.StatusMessageInfo statusMessageInfo_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -630,7 +585,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the statusMessageInfo field is set.
      */
     public boolean hasStatusMessageInfo() {
-      return statusMessageInfoBuilder_ != null || statusMessageInfo_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -660,11 +615,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         statusMessageInfo_ = value;
-        onChanged();
       } else {
         statusMessageInfoBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -678,11 +633,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.StatusMessageInfo.Builder builderForValue) {
       if (statusMessageInfoBuilder_ == null) {
         statusMessageInfo_ = builderForValue.build();
-        onChanged();
       } else {
         statusMessageInfoBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -694,17 +649,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeStatusMessageInfo(openfmb.commonmodule.StatusMessageInfo value) {
       if (statusMessageInfoBuilder_ == null) {
-        if (statusMessageInfo_ != null) {
-          statusMessageInfo_ =
-            openfmb.commonmodule.StatusMessageInfo.newBuilder(statusMessageInfo_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          statusMessageInfo_ != null &&
+          statusMessageInfo_ != openfmb.commonmodule.StatusMessageInfo.getDefaultInstance()) {
+          getStatusMessageInfoBuilder().mergeFrom(value);
         } else {
           statusMessageInfo_ = value;
         }
-        onChanged();
       } else {
         statusMessageInfoBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -715,14 +671,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearStatusMessageInfo() {
-      if (statusMessageInfoBuilder_ == null) {
-        statusMessageInfo_ = null;
-        onChanged();
-      } else {
-        statusMessageInfo_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      statusMessageInfo_ = null;
+      if (statusMessageInfoBuilder_ != null) {
+        statusMessageInfoBuilder_.dispose();
         statusMessageInfoBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -733,7 +688,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.StatusMessageInfo.Builder getStatusMessageInfoBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getStatusMessageInfoFieldBuilder().getBuilder();
     }
@@ -785,7 +740,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the ess field is set.
      */
     public boolean hasEss() {
-      return essBuilder_ != null || ess_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -815,11 +770,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         ess_ = value;
-        onChanged();
       } else {
         essBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -833,11 +788,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ESS.Builder builderForValue) {
       if (essBuilder_ == null) {
         ess_ = builderForValue.build();
-        onChanged();
       } else {
         essBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -849,17 +804,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeEss(openfmb.commonmodule.ESS value) {
       if (essBuilder_ == null) {
-        if (ess_ != null) {
-          ess_ =
-            openfmb.commonmodule.ESS.newBuilder(ess_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          ess_ != null &&
+          ess_ != openfmb.commonmodule.ESS.getDefaultInstance()) {
+          getEssBuilder().mergeFrom(value);
         } else {
           ess_ = value;
         }
-        onChanged();
       } else {
         essBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -870,14 +826,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearEss() {
-      if (essBuilder_ == null) {
-        ess_ = null;
-        onChanged();
-      } else {
-        ess_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      ess_ = null;
+      if (essBuilder_ != null) {
+        essBuilder_.dispose();
         essBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -888,7 +843,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ESS ess = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ESS.Builder getEssBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getEssFieldBuilder().getBuilder();
     }
@@ -940,7 +895,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the essStatus field is set.
      */
     public boolean hasEssStatus() {
-      return essStatusBuilder_ != null || essStatus_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -970,11 +925,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         essStatus_ = value;
-        onChanged();
       } else {
         essStatusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -988,11 +943,11 @@ private static final long serialVersionUID = 0L;
         openfmb.essmodule.ESSStatus.Builder builderForValue) {
       if (essStatusBuilder_ == null) {
         essStatus_ = builderForValue.build();
-        onChanged();
       } else {
         essStatusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1004,17 +959,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeEssStatus(openfmb.essmodule.ESSStatus value) {
       if (essStatusBuilder_ == null) {
-        if (essStatus_ != null) {
-          essStatus_ =
-            openfmb.essmodule.ESSStatus.newBuilder(essStatus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          essStatus_ != null &&
+          essStatus_ != openfmb.essmodule.ESSStatus.getDefaultInstance()) {
+          getEssStatusBuilder().mergeFrom(value);
         } else {
           essStatus_ = value;
         }
-        onChanged();
       } else {
         essStatusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1025,14 +981,13 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearEssStatus() {
-      if (essStatusBuilder_ == null) {
-        essStatus_ = null;
-        onChanged();
-      } else {
-        essStatus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      essStatus_ = null;
+      if (essStatusBuilder_ != null) {
+        essStatusBuilder_.dispose();
         essStatusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1043,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.ESSStatus essStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.essmodule.ESSStatus.Builder getEssStatusBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getEssStatusFieldBuilder().getBuilder();
     }
@@ -1115,7 +1070,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new ESSStatusProfile(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

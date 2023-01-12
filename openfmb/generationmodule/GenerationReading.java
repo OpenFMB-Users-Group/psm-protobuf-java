@@ -34,97 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private GenerationReading(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ConductingEquipmentTerminalReading.Builder subBuilder = null;
-            if (conductingEquipmentTerminalReading_ != null) {
-              subBuilder = conductingEquipmentTerminalReading_.toBuilder();
-            }
-            conductingEquipmentTerminalReading_ = input.readMessage(openfmb.commonmodule.ConductingEquipmentTerminalReading.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(conductingEquipmentTerminalReading_);
-              conductingEquipmentTerminalReading_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.PhaseMMTN.Builder subBuilder = null;
-            if (phaseMMTN_ != null) {
-              subBuilder = phaseMMTN_.toBuilder();
-            }
-            phaseMMTN_ = input.readMessage(openfmb.commonmodule.PhaseMMTN.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(phaseMMTN_);
-              phaseMMTN_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.ReadingMMTR.Builder subBuilder = null;
-            if (readingMMTR_ != null) {
-              subBuilder = readingMMTR_.toBuilder();
-            }
-            readingMMTR_ = input.readMessage(openfmb.commonmodule.ReadingMMTR.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(readingMMTR_);
-              readingMMTR_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            openfmb.commonmodule.ReadingMMXU.Builder subBuilder = null;
-            if (readingMMXU_ != null) {
-              subBuilder = readingMMXU_.toBuilder();
-            }
-            readingMMXU_ = input.readMessage(openfmb.commonmodule.ReadingMMXU.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(readingMMXU_);
-              readingMMXU_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.generationmodule.Generationmodule.internal_static_generationmodule_GenerationReading_descriptor;
@@ -173,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ConductingEquipmentTerminalReadingOrBuilder getConductingEquipmentTerminalReadingOrBuilder() {
-    return getConductingEquipmentTerminalReading();
+    return conductingEquipmentTerminalReading_ == null ? openfmb.commonmodule.ConductingEquipmentTerminalReading.getDefaultInstance() : conductingEquipmentTerminalReading_;
   }
 
   public static final int PHASEMMTN_FIELD_NUMBER = 2;
@@ -211,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.PhaseMMTNOrBuilder getPhaseMMTNOrBuilder() {
-    return getPhaseMMTN();
+    return phaseMMTN_ == null ? openfmb.commonmodule.PhaseMMTN.getDefaultInstance() : phaseMMTN_;
   }
 
   public static final int READINGMMTR_FIELD_NUMBER = 3;
@@ -249,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ReadingMMTROrBuilder getReadingMMTROrBuilder() {
-    return getReadingMMTR();
+    return readingMMTR_ == null ? openfmb.commonmodule.ReadingMMTR.getDefaultInstance() : readingMMTR_;
   }
 
   public static final int READINGMMXU_FIELD_NUMBER = 4;
@@ -287,7 +196,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ReadingMMXUOrBuilder getReadingMMXUOrBuilder() {
-    return getReadingMMXU();
+    return readingMMXU_ == null ? openfmb.commonmodule.ReadingMMXU.getDefaultInstance() : readingMMXU_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -316,7 +225,7 @@ private static final long serialVersionUID = 0L;
     if (readingMMXU_ != null) {
       output.writeMessage(4, getReadingMMXU());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -341,7 +250,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(4, getReadingMMXU());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -376,7 +285,7 @@ private static final long serialVersionUID = 0L;
       if (!getReadingMMXU()
           .equals(other.getReadingMMXU())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -403,7 +312,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + READINGMMXU_FIELD_NUMBER;
       hash = (53 * hash) + getReadingMMXU().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -524,44 +433,36 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.generationmodule.GenerationReading.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (conductingEquipmentTerminalReadingBuilder_ == null) {
-        conductingEquipmentTerminalReading_ = null;
-      } else {
-        conductingEquipmentTerminalReading_ = null;
+      bitField0_ = 0;
+      conductingEquipmentTerminalReading_ = null;
+      if (conductingEquipmentTerminalReadingBuilder_ != null) {
+        conductingEquipmentTerminalReadingBuilder_.dispose();
         conductingEquipmentTerminalReadingBuilder_ = null;
       }
-      if (phaseMMTNBuilder_ == null) {
-        phaseMMTN_ = null;
-      } else {
-        phaseMMTN_ = null;
+      phaseMMTN_ = null;
+      if (phaseMMTNBuilder_ != null) {
+        phaseMMTNBuilder_.dispose();
         phaseMMTNBuilder_ = null;
       }
-      if (readingMMTRBuilder_ == null) {
-        readingMMTR_ = null;
-      } else {
-        readingMMTR_ = null;
+      readingMMTR_ = null;
+      if (readingMMTRBuilder_ != null) {
+        readingMMTRBuilder_.dispose();
         readingMMTRBuilder_ = null;
       }
-      if (readingMMXUBuilder_ == null) {
-        readingMMXU_ = null;
-      } else {
-        readingMMXU_ = null;
+      readingMMXU_ = null;
+      if (readingMMXUBuilder_ != null) {
+        readingMMXUBuilder_.dispose();
         readingMMXUBuilder_ = null;
       }
       return this;
@@ -590,28 +491,33 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.generationmodule.GenerationReading buildPartial() {
       openfmb.generationmodule.GenerationReading result = new openfmb.generationmodule.GenerationReading(this);
-      if (conductingEquipmentTerminalReadingBuilder_ == null) {
-        result.conductingEquipmentTerminalReading_ = conductingEquipmentTerminalReading_;
-      } else {
-        result.conductingEquipmentTerminalReading_ = conductingEquipmentTerminalReadingBuilder_.build();
-      }
-      if (phaseMMTNBuilder_ == null) {
-        result.phaseMMTN_ = phaseMMTN_;
-      } else {
-        result.phaseMMTN_ = phaseMMTNBuilder_.build();
-      }
-      if (readingMMTRBuilder_ == null) {
-        result.readingMMTR_ = readingMMTR_;
-      } else {
-        result.readingMMTR_ = readingMMTRBuilder_.build();
-      }
-      if (readingMMXUBuilder_ == null) {
-        result.readingMMXU_ = readingMMXU_;
-      } else {
-        result.readingMMXU_ = readingMMXUBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.generationmodule.GenerationReading result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.conductingEquipmentTerminalReading_ = conductingEquipmentTerminalReadingBuilder_ == null
+            ? conductingEquipmentTerminalReading_
+            : conductingEquipmentTerminalReadingBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.phaseMMTN_ = phaseMMTNBuilder_ == null
+            ? phaseMMTN_
+            : phaseMMTNBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.readingMMTR_ = readingMMTRBuilder_ == null
+            ? readingMMTR_
+            : readingMMTRBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.readingMMXU_ = readingMMXUBuilder_ == null
+            ? readingMMXU_
+            : readingMMXUBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -670,7 +576,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasReadingMMXU()) {
         mergeReadingMMXU(other.getReadingMMXU());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -685,19 +591,61 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.generationmodule.GenerationReading parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getConductingEquipmentTerminalReadingFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getPhaseMMTNFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getReadingMMTRFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getReadingMMXUFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.generationmodule.GenerationReading) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -711,7 +659,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the conductingEquipmentTerminalReading field is set.
      */
     public boolean hasConductingEquipmentTerminalReading() {
-      return conductingEquipmentTerminalReadingBuilder_ != null || conductingEquipmentTerminalReading_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -741,11 +689,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         conductingEquipmentTerminalReading_ = value;
-        onChanged();
       } else {
         conductingEquipmentTerminalReadingBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -759,11 +707,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ConductingEquipmentTerminalReading.Builder builderForValue) {
       if (conductingEquipmentTerminalReadingBuilder_ == null) {
         conductingEquipmentTerminalReading_ = builderForValue.build();
-        onChanged();
       } else {
         conductingEquipmentTerminalReadingBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -775,17 +723,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeConductingEquipmentTerminalReading(openfmb.commonmodule.ConductingEquipmentTerminalReading value) {
       if (conductingEquipmentTerminalReadingBuilder_ == null) {
-        if (conductingEquipmentTerminalReading_ != null) {
-          conductingEquipmentTerminalReading_ =
-            openfmb.commonmodule.ConductingEquipmentTerminalReading.newBuilder(conductingEquipmentTerminalReading_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          conductingEquipmentTerminalReading_ != null &&
+          conductingEquipmentTerminalReading_ != openfmb.commonmodule.ConductingEquipmentTerminalReading.getDefaultInstance()) {
+          getConductingEquipmentTerminalReadingBuilder().mergeFrom(value);
         } else {
           conductingEquipmentTerminalReading_ = value;
         }
-        onChanged();
       } else {
         conductingEquipmentTerminalReadingBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -796,14 +745,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearConductingEquipmentTerminalReading() {
-      if (conductingEquipmentTerminalReadingBuilder_ == null) {
-        conductingEquipmentTerminalReading_ = null;
-        onChanged();
-      } else {
-        conductingEquipmentTerminalReading_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      conductingEquipmentTerminalReading_ = null;
+      if (conductingEquipmentTerminalReadingBuilder_ != null) {
+        conductingEquipmentTerminalReadingBuilder_.dispose();
         conductingEquipmentTerminalReadingBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -814,7 +762,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ConductingEquipmentTerminalReading conductingEquipmentTerminalReading = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.ConductingEquipmentTerminalReading.Builder getConductingEquipmentTerminalReadingBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getConductingEquipmentTerminalReadingFieldBuilder().getBuilder();
     }
@@ -866,7 +814,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the phaseMMTN field is set.
      */
     public boolean hasPhaseMMTN() {
-      return phaseMMTNBuilder_ != null || phaseMMTN_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -896,11 +844,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         phaseMMTN_ = value;
-        onChanged();
       } else {
         phaseMMTNBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -914,11 +862,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.PhaseMMTN.Builder builderForValue) {
       if (phaseMMTNBuilder_ == null) {
         phaseMMTN_ = builderForValue.build();
-        onChanged();
       } else {
         phaseMMTNBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -930,17 +878,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePhaseMMTN(openfmb.commonmodule.PhaseMMTN value) {
       if (phaseMMTNBuilder_ == null) {
-        if (phaseMMTN_ != null) {
-          phaseMMTN_ =
-            openfmb.commonmodule.PhaseMMTN.newBuilder(phaseMMTN_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          phaseMMTN_ != null &&
+          phaseMMTN_ != openfmb.commonmodule.PhaseMMTN.getDefaultInstance()) {
+          getPhaseMMTNBuilder().mergeFrom(value);
         } else {
           phaseMMTN_ = value;
         }
-        onChanged();
       } else {
         phaseMMTNBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -951,14 +900,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.PhaseMMTN phaseMMTN = 2;</code>
      */
     public Builder clearPhaseMMTN() {
-      if (phaseMMTNBuilder_ == null) {
-        phaseMMTN_ = null;
-        onChanged();
-      } else {
-        phaseMMTN_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      phaseMMTN_ = null;
+      if (phaseMMTNBuilder_ != null) {
+        phaseMMTNBuilder_.dispose();
         phaseMMTNBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -969,7 +917,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.PhaseMMTN phaseMMTN = 2;</code>
      */
     public openfmb.commonmodule.PhaseMMTN.Builder getPhaseMMTNBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getPhaseMMTNFieldBuilder().getBuilder();
     }
@@ -1021,7 +969,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the readingMMTR field is set.
      */
     public boolean hasReadingMMTR() {
-      return readingMMTRBuilder_ != null || readingMMTR_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1051,11 +999,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         readingMMTR_ = value;
-        onChanged();
       } else {
         readingMMTRBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1069,11 +1017,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ReadingMMTR.Builder builderForValue) {
       if (readingMMTRBuilder_ == null) {
         readingMMTR_ = builderForValue.build();
-        onChanged();
       } else {
         readingMMTRBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1085,17 +1033,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeReadingMMTR(openfmb.commonmodule.ReadingMMTR value) {
       if (readingMMTRBuilder_ == null) {
-        if (readingMMTR_ != null) {
-          readingMMTR_ =
-            openfmb.commonmodule.ReadingMMTR.newBuilder(readingMMTR_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          readingMMTR_ != null &&
+          readingMMTR_ != openfmb.commonmodule.ReadingMMTR.getDefaultInstance()) {
+          getReadingMMTRBuilder().mergeFrom(value);
         } else {
           readingMMTR_ = value;
         }
-        onChanged();
       } else {
         readingMMTRBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1106,14 +1055,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ReadingMMTR readingMMTR = 3;</code>
      */
     public Builder clearReadingMMTR() {
-      if (readingMMTRBuilder_ == null) {
-        readingMMTR_ = null;
-        onChanged();
-      } else {
-        readingMMTR_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      readingMMTR_ = null;
+      if (readingMMTRBuilder_ != null) {
+        readingMMTRBuilder_.dispose();
         readingMMTRBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1124,7 +1072,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ReadingMMTR readingMMTR = 3;</code>
      */
     public openfmb.commonmodule.ReadingMMTR.Builder getReadingMMTRBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getReadingMMTRFieldBuilder().getBuilder();
     }
@@ -1176,7 +1124,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the readingMMXU field is set.
      */
     public boolean hasReadingMMXU() {
-      return readingMMXUBuilder_ != null || readingMMXU_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1206,11 +1154,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         readingMMXU_ = value;
-        onChanged();
       } else {
         readingMMXUBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1224,11 +1172,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ReadingMMXU.Builder builderForValue) {
       if (readingMMXUBuilder_ == null) {
         readingMMXU_ = builderForValue.build();
-        onChanged();
       } else {
         readingMMXUBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1240,17 +1188,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeReadingMMXU(openfmb.commonmodule.ReadingMMXU value) {
       if (readingMMXUBuilder_ == null) {
-        if (readingMMXU_ != null) {
-          readingMMXU_ =
-            openfmb.commonmodule.ReadingMMXU.newBuilder(readingMMXU_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          readingMMXU_ != null &&
+          readingMMXU_ != openfmb.commonmodule.ReadingMMXU.getDefaultInstance()) {
+          getReadingMMXUBuilder().mergeFrom(value);
         } else {
           readingMMXU_ = value;
         }
-        onChanged();
       } else {
         readingMMXUBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1261,14 +1210,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ReadingMMXU readingMMXU = 4;</code>
      */
     public Builder clearReadingMMXU() {
-      if (readingMMXUBuilder_ == null) {
-        readingMMXU_ = null;
-        onChanged();
-      } else {
-        readingMMXU_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      readingMMXU_ = null;
+      if (readingMMXUBuilder_ != null) {
+        readingMMXUBuilder_.dispose();
         readingMMXUBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1279,7 +1227,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ReadingMMXU readingMMXU = 4;</code>
      */
     public openfmb.commonmodule.ReadingMMXU.Builder getReadingMMXUBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getReadingMMXUFieldBuilder().getBuilder();
     }
@@ -1351,7 +1299,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new GenerationReading(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

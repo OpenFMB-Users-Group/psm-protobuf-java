@@ -34,110 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private ESSCapabilityConfiguration(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.SourceCapabilityConfiguration.Builder subBuilder = null;
-            if (sourceCapabilityConfiguration_ != null) {
-              subBuilder = sourceCapabilityConfiguration_.toBuilder();
-            }
-            sourceCapabilityConfiguration_ = input.readMessage(openfmb.commonmodule.SourceCapabilityConfiguration.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(sourceCapabilityConfiguration_);
-              sourceCapabilityConfiguration_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (vAChaRteMax_ != null) {
-              subBuilder = vAChaRteMax_.toBuilder();
-            }
-            vAChaRteMax_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(vAChaRteMax_);
-              vAChaRteMax_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (vADisChaRteMax_ != null) {
-              subBuilder = vADisChaRteMax_.toBuilder();
-            }
-            vADisChaRteMax_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(vADisChaRteMax_);
-              vADisChaRteMax_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (wChaRteMax_ != null) {
-              subBuilder = wChaRteMax_.toBuilder();
-            }
-            wChaRteMax_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(wChaRteMax_);
-              wChaRteMax_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (wDisChaRteMax_ != null) {
-              subBuilder = wDisChaRteMax_.toBuilder();
-            }
-            wDisChaRteMax_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(wDisChaRteMax_);
-              wDisChaRteMax_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_ESSCapabilityConfiguration_descriptor;
@@ -186,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.SourceCapabilityConfigurationOrBuilder getSourceCapabilityConfigurationOrBuilder() {
-    return getSourceCapabilityConfiguration();
+    return sourceCapabilityConfiguration_ == null ? openfmb.commonmodule.SourceCapabilityConfiguration.getDefaultInstance() : sourceCapabilityConfiguration_;
   }
 
   public static final int VACHARTEMAX_FIELD_NUMBER = 2;
@@ -224,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getVAChaRteMaxOrBuilder() {
-    return getVAChaRteMax();
+    return vAChaRteMax_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : vAChaRteMax_;
   }
 
   public static final int VADISCHARTEMAX_FIELD_NUMBER = 3;
@@ -262,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getVADisChaRteMaxOrBuilder() {
-    return getVADisChaRteMax();
+    return vADisChaRteMax_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : vADisChaRteMax_;
   }
 
   public static final int WCHARTEMAX_FIELD_NUMBER = 4;
@@ -300,7 +196,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getWChaRteMaxOrBuilder() {
-    return getWChaRteMax();
+    return wChaRteMax_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : wChaRteMax_;
   }
 
   public static final int WDISCHARTEMAX_FIELD_NUMBER = 5;
@@ -338,7 +234,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getWDisChaRteMaxOrBuilder() {
-    return getWDisChaRteMax();
+    return wDisChaRteMax_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : wDisChaRteMax_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -370,7 +266,7 @@ private static final long serialVersionUID = 0L;
     if (wDisChaRteMax_ != null) {
       output.writeMessage(5, getWDisChaRteMax());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -399,7 +295,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(5, getWDisChaRteMax());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -439,7 +335,7 @@ private static final long serialVersionUID = 0L;
       if (!getWDisChaRteMax()
           .equals(other.getWDisChaRteMax())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -470,7 +366,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + WDISCHARTEMAX_FIELD_NUMBER;
       hash = (53 * hash) + getWDisChaRteMax().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -591,50 +487,41 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.ESSCapabilityConfiguration.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (sourceCapabilityConfigurationBuilder_ == null) {
-        sourceCapabilityConfiguration_ = null;
-      } else {
-        sourceCapabilityConfiguration_ = null;
+      bitField0_ = 0;
+      sourceCapabilityConfiguration_ = null;
+      if (sourceCapabilityConfigurationBuilder_ != null) {
+        sourceCapabilityConfigurationBuilder_.dispose();
         sourceCapabilityConfigurationBuilder_ = null;
       }
-      if (vAChaRteMaxBuilder_ == null) {
-        vAChaRteMax_ = null;
-      } else {
-        vAChaRteMax_ = null;
+      vAChaRteMax_ = null;
+      if (vAChaRteMaxBuilder_ != null) {
+        vAChaRteMaxBuilder_.dispose();
         vAChaRteMaxBuilder_ = null;
       }
-      if (vADisChaRteMaxBuilder_ == null) {
-        vADisChaRteMax_ = null;
-      } else {
-        vADisChaRteMax_ = null;
+      vADisChaRteMax_ = null;
+      if (vADisChaRteMaxBuilder_ != null) {
+        vADisChaRteMaxBuilder_.dispose();
         vADisChaRteMaxBuilder_ = null;
       }
-      if (wChaRteMaxBuilder_ == null) {
-        wChaRteMax_ = null;
-      } else {
-        wChaRteMax_ = null;
+      wChaRteMax_ = null;
+      if (wChaRteMaxBuilder_ != null) {
+        wChaRteMaxBuilder_.dispose();
         wChaRteMaxBuilder_ = null;
       }
-      if (wDisChaRteMaxBuilder_ == null) {
-        wDisChaRteMax_ = null;
-      } else {
-        wDisChaRteMax_ = null;
+      wDisChaRteMax_ = null;
+      if (wDisChaRteMaxBuilder_ != null) {
+        wDisChaRteMaxBuilder_.dispose();
         wDisChaRteMaxBuilder_ = null;
       }
       return this;
@@ -663,33 +550,38 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.ESSCapabilityConfiguration buildPartial() {
       openfmb.essmodule.ESSCapabilityConfiguration result = new openfmb.essmodule.ESSCapabilityConfiguration(this);
-      if (sourceCapabilityConfigurationBuilder_ == null) {
-        result.sourceCapabilityConfiguration_ = sourceCapabilityConfiguration_;
-      } else {
-        result.sourceCapabilityConfiguration_ = sourceCapabilityConfigurationBuilder_.build();
-      }
-      if (vAChaRteMaxBuilder_ == null) {
-        result.vAChaRteMax_ = vAChaRteMax_;
-      } else {
-        result.vAChaRteMax_ = vAChaRteMaxBuilder_.build();
-      }
-      if (vADisChaRteMaxBuilder_ == null) {
-        result.vADisChaRteMax_ = vADisChaRteMax_;
-      } else {
-        result.vADisChaRteMax_ = vADisChaRteMaxBuilder_.build();
-      }
-      if (wChaRteMaxBuilder_ == null) {
-        result.wChaRteMax_ = wChaRteMax_;
-      } else {
-        result.wChaRteMax_ = wChaRteMaxBuilder_.build();
-      }
-      if (wDisChaRteMaxBuilder_ == null) {
-        result.wDisChaRteMax_ = wDisChaRteMax_;
-      } else {
-        result.wDisChaRteMax_ = wDisChaRteMaxBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.essmodule.ESSCapabilityConfiguration result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.sourceCapabilityConfiguration_ = sourceCapabilityConfigurationBuilder_ == null
+            ? sourceCapabilityConfiguration_
+            : sourceCapabilityConfigurationBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.vAChaRteMax_ = vAChaRteMaxBuilder_ == null
+            ? vAChaRteMax_
+            : vAChaRteMaxBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.vADisChaRteMax_ = vADisChaRteMaxBuilder_ == null
+            ? vADisChaRteMax_
+            : vADisChaRteMaxBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.wChaRteMax_ = wChaRteMaxBuilder_ == null
+            ? wChaRteMax_
+            : wChaRteMaxBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.wDisChaRteMax_ = wDisChaRteMaxBuilder_ == null
+            ? wDisChaRteMax_
+            : wDisChaRteMaxBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -751,7 +643,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasWDisChaRteMax()) {
         mergeWDisChaRteMax(other.getWDisChaRteMax());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -766,19 +658,68 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.ESSCapabilityConfiguration parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getSourceCapabilityConfigurationFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getVAChaRteMaxFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getVADisChaRteMaxFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getWChaRteMaxFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              input.readMessage(
+                  getWDisChaRteMaxFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.ESSCapabilityConfiguration) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.SourceCapabilityConfiguration sourceCapabilityConfiguration_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -792,7 +733,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the sourceCapabilityConfiguration field is set.
      */
     public boolean hasSourceCapabilityConfiguration() {
-      return sourceCapabilityConfigurationBuilder_ != null || sourceCapabilityConfiguration_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -822,11 +763,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         sourceCapabilityConfiguration_ = value;
-        onChanged();
       } else {
         sourceCapabilityConfigurationBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -840,11 +781,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.SourceCapabilityConfiguration.Builder builderForValue) {
       if (sourceCapabilityConfigurationBuilder_ == null) {
         sourceCapabilityConfiguration_ = builderForValue.build();
-        onChanged();
       } else {
         sourceCapabilityConfigurationBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -856,17 +797,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSourceCapabilityConfiguration(openfmb.commonmodule.SourceCapabilityConfiguration value) {
       if (sourceCapabilityConfigurationBuilder_ == null) {
-        if (sourceCapabilityConfiguration_ != null) {
-          sourceCapabilityConfiguration_ =
-            openfmb.commonmodule.SourceCapabilityConfiguration.newBuilder(sourceCapabilityConfiguration_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          sourceCapabilityConfiguration_ != null &&
+          sourceCapabilityConfiguration_ != openfmb.commonmodule.SourceCapabilityConfiguration.getDefaultInstance()) {
+          getSourceCapabilityConfigurationBuilder().mergeFrom(value);
         } else {
           sourceCapabilityConfiguration_ = value;
         }
-        onChanged();
       } else {
         sourceCapabilityConfigurationBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -877,14 +819,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.SourceCapabilityConfiguration sourceCapabilityConfiguration = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearSourceCapabilityConfiguration() {
-      if (sourceCapabilityConfigurationBuilder_ == null) {
-        sourceCapabilityConfiguration_ = null;
-        onChanged();
-      } else {
-        sourceCapabilityConfiguration_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      sourceCapabilityConfiguration_ = null;
+      if (sourceCapabilityConfigurationBuilder_ != null) {
+        sourceCapabilityConfigurationBuilder_.dispose();
         sourceCapabilityConfigurationBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -895,7 +836,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.SourceCapabilityConfiguration sourceCapabilityConfiguration = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.SourceCapabilityConfiguration.Builder getSourceCapabilityConfigurationBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getSourceCapabilityConfigurationFieldBuilder().getBuilder();
     }
@@ -947,7 +888,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the vAChaRteMax field is set.
      */
     public boolean hasVAChaRteMax() {
-      return vAChaRteMaxBuilder_ != null || vAChaRteMax_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -977,11 +918,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         vAChaRteMax_ = value;
-        onChanged();
       } else {
         vAChaRteMaxBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -995,11 +936,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (vAChaRteMaxBuilder_ == null) {
         vAChaRteMax_ = builderForValue.build();
-        onChanged();
       } else {
         vAChaRteMaxBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1011,17 +952,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVAChaRteMax(openfmb.commonmodule.ASG value) {
       if (vAChaRteMaxBuilder_ == null) {
-        if (vAChaRteMax_ != null) {
-          vAChaRteMax_ =
-            openfmb.commonmodule.ASG.newBuilder(vAChaRteMax_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          vAChaRteMax_ != null &&
+          vAChaRteMax_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getVAChaRteMaxBuilder().mergeFrom(value);
         } else {
           vAChaRteMax_ = value;
         }
-        onChanged();
       } else {
         vAChaRteMaxBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1032,14 +974,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VAChaRteMax = 2;</code>
      */
     public Builder clearVAChaRteMax() {
-      if (vAChaRteMaxBuilder_ == null) {
-        vAChaRteMax_ = null;
-        onChanged();
-      } else {
-        vAChaRteMax_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      vAChaRteMax_ = null;
+      if (vAChaRteMaxBuilder_ != null) {
+        vAChaRteMaxBuilder_.dispose();
         vAChaRteMaxBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1050,7 +991,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VAChaRteMax = 2;</code>
      */
     public openfmb.commonmodule.ASG.Builder getVAChaRteMaxBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getVAChaRteMaxFieldBuilder().getBuilder();
     }
@@ -1102,7 +1043,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the vADisChaRteMax field is set.
      */
     public boolean hasVADisChaRteMax() {
-      return vADisChaRteMaxBuilder_ != null || vADisChaRteMax_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1132,11 +1073,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         vADisChaRteMax_ = value;
-        onChanged();
       } else {
         vADisChaRteMaxBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1150,11 +1091,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (vADisChaRteMaxBuilder_ == null) {
         vADisChaRteMax_ = builderForValue.build();
-        onChanged();
       } else {
         vADisChaRteMaxBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1166,17 +1107,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVADisChaRteMax(openfmb.commonmodule.ASG value) {
       if (vADisChaRteMaxBuilder_ == null) {
-        if (vADisChaRteMax_ != null) {
-          vADisChaRteMax_ =
-            openfmb.commonmodule.ASG.newBuilder(vADisChaRteMax_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          vADisChaRteMax_ != null &&
+          vADisChaRteMax_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getVADisChaRteMaxBuilder().mergeFrom(value);
         } else {
           vADisChaRteMax_ = value;
         }
-        onChanged();
       } else {
         vADisChaRteMaxBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1187,14 +1129,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VADisChaRteMax = 3;</code>
      */
     public Builder clearVADisChaRteMax() {
-      if (vADisChaRteMaxBuilder_ == null) {
-        vADisChaRteMax_ = null;
-        onChanged();
-      } else {
-        vADisChaRteMax_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      vADisChaRteMax_ = null;
+      if (vADisChaRteMaxBuilder_ != null) {
+        vADisChaRteMaxBuilder_.dispose();
         vADisChaRteMaxBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1205,7 +1146,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VADisChaRteMax = 3;</code>
      */
     public openfmb.commonmodule.ASG.Builder getVADisChaRteMaxBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getVADisChaRteMaxFieldBuilder().getBuilder();
     }
@@ -1257,7 +1198,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the wChaRteMax field is set.
      */
     public boolean hasWChaRteMax() {
-      return wChaRteMaxBuilder_ != null || wChaRteMax_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1287,11 +1228,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         wChaRteMax_ = value;
-        onChanged();
       } else {
         wChaRteMaxBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1305,11 +1246,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (wChaRteMaxBuilder_ == null) {
         wChaRteMax_ = builderForValue.build();
-        onChanged();
       } else {
         wChaRteMaxBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1321,17 +1262,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeWChaRteMax(openfmb.commonmodule.ASG value) {
       if (wChaRteMaxBuilder_ == null) {
-        if (wChaRteMax_ != null) {
-          wChaRteMax_ =
-            openfmb.commonmodule.ASG.newBuilder(wChaRteMax_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          wChaRteMax_ != null &&
+          wChaRteMax_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getWChaRteMaxBuilder().mergeFrom(value);
         } else {
           wChaRteMax_ = value;
         }
-        onChanged();
       } else {
         wChaRteMaxBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1342,14 +1284,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WChaRteMax = 4;</code>
      */
     public Builder clearWChaRteMax() {
-      if (wChaRteMaxBuilder_ == null) {
-        wChaRteMax_ = null;
-        onChanged();
-      } else {
-        wChaRteMax_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      wChaRteMax_ = null;
+      if (wChaRteMaxBuilder_ != null) {
+        wChaRteMaxBuilder_.dispose();
         wChaRteMaxBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1360,7 +1301,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WChaRteMax = 4;</code>
      */
     public openfmb.commonmodule.ASG.Builder getWChaRteMaxBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getWChaRteMaxFieldBuilder().getBuilder();
     }
@@ -1412,7 +1353,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the wDisChaRteMax field is set.
      */
     public boolean hasWDisChaRteMax() {
-      return wDisChaRteMaxBuilder_ != null || wDisChaRteMax_ != null;
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -1442,11 +1383,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         wDisChaRteMax_ = value;
-        onChanged();
       } else {
         wDisChaRteMaxBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1460,11 +1401,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (wDisChaRteMaxBuilder_ == null) {
         wDisChaRteMax_ = builderForValue.build();
-        onChanged();
       } else {
         wDisChaRteMaxBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1476,17 +1417,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeWDisChaRteMax(openfmb.commonmodule.ASG value) {
       if (wDisChaRteMaxBuilder_ == null) {
-        if (wDisChaRteMax_ != null) {
-          wDisChaRteMax_ =
-            openfmb.commonmodule.ASG.newBuilder(wDisChaRteMax_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000010) != 0) &&
+          wDisChaRteMax_ != null &&
+          wDisChaRteMax_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getWDisChaRteMaxBuilder().mergeFrom(value);
         } else {
           wDisChaRteMax_ = value;
         }
-        onChanged();
       } else {
         wDisChaRteMaxBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1497,14 +1439,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WDisChaRteMax = 5;</code>
      */
     public Builder clearWDisChaRteMax() {
-      if (wDisChaRteMaxBuilder_ == null) {
-        wDisChaRteMax_ = null;
-        onChanged();
-      } else {
-        wDisChaRteMax_ = null;
+      bitField0_ = (bitField0_ & ~0x00000010);
+      wDisChaRteMax_ = null;
+      if (wDisChaRteMaxBuilder_ != null) {
+        wDisChaRteMaxBuilder_.dispose();
         wDisChaRteMaxBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1515,7 +1456,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WDisChaRteMax = 5;</code>
      */
     public openfmb.commonmodule.ASG.Builder getWDisChaRteMaxBuilder() {
-      
+      bitField0_ |= 0x00000010;
       onChanged();
       return getWDisChaRteMaxFieldBuilder().getBuilder();
     }
@@ -1587,7 +1528,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new ESSCapabilityConfiguration(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

@@ -35,84 +35,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private CapBankControlProfile(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ControlMessageInfo.Builder subBuilder = null;
-            if (controlMessageInfo_ != null) {
-              subBuilder = controlMessageInfo_.toBuilder();
-            }
-            controlMessageInfo_ = input.readMessage(openfmb.commonmodule.ControlMessageInfo.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(controlMessageInfo_);
-              controlMessageInfo_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.capbankmodule.CapBankControl.Builder subBuilder = null;
-            if (capBankControl_ != null) {
-              subBuilder = capBankControl_.toBuilder();
-            }
-            capBankControl_ = input.readMessage(openfmb.capbankmodule.CapBankControl.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(capBankControl_);
-              capBankControl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.capbankmodule.CapBankSystem.Builder subBuilder = null;
-            if (capBankSystem_ != null) {
-              subBuilder = capBankSystem_.toBuilder();
-            }
-            capBankSystem_ = input.readMessage(openfmb.capbankmodule.CapBankSystem.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(capBankSystem_);
-              capBankSystem_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.capbankmodule.Capbankmodule.internal_static_capbankmodule_CapBankControlProfile_descriptor;
@@ -161,7 +83,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlMessageInfoOrBuilder getControlMessageInfoOrBuilder() {
-    return getControlMessageInfo();
+    return controlMessageInfo_ == null ? openfmb.commonmodule.ControlMessageInfo.getDefaultInstance() : controlMessageInfo_;
   }
 
   public static final int CAPBANKCONTROL_FIELD_NUMBER = 2;
@@ -199,7 +121,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.capbankmodule.CapBankControlOrBuilder getCapBankControlOrBuilder() {
-    return getCapBankControl();
+    return capBankControl_ == null ? openfmb.capbankmodule.CapBankControl.getDefaultInstance() : capBankControl_;
   }
 
   public static final int CAPBANKSYSTEM_FIELD_NUMBER = 3;
@@ -237,7 +159,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.capbankmodule.CapBankSystemOrBuilder getCapBankSystemOrBuilder() {
-    return getCapBankSystem();
+    return capBankSystem_ == null ? openfmb.capbankmodule.CapBankSystem.getDefaultInstance() : capBankSystem_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -263,7 +185,7 @@ private static final long serialVersionUID = 0L;
     if (capBankSystem_ != null) {
       output.writeMessage(3, getCapBankSystem());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -284,7 +206,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getCapBankSystem());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -314,7 +236,7 @@ private static final long serialVersionUID = 0L;
       if (!getCapBankSystem()
           .equals(other.getCapBankSystem())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -337,7 +259,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + CAPBANKSYSTEM_FIELD_NUMBER;
       hash = (53 * hash) + getCapBankSystem().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -459,38 +381,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.capbankmodule.CapBankControlProfile.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (controlMessageInfoBuilder_ == null) {
-        controlMessageInfo_ = null;
-      } else {
-        controlMessageInfo_ = null;
+      bitField0_ = 0;
+      controlMessageInfo_ = null;
+      if (controlMessageInfoBuilder_ != null) {
+        controlMessageInfoBuilder_.dispose();
         controlMessageInfoBuilder_ = null;
       }
-      if (capBankControlBuilder_ == null) {
-        capBankControl_ = null;
-      } else {
-        capBankControl_ = null;
+      capBankControl_ = null;
+      if (capBankControlBuilder_ != null) {
+        capBankControlBuilder_.dispose();
         capBankControlBuilder_ = null;
       }
-      if (capBankSystemBuilder_ == null) {
-        capBankSystem_ = null;
-      } else {
-        capBankSystem_ = null;
+      capBankSystem_ = null;
+      if (capBankSystemBuilder_ != null) {
+        capBankSystemBuilder_.dispose();
         capBankSystemBuilder_ = null;
       }
       return this;
@@ -519,23 +434,28 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.capbankmodule.CapBankControlProfile buildPartial() {
       openfmb.capbankmodule.CapBankControlProfile result = new openfmb.capbankmodule.CapBankControlProfile(this);
-      if (controlMessageInfoBuilder_ == null) {
-        result.controlMessageInfo_ = controlMessageInfo_;
-      } else {
-        result.controlMessageInfo_ = controlMessageInfoBuilder_.build();
-      }
-      if (capBankControlBuilder_ == null) {
-        result.capBankControl_ = capBankControl_;
-      } else {
-        result.capBankControl_ = capBankControlBuilder_.build();
-      }
-      if (capBankSystemBuilder_ == null) {
-        result.capBankSystem_ = capBankSystem_;
-      } else {
-        result.capBankSystem_ = capBankSystemBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.capbankmodule.CapBankControlProfile result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.controlMessageInfo_ = controlMessageInfoBuilder_ == null
+            ? controlMessageInfo_
+            : controlMessageInfoBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.capBankControl_ = capBankControlBuilder_ == null
+            ? capBankControl_
+            : capBankControlBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.capBankSystem_ = capBankSystemBuilder_ == null
+            ? capBankSystem_
+            : capBankSystemBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -591,7 +511,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasCapBankSystem()) {
         mergeCapBankSystem(other.getCapBankSystem());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -606,19 +526,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.capbankmodule.CapBankControlProfile parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getControlMessageInfoFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getCapBankControlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getCapBankSystemFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.capbankmodule.CapBankControlProfile) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ControlMessageInfo controlMessageInfo_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -632,7 +587,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the controlMessageInfo field is set.
      */
     public boolean hasControlMessageInfo() {
-      return controlMessageInfoBuilder_ != null || controlMessageInfo_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -662,11 +617,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         controlMessageInfo_ = value;
-        onChanged();
       } else {
         controlMessageInfoBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -680,11 +635,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlMessageInfo.Builder builderForValue) {
       if (controlMessageInfoBuilder_ == null) {
         controlMessageInfo_ = builderForValue.build();
-        onChanged();
       } else {
         controlMessageInfoBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -696,17 +651,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeControlMessageInfo(openfmb.commonmodule.ControlMessageInfo value) {
       if (controlMessageInfoBuilder_ == null) {
-        if (controlMessageInfo_ != null) {
-          controlMessageInfo_ =
-            openfmb.commonmodule.ControlMessageInfo.newBuilder(controlMessageInfo_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          controlMessageInfo_ != null &&
+          controlMessageInfo_ != openfmb.commonmodule.ControlMessageInfo.getDefaultInstance()) {
+          getControlMessageInfoBuilder().mergeFrom(value);
         } else {
           controlMessageInfo_ = value;
         }
-        onChanged();
       } else {
         controlMessageInfoBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -717,14 +673,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearControlMessageInfo() {
-      if (controlMessageInfoBuilder_ == null) {
-        controlMessageInfo_ = null;
-        onChanged();
-      } else {
-        controlMessageInfo_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      controlMessageInfo_ = null;
+      if (controlMessageInfoBuilder_ != null) {
+        controlMessageInfoBuilder_.dispose();
         controlMessageInfoBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -735,7 +690,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlMessageInfo controlMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.ControlMessageInfo.Builder getControlMessageInfoBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getControlMessageInfoFieldBuilder().getBuilder();
     }
@@ -787,7 +742,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the capBankControl field is set.
      */
     public boolean hasCapBankControl() {
-      return capBankControlBuilder_ != null || capBankControl_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -817,11 +772,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         capBankControl_ = value;
-        onChanged();
       } else {
         capBankControlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -835,11 +790,11 @@ private static final long serialVersionUID = 0L;
         openfmb.capbankmodule.CapBankControl.Builder builderForValue) {
       if (capBankControlBuilder_ == null) {
         capBankControl_ = builderForValue.build();
-        onChanged();
       } else {
         capBankControlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -851,17 +806,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeCapBankControl(openfmb.capbankmodule.CapBankControl value) {
       if (capBankControlBuilder_ == null) {
-        if (capBankControl_ != null) {
-          capBankControl_ =
-            openfmb.capbankmodule.CapBankControl.newBuilder(capBankControl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          capBankControl_ != null &&
+          capBankControl_ != openfmb.capbankmodule.CapBankControl.getDefaultInstance()) {
+          getCapBankControlBuilder().mergeFrom(value);
         } else {
           capBankControl_ = value;
         }
-        onChanged();
       } else {
         capBankControlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -872,14 +828,13 @@ private static final long serialVersionUID = 0L;
      * <code>.capbankmodule.CapBankControl capBankControl = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearCapBankControl() {
-      if (capBankControlBuilder_ == null) {
-        capBankControl_ = null;
-        onChanged();
-      } else {
-        capBankControl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      capBankControl_ = null;
+      if (capBankControlBuilder_ != null) {
+        capBankControlBuilder_.dispose();
         capBankControlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -890,7 +845,7 @@ private static final long serialVersionUID = 0L;
      * <code>.capbankmodule.CapBankControl capBankControl = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.capbankmodule.CapBankControl.Builder getCapBankControlBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getCapBankControlFieldBuilder().getBuilder();
     }
@@ -942,7 +897,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the capBankSystem field is set.
      */
     public boolean hasCapBankSystem() {
-      return capBankSystemBuilder_ != null || capBankSystem_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -972,11 +927,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         capBankSystem_ = value;
-        onChanged();
       } else {
         capBankSystemBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -990,11 +945,11 @@ private static final long serialVersionUID = 0L;
         openfmb.capbankmodule.CapBankSystem.Builder builderForValue) {
       if (capBankSystemBuilder_ == null) {
         capBankSystem_ = builderForValue.build();
-        onChanged();
       } else {
         capBankSystemBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1006,17 +961,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeCapBankSystem(openfmb.capbankmodule.CapBankSystem value) {
       if (capBankSystemBuilder_ == null) {
-        if (capBankSystem_ != null) {
-          capBankSystem_ =
-            openfmb.capbankmodule.CapBankSystem.newBuilder(capBankSystem_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          capBankSystem_ != null &&
+          capBankSystem_ != openfmb.capbankmodule.CapBankSystem.getDefaultInstance()) {
+          getCapBankSystemBuilder().mergeFrom(value);
         } else {
           capBankSystem_ = value;
         }
-        onChanged();
       } else {
         capBankSystemBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1027,14 +983,13 @@ private static final long serialVersionUID = 0L;
      * <code>.capbankmodule.CapBankSystem capBankSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearCapBankSystem() {
-      if (capBankSystemBuilder_ == null) {
-        capBankSystem_ = null;
-        onChanged();
-      } else {
-        capBankSystem_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      capBankSystem_ = null;
+      if (capBankSystemBuilder_ != null) {
+        capBankSystemBuilder_.dispose();
         capBankSystemBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1045,7 +1000,7 @@ private static final long serialVersionUID = 0L;
      * <code>.capbankmodule.CapBankSystem capBankSystem = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.capbankmodule.CapBankSystem.Builder getCapBankSystemBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getCapBankSystemFieldBuilder().getBuilder();
     }
@@ -1117,7 +1072,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new CapBankControlProfile(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

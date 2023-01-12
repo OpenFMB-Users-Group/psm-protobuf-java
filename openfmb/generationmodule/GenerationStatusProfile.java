@@ -34,84 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private GenerationStatusProfile(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.StatusMessageInfo.Builder subBuilder = null;
-            if (statusMessageInfo_ != null) {
-              subBuilder = statusMessageInfo_.toBuilder();
-            }
-            statusMessageInfo_ = input.readMessage(openfmb.commonmodule.StatusMessageInfo.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(statusMessageInfo_);
-              statusMessageInfo_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.generationmodule.GeneratingUnit.Builder subBuilder = null;
-            if (generatingUnit_ != null) {
-              subBuilder = generatingUnit_.toBuilder();
-            }
-            generatingUnit_ = input.readMessage(openfmb.generationmodule.GeneratingUnit.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(generatingUnit_);
-              generatingUnit_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.generationmodule.GenerationStatus.Builder subBuilder = null;
-            if (generationStatus_ != null) {
-              subBuilder = generationStatus_.toBuilder();
-            }
-            generationStatus_ = input.readMessage(openfmb.generationmodule.GenerationStatus.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(generationStatus_);
-              generationStatus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.generationmodule.Generationmodule.internal_static_generationmodule_GenerationStatusProfile_descriptor;
@@ -160,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.StatusMessageInfoOrBuilder getStatusMessageInfoOrBuilder() {
-    return getStatusMessageInfo();
+    return statusMessageInfo_ == null ? openfmb.commonmodule.StatusMessageInfo.getDefaultInstance() : statusMessageInfo_;
   }
 
   public static final int GENERATINGUNIT_FIELD_NUMBER = 2;
@@ -198,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.generationmodule.GeneratingUnitOrBuilder getGeneratingUnitOrBuilder() {
-    return getGeneratingUnit();
+    return generatingUnit_ == null ? openfmb.generationmodule.GeneratingUnit.getDefaultInstance() : generatingUnit_;
   }
 
   public static final int GENERATIONSTATUS_FIELD_NUMBER = 3;
@@ -236,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.generationmodule.GenerationStatusOrBuilder getGenerationStatusOrBuilder() {
-    return getGenerationStatus();
+    return generationStatus_ == null ? openfmb.generationmodule.GenerationStatus.getDefaultInstance() : generationStatus_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -262,7 +184,7 @@ private static final long serialVersionUID = 0L;
     if (generationStatus_ != null) {
       output.writeMessage(3, getGenerationStatus());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -283,7 +205,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getGenerationStatus());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -313,7 +235,7 @@ private static final long serialVersionUID = 0L;
       if (!getGenerationStatus()
           .equals(other.getGenerationStatus())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -336,7 +258,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + GENERATIONSTATUS_FIELD_NUMBER;
       hash = (53 * hash) + getGenerationStatus().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -457,38 +379,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.generationmodule.GenerationStatusProfile.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (statusMessageInfoBuilder_ == null) {
-        statusMessageInfo_ = null;
-      } else {
-        statusMessageInfo_ = null;
+      bitField0_ = 0;
+      statusMessageInfo_ = null;
+      if (statusMessageInfoBuilder_ != null) {
+        statusMessageInfoBuilder_.dispose();
         statusMessageInfoBuilder_ = null;
       }
-      if (generatingUnitBuilder_ == null) {
-        generatingUnit_ = null;
-      } else {
-        generatingUnit_ = null;
+      generatingUnit_ = null;
+      if (generatingUnitBuilder_ != null) {
+        generatingUnitBuilder_.dispose();
         generatingUnitBuilder_ = null;
       }
-      if (generationStatusBuilder_ == null) {
-        generationStatus_ = null;
-      } else {
-        generationStatus_ = null;
+      generationStatus_ = null;
+      if (generationStatusBuilder_ != null) {
+        generationStatusBuilder_.dispose();
         generationStatusBuilder_ = null;
       }
       return this;
@@ -517,23 +432,28 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.generationmodule.GenerationStatusProfile buildPartial() {
       openfmb.generationmodule.GenerationStatusProfile result = new openfmb.generationmodule.GenerationStatusProfile(this);
-      if (statusMessageInfoBuilder_ == null) {
-        result.statusMessageInfo_ = statusMessageInfo_;
-      } else {
-        result.statusMessageInfo_ = statusMessageInfoBuilder_.build();
-      }
-      if (generatingUnitBuilder_ == null) {
-        result.generatingUnit_ = generatingUnit_;
-      } else {
-        result.generatingUnit_ = generatingUnitBuilder_.build();
-      }
-      if (generationStatusBuilder_ == null) {
-        result.generationStatus_ = generationStatus_;
-      } else {
-        result.generationStatus_ = generationStatusBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.generationmodule.GenerationStatusProfile result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.statusMessageInfo_ = statusMessageInfoBuilder_ == null
+            ? statusMessageInfo_
+            : statusMessageInfoBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.generatingUnit_ = generatingUnitBuilder_ == null
+            ? generatingUnit_
+            : generatingUnitBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.generationStatus_ = generationStatusBuilder_ == null
+            ? generationStatus_
+            : generationStatusBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -589,7 +509,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasGenerationStatus()) {
         mergeGenerationStatus(other.getGenerationStatus());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -604,19 +524,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.generationmodule.GenerationStatusProfile parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getStatusMessageInfoFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getGeneratingUnitFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getGenerationStatusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.generationmodule.GenerationStatusProfile) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.StatusMessageInfo statusMessageInfo_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -630,7 +585,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the statusMessageInfo field is set.
      */
     public boolean hasStatusMessageInfo() {
-      return statusMessageInfoBuilder_ != null || statusMessageInfo_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -660,11 +615,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         statusMessageInfo_ = value;
-        onChanged();
       } else {
         statusMessageInfoBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -678,11 +633,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.StatusMessageInfo.Builder builderForValue) {
       if (statusMessageInfoBuilder_ == null) {
         statusMessageInfo_ = builderForValue.build();
-        onChanged();
       } else {
         statusMessageInfoBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -694,17 +649,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeStatusMessageInfo(openfmb.commonmodule.StatusMessageInfo value) {
       if (statusMessageInfoBuilder_ == null) {
-        if (statusMessageInfo_ != null) {
-          statusMessageInfo_ =
-            openfmb.commonmodule.StatusMessageInfo.newBuilder(statusMessageInfo_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          statusMessageInfo_ != null &&
+          statusMessageInfo_ != openfmb.commonmodule.StatusMessageInfo.getDefaultInstance()) {
+          getStatusMessageInfoBuilder().mergeFrom(value);
         } else {
           statusMessageInfo_ = value;
         }
-        onChanged();
       } else {
         statusMessageInfoBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -715,14 +671,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearStatusMessageInfo() {
-      if (statusMessageInfoBuilder_ == null) {
-        statusMessageInfo_ = null;
-        onChanged();
-      } else {
-        statusMessageInfo_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      statusMessageInfo_ = null;
+      if (statusMessageInfoBuilder_ != null) {
+        statusMessageInfoBuilder_.dispose();
         statusMessageInfoBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -733,7 +688,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.StatusMessageInfo.Builder getStatusMessageInfoBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getStatusMessageInfoFieldBuilder().getBuilder();
     }
@@ -785,7 +740,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the generatingUnit field is set.
      */
     public boolean hasGeneratingUnit() {
-      return generatingUnitBuilder_ != null || generatingUnit_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -815,11 +770,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         generatingUnit_ = value;
-        onChanged();
       } else {
         generatingUnitBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -833,11 +788,11 @@ private static final long serialVersionUID = 0L;
         openfmb.generationmodule.GeneratingUnit.Builder builderForValue) {
       if (generatingUnitBuilder_ == null) {
         generatingUnit_ = builderForValue.build();
-        onChanged();
       } else {
         generatingUnitBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -849,17 +804,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeGeneratingUnit(openfmb.generationmodule.GeneratingUnit value) {
       if (generatingUnitBuilder_ == null) {
-        if (generatingUnit_ != null) {
-          generatingUnit_ =
-            openfmb.generationmodule.GeneratingUnit.newBuilder(generatingUnit_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          generatingUnit_ != null &&
+          generatingUnit_ != openfmb.generationmodule.GeneratingUnit.getDefaultInstance()) {
+          getGeneratingUnitBuilder().mergeFrom(value);
         } else {
           generatingUnit_ = value;
         }
-        onChanged();
       } else {
         generatingUnitBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -870,14 +826,13 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearGeneratingUnit() {
-      if (generatingUnitBuilder_ == null) {
-        generatingUnit_ = null;
-        onChanged();
-      } else {
-        generatingUnit_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      generatingUnit_ = null;
+      if (generatingUnitBuilder_ != null) {
+        generatingUnitBuilder_.dispose();
         generatingUnitBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -888,7 +843,7 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.GeneratingUnit generatingUnit = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.generationmodule.GeneratingUnit.Builder getGeneratingUnitBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getGeneratingUnitFieldBuilder().getBuilder();
     }
@@ -940,7 +895,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the generationStatus field is set.
      */
     public boolean hasGenerationStatus() {
-      return generationStatusBuilder_ != null || generationStatus_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -970,11 +925,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         generationStatus_ = value;
-        onChanged();
       } else {
         generationStatusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -988,11 +943,11 @@ private static final long serialVersionUID = 0L;
         openfmb.generationmodule.GenerationStatus.Builder builderForValue) {
       if (generationStatusBuilder_ == null) {
         generationStatus_ = builderForValue.build();
-        onChanged();
       } else {
         generationStatusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1004,17 +959,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeGenerationStatus(openfmb.generationmodule.GenerationStatus value) {
       if (generationStatusBuilder_ == null) {
-        if (generationStatus_ != null) {
-          generationStatus_ =
-            openfmb.generationmodule.GenerationStatus.newBuilder(generationStatus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          generationStatus_ != null &&
+          generationStatus_ != openfmb.generationmodule.GenerationStatus.getDefaultInstance()) {
+          getGenerationStatusBuilder().mergeFrom(value);
         } else {
           generationStatus_ = value;
         }
-        onChanged();
       } else {
         generationStatusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1025,14 +981,13 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.GenerationStatus generationStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearGenerationStatus() {
-      if (generationStatusBuilder_ == null) {
-        generationStatus_ = null;
-        onChanged();
-      } else {
-        generationStatus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      generationStatus_ = null;
+      if (generationStatusBuilder_ != null) {
+        generationStatusBuilder_.dispose();
         generationStatusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1043,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.GenerationStatus generationStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.generationmodule.GenerationStatus.Builder getGenerationStatusBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getGenerationStatusFieldBuilder().getBuilder();
     }
@@ -1115,7 +1070,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new GenerationStatusProfile(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

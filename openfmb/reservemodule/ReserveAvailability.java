@@ -34,84 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private ReserveAvailability(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.reservemodule.ReserveMargin.Builder subBuilder = null;
-            if (incrementalMargin_ != null) {
-              subBuilder = incrementalMargin_.toBuilder();
-            }
-            incrementalMargin_ = input.readMessage(openfmb.reservemodule.ReserveMargin.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(incrementalMargin_);
-              incrementalMargin_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.reservemodule.ReserveMargin.Builder subBuilder = null;
-            if (margin_ != null) {
-              subBuilder = margin_.toBuilder();
-            }
-            margin_ = input.readMessage(openfmb.reservemodule.ReserveMargin.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(margin_);
-              margin_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.reservemodule.ReserveMargin.Builder subBuilder = null;
-            if (standbyMargin_ != null) {
-              subBuilder = standbyMargin_.toBuilder();
-            }
-            standbyMargin_ = input.readMessage(openfmb.reservemodule.ReserveMargin.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(standbyMargin_);
-              standbyMargin_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.reservemodule.Reservemodule.internal_static_reservemodule_ReserveAvailability_descriptor;
@@ -160,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.reservemodule.ReserveMarginOrBuilder getIncrementalMarginOrBuilder() {
-    return getIncrementalMargin();
+    return incrementalMargin_ == null ? openfmb.reservemodule.ReserveMargin.getDefaultInstance() : incrementalMargin_;
   }
 
   public static final int MARGIN_FIELD_NUMBER = 2;
@@ -198,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.reservemodule.ReserveMarginOrBuilder getMarginOrBuilder() {
-    return getMargin();
+    return margin_ == null ? openfmb.reservemodule.ReserveMargin.getDefaultInstance() : margin_;
   }
 
   public static final int STANDBYMARGIN_FIELD_NUMBER = 3;
@@ -236,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.reservemodule.ReserveMarginOrBuilder getStandbyMarginOrBuilder() {
-    return getStandbyMargin();
+    return standbyMargin_ == null ? openfmb.reservemodule.ReserveMargin.getDefaultInstance() : standbyMargin_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -262,7 +184,7 @@ private static final long serialVersionUID = 0L;
     if (standbyMargin_ != null) {
       output.writeMessage(3, getStandbyMargin());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -283,7 +205,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getStandbyMargin());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -313,7 +235,7 @@ private static final long serialVersionUID = 0L;
       if (!getStandbyMargin()
           .equals(other.getStandbyMargin())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -336,7 +258,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + STANDBYMARGIN_FIELD_NUMBER;
       hash = (53 * hash) + getStandbyMargin().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -457,38 +379,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.reservemodule.ReserveAvailability.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (incrementalMarginBuilder_ == null) {
-        incrementalMargin_ = null;
-      } else {
-        incrementalMargin_ = null;
+      bitField0_ = 0;
+      incrementalMargin_ = null;
+      if (incrementalMarginBuilder_ != null) {
+        incrementalMarginBuilder_.dispose();
         incrementalMarginBuilder_ = null;
       }
-      if (marginBuilder_ == null) {
-        margin_ = null;
-      } else {
-        margin_ = null;
+      margin_ = null;
+      if (marginBuilder_ != null) {
+        marginBuilder_.dispose();
         marginBuilder_ = null;
       }
-      if (standbyMarginBuilder_ == null) {
-        standbyMargin_ = null;
-      } else {
-        standbyMargin_ = null;
+      standbyMargin_ = null;
+      if (standbyMarginBuilder_ != null) {
+        standbyMarginBuilder_.dispose();
         standbyMarginBuilder_ = null;
       }
       return this;
@@ -517,23 +432,28 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.reservemodule.ReserveAvailability buildPartial() {
       openfmb.reservemodule.ReserveAvailability result = new openfmb.reservemodule.ReserveAvailability(this);
-      if (incrementalMarginBuilder_ == null) {
-        result.incrementalMargin_ = incrementalMargin_;
-      } else {
-        result.incrementalMargin_ = incrementalMarginBuilder_.build();
-      }
-      if (marginBuilder_ == null) {
-        result.margin_ = margin_;
-      } else {
-        result.margin_ = marginBuilder_.build();
-      }
-      if (standbyMarginBuilder_ == null) {
-        result.standbyMargin_ = standbyMargin_;
-      } else {
-        result.standbyMargin_ = standbyMarginBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.reservemodule.ReserveAvailability result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.incrementalMargin_ = incrementalMarginBuilder_ == null
+            ? incrementalMargin_
+            : incrementalMarginBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.margin_ = marginBuilder_ == null
+            ? margin_
+            : marginBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.standbyMargin_ = standbyMarginBuilder_ == null
+            ? standbyMargin_
+            : standbyMarginBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -589,7 +509,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasStandbyMargin()) {
         mergeStandbyMargin(other.getStandbyMargin());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -604,19 +524,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.reservemodule.ReserveAvailability parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getIncrementalMarginFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getMarginFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getStandbyMarginFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.reservemodule.ReserveAvailability) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.reservemodule.ReserveMargin incrementalMargin_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -630,7 +585,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the incrementalMargin field is set.
      */
     public boolean hasIncrementalMargin() {
-      return incrementalMarginBuilder_ != null || incrementalMargin_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -660,11 +615,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         incrementalMargin_ = value;
-        onChanged();
       } else {
         incrementalMarginBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -678,11 +633,11 @@ private static final long serialVersionUID = 0L;
         openfmb.reservemodule.ReserveMargin.Builder builderForValue) {
       if (incrementalMarginBuilder_ == null) {
         incrementalMargin_ = builderForValue.build();
-        onChanged();
       } else {
         incrementalMarginBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -694,17 +649,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeIncrementalMargin(openfmb.reservemodule.ReserveMargin value) {
       if (incrementalMarginBuilder_ == null) {
-        if (incrementalMargin_ != null) {
-          incrementalMargin_ =
-            openfmb.reservemodule.ReserveMargin.newBuilder(incrementalMargin_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          incrementalMargin_ != null &&
+          incrementalMargin_ != openfmb.reservemodule.ReserveMargin.getDefaultInstance()) {
+          getIncrementalMarginBuilder().mergeFrom(value);
         } else {
           incrementalMargin_ = value;
         }
-        onChanged();
       } else {
         incrementalMarginBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -715,14 +671,13 @@ private static final long serialVersionUID = 0L;
      * <code>.reservemodule.ReserveMargin incrementalMargin = 1;</code>
      */
     public Builder clearIncrementalMargin() {
-      if (incrementalMarginBuilder_ == null) {
-        incrementalMargin_ = null;
-        onChanged();
-      } else {
-        incrementalMargin_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      incrementalMargin_ = null;
+      if (incrementalMarginBuilder_ != null) {
+        incrementalMarginBuilder_.dispose();
         incrementalMarginBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -733,7 +688,7 @@ private static final long serialVersionUID = 0L;
      * <code>.reservemodule.ReserveMargin incrementalMargin = 1;</code>
      */
     public openfmb.reservemodule.ReserveMargin.Builder getIncrementalMarginBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getIncrementalMarginFieldBuilder().getBuilder();
     }
@@ -785,7 +740,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the margin field is set.
      */
     public boolean hasMargin() {
-      return marginBuilder_ != null || margin_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -815,11 +770,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         margin_ = value;
-        onChanged();
       } else {
         marginBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -833,11 +788,11 @@ private static final long serialVersionUID = 0L;
         openfmb.reservemodule.ReserveMargin.Builder builderForValue) {
       if (marginBuilder_ == null) {
         margin_ = builderForValue.build();
-        onChanged();
       } else {
         marginBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -849,17 +804,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeMargin(openfmb.reservemodule.ReserveMargin value) {
       if (marginBuilder_ == null) {
-        if (margin_ != null) {
-          margin_ =
-            openfmb.reservemodule.ReserveMargin.newBuilder(margin_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          margin_ != null &&
+          margin_ != openfmb.reservemodule.ReserveMargin.getDefaultInstance()) {
+          getMarginBuilder().mergeFrom(value);
         } else {
           margin_ = value;
         }
-        onChanged();
       } else {
         marginBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -870,14 +826,13 @@ private static final long serialVersionUID = 0L;
      * <code>.reservemodule.ReserveMargin margin = 2;</code>
      */
     public Builder clearMargin() {
-      if (marginBuilder_ == null) {
-        margin_ = null;
-        onChanged();
-      } else {
-        margin_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      margin_ = null;
+      if (marginBuilder_ != null) {
+        marginBuilder_.dispose();
         marginBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -888,7 +843,7 @@ private static final long serialVersionUID = 0L;
      * <code>.reservemodule.ReserveMargin margin = 2;</code>
      */
     public openfmb.reservemodule.ReserveMargin.Builder getMarginBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getMarginFieldBuilder().getBuilder();
     }
@@ -940,7 +895,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the standbyMargin field is set.
      */
     public boolean hasStandbyMargin() {
-      return standbyMarginBuilder_ != null || standbyMargin_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -970,11 +925,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         standbyMargin_ = value;
-        onChanged();
       } else {
         standbyMarginBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -988,11 +943,11 @@ private static final long serialVersionUID = 0L;
         openfmb.reservemodule.ReserveMargin.Builder builderForValue) {
       if (standbyMarginBuilder_ == null) {
         standbyMargin_ = builderForValue.build();
-        onChanged();
       } else {
         standbyMarginBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1004,17 +959,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeStandbyMargin(openfmb.reservemodule.ReserveMargin value) {
       if (standbyMarginBuilder_ == null) {
-        if (standbyMargin_ != null) {
-          standbyMargin_ =
-            openfmb.reservemodule.ReserveMargin.newBuilder(standbyMargin_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          standbyMargin_ != null &&
+          standbyMargin_ != openfmb.reservemodule.ReserveMargin.getDefaultInstance()) {
+          getStandbyMarginBuilder().mergeFrom(value);
         } else {
           standbyMargin_ = value;
         }
-        onChanged();
       } else {
         standbyMarginBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1025,14 +981,13 @@ private static final long serialVersionUID = 0L;
      * <code>.reservemodule.ReserveMargin standbyMargin = 3;</code>
      */
     public Builder clearStandbyMargin() {
-      if (standbyMarginBuilder_ == null) {
-        standbyMargin_ = null;
-        onChanged();
-      } else {
-        standbyMargin_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      standbyMargin_ = null;
+      if (standbyMarginBuilder_ != null) {
+        standbyMarginBuilder_.dispose();
         standbyMarginBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1043,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * <code>.reservemodule.ReserveMargin standbyMargin = 3;</code>
      */
     public openfmb.reservemodule.ReserveMargin.Builder getStandbyMarginBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getStandbyMarginFieldBuilder().getBuilder();
     }
@@ -1115,7 +1070,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new ReserveAvailability(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

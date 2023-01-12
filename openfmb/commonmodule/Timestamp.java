@@ -37,68 +37,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private Timestamp(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 16: {
-
-            seconds_ = input.readUInt64();
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.TimeQuality.Builder subBuilder = null;
-            if (tq_ != null) {
-              subBuilder = tq_.toBuilder();
-            }
-            tq_ = input.readMessage(openfmb.commonmodule.TimeQuality.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(tq_);
-              tq_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 32: {
-
-            nanoseconds_ = input.readUInt32();
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_Timestamp_descriptor;
@@ -113,7 +51,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int SECONDS_FIELD_NUMBER = 2;
-  private long seconds_;
+  private long seconds_ = 0L;
   /**
    * <pre>
    * Second since epoch (1970-01-01T00:00:00Z)
@@ -162,11 +100,11 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.TimeQualityOrBuilder getTqOrBuilder() {
-    return getTq();
+    return tq_ == null ? openfmb.commonmodule.TimeQuality.getDefaultInstance() : tq_;
   }
 
   public static final int NANOSECONDS_FIELD_NUMBER = 4;
-  private int nanoseconds_;
+  private int nanoseconds_ = 0;
   /**
    * <pre>
    * Partial (sub) second expressed in nanoseconds (10&lt;sup&gt;-9&lt;/sup&gt; second).
@@ -203,7 +141,7 @@ private static final long serialVersionUID = 0L;
     if (nanoseconds_ != 0) {
       output.writeUInt32(4, nanoseconds_);
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -224,7 +162,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeUInt32Size(4, nanoseconds_);
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -248,7 +186,7 @@ private static final long serialVersionUID = 0L;
     }
     if (getNanoseconds()
         != other.getNanoseconds()) return false;
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -268,7 +206,7 @@ private static final long serialVersionUID = 0L;
     }
     hash = (37 * hash) + NANOSECONDS_FIELD_NUMBER;
     hash = (53 * hash) + getNanoseconds();
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -392,32 +330,25 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.Timestamp.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
+      bitField0_ = 0;
       seconds_ = 0L;
-
-      if (tqBuilder_ == null) {
-        tq_ = null;
-      } else {
-        tq_ = null;
+      tq_ = null;
+      if (tqBuilder_ != null) {
+        tqBuilder_.dispose();
         tqBuilder_ = null;
       }
       nanoseconds_ = 0;
-
       return this;
     }
 
@@ -444,15 +375,24 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.Timestamp buildPartial() {
       openfmb.commonmodule.Timestamp result = new openfmb.commonmodule.Timestamp(this);
-      result.seconds_ = seconds_;
-      if (tqBuilder_ == null) {
-        result.tq_ = tq_;
-      } else {
-        result.tq_ = tqBuilder_.build();
-      }
-      result.nanoseconds_ = nanoseconds_;
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.commonmodule.Timestamp result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.seconds_ = seconds_;
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.tq_ = tqBuilder_ == null
+            ? tq_
+            : tqBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.nanoseconds_ = nanoseconds_;
+      }
     }
 
     @java.lang.Override
@@ -508,7 +448,7 @@ private static final long serialVersionUID = 0L;
       if (other.getNanoseconds() != 0) {
         setNanoseconds(other.getNanoseconds());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -523,19 +463,50 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.Timestamp parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 16: {
+              seconds_ = input.readUInt64();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 16
+            case 26: {
+              input.readMessage(
+                  getTqFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 26
+            case 32: {
+              nanoseconds_ = input.readUInt32();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 32
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.Timestamp) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private long seconds_ ;
     /**
@@ -562,6 +533,7 @@ private static final long serialVersionUID = 0L;
     public Builder setSeconds(long value) {
       
       seconds_ = value;
+      bitField0_ |= 0x00000001;
       onChanged();
       return this;
     }
@@ -574,7 +546,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearSeconds() {
-      
+      bitField0_ = (bitField0_ & ~0x00000001);
       seconds_ = 0L;
       onChanged();
       return this;
@@ -592,7 +564,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the tq field is set.
      */
     public boolean hasTq() {
-      return tqBuilder_ != null || tq_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -622,11 +594,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         tq_ = value;
-        onChanged();
       } else {
         tqBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -640,11 +612,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.TimeQuality.Builder builderForValue) {
       if (tqBuilder_ == null) {
         tq_ = builderForValue.build();
-        onChanged();
       } else {
         tqBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -656,17 +628,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeTq(openfmb.commonmodule.TimeQuality value) {
       if (tqBuilder_ == null) {
-        if (tq_ != null) {
-          tq_ =
-            openfmb.commonmodule.TimeQuality.newBuilder(tq_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          tq_ != null &&
+          tq_ != openfmb.commonmodule.TimeQuality.getDefaultInstance()) {
+          getTqBuilder().mergeFrom(value);
         } else {
           tq_ = value;
         }
-        onChanged();
       } else {
         tqBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -677,14 +650,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.TimeQuality tq = 3;</code>
      */
     public Builder clearTq() {
-      if (tqBuilder_ == null) {
-        tq_ = null;
-        onChanged();
-      } else {
-        tq_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      tq_ = null;
+      if (tqBuilder_ != null) {
+        tqBuilder_.dispose();
         tqBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -695,7 +667,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.TimeQuality tq = 3;</code>
      */
     public openfmb.commonmodule.TimeQuality.Builder getTqBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getTqFieldBuilder().getBuilder();
     }
@@ -760,6 +732,7 @@ private static final long serialVersionUID = 0L;
     public Builder setNanoseconds(int value) {
       
       nanoseconds_ = value;
+      bitField0_ |= 0x00000004;
       onChanged();
       return this;
     }
@@ -772,7 +745,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearNanoseconds() {
-      
+      bitField0_ = (bitField0_ & ~0x00000004);
       nanoseconds_ = 0;
       onChanged();
       return this;
@@ -810,7 +783,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new Timestamp(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

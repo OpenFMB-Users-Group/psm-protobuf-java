@@ -34,110 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private SOCManagement(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socDeadBandMinus_ != null) {
-              subBuilder = socDeadBandMinus_.toBuilder();
-            }
-            socDeadBandMinus_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socDeadBandMinus_);
-              socDeadBandMinus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socDeadBandPlus_ != null) {
-              subBuilder = socDeadBandPlus_.toBuilder();
-            }
-            socDeadBandPlus_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socDeadBandPlus_);
-              socDeadBandPlus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            com.google.protobuf.BoolValue.Builder subBuilder = null;
-            if (socManagementCtl_ != null) {
-              subBuilder = socManagementCtl_.toBuilder();
-            }
-            socManagementCtl_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socManagementCtl_);
-              socManagementCtl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socPowerSetPoint_ != null) {
-              subBuilder = socPowerSetPoint_.toBuilder();
-            }
-            socPowerSetPoint_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socPowerSetPoint_);
-              socPowerSetPoint_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socSetPoint_ != null) {
-              subBuilder = socSetPoint_.toBuilder();
-            }
-            socSetPoint_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socSetPoint_);
-              socSetPoint_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_SOCManagement_descriptor;
@@ -192,7 +88,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocDeadBandMinusOrBuilder() {
-    return getSocDeadBandMinus();
+    return socDeadBandMinus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socDeadBandMinus_;
   }
 
   public static final int SOCDEADBANDPLUS_FIELD_NUMBER = 2;
@@ -236,7 +132,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocDeadBandPlusOrBuilder() {
-    return getSocDeadBandPlus();
+    return socDeadBandPlus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socDeadBandPlus_;
   }
 
   public static final int SOCMANAGEMENTCTL_FIELD_NUMBER = 3;
@@ -274,7 +170,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getSocManagementCtlOrBuilder() {
-    return getSocManagementCtl();
+    return socManagementCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : socManagementCtl_;
   }
 
   public static final int SOCPOWERSETPOINT_FIELD_NUMBER = 4;
@@ -312,7 +208,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocPowerSetPointOrBuilder() {
-    return getSocPowerSetPoint();
+    return socPowerSetPoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socPowerSetPoint_;
   }
 
   public static final int SOCSETPOINT_FIELD_NUMBER = 5;
@@ -350,7 +246,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocSetPointOrBuilder() {
-    return getSocSetPoint();
+    return socSetPoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socSetPoint_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -382,7 +278,7 @@ private static final long serialVersionUID = 0L;
     if (socSetPoint_ != null) {
       output.writeMessage(5, getSocSetPoint());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -411,7 +307,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(5, getSocSetPoint());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -451,7 +347,7 @@ private static final long serialVersionUID = 0L;
       if (!getSocSetPoint()
           .equals(other.getSocSetPoint())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -482,7 +378,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + SOCSETPOINT_FIELD_NUMBER;
       hash = (53 * hash) + getSocSetPoint().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -603,50 +499,41 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.SOCManagement.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (socDeadBandMinusBuilder_ == null) {
-        socDeadBandMinus_ = null;
-      } else {
-        socDeadBandMinus_ = null;
+      bitField0_ = 0;
+      socDeadBandMinus_ = null;
+      if (socDeadBandMinusBuilder_ != null) {
+        socDeadBandMinusBuilder_.dispose();
         socDeadBandMinusBuilder_ = null;
       }
-      if (socDeadBandPlusBuilder_ == null) {
-        socDeadBandPlus_ = null;
-      } else {
-        socDeadBandPlus_ = null;
+      socDeadBandPlus_ = null;
+      if (socDeadBandPlusBuilder_ != null) {
+        socDeadBandPlusBuilder_.dispose();
         socDeadBandPlusBuilder_ = null;
       }
-      if (socManagementCtlBuilder_ == null) {
-        socManagementCtl_ = null;
-      } else {
-        socManagementCtl_ = null;
+      socManagementCtl_ = null;
+      if (socManagementCtlBuilder_ != null) {
+        socManagementCtlBuilder_.dispose();
         socManagementCtlBuilder_ = null;
       }
-      if (socPowerSetPointBuilder_ == null) {
-        socPowerSetPoint_ = null;
-      } else {
-        socPowerSetPoint_ = null;
+      socPowerSetPoint_ = null;
+      if (socPowerSetPointBuilder_ != null) {
+        socPowerSetPointBuilder_.dispose();
         socPowerSetPointBuilder_ = null;
       }
-      if (socSetPointBuilder_ == null) {
-        socSetPoint_ = null;
-      } else {
-        socSetPoint_ = null;
+      socSetPoint_ = null;
+      if (socSetPointBuilder_ != null) {
+        socSetPointBuilder_.dispose();
         socSetPointBuilder_ = null;
       }
       return this;
@@ -675,33 +562,38 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.SOCManagement buildPartial() {
       openfmb.essmodule.SOCManagement result = new openfmb.essmodule.SOCManagement(this);
-      if (socDeadBandMinusBuilder_ == null) {
-        result.socDeadBandMinus_ = socDeadBandMinus_;
-      } else {
-        result.socDeadBandMinus_ = socDeadBandMinusBuilder_.build();
-      }
-      if (socDeadBandPlusBuilder_ == null) {
-        result.socDeadBandPlus_ = socDeadBandPlus_;
-      } else {
-        result.socDeadBandPlus_ = socDeadBandPlusBuilder_.build();
-      }
-      if (socManagementCtlBuilder_ == null) {
-        result.socManagementCtl_ = socManagementCtl_;
-      } else {
-        result.socManagementCtl_ = socManagementCtlBuilder_.build();
-      }
-      if (socPowerSetPointBuilder_ == null) {
-        result.socPowerSetPoint_ = socPowerSetPoint_;
-      } else {
-        result.socPowerSetPoint_ = socPowerSetPointBuilder_.build();
-      }
-      if (socSetPointBuilder_ == null) {
-        result.socSetPoint_ = socSetPoint_;
-      } else {
-        result.socSetPoint_ = socSetPointBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.essmodule.SOCManagement result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.socDeadBandMinus_ = socDeadBandMinusBuilder_ == null
+            ? socDeadBandMinus_
+            : socDeadBandMinusBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.socDeadBandPlus_ = socDeadBandPlusBuilder_ == null
+            ? socDeadBandPlus_
+            : socDeadBandPlusBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.socManagementCtl_ = socManagementCtlBuilder_ == null
+            ? socManagementCtl_
+            : socManagementCtlBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.socPowerSetPoint_ = socPowerSetPointBuilder_ == null
+            ? socPowerSetPoint_
+            : socPowerSetPointBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.socSetPoint_ = socSetPointBuilder_ == null
+            ? socSetPoint_
+            : socSetPointBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -763,7 +655,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasSocSetPoint()) {
         mergeSocSetPoint(other.getSocSetPoint());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -778,19 +670,68 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.SOCManagement parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getSocDeadBandMinusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getSocDeadBandPlusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getSocManagementCtlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getSocPowerSetPointFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              input.readMessage(
+                  getSocSetPointFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.SOCManagement) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private com.google.protobuf.FloatValue socDeadBandMinus_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -806,7 +747,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socDeadBandMinus field is set.
      */
     public boolean hasSocDeadBandMinus() {
-      return socDeadBandMinusBuilder_ != null || socDeadBandMinus_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -840,11 +781,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socDeadBandMinus_ = value;
-        onChanged();
       } else {
         socDeadBandMinusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -860,11 +801,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socDeadBandMinusBuilder_ == null) {
         socDeadBandMinus_ = builderForValue.build();
-        onChanged();
       } else {
         socDeadBandMinusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -878,17 +819,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocDeadBandMinus(com.google.protobuf.FloatValue value) {
       if (socDeadBandMinusBuilder_ == null) {
-        if (socDeadBandMinus_ != null) {
-          socDeadBandMinus_ =
-            com.google.protobuf.FloatValue.newBuilder(socDeadBandMinus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          socDeadBandMinus_ != null &&
+          socDeadBandMinus_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocDeadBandMinusBuilder().mergeFrom(value);
         } else {
           socDeadBandMinus_ = value;
         }
-        onChanged();
       } else {
         socDeadBandMinusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -901,14 +843,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socDeadBandMinus = 1;</code>
      */
     public Builder clearSocDeadBandMinus() {
-      if (socDeadBandMinusBuilder_ == null) {
-        socDeadBandMinus_ = null;
-        onChanged();
-      } else {
-        socDeadBandMinus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      socDeadBandMinus_ = null;
+      if (socDeadBandMinusBuilder_ != null) {
+        socDeadBandMinusBuilder_.dispose();
         socDeadBandMinusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -921,7 +862,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socDeadBandMinus = 1;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocDeadBandMinusBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getSocDeadBandMinusFieldBuilder().getBuilder();
     }
@@ -979,7 +920,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socDeadBandPlus field is set.
      */
     public boolean hasSocDeadBandPlus() {
-      return socDeadBandPlusBuilder_ != null || socDeadBandPlus_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -1013,11 +954,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socDeadBandPlus_ = value;
-        onChanged();
       } else {
         socDeadBandPlusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1033,11 +974,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socDeadBandPlusBuilder_ == null) {
         socDeadBandPlus_ = builderForValue.build();
-        onChanged();
       } else {
         socDeadBandPlusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1051,17 +992,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocDeadBandPlus(com.google.protobuf.FloatValue value) {
       if (socDeadBandPlusBuilder_ == null) {
-        if (socDeadBandPlus_ != null) {
-          socDeadBandPlus_ =
-            com.google.protobuf.FloatValue.newBuilder(socDeadBandPlus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          socDeadBandPlus_ != null &&
+          socDeadBandPlus_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocDeadBandPlusBuilder().mergeFrom(value);
         } else {
           socDeadBandPlus_ = value;
         }
-        onChanged();
       } else {
         socDeadBandPlusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1074,14 +1016,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socDeadBandPlus = 2;</code>
      */
     public Builder clearSocDeadBandPlus() {
-      if (socDeadBandPlusBuilder_ == null) {
-        socDeadBandPlus_ = null;
-        onChanged();
-      } else {
-        socDeadBandPlus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      socDeadBandPlus_ = null;
+      if (socDeadBandPlusBuilder_ != null) {
+        socDeadBandPlusBuilder_.dispose();
         socDeadBandPlusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1094,7 +1035,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socDeadBandPlus = 2;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocDeadBandPlusBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getSocDeadBandPlusFieldBuilder().getBuilder();
     }
@@ -1150,7 +1091,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socManagementCtl field is set.
      */
     public boolean hasSocManagementCtl() {
-      return socManagementCtlBuilder_ != null || socManagementCtl_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1180,11 +1121,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socManagementCtl_ = value;
-        onChanged();
       } else {
         socManagementCtlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1198,11 +1139,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.BoolValue.Builder builderForValue) {
       if (socManagementCtlBuilder_ == null) {
         socManagementCtl_ = builderForValue.build();
-        onChanged();
       } else {
         socManagementCtlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1214,17 +1155,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocManagementCtl(com.google.protobuf.BoolValue value) {
       if (socManagementCtlBuilder_ == null) {
-        if (socManagementCtl_ != null) {
-          socManagementCtl_ =
-            com.google.protobuf.BoolValue.newBuilder(socManagementCtl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          socManagementCtl_ != null &&
+          socManagementCtl_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
+          getSocManagementCtlBuilder().mergeFrom(value);
         } else {
           socManagementCtl_ = value;
         }
-        onChanged();
       } else {
         socManagementCtlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1235,14 +1177,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue socManagementCtl = 3;</code>
      */
     public Builder clearSocManagementCtl() {
-      if (socManagementCtlBuilder_ == null) {
-        socManagementCtl_ = null;
-        onChanged();
-      } else {
-        socManagementCtl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      socManagementCtl_ = null;
+      if (socManagementCtlBuilder_ != null) {
+        socManagementCtlBuilder_.dispose();
         socManagementCtlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1253,7 +1194,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue socManagementCtl = 3;</code>
      */
     public com.google.protobuf.BoolValue.Builder getSocManagementCtlBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getSocManagementCtlFieldBuilder().getBuilder();
     }
@@ -1305,7 +1246,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socPowerSetPoint field is set.
      */
     public boolean hasSocPowerSetPoint() {
-      return socPowerSetPointBuilder_ != null || socPowerSetPoint_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1335,11 +1276,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socPowerSetPoint_ = value;
-        onChanged();
       } else {
         socPowerSetPointBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1353,11 +1294,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socPowerSetPointBuilder_ == null) {
         socPowerSetPoint_ = builderForValue.build();
-        onChanged();
       } else {
         socPowerSetPointBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1369,17 +1310,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocPowerSetPoint(com.google.protobuf.FloatValue value) {
       if (socPowerSetPointBuilder_ == null) {
-        if (socPowerSetPoint_ != null) {
-          socPowerSetPoint_ =
-            com.google.protobuf.FloatValue.newBuilder(socPowerSetPoint_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          socPowerSetPoint_ != null &&
+          socPowerSetPoint_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocPowerSetPointBuilder().mergeFrom(value);
         } else {
           socPowerSetPoint_ = value;
         }
-        onChanged();
       } else {
         socPowerSetPointBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1390,14 +1332,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socPowerSetPoint = 4;</code>
      */
     public Builder clearSocPowerSetPoint() {
-      if (socPowerSetPointBuilder_ == null) {
-        socPowerSetPoint_ = null;
-        onChanged();
-      } else {
-        socPowerSetPoint_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      socPowerSetPoint_ = null;
+      if (socPowerSetPointBuilder_ != null) {
+        socPowerSetPointBuilder_.dispose();
         socPowerSetPointBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1408,7 +1349,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socPowerSetPoint = 4;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocPowerSetPointBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getSocPowerSetPointFieldBuilder().getBuilder();
     }
@@ -1460,7 +1401,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socSetPoint field is set.
      */
     public boolean hasSocSetPoint() {
-      return socSetPointBuilder_ != null || socSetPoint_ != null;
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -1490,11 +1431,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socSetPoint_ = value;
-        onChanged();
       } else {
         socSetPointBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1508,11 +1449,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socSetPointBuilder_ == null) {
         socSetPoint_ = builderForValue.build();
-        onChanged();
       } else {
         socSetPointBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1524,17 +1465,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocSetPoint(com.google.protobuf.FloatValue value) {
       if (socSetPointBuilder_ == null) {
-        if (socSetPoint_ != null) {
-          socSetPoint_ =
-            com.google.protobuf.FloatValue.newBuilder(socSetPoint_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000010) != 0) &&
+          socSetPoint_ != null &&
+          socSetPoint_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocSetPointBuilder().mergeFrom(value);
         } else {
           socSetPoint_ = value;
         }
-        onChanged();
       } else {
         socSetPointBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1545,14 +1487,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socSetPoint = 5;</code>
      */
     public Builder clearSocSetPoint() {
-      if (socSetPointBuilder_ == null) {
-        socSetPoint_ = null;
-        onChanged();
-      } else {
-        socSetPoint_ = null;
+      bitField0_ = (bitField0_ & ~0x00000010);
+      socSetPoint_ = null;
+      if (socSetPointBuilder_ != null) {
+        socSetPointBuilder_.dispose();
         socSetPointBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1563,7 +1504,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socSetPoint = 5;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocSetPointBuilder() {
-      
+      bitField0_ |= 0x00000010;
       onChanged();
       return getSocSetPointFieldBuilder().getBuilder();
     }
@@ -1635,7 +1576,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new SOCManagement(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

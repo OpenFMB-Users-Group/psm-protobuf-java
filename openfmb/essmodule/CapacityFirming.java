@@ -34,84 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private CapacityFirming(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            com.google.protobuf.BoolValue.Builder subBuilder = null;
-            if (capacityFirmingCtl_ != null) {
-              subBuilder = capacityFirmingCtl_.toBuilder();
-            }
-            capacityFirmingCtl_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(capacityFirmingCtl_);
-              capacityFirmingCtl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (limitNegativeDpDt_ != null) {
-              subBuilder = limitNegativeDpDt_.toBuilder();
-            }
-            limitNegativeDpDt_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(limitNegativeDpDt_);
-              limitNegativeDpDt_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (limitPositiveDpDt_ != null) {
-              subBuilder = limitPositiveDpDt_.toBuilder();
-            }
-            limitPositiveDpDt_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(limitPositiveDpDt_);
-              limitPositiveDpDt_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_CapacityFirming_descriptor;
@@ -160,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getCapacityFirmingCtlOrBuilder() {
-    return getCapacityFirmingCtl();
+    return capacityFirmingCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : capacityFirmingCtl_;
   }
 
   public static final int LIMITNEGATIVE_DP_DT_FIELD_NUMBER = 2;
@@ -204,7 +126,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getLimitNegativeDpDtOrBuilder() {
-    return getLimitNegativeDpDt();
+    return limitNegativeDpDt_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : limitNegativeDpDt_;
   }
 
   public static final int LIMITPOSITIVE_DP_DT_FIELD_NUMBER = 3;
@@ -248,7 +170,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getLimitPositiveDpDtOrBuilder() {
-    return getLimitPositiveDpDt();
+    return limitPositiveDpDt_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : limitPositiveDpDt_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -274,7 +196,7 @@ private static final long serialVersionUID = 0L;
     if (limitPositiveDpDt_ != null) {
       output.writeMessage(3, getLimitPositiveDpDt());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -295,7 +217,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getLimitPositiveDpDt());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -325,7 +247,7 @@ private static final long serialVersionUID = 0L;
       if (!getLimitPositiveDpDt()
           .equals(other.getLimitPositiveDpDt())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -348,7 +270,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + LIMITPOSITIVE_DP_DT_FIELD_NUMBER;
       hash = (53 * hash) + getLimitPositiveDpDt().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -469,38 +391,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.CapacityFirming.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (capacityFirmingCtlBuilder_ == null) {
-        capacityFirmingCtl_ = null;
-      } else {
-        capacityFirmingCtl_ = null;
+      bitField0_ = 0;
+      capacityFirmingCtl_ = null;
+      if (capacityFirmingCtlBuilder_ != null) {
+        capacityFirmingCtlBuilder_.dispose();
         capacityFirmingCtlBuilder_ = null;
       }
-      if (limitNegativeDpDtBuilder_ == null) {
-        limitNegativeDpDt_ = null;
-      } else {
-        limitNegativeDpDt_ = null;
+      limitNegativeDpDt_ = null;
+      if (limitNegativeDpDtBuilder_ != null) {
+        limitNegativeDpDtBuilder_.dispose();
         limitNegativeDpDtBuilder_ = null;
       }
-      if (limitPositiveDpDtBuilder_ == null) {
-        limitPositiveDpDt_ = null;
-      } else {
-        limitPositiveDpDt_ = null;
+      limitPositiveDpDt_ = null;
+      if (limitPositiveDpDtBuilder_ != null) {
+        limitPositiveDpDtBuilder_.dispose();
         limitPositiveDpDtBuilder_ = null;
       }
       return this;
@@ -529,23 +444,28 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.CapacityFirming buildPartial() {
       openfmb.essmodule.CapacityFirming result = new openfmb.essmodule.CapacityFirming(this);
-      if (capacityFirmingCtlBuilder_ == null) {
-        result.capacityFirmingCtl_ = capacityFirmingCtl_;
-      } else {
-        result.capacityFirmingCtl_ = capacityFirmingCtlBuilder_.build();
-      }
-      if (limitNegativeDpDtBuilder_ == null) {
-        result.limitNegativeDpDt_ = limitNegativeDpDt_;
-      } else {
-        result.limitNegativeDpDt_ = limitNegativeDpDtBuilder_.build();
-      }
-      if (limitPositiveDpDtBuilder_ == null) {
-        result.limitPositiveDpDt_ = limitPositiveDpDt_;
-      } else {
-        result.limitPositiveDpDt_ = limitPositiveDpDtBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.essmodule.CapacityFirming result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.capacityFirmingCtl_ = capacityFirmingCtlBuilder_ == null
+            ? capacityFirmingCtl_
+            : capacityFirmingCtlBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.limitNegativeDpDt_ = limitNegativeDpDtBuilder_ == null
+            ? limitNegativeDpDt_
+            : limitNegativeDpDtBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.limitPositiveDpDt_ = limitPositiveDpDtBuilder_ == null
+            ? limitPositiveDpDt_
+            : limitPositiveDpDtBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -601,7 +521,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasLimitPositiveDpDt()) {
         mergeLimitPositiveDpDt(other.getLimitPositiveDpDt());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -616,19 +536,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.CapacityFirming parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getCapacityFirmingCtlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getLimitNegativeDpDtFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getLimitPositiveDpDtFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.CapacityFirming) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private com.google.protobuf.BoolValue capacityFirmingCtl_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -642,7 +597,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the capacityFirmingCtl field is set.
      */
     public boolean hasCapacityFirmingCtl() {
-      return capacityFirmingCtlBuilder_ != null || capacityFirmingCtl_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -672,11 +627,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         capacityFirmingCtl_ = value;
-        onChanged();
       } else {
         capacityFirmingCtlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -690,11 +645,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.BoolValue.Builder builderForValue) {
       if (capacityFirmingCtlBuilder_ == null) {
         capacityFirmingCtl_ = builderForValue.build();
-        onChanged();
       } else {
         capacityFirmingCtlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -706,17 +661,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeCapacityFirmingCtl(com.google.protobuf.BoolValue value) {
       if (capacityFirmingCtlBuilder_ == null) {
-        if (capacityFirmingCtl_ != null) {
-          capacityFirmingCtl_ =
-            com.google.protobuf.BoolValue.newBuilder(capacityFirmingCtl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          capacityFirmingCtl_ != null &&
+          capacityFirmingCtl_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
+          getCapacityFirmingCtlBuilder().mergeFrom(value);
         } else {
           capacityFirmingCtl_ = value;
         }
-        onChanged();
       } else {
         capacityFirmingCtlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -727,14 +683,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue capacityFirmingCtl = 1;</code>
      */
     public Builder clearCapacityFirmingCtl() {
-      if (capacityFirmingCtlBuilder_ == null) {
-        capacityFirmingCtl_ = null;
-        onChanged();
-      } else {
-        capacityFirmingCtl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      capacityFirmingCtl_ = null;
+      if (capacityFirmingCtlBuilder_ != null) {
+        capacityFirmingCtlBuilder_.dispose();
         capacityFirmingCtlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -745,7 +700,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue capacityFirmingCtl = 1;</code>
      */
     public com.google.protobuf.BoolValue.Builder getCapacityFirmingCtlBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getCapacityFirmingCtlFieldBuilder().getBuilder();
     }
@@ -799,7 +754,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the limitNegativeDpDt field is set.
      */
     public boolean hasLimitNegativeDpDt() {
-      return limitNegativeDpDtBuilder_ != null || limitNegativeDpDt_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -833,11 +788,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         limitNegativeDpDt_ = value;
-        onChanged();
       } else {
         limitNegativeDpDtBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -853,11 +808,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (limitNegativeDpDtBuilder_ == null) {
         limitNegativeDpDt_ = builderForValue.build();
-        onChanged();
       } else {
         limitNegativeDpDtBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -871,17 +826,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLimitNegativeDpDt(com.google.protobuf.FloatValue value) {
       if (limitNegativeDpDtBuilder_ == null) {
-        if (limitNegativeDpDt_ != null) {
-          limitNegativeDpDt_ =
-            com.google.protobuf.FloatValue.newBuilder(limitNegativeDpDt_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          limitNegativeDpDt_ != null &&
+          limitNegativeDpDt_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getLimitNegativeDpDtBuilder().mergeFrom(value);
         } else {
           limitNegativeDpDt_ = value;
         }
-        onChanged();
       } else {
         limitNegativeDpDtBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -894,14 +850,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue limitNegative_dp_dt = 2;</code>
      */
     public Builder clearLimitNegativeDpDt() {
-      if (limitNegativeDpDtBuilder_ == null) {
-        limitNegativeDpDt_ = null;
-        onChanged();
-      } else {
-        limitNegativeDpDt_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      limitNegativeDpDt_ = null;
+      if (limitNegativeDpDtBuilder_ != null) {
+        limitNegativeDpDtBuilder_.dispose();
         limitNegativeDpDtBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -914,7 +869,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue limitNegative_dp_dt = 2;</code>
      */
     public com.google.protobuf.FloatValue.Builder getLimitNegativeDpDtBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getLimitNegativeDpDtFieldBuilder().getBuilder();
     }
@@ -972,7 +927,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the limitPositiveDpDt field is set.
      */
     public boolean hasLimitPositiveDpDt() {
-      return limitPositiveDpDtBuilder_ != null || limitPositiveDpDt_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1006,11 +961,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         limitPositiveDpDt_ = value;
-        onChanged();
       } else {
         limitPositiveDpDtBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1026,11 +981,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (limitPositiveDpDtBuilder_ == null) {
         limitPositiveDpDt_ = builderForValue.build();
-        onChanged();
       } else {
         limitPositiveDpDtBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1044,17 +999,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLimitPositiveDpDt(com.google.protobuf.FloatValue value) {
       if (limitPositiveDpDtBuilder_ == null) {
-        if (limitPositiveDpDt_ != null) {
-          limitPositiveDpDt_ =
-            com.google.protobuf.FloatValue.newBuilder(limitPositiveDpDt_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          limitPositiveDpDt_ != null &&
+          limitPositiveDpDt_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getLimitPositiveDpDtBuilder().mergeFrom(value);
         } else {
           limitPositiveDpDt_ = value;
         }
-        onChanged();
       } else {
         limitPositiveDpDtBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1067,14 +1023,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue limitPositive_dp_dt = 3;</code>
      */
     public Builder clearLimitPositiveDpDt() {
-      if (limitPositiveDpDtBuilder_ == null) {
-        limitPositiveDpDt_ = null;
-        onChanged();
-      } else {
-        limitPositiveDpDt_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      limitPositiveDpDt_ = null;
+      if (limitPositiveDpDtBuilder_ != null) {
+        limitPositiveDpDtBuilder_.dispose();
         limitPositiveDpDtBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1087,7 +1042,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue limitPositive_dp_dt = 3;</code>
      */
     public com.google.protobuf.FloatValue.Builder getLimitPositiveDpDtBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getLimitPositiveDpDtFieldBuilder().getBuilder();
     }
@@ -1163,7 +1118,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new CapacityFirming(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

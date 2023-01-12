@@ -40,80 +40,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private Quality(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.DetailQual.Builder subBuilder = null;
-            if (detailQual_ != null) {
-              subBuilder = detailQual_.toBuilder();
-            }
-            detailQual_ = input.readMessage(openfmb.commonmodule.DetailQual.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(detailQual_);
-              detailQual_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 16: {
-
-            operatorBlocked_ = input.readBool();
-            break;
-          }
-          case 24: {
-            int rawValue = input.readEnum();
-
-            source_ = rawValue;
-            break;
-          }
-          case 32: {
-
-            test_ = input.readBool();
-            break;
-          }
-          case 40: {
-            int rawValue = input.readEnum();
-
-            validity_ = rawValue;
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_Quality_descriptor;
@@ -162,11 +88,11 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.DetailQualOrBuilder getDetailQualOrBuilder() {
-    return getDetailQual();
+    return detailQual_ == null ? openfmb.commonmodule.DetailQual.getDefaultInstance() : detailQual_;
   }
 
   public static final int OPERATORBLOCKED_FIELD_NUMBER = 2;
-  private boolean operatorBlocked_;
+  private boolean operatorBlocked_ = false;
   /**
    * <pre>
    * (default=false) If true, further update of the value has been blocked by an operator. The value
@@ -187,7 +113,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int SOURCE_FIELD_NUMBER = 3;
-  private int source_;
+  private int source_ = 0;
   /**
    * <pre>
    * (default=process) Defines the source of a value. NOTE 1 Substitution may be done locally or via
@@ -216,13 +142,12 @@ private static final long serialVersionUID = 0L;
    * @return The source.
    */
   @java.lang.Override public openfmb.commonmodule.SourceKind getSource() {
-    @SuppressWarnings("deprecation")
-    openfmb.commonmodule.SourceKind result = openfmb.commonmodule.SourceKind.valueOf(source_);
+    openfmb.commonmodule.SourceKind result = openfmb.commonmodule.SourceKind.forNumber(source_);
     return result == null ? openfmb.commonmodule.SourceKind.UNRECOGNIZED : result;
   }
 
   public static final int TEST_FIELD_NUMBER = 4;
-  private boolean test_;
+  private boolean test_ = false;
   /**
    * <pre>
    * (default=false) If true, the value is a test value. The processing of the test quality in the
@@ -239,7 +164,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int VALIDITY_FIELD_NUMBER = 5;
-  private int validity_;
+  private int validity_ = 0;
   /**
    * <pre>
    * Validity of the value, as condensed information for the client. In case this value is not
@@ -262,8 +187,7 @@ private static final long serialVersionUID = 0L;
    * @return The validity.
    */
   @java.lang.Override public openfmb.commonmodule.ValidityKind getValidity() {
-    @SuppressWarnings("deprecation")
-    openfmb.commonmodule.ValidityKind result = openfmb.commonmodule.ValidityKind.valueOf(validity_);
+    openfmb.commonmodule.ValidityKind result = openfmb.commonmodule.ValidityKind.forNumber(validity_);
     return result == null ? openfmb.commonmodule.ValidityKind.UNRECOGNIZED : result;
   }
 
@@ -296,7 +220,7 @@ private static final long serialVersionUID = 0L;
     if (validity_ != openfmb.commonmodule.ValidityKind.ValidityKind_UNDEFINED.getNumber()) {
       output.writeEnum(5, validity_);
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -325,7 +249,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeEnumSize(5, validity_);
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -351,7 +275,7 @@ private static final long serialVersionUID = 0L;
     if (getTest()
         != other.getTest()) return false;
     if (validity_ != other.validity_) return false;
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -376,7 +300,7 @@ private static final long serialVersionUID = 0L;
         getTest());
     hash = (37 * hash) + VALIDITY_FIELD_NUMBER;
     hash = (53 * hash) + validity_;
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -501,36 +425,27 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.Quality.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (detailQualBuilder_ == null) {
-        detailQual_ = null;
-      } else {
-        detailQual_ = null;
+      bitField0_ = 0;
+      detailQual_ = null;
+      if (detailQualBuilder_ != null) {
+        detailQualBuilder_.dispose();
         detailQualBuilder_ = null;
       }
       operatorBlocked_ = false;
-
       source_ = 0;
-
       test_ = false;
-
       validity_ = 0;
-
       return this;
     }
 
@@ -557,17 +472,30 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.Quality buildPartial() {
       openfmb.commonmodule.Quality result = new openfmb.commonmodule.Quality(this);
-      if (detailQualBuilder_ == null) {
-        result.detailQual_ = detailQual_;
-      } else {
-        result.detailQual_ = detailQualBuilder_.build();
-      }
-      result.operatorBlocked_ = operatorBlocked_;
-      result.source_ = source_;
-      result.test_ = test_;
-      result.validity_ = validity_;
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.commonmodule.Quality result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.detailQual_ = detailQualBuilder_ == null
+            ? detailQual_
+            : detailQualBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.operatorBlocked_ = operatorBlocked_;
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.source_ = source_;
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.test_ = test_;
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.validity_ = validity_;
+      }
     }
 
     @java.lang.Override
@@ -629,7 +557,7 @@ private static final long serialVersionUID = 0L;
       if (other.validity_ != 0) {
         setValidityValue(other.getValidityValue());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -644,19 +572,60 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.Quality parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getDetailQualFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 16: {
+              operatorBlocked_ = input.readBool();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 16
+            case 24: {
+              source_ = input.readEnum();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 24
+            case 32: {
+              test_ = input.readBool();
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 32
+            case 40: {
+              validity_ = input.readEnum();
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 40
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.Quality) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.DetailQual detailQual_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -670,7 +639,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the detailQual field is set.
      */
     public boolean hasDetailQual() {
-      return detailQualBuilder_ != null || detailQual_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -700,11 +669,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         detailQual_ = value;
-        onChanged();
       } else {
         detailQualBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -718,11 +687,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.DetailQual.Builder builderForValue) {
       if (detailQualBuilder_ == null) {
         detailQual_ = builderForValue.build();
-        onChanged();
       } else {
         detailQualBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -734,17 +703,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeDetailQual(openfmb.commonmodule.DetailQual value) {
       if (detailQualBuilder_ == null) {
-        if (detailQual_ != null) {
-          detailQual_ =
-            openfmb.commonmodule.DetailQual.newBuilder(detailQual_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          detailQual_ != null &&
+          detailQual_ != openfmb.commonmodule.DetailQual.getDefaultInstance()) {
+          getDetailQualBuilder().mergeFrom(value);
         } else {
           detailQual_ = value;
         }
-        onChanged();
       } else {
         detailQualBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -755,14 +725,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.DetailQual detailQual = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearDetailQual() {
-      if (detailQualBuilder_ == null) {
-        detailQual_ = null;
-        onChanged();
-      } else {
-        detailQual_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      detailQual_ = null;
+      if (detailQualBuilder_ != null) {
+        detailQualBuilder_.dispose();
         detailQualBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -773,7 +742,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.DetailQual detailQual = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.DetailQual.Builder getDetailQualBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getDetailQualFieldBuilder().getBuilder();
     }
@@ -850,6 +819,7 @@ private static final long serialVersionUID = 0L;
     public Builder setOperatorBlocked(boolean value) {
       
       operatorBlocked_ = value;
+      bitField0_ |= 0x00000002;
       onChanged();
       return this;
     }
@@ -868,7 +838,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearOperatorBlocked() {
-      
+      bitField0_ = (bitField0_ & ~0x00000002);
       operatorBlocked_ = false;
       onChanged();
       return this;
@@ -904,8 +874,8 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setSourceValue(int value) {
-      
       source_ = value;
+      bitField0_ |= 0x00000004;
       onChanged();
       return this;
     }
@@ -923,8 +893,7 @@ private static final long serialVersionUID = 0L;
      */
     @java.lang.Override
     public openfmb.commonmodule.SourceKind getSource() {
-      @SuppressWarnings("deprecation")
-      openfmb.commonmodule.SourceKind result = openfmb.commonmodule.SourceKind.valueOf(source_);
+      openfmb.commonmodule.SourceKind result = openfmb.commonmodule.SourceKind.forNumber(source_);
       return result == null ? openfmb.commonmodule.SourceKind.UNRECOGNIZED : result;
     }
     /**
@@ -944,7 +913,7 @@ private static final long serialVersionUID = 0L;
       if (value == null) {
         throw new NullPointerException();
       }
-      
+      bitField0_ |= 0x00000004;
       source_ = value.getNumber();
       onChanged();
       return this;
@@ -962,7 +931,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearSource() {
-      
+      bitField0_ = (bitField0_ & ~0x00000004);
       source_ = 0;
       onChanged();
       return this;
@@ -997,6 +966,7 @@ private static final long serialVersionUID = 0L;
     public Builder setTest(boolean value) {
       
       test_ = value;
+      bitField0_ |= 0x00000008;
       onChanged();
       return this;
     }
@@ -1011,7 +981,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearTest() {
-      
+      bitField0_ = (bitField0_ & ~0x00000008);
       test_ = false;
       onChanged();
       return this;
@@ -1041,8 +1011,8 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setValidityValue(int value) {
-      
       validity_ = value;
+      bitField0_ |= 0x00000010;
       onChanged();
       return this;
     }
@@ -1057,8 +1027,7 @@ private static final long serialVersionUID = 0L;
      */
     @java.lang.Override
     public openfmb.commonmodule.ValidityKind getValidity() {
-      @SuppressWarnings("deprecation")
-      openfmb.commonmodule.ValidityKind result = openfmb.commonmodule.ValidityKind.valueOf(validity_);
+      openfmb.commonmodule.ValidityKind result = openfmb.commonmodule.ValidityKind.forNumber(validity_);
       return result == null ? openfmb.commonmodule.ValidityKind.UNRECOGNIZED : result;
     }
     /**
@@ -1075,7 +1044,7 @@ private static final long serialVersionUID = 0L;
       if (value == null) {
         throw new NullPointerException();
       }
-      
+      bitField0_ |= 0x00000010;
       validity_ = value.getNumber();
       onChanged();
       return this;
@@ -1090,7 +1059,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearValidity() {
-      
+      bitField0_ = (bitField0_ & ~0x00000010);
       validity_ = 0;
       onChanged();
       return this;
@@ -1128,7 +1097,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new Quality(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

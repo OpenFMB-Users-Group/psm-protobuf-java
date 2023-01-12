@@ -34,71 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private SolarEventZGEN(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.solarmodule.SolarEventAndStatusZGEN.Builder subBuilder = null;
-            if (solarEventAndStatusZGEN_ != null) {
-              subBuilder = solarEventAndStatusZGEN_.toBuilder();
-            }
-            solarEventAndStatusZGEN_ = input.readMessage(openfmb.solarmodule.SolarEventAndStatusZGEN.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(solarEventAndStatusZGEN_);
-              solarEventAndStatusZGEN_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.ENG_GridConnectModeKind.Builder subBuilder = null;
-            if (griMod_ != null) {
-              subBuilder = griMod_.toBuilder();
-            }
-            griMod_ = input.readMessage(openfmb.commonmodule.ENG_GridConnectModeKind.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(griMod_);
-              griMod_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.solarmodule.Solarmodule.internal_static_solarmodule_SolarEventZGEN_descriptor;
@@ -147,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.solarmodule.SolarEventAndStatusZGENOrBuilder getSolarEventAndStatusZGENOrBuilder() {
-    return getSolarEventAndStatusZGEN();
+    return solarEventAndStatusZGEN_ == null ? openfmb.solarmodule.SolarEventAndStatusZGEN.getDefaultInstance() : solarEventAndStatusZGEN_;
   }
 
   public static final int GRIMOD_FIELD_NUMBER = 2;
@@ -185,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ENG_GridConnectModeKindOrBuilder getGriModOrBuilder() {
-    return getGriMod();
+    return griMod_ == null ? openfmb.commonmodule.ENG_GridConnectModeKind.getDefaultInstance() : griMod_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -208,7 +143,7 @@ private static final long serialVersionUID = 0L;
     if (griMod_ != null) {
       output.writeMessage(2, getGriMod());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -225,7 +160,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getGriMod());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -250,7 +185,7 @@ private static final long serialVersionUID = 0L;
       if (!getGriMod()
           .equals(other.getGriMod())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -269,7 +204,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + GRIMOD_FIELD_NUMBER;
       hash = (53 * hash) + getGriMod().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -390,32 +325,26 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.solarmodule.SolarEventZGEN.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (solarEventAndStatusZGENBuilder_ == null) {
-        solarEventAndStatusZGEN_ = null;
-      } else {
-        solarEventAndStatusZGEN_ = null;
+      bitField0_ = 0;
+      solarEventAndStatusZGEN_ = null;
+      if (solarEventAndStatusZGENBuilder_ != null) {
+        solarEventAndStatusZGENBuilder_.dispose();
         solarEventAndStatusZGENBuilder_ = null;
       }
-      if (griModBuilder_ == null) {
-        griMod_ = null;
-      } else {
-        griMod_ = null;
+      griMod_ = null;
+      if (griModBuilder_ != null) {
+        griModBuilder_.dispose();
         griModBuilder_ = null;
       }
       return this;
@@ -444,18 +373,23 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.solarmodule.SolarEventZGEN buildPartial() {
       openfmb.solarmodule.SolarEventZGEN result = new openfmb.solarmodule.SolarEventZGEN(this);
-      if (solarEventAndStatusZGENBuilder_ == null) {
-        result.solarEventAndStatusZGEN_ = solarEventAndStatusZGEN_;
-      } else {
-        result.solarEventAndStatusZGEN_ = solarEventAndStatusZGENBuilder_.build();
-      }
-      if (griModBuilder_ == null) {
-        result.griMod_ = griMod_;
-      } else {
-        result.griMod_ = griModBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.solarmodule.SolarEventZGEN result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.solarEventAndStatusZGEN_ = solarEventAndStatusZGENBuilder_ == null
+            ? solarEventAndStatusZGEN_
+            : solarEventAndStatusZGENBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.griMod_ = griModBuilder_ == null
+            ? griMod_
+            : griModBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -508,7 +442,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasGriMod()) {
         mergeGriMod(other.getGriMod());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -523,19 +457,47 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.solarmodule.SolarEventZGEN parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getSolarEventAndStatusZGENFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getGriModFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.solarmodule.SolarEventZGEN) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -549,7 +511,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the solarEventAndStatusZGEN field is set.
      */
     public boolean hasSolarEventAndStatusZGEN() {
-      return solarEventAndStatusZGENBuilder_ != null || solarEventAndStatusZGEN_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -579,11 +541,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         solarEventAndStatusZGEN_ = value;
-        onChanged();
       } else {
         solarEventAndStatusZGENBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -597,11 +559,11 @@ private static final long serialVersionUID = 0L;
         openfmb.solarmodule.SolarEventAndStatusZGEN.Builder builderForValue) {
       if (solarEventAndStatusZGENBuilder_ == null) {
         solarEventAndStatusZGEN_ = builderForValue.build();
-        onChanged();
       } else {
         solarEventAndStatusZGENBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -613,17 +575,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSolarEventAndStatusZGEN(openfmb.solarmodule.SolarEventAndStatusZGEN value) {
       if (solarEventAndStatusZGENBuilder_ == null) {
-        if (solarEventAndStatusZGEN_ != null) {
-          solarEventAndStatusZGEN_ =
-            openfmb.solarmodule.SolarEventAndStatusZGEN.newBuilder(solarEventAndStatusZGEN_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          solarEventAndStatusZGEN_ != null &&
+          solarEventAndStatusZGEN_ != openfmb.solarmodule.SolarEventAndStatusZGEN.getDefaultInstance()) {
+          getSolarEventAndStatusZGENBuilder().mergeFrom(value);
         } else {
           solarEventAndStatusZGEN_ = value;
         }
-        onChanged();
       } else {
         solarEventAndStatusZGENBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -634,14 +597,13 @@ private static final long serialVersionUID = 0L;
      * <code>.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearSolarEventAndStatusZGEN() {
-      if (solarEventAndStatusZGENBuilder_ == null) {
-        solarEventAndStatusZGEN_ = null;
-        onChanged();
-      } else {
-        solarEventAndStatusZGEN_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      solarEventAndStatusZGEN_ = null;
+      if (solarEventAndStatusZGENBuilder_ != null) {
+        solarEventAndStatusZGENBuilder_.dispose();
         solarEventAndStatusZGENBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -652,7 +614,7 @@ private static final long serialVersionUID = 0L;
      * <code>.solarmodule.SolarEventAndStatusZGEN solarEventAndStatusZGEN = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.solarmodule.SolarEventAndStatusZGEN.Builder getSolarEventAndStatusZGENBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getSolarEventAndStatusZGENFieldBuilder().getBuilder();
     }
@@ -704,7 +666,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the griMod field is set.
      */
     public boolean hasGriMod() {
-      return griModBuilder_ != null || griMod_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -734,11 +696,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         griMod_ = value;
-        onChanged();
       } else {
         griModBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -752,11 +714,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ENG_GridConnectModeKind.Builder builderForValue) {
       if (griModBuilder_ == null) {
         griMod_ = builderForValue.build();
-        onChanged();
       } else {
         griModBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -768,17 +730,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeGriMod(openfmb.commonmodule.ENG_GridConnectModeKind value) {
       if (griModBuilder_ == null) {
-        if (griMod_ != null) {
-          griMod_ =
-            openfmb.commonmodule.ENG_GridConnectModeKind.newBuilder(griMod_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          griMod_ != null &&
+          griMod_ != openfmb.commonmodule.ENG_GridConnectModeKind.getDefaultInstance()) {
+          getGriModBuilder().mergeFrom(value);
         } else {
           griMod_ = value;
         }
-        onChanged();
       } else {
         griModBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -789,14 +752,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 2;</code>
      */
     public Builder clearGriMod() {
-      if (griModBuilder_ == null) {
-        griMod_ = null;
-        onChanged();
-      } else {
-        griMod_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      griMod_ = null;
+      if (griModBuilder_ != null) {
+        griModBuilder_.dispose();
         griModBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -807,7 +769,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ENG_GridConnectModeKind GriMod = 2;</code>
      */
     public openfmb.commonmodule.ENG_GridConnectModeKind.Builder getGriModBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getGriModFieldBuilder().getBuilder();
     }
@@ -879,7 +841,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new SolarEventZGEN(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

@@ -34,110 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private PeakShaving(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (baseShavingLimit_ != null) {
-              subBuilder = baseShavingLimit_.toBuilder();
-            }
-            baseShavingLimit_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(baseShavingLimit_);
-              baseShavingLimit_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.BoolValue.Builder subBuilder = null;
-            if (peakShavingCtl_ != null) {
-              subBuilder = peakShavingCtl_.toBuilder();
-            }
-            peakShavingCtl_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(peakShavingCtl_);
-              peakShavingCtl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (peakShavingLimit_ != null) {
-              subBuilder = peakShavingLimit_.toBuilder();
-            }
-            peakShavingLimit_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(peakShavingLimit_);
-              peakShavingLimit_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socManagementAllowedHighLimit_ != null) {
-              subBuilder = socManagementAllowedHighLimit_.toBuilder();
-            }
-            socManagementAllowedHighLimit_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socManagementAllowedHighLimit_);
-              socManagementAllowedHighLimit_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socManagementAllowedLowLimit_ != null) {
-              subBuilder = socManagementAllowedLowLimit_.toBuilder();
-            }
-            socManagementAllowedLowLimit_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socManagementAllowedLowLimit_);
-              socManagementAllowedLowLimit_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_PeakShaving_descriptor;
@@ -186,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getBaseShavingLimitOrBuilder() {
-    return getBaseShavingLimit();
+    return baseShavingLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : baseShavingLimit_;
   }
 
   public static final int PEAKSHAVINGCTL_FIELD_NUMBER = 2;
@@ -224,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getPeakShavingCtlOrBuilder() {
-    return getPeakShavingCtl();
+    return peakShavingCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : peakShavingCtl_;
   }
 
   public static final int PEAKSHAVINGLIMIT_FIELD_NUMBER = 3;
@@ -265,7 +161,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPeakShavingLimitOrBuilder() {
-    return getPeakShavingLimit();
+    return peakShavingLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : peakShavingLimit_;
   }
 
   public static final int SOCMANAGEMENTALLOWEDHIGHLIMIT_FIELD_NUMBER = 4;
@@ -306,7 +202,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocManagementAllowedHighLimitOrBuilder() {
-    return getSocManagementAllowedHighLimit();
+    return socManagementAllowedHighLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socManagementAllowedHighLimit_;
   }
 
   public static final int SOCMANAGEMENTALLOWEDLOWLIMIT_FIELD_NUMBER = 5;
@@ -347,7 +243,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocManagementAllowedLowLimitOrBuilder() {
-    return getSocManagementAllowedLowLimit();
+    return socManagementAllowedLowLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socManagementAllowedLowLimit_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -379,7 +275,7 @@ private static final long serialVersionUID = 0L;
     if (socManagementAllowedLowLimit_ != null) {
       output.writeMessage(5, getSocManagementAllowedLowLimit());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -408,7 +304,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(5, getSocManagementAllowedLowLimit());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -448,7 +344,7 @@ private static final long serialVersionUID = 0L;
       if (!getSocManagementAllowedLowLimit()
           .equals(other.getSocManagementAllowedLowLimit())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -479,7 +375,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + SOCMANAGEMENTALLOWEDLOWLIMIT_FIELD_NUMBER;
       hash = (53 * hash) + getSocManagementAllowedLowLimit().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -600,50 +496,41 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.PeakShaving.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (baseShavingLimitBuilder_ == null) {
-        baseShavingLimit_ = null;
-      } else {
-        baseShavingLimit_ = null;
+      bitField0_ = 0;
+      baseShavingLimit_ = null;
+      if (baseShavingLimitBuilder_ != null) {
+        baseShavingLimitBuilder_.dispose();
         baseShavingLimitBuilder_ = null;
       }
-      if (peakShavingCtlBuilder_ == null) {
-        peakShavingCtl_ = null;
-      } else {
-        peakShavingCtl_ = null;
+      peakShavingCtl_ = null;
+      if (peakShavingCtlBuilder_ != null) {
+        peakShavingCtlBuilder_.dispose();
         peakShavingCtlBuilder_ = null;
       }
-      if (peakShavingLimitBuilder_ == null) {
-        peakShavingLimit_ = null;
-      } else {
-        peakShavingLimit_ = null;
+      peakShavingLimit_ = null;
+      if (peakShavingLimitBuilder_ != null) {
+        peakShavingLimitBuilder_.dispose();
         peakShavingLimitBuilder_ = null;
       }
-      if (socManagementAllowedHighLimitBuilder_ == null) {
-        socManagementAllowedHighLimit_ = null;
-      } else {
-        socManagementAllowedHighLimit_ = null;
+      socManagementAllowedHighLimit_ = null;
+      if (socManagementAllowedHighLimitBuilder_ != null) {
+        socManagementAllowedHighLimitBuilder_.dispose();
         socManagementAllowedHighLimitBuilder_ = null;
       }
-      if (socManagementAllowedLowLimitBuilder_ == null) {
-        socManagementAllowedLowLimit_ = null;
-      } else {
-        socManagementAllowedLowLimit_ = null;
+      socManagementAllowedLowLimit_ = null;
+      if (socManagementAllowedLowLimitBuilder_ != null) {
+        socManagementAllowedLowLimitBuilder_.dispose();
         socManagementAllowedLowLimitBuilder_ = null;
       }
       return this;
@@ -672,33 +559,38 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.PeakShaving buildPartial() {
       openfmb.essmodule.PeakShaving result = new openfmb.essmodule.PeakShaving(this);
-      if (baseShavingLimitBuilder_ == null) {
-        result.baseShavingLimit_ = baseShavingLimit_;
-      } else {
-        result.baseShavingLimit_ = baseShavingLimitBuilder_.build();
-      }
-      if (peakShavingCtlBuilder_ == null) {
-        result.peakShavingCtl_ = peakShavingCtl_;
-      } else {
-        result.peakShavingCtl_ = peakShavingCtlBuilder_.build();
-      }
-      if (peakShavingLimitBuilder_ == null) {
-        result.peakShavingLimit_ = peakShavingLimit_;
-      } else {
-        result.peakShavingLimit_ = peakShavingLimitBuilder_.build();
-      }
-      if (socManagementAllowedHighLimitBuilder_ == null) {
-        result.socManagementAllowedHighLimit_ = socManagementAllowedHighLimit_;
-      } else {
-        result.socManagementAllowedHighLimit_ = socManagementAllowedHighLimitBuilder_.build();
-      }
-      if (socManagementAllowedLowLimitBuilder_ == null) {
-        result.socManagementAllowedLowLimit_ = socManagementAllowedLowLimit_;
-      } else {
-        result.socManagementAllowedLowLimit_ = socManagementAllowedLowLimitBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.essmodule.PeakShaving result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.baseShavingLimit_ = baseShavingLimitBuilder_ == null
+            ? baseShavingLimit_
+            : baseShavingLimitBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.peakShavingCtl_ = peakShavingCtlBuilder_ == null
+            ? peakShavingCtl_
+            : peakShavingCtlBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.peakShavingLimit_ = peakShavingLimitBuilder_ == null
+            ? peakShavingLimit_
+            : peakShavingLimitBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.socManagementAllowedHighLimit_ = socManagementAllowedHighLimitBuilder_ == null
+            ? socManagementAllowedHighLimit_
+            : socManagementAllowedHighLimitBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.socManagementAllowedLowLimit_ = socManagementAllowedLowLimitBuilder_ == null
+            ? socManagementAllowedLowLimit_
+            : socManagementAllowedLowLimitBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -760,7 +652,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasSocManagementAllowedLowLimit()) {
         mergeSocManagementAllowedLowLimit(other.getSocManagementAllowedLowLimit());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -775,19 +667,68 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.PeakShaving parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getBaseShavingLimitFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getPeakShavingCtlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getPeakShavingLimitFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getSocManagementAllowedHighLimitFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              input.readMessage(
+                  getSocManagementAllowedLowLimitFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.PeakShaving) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private com.google.protobuf.FloatValue baseShavingLimit_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -801,7 +742,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the baseShavingLimit field is set.
      */
     public boolean hasBaseShavingLimit() {
-      return baseShavingLimitBuilder_ != null || baseShavingLimit_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -831,11 +772,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         baseShavingLimit_ = value;
-        onChanged();
       } else {
         baseShavingLimitBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -849,11 +790,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (baseShavingLimitBuilder_ == null) {
         baseShavingLimit_ = builderForValue.build();
-        onChanged();
       } else {
         baseShavingLimitBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -865,17 +806,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeBaseShavingLimit(com.google.protobuf.FloatValue value) {
       if (baseShavingLimitBuilder_ == null) {
-        if (baseShavingLimit_ != null) {
-          baseShavingLimit_ =
-            com.google.protobuf.FloatValue.newBuilder(baseShavingLimit_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          baseShavingLimit_ != null &&
+          baseShavingLimit_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getBaseShavingLimitBuilder().mergeFrom(value);
         } else {
           baseShavingLimit_ = value;
         }
-        onChanged();
       } else {
         baseShavingLimitBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -886,14 +828,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue baseShavingLimit = 1;</code>
      */
     public Builder clearBaseShavingLimit() {
-      if (baseShavingLimitBuilder_ == null) {
-        baseShavingLimit_ = null;
-        onChanged();
-      } else {
-        baseShavingLimit_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      baseShavingLimit_ = null;
+      if (baseShavingLimitBuilder_ != null) {
+        baseShavingLimitBuilder_.dispose();
         baseShavingLimitBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -904,7 +845,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue baseShavingLimit = 1;</code>
      */
     public com.google.protobuf.FloatValue.Builder getBaseShavingLimitBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getBaseShavingLimitFieldBuilder().getBuilder();
     }
@@ -956,7 +897,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the peakShavingCtl field is set.
      */
     public boolean hasPeakShavingCtl() {
-      return peakShavingCtlBuilder_ != null || peakShavingCtl_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -986,11 +927,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         peakShavingCtl_ = value;
-        onChanged();
       } else {
         peakShavingCtlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1004,11 +945,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.BoolValue.Builder builderForValue) {
       if (peakShavingCtlBuilder_ == null) {
         peakShavingCtl_ = builderForValue.build();
-        onChanged();
       } else {
         peakShavingCtlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1020,17 +961,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePeakShavingCtl(com.google.protobuf.BoolValue value) {
       if (peakShavingCtlBuilder_ == null) {
-        if (peakShavingCtl_ != null) {
-          peakShavingCtl_ =
-            com.google.protobuf.BoolValue.newBuilder(peakShavingCtl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          peakShavingCtl_ != null &&
+          peakShavingCtl_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
+          getPeakShavingCtlBuilder().mergeFrom(value);
         } else {
           peakShavingCtl_ = value;
         }
-        onChanged();
       } else {
         peakShavingCtlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1041,14 +983,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue peakShavingCtl = 2;</code>
      */
     public Builder clearPeakShavingCtl() {
-      if (peakShavingCtlBuilder_ == null) {
-        peakShavingCtl_ = null;
-        onChanged();
-      } else {
-        peakShavingCtl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      peakShavingCtl_ = null;
+      if (peakShavingCtlBuilder_ != null) {
+        peakShavingCtlBuilder_.dispose();
         peakShavingCtlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1059,7 +1000,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue peakShavingCtl = 2;</code>
      */
     public com.google.protobuf.BoolValue.Builder getPeakShavingCtlBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getPeakShavingCtlFieldBuilder().getBuilder();
     }
@@ -1112,7 +1053,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the peakShavingLimit field is set.
      */
     public boolean hasPeakShavingLimit() {
-      return peakShavingLimitBuilder_ != null || peakShavingLimit_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1144,11 +1085,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         peakShavingLimit_ = value;
-        onChanged();
       } else {
         peakShavingLimitBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1163,11 +1104,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (peakShavingLimitBuilder_ == null) {
         peakShavingLimit_ = builderForValue.build();
-        onChanged();
       } else {
         peakShavingLimitBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1180,17 +1121,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePeakShavingLimit(com.google.protobuf.FloatValue value) {
       if (peakShavingLimitBuilder_ == null) {
-        if (peakShavingLimit_ != null) {
-          peakShavingLimit_ =
-            com.google.protobuf.FloatValue.newBuilder(peakShavingLimit_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          peakShavingLimit_ != null &&
+          peakShavingLimit_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getPeakShavingLimitBuilder().mergeFrom(value);
         } else {
           peakShavingLimit_ = value;
         }
-        onChanged();
       } else {
         peakShavingLimitBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1202,14 +1144,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue peakShavingLimit = 3;</code>
      */
     public Builder clearPeakShavingLimit() {
-      if (peakShavingLimitBuilder_ == null) {
-        peakShavingLimit_ = null;
-        onChanged();
-      } else {
-        peakShavingLimit_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      peakShavingLimit_ = null;
+      if (peakShavingLimitBuilder_ != null) {
+        peakShavingLimitBuilder_.dispose();
         peakShavingLimitBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1221,7 +1162,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue peakShavingLimit = 3;</code>
      */
     public com.google.protobuf.FloatValue.Builder getPeakShavingLimitBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getPeakShavingLimitFieldBuilder().getBuilder();
     }
@@ -1276,7 +1217,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socManagementAllowedHighLimit field is set.
      */
     public boolean hasSocManagementAllowedHighLimit() {
-      return socManagementAllowedHighLimitBuilder_ != null || socManagementAllowedHighLimit_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1308,11 +1249,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socManagementAllowedHighLimit_ = value;
-        onChanged();
       } else {
         socManagementAllowedHighLimitBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1327,11 +1268,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socManagementAllowedHighLimitBuilder_ == null) {
         socManagementAllowedHighLimit_ = builderForValue.build();
-        onChanged();
       } else {
         socManagementAllowedHighLimitBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1344,17 +1285,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocManagementAllowedHighLimit(com.google.protobuf.FloatValue value) {
       if (socManagementAllowedHighLimitBuilder_ == null) {
-        if (socManagementAllowedHighLimit_ != null) {
-          socManagementAllowedHighLimit_ =
-            com.google.protobuf.FloatValue.newBuilder(socManagementAllowedHighLimit_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          socManagementAllowedHighLimit_ != null &&
+          socManagementAllowedHighLimit_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocManagementAllowedHighLimitBuilder().mergeFrom(value);
         } else {
           socManagementAllowedHighLimit_ = value;
         }
-        onChanged();
       } else {
         socManagementAllowedHighLimitBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1366,14 +1308,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socManagementAllowedHighLimit = 4;</code>
      */
     public Builder clearSocManagementAllowedHighLimit() {
-      if (socManagementAllowedHighLimitBuilder_ == null) {
-        socManagementAllowedHighLimit_ = null;
-        onChanged();
-      } else {
-        socManagementAllowedHighLimit_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      socManagementAllowedHighLimit_ = null;
+      if (socManagementAllowedHighLimitBuilder_ != null) {
+        socManagementAllowedHighLimitBuilder_.dispose();
         socManagementAllowedHighLimitBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1385,7 +1326,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socManagementAllowedHighLimit = 4;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocManagementAllowedHighLimitBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getSocManagementAllowedHighLimitFieldBuilder().getBuilder();
     }
@@ -1440,7 +1381,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socManagementAllowedLowLimit field is set.
      */
     public boolean hasSocManagementAllowedLowLimit() {
-      return socManagementAllowedLowLimitBuilder_ != null || socManagementAllowedLowLimit_ != null;
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -1472,11 +1413,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socManagementAllowedLowLimit_ = value;
-        onChanged();
       } else {
         socManagementAllowedLowLimitBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1491,11 +1432,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socManagementAllowedLowLimitBuilder_ == null) {
         socManagementAllowedLowLimit_ = builderForValue.build();
-        onChanged();
       } else {
         socManagementAllowedLowLimitBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1508,17 +1449,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocManagementAllowedLowLimit(com.google.protobuf.FloatValue value) {
       if (socManagementAllowedLowLimitBuilder_ == null) {
-        if (socManagementAllowedLowLimit_ != null) {
-          socManagementAllowedLowLimit_ =
-            com.google.protobuf.FloatValue.newBuilder(socManagementAllowedLowLimit_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000010) != 0) &&
+          socManagementAllowedLowLimit_ != null &&
+          socManagementAllowedLowLimit_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocManagementAllowedLowLimitBuilder().mergeFrom(value);
         } else {
           socManagementAllowedLowLimit_ = value;
         }
-        onChanged();
       } else {
         socManagementAllowedLowLimitBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1530,14 +1472,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socManagementAllowedLowLimit = 5;</code>
      */
     public Builder clearSocManagementAllowedLowLimit() {
-      if (socManagementAllowedLowLimitBuilder_ == null) {
-        socManagementAllowedLowLimit_ = null;
-        onChanged();
-      } else {
-        socManagementAllowedLowLimit_ = null;
+      bitField0_ = (bitField0_ & ~0x00000010);
+      socManagementAllowedLowLimit_ = null;
+      if (socManagementAllowedLowLimitBuilder_ != null) {
+        socManagementAllowedLowLimitBuilder_.dispose();
         socManagementAllowedLowLimitBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1549,7 +1490,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socManagementAllowedLowLimit = 5;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocManagementAllowedLowLimitBuilder() {
-      
+      bitField0_ |= 0x00000010;
       onChanged();
       return getSocManagementAllowedLowLimitFieldBuilder().getBuilder();
     }
@@ -1623,7 +1564,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new PeakShaving(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

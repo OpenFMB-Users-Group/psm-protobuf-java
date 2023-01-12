@@ -34,97 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private GenerationDiscreteControl(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ControlValue.Builder subBuilder = null;
-            if (controlValue_ != null) {
-              subBuilder = controlValue_.toBuilder();
-            }
-            controlValue_ = input.readMessage(openfmb.commonmodule.ControlValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(controlValue_);
-              controlValue_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.CheckConditions.Builder subBuilder = null;
-            if (check_ != null) {
-              subBuilder = check_.toBuilder();
-            }
-            check_ = input.readMessage(openfmb.commonmodule.CheckConditions.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(check_);
-              check_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.generationmodule.ReactivePowerControl.Builder subBuilder = null;
-            if (reactivePowerControl_ != null) {
-              subBuilder = reactivePowerControl_.toBuilder();
-            }
-            reactivePowerControl_ = input.readMessage(openfmb.generationmodule.ReactivePowerControl.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(reactivePowerControl_);
-              reactivePowerControl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            openfmb.generationmodule.RealPowerControl.Builder subBuilder = null;
-            if (realPowerControl_ != null) {
-              subBuilder = realPowerControl_.toBuilder();
-            }
-            realPowerControl_ = input.readMessage(openfmb.generationmodule.RealPowerControl.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(realPowerControl_);
-              realPowerControl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.generationmodule.Generationmodule.internal_static_generationmodule_GenerationDiscreteControl_descriptor;
@@ -173,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlValueOrBuilder getControlValueOrBuilder() {
-    return getControlValue();
+    return controlValue_ == null ? openfmb.commonmodule.ControlValue.getDefaultInstance() : controlValue_;
   }
 
   public static final int CHECK_FIELD_NUMBER = 2;
@@ -211,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.CheckConditionsOrBuilder getCheckOrBuilder() {
-    return getCheck();
+    return check_ == null ? openfmb.commonmodule.CheckConditions.getDefaultInstance() : check_;
   }
 
   public static final int REACTIVEPOWERCONTROL_FIELD_NUMBER = 3;
@@ -249,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.generationmodule.ReactivePowerControlOrBuilder getReactivePowerControlOrBuilder() {
-    return getReactivePowerControl();
+    return reactivePowerControl_ == null ? openfmb.generationmodule.ReactivePowerControl.getDefaultInstance() : reactivePowerControl_;
   }
 
   public static final int REALPOWERCONTROL_FIELD_NUMBER = 4;
@@ -287,7 +196,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.generationmodule.RealPowerControlOrBuilder getRealPowerControlOrBuilder() {
-    return getRealPowerControl();
+    return realPowerControl_ == null ? openfmb.generationmodule.RealPowerControl.getDefaultInstance() : realPowerControl_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -316,7 +225,7 @@ private static final long serialVersionUID = 0L;
     if (realPowerControl_ != null) {
       output.writeMessage(4, getRealPowerControl());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -341,7 +250,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(4, getRealPowerControl());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -376,7 +285,7 @@ private static final long serialVersionUID = 0L;
       if (!getRealPowerControl()
           .equals(other.getRealPowerControl())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -403,7 +312,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + REALPOWERCONTROL_FIELD_NUMBER;
       hash = (53 * hash) + getRealPowerControl().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -524,44 +433,36 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.generationmodule.GenerationDiscreteControl.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (controlValueBuilder_ == null) {
-        controlValue_ = null;
-      } else {
-        controlValue_ = null;
+      bitField0_ = 0;
+      controlValue_ = null;
+      if (controlValueBuilder_ != null) {
+        controlValueBuilder_.dispose();
         controlValueBuilder_ = null;
       }
-      if (checkBuilder_ == null) {
-        check_ = null;
-      } else {
-        check_ = null;
+      check_ = null;
+      if (checkBuilder_ != null) {
+        checkBuilder_.dispose();
         checkBuilder_ = null;
       }
-      if (reactivePowerControlBuilder_ == null) {
-        reactivePowerControl_ = null;
-      } else {
-        reactivePowerControl_ = null;
+      reactivePowerControl_ = null;
+      if (reactivePowerControlBuilder_ != null) {
+        reactivePowerControlBuilder_.dispose();
         reactivePowerControlBuilder_ = null;
       }
-      if (realPowerControlBuilder_ == null) {
-        realPowerControl_ = null;
-      } else {
-        realPowerControl_ = null;
+      realPowerControl_ = null;
+      if (realPowerControlBuilder_ != null) {
+        realPowerControlBuilder_.dispose();
         realPowerControlBuilder_ = null;
       }
       return this;
@@ -590,28 +491,33 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.generationmodule.GenerationDiscreteControl buildPartial() {
       openfmb.generationmodule.GenerationDiscreteControl result = new openfmb.generationmodule.GenerationDiscreteControl(this);
-      if (controlValueBuilder_ == null) {
-        result.controlValue_ = controlValue_;
-      } else {
-        result.controlValue_ = controlValueBuilder_.build();
-      }
-      if (checkBuilder_ == null) {
-        result.check_ = check_;
-      } else {
-        result.check_ = checkBuilder_.build();
-      }
-      if (reactivePowerControlBuilder_ == null) {
-        result.reactivePowerControl_ = reactivePowerControl_;
-      } else {
-        result.reactivePowerControl_ = reactivePowerControlBuilder_.build();
-      }
-      if (realPowerControlBuilder_ == null) {
-        result.realPowerControl_ = realPowerControl_;
-      } else {
-        result.realPowerControl_ = realPowerControlBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.generationmodule.GenerationDiscreteControl result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.controlValue_ = controlValueBuilder_ == null
+            ? controlValue_
+            : controlValueBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.check_ = checkBuilder_ == null
+            ? check_
+            : checkBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.reactivePowerControl_ = reactivePowerControlBuilder_ == null
+            ? reactivePowerControl_
+            : reactivePowerControlBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.realPowerControl_ = realPowerControlBuilder_ == null
+            ? realPowerControl_
+            : realPowerControlBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -670,7 +576,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasRealPowerControl()) {
         mergeRealPowerControl(other.getRealPowerControl());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -685,19 +591,61 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.generationmodule.GenerationDiscreteControl parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getControlValueFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getCheckFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getReactivePowerControlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getRealPowerControlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.generationmodule.GenerationDiscreteControl) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ControlValue controlValue_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -711,7 +659,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the controlValue field is set.
      */
     public boolean hasControlValue() {
-      return controlValueBuilder_ != null || controlValue_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -741,11 +689,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         controlValue_ = value;
-        onChanged();
       } else {
         controlValueBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -759,11 +707,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlValue.Builder builderForValue) {
       if (controlValueBuilder_ == null) {
         controlValue_ = builderForValue.build();
-        onChanged();
       } else {
         controlValueBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -775,17 +723,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeControlValue(openfmb.commonmodule.ControlValue value) {
       if (controlValueBuilder_ == null) {
-        if (controlValue_ != null) {
-          controlValue_ =
-            openfmb.commonmodule.ControlValue.newBuilder(controlValue_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          controlValue_ != null &&
+          controlValue_ != openfmb.commonmodule.ControlValue.getDefaultInstance()) {
+          getControlValueBuilder().mergeFrom(value);
         } else {
           controlValue_ = value;
         }
-        onChanged();
       } else {
         controlValueBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -796,14 +745,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearControlValue() {
-      if (controlValueBuilder_ == null) {
-        controlValue_ = null;
-        onChanged();
-      } else {
-        controlValue_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      controlValue_ = null;
+      if (controlValueBuilder_ != null) {
+        controlValueBuilder_.dispose();
         controlValueBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -814,7 +762,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlValue controlValue = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.ControlValue.Builder getControlValueBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getControlValueFieldBuilder().getBuilder();
     }
@@ -866,7 +814,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the check field is set.
      */
     public boolean hasCheck() {
-      return checkBuilder_ != null || check_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -896,11 +844,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         check_ = value;
-        onChanged();
       } else {
         checkBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -914,11 +862,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.CheckConditions.Builder builderForValue) {
       if (checkBuilder_ == null) {
         check_ = builderForValue.build();
-        onChanged();
       } else {
         checkBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -930,17 +878,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeCheck(openfmb.commonmodule.CheckConditions value) {
       if (checkBuilder_ == null) {
-        if (check_ != null) {
-          check_ =
-            openfmb.commonmodule.CheckConditions.newBuilder(check_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          check_ != null &&
+          check_ != openfmb.commonmodule.CheckConditions.getDefaultInstance()) {
+          getCheckBuilder().mergeFrom(value);
         } else {
           check_ = value;
         }
-        onChanged();
       } else {
         checkBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -951,14 +900,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.CheckConditions check = 2;</code>
      */
     public Builder clearCheck() {
-      if (checkBuilder_ == null) {
-        check_ = null;
-        onChanged();
-      } else {
-        check_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      check_ = null;
+      if (checkBuilder_ != null) {
+        checkBuilder_.dispose();
         checkBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -969,7 +917,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.CheckConditions check = 2;</code>
      */
     public openfmb.commonmodule.CheckConditions.Builder getCheckBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getCheckFieldBuilder().getBuilder();
     }
@@ -1021,7 +969,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the reactivePowerControl field is set.
      */
     public boolean hasReactivePowerControl() {
-      return reactivePowerControlBuilder_ != null || reactivePowerControl_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1051,11 +999,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         reactivePowerControl_ = value;
-        onChanged();
       } else {
         reactivePowerControlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1069,11 +1017,11 @@ private static final long serialVersionUID = 0L;
         openfmb.generationmodule.ReactivePowerControl.Builder builderForValue) {
       if (reactivePowerControlBuilder_ == null) {
         reactivePowerControl_ = builderForValue.build();
-        onChanged();
       } else {
         reactivePowerControlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1085,17 +1033,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeReactivePowerControl(openfmb.generationmodule.ReactivePowerControl value) {
       if (reactivePowerControlBuilder_ == null) {
-        if (reactivePowerControl_ != null) {
-          reactivePowerControl_ =
-            openfmb.generationmodule.ReactivePowerControl.newBuilder(reactivePowerControl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          reactivePowerControl_ != null &&
+          reactivePowerControl_ != openfmb.generationmodule.ReactivePowerControl.getDefaultInstance()) {
+          getReactivePowerControlBuilder().mergeFrom(value);
         } else {
           reactivePowerControl_ = value;
         }
-        onChanged();
       } else {
         reactivePowerControlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1106,14 +1055,13 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.ReactivePowerControl ReactivePowerControl = 3;</code>
      */
     public Builder clearReactivePowerControl() {
-      if (reactivePowerControlBuilder_ == null) {
-        reactivePowerControl_ = null;
-        onChanged();
-      } else {
-        reactivePowerControl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      reactivePowerControl_ = null;
+      if (reactivePowerControlBuilder_ != null) {
+        reactivePowerControlBuilder_.dispose();
         reactivePowerControlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1124,7 +1072,7 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.ReactivePowerControl ReactivePowerControl = 3;</code>
      */
     public openfmb.generationmodule.ReactivePowerControl.Builder getReactivePowerControlBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getReactivePowerControlFieldBuilder().getBuilder();
     }
@@ -1176,7 +1124,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the realPowerControl field is set.
      */
     public boolean hasRealPowerControl() {
-      return realPowerControlBuilder_ != null || realPowerControl_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1206,11 +1154,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         realPowerControl_ = value;
-        onChanged();
       } else {
         realPowerControlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1224,11 +1172,11 @@ private static final long serialVersionUID = 0L;
         openfmb.generationmodule.RealPowerControl.Builder builderForValue) {
       if (realPowerControlBuilder_ == null) {
         realPowerControl_ = builderForValue.build();
-        onChanged();
       } else {
         realPowerControlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1240,17 +1188,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRealPowerControl(openfmb.generationmodule.RealPowerControl value) {
       if (realPowerControlBuilder_ == null) {
-        if (realPowerControl_ != null) {
-          realPowerControl_ =
-            openfmb.generationmodule.RealPowerControl.newBuilder(realPowerControl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          realPowerControl_ != null &&
+          realPowerControl_ != openfmb.generationmodule.RealPowerControl.getDefaultInstance()) {
+          getRealPowerControlBuilder().mergeFrom(value);
         } else {
           realPowerControl_ = value;
         }
-        onChanged();
       } else {
         realPowerControlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1261,14 +1210,13 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.RealPowerControl RealPowerControl = 4;</code>
      */
     public Builder clearRealPowerControl() {
-      if (realPowerControlBuilder_ == null) {
-        realPowerControl_ = null;
-        onChanged();
-      } else {
-        realPowerControl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      realPowerControl_ = null;
+      if (realPowerControlBuilder_ != null) {
+        realPowerControlBuilder_.dispose();
         realPowerControlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1279,7 +1227,7 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.RealPowerControl RealPowerControl = 4;</code>
      */
     public openfmb.generationmodule.RealPowerControl.Builder getRealPowerControlBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getRealPowerControlFieldBuilder().getBuilder();
     }
@@ -1351,7 +1299,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new GenerationDiscreteControl(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

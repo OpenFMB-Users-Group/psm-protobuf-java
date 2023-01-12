@@ -34,97 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private HzWAPC(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.HzWPoint.Builder subBuilder = null;
-            if (overHzWPt_ != null) {
-              subBuilder = overHzWPt_.toBuilder();
-            }
-            overHzWPt_ = input.readMessage(openfmb.commonmodule.HzWPoint.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(overHzWPt_);
-              overHzWPt_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.OperationDHFW.Builder subBuilder = null;
-            if (overHzWParameter_ != null) {
-              subBuilder = overHzWParameter_.toBuilder();
-            }
-            overHzWParameter_ = input.readMessage(openfmb.commonmodule.OperationDHFW.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(overHzWParameter_);
-              overHzWParameter_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.HzWPoint.Builder subBuilder = null;
-            if (underHzWPt_ != null) {
-              subBuilder = underHzWPt_.toBuilder();
-            }
-            underHzWPt_ = input.readMessage(openfmb.commonmodule.HzWPoint.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(underHzWPt_);
-              underHzWPt_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            openfmb.commonmodule.OperationDLFW.Builder subBuilder = null;
-            if (underHzWParameter_ != null) {
-              subBuilder = underHzWParameter_.toBuilder();
-            }
-            underHzWParameter_ = input.readMessage(openfmb.commonmodule.OperationDLFW.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(underHzWParameter_);
-              underHzWParameter_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_HzWAPC_descriptor;
@@ -176,7 +85,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.HzWPointOrBuilder getOverHzWPtOrBuilder() {
-    return getOverHzWPt();
+    return overHzWPt_ == null ? openfmb.commonmodule.HzWPoint.getDefaultInstance() : overHzWPt_;
   }
 
   public static final int OVERHZWPARAMETER_FIELD_NUMBER = 2;
@@ -214,7 +123,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.OperationDHFWOrBuilder getOverHzWParameterOrBuilder() {
-    return getOverHzWParameter();
+    return overHzWParameter_ == null ? openfmb.commonmodule.OperationDHFW.getDefaultInstance() : overHzWParameter_;
   }
 
   public static final int UNDERHZWPT_FIELD_NUMBER = 3;
@@ -255,7 +164,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.HzWPointOrBuilder getUnderHzWPtOrBuilder() {
-    return getUnderHzWPt();
+    return underHzWPt_ == null ? openfmb.commonmodule.HzWPoint.getDefaultInstance() : underHzWPt_;
   }
 
   public static final int UNDERHZWPARAMETER_FIELD_NUMBER = 4;
@@ -293,7 +202,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.OperationDLFWOrBuilder getUnderHzWParameterOrBuilder() {
-    return getUnderHzWParameter();
+    return underHzWParameter_ == null ? openfmb.commonmodule.OperationDLFW.getDefaultInstance() : underHzWParameter_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -322,7 +231,7 @@ private static final long serialVersionUID = 0L;
     if (underHzWParameter_ != null) {
       output.writeMessage(4, getUnderHzWParameter());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -347,7 +256,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(4, getUnderHzWParameter());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -382,7 +291,7 @@ private static final long serialVersionUID = 0L;
       if (!getUnderHzWParameter()
           .equals(other.getUnderHzWParameter())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -409,7 +318,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + UNDERHZWPARAMETER_FIELD_NUMBER;
       hash = (53 * hash) + getUnderHzWParameter().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -530,44 +439,36 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.HzWAPC.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (overHzWPtBuilder_ == null) {
-        overHzWPt_ = null;
-      } else {
-        overHzWPt_ = null;
+      bitField0_ = 0;
+      overHzWPt_ = null;
+      if (overHzWPtBuilder_ != null) {
+        overHzWPtBuilder_.dispose();
         overHzWPtBuilder_ = null;
       }
-      if (overHzWParameterBuilder_ == null) {
-        overHzWParameter_ = null;
-      } else {
-        overHzWParameter_ = null;
+      overHzWParameter_ = null;
+      if (overHzWParameterBuilder_ != null) {
+        overHzWParameterBuilder_.dispose();
         overHzWParameterBuilder_ = null;
       }
-      if (underHzWPtBuilder_ == null) {
-        underHzWPt_ = null;
-      } else {
-        underHzWPt_ = null;
+      underHzWPt_ = null;
+      if (underHzWPtBuilder_ != null) {
+        underHzWPtBuilder_.dispose();
         underHzWPtBuilder_ = null;
       }
-      if (underHzWParameterBuilder_ == null) {
-        underHzWParameter_ = null;
-      } else {
-        underHzWParameter_ = null;
+      underHzWParameter_ = null;
+      if (underHzWParameterBuilder_ != null) {
+        underHzWParameterBuilder_.dispose();
         underHzWParameterBuilder_ = null;
       }
       return this;
@@ -596,28 +497,33 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.HzWAPC buildPartial() {
       openfmb.commonmodule.HzWAPC result = new openfmb.commonmodule.HzWAPC(this);
-      if (overHzWPtBuilder_ == null) {
-        result.overHzWPt_ = overHzWPt_;
-      } else {
-        result.overHzWPt_ = overHzWPtBuilder_.build();
-      }
-      if (overHzWParameterBuilder_ == null) {
-        result.overHzWParameter_ = overHzWParameter_;
-      } else {
-        result.overHzWParameter_ = overHzWParameterBuilder_.build();
-      }
-      if (underHzWPtBuilder_ == null) {
-        result.underHzWPt_ = underHzWPt_;
-      } else {
-        result.underHzWPt_ = underHzWPtBuilder_.build();
-      }
-      if (underHzWParameterBuilder_ == null) {
-        result.underHzWParameter_ = underHzWParameter_;
-      } else {
-        result.underHzWParameter_ = underHzWParameterBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.commonmodule.HzWAPC result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.overHzWPt_ = overHzWPtBuilder_ == null
+            ? overHzWPt_
+            : overHzWPtBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.overHzWParameter_ = overHzWParameterBuilder_ == null
+            ? overHzWParameter_
+            : overHzWParameterBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.underHzWPt_ = underHzWPtBuilder_ == null
+            ? underHzWPt_
+            : underHzWPtBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.underHzWParameter_ = underHzWParameterBuilder_ == null
+            ? underHzWParameter_
+            : underHzWParameterBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -676,7 +582,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasUnderHzWParameter()) {
         mergeUnderHzWParameter(other.getUnderHzWParameter());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -691,19 +597,61 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.HzWAPC parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getOverHzWPtFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getOverHzWParameterFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getUnderHzWPtFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getUnderHzWParameterFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.HzWAPC) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.HzWPoint overHzWPt_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -718,7 +666,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the overHzWPt field is set.
      */
     public boolean hasOverHzWPt() {
-      return overHzWPtBuilder_ != null || overHzWPt_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -750,11 +698,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         overHzWPt_ = value;
-        onChanged();
       } else {
         overHzWPtBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -769,11 +717,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.HzWPoint.Builder builderForValue) {
       if (overHzWPtBuilder_ == null) {
         overHzWPt_ = builderForValue.build();
-        onChanged();
       } else {
         overHzWPtBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -786,17 +734,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeOverHzWPt(openfmb.commonmodule.HzWPoint value) {
       if (overHzWPtBuilder_ == null) {
-        if (overHzWPt_ != null) {
-          overHzWPt_ =
-            openfmb.commonmodule.HzWPoint.newBuilder(overHzWPt_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          overHzWPt_ != null &&
+          overHzWPt_ != openfmb.commonmodule.HzWPoint.getDefaultInstance()) {
+          getOverHzWPtBuilder().mergeFrom(value);
         } else {
           overHzWPt_ = value;
         }
-        onChanged();
       } else {
         overHzWPtBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -808,14 +757,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.HzWPoint overHzWPt = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearOverHzWPt() {
-      if (overHzWPtBuilder_ == null) {
-        overHzWPt_ = null;
-        onChanged();
-      } else {
-        overHzWPt_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      overHzWPt_ = null;
+      if (overHzWPtBuilder_ != null) {
+        overHzWPtBuilder_.dispose();
         overHzWPtBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -827,7 +775,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.HzWPoint overHzWPt = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.HzWPoint.Builder getOverHzWPtBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getOverHzWPtFieldBuilder().getBuilder();
     }
@@ -881,7 +829,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the overHzWParameter field is set.
      */
     public boolean hasOverHzWParameter() {
-      return overHzWParameterBuilder_ != null || overHzWParameter_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -911,11 +859,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         overHzWParameter_ = value;
-        onChanged();
       } else {
         overHzWParameterBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -929,11 +877,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.OperationDHFW.Builder builderForValue) {
       if (overHzWParameterBuilder_ == null) {
         overHzWParameter_ = builderForValue.build();
-        onChanged();
       } else {
         overHzWParameterBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -945,17 +893,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeOverHzWParameter(openfmb.commonmodule.OperationDHFW value) {
       if (overHzWParameterBuilder_ == null) {
-        if (overHzWParameter_ != null) {
-          overHzWParameter_ =
-            openfmb.commonmodule.OperationDHFW.newBuilder(overHzWParameter_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          overHzWParameter_ != null &&
+          overHzWParameter_ != openfmb.commonmodule.OperationDHFW.getDefaultInstance()) {
+          getOverHzWParameterBuilder().mergeFrom(value);
         } else {
           overHzWParameter_ = value;
         }
-        onChanged();
       } else {
         overHzWParameterBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -966,14 +915,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDHFW overHzWParameter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearOverHzWParameter() {
-      if (overHzWParameterBuilder_ == null) {
-        overHzWParameter_ = null;
-        onChanged();
-      } else {
-        overHzWParameter_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      overHzWParameter_ = null;
+      if (overHzWParameterBuilder_ != null) {
+        overHzWParameterBuilder_.dispose();
         overHzWParameterBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -984,7 +932,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDHFW overHzWParameter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.OperationDHFW.Builder getOverHzWParameterBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getOverHzWParameterFieldBuilder().getBuilder();
     }
@@ -1037,7 +985,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the underHzWPt field is set.
      */
     public boolean hasUnderHzWPt() {
-      return underHzWPtBuilder_ != null || underHzWPt_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1069,11 +1017,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         underHzWPt_ = value;
-        onChanged();
       } else {
         underHzWPtBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1088,11 +1036,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.HzWPoint.Builder builderForValue) {
       if (underHzWPtBuilder_ == null) {
         underHzWPt_ = builderForValue.build();
-        onChanged();
       } else {
         underHzWPtBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1105,17 +1053,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeUnderHzWPt(openfmb.commonmodule.HzWPoint value) {
       if (underHzWPtBuilder_ == null) {
-        if (underHzWPt_ != null) {
-          underHzWPt_ =
-            openfmb.commonmodule.HzWPoint.newBuilder(underHzWPt_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          underHzWPt_ != null &&
+          underHzWPt_ != openfmb.commonmodule.HzWPoint.getDefaultInstance()) {
+          getUnderHzWPtBuilder().mergeFrom(value);
         } else {
           underHzWPt_ = value;
         }
-        onChanged();
       } else {
         underHzWPtBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1127,14 +1076,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.HzWPoint underHzWPt = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearUnderHzWPt() {
-      if (underHzWPtBuilder_ == null) {
-        underHzWPt_ = null;
-        onChanged();
-      } else {
-        underHzWPt_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      underHzWPt_ = null;
+      if (underHzWPtBuilder_ != null) {
+        underHzWPtBuilder_.dispose();
         underHzWPtBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1146,7 +1094,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.HzWPoint underHzWPt = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.HzWPoint.Builder getUnderHzWPtBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getUnderHzWPtFieldBuilder().getBuilder();
     }
@@ -1200,7 +1148,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the underHzWParameter field is set.
      */
     public boolean hasUnderHzWParameter() {
-      return underHzWParameterBuilder_ != null || underHzWParameter_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1230,11 +1178,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         underHzWParameter_ = value;
-        onChanged();
       } else {
         underHzWParameterBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1248,11 +1196,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.OperationDLFW.Builder builderForValue) {
       if (underHzWParameterBuilder_ == null) {
         underHzWParameter_ = builderForValue.build();
-        onChanged();
       } else {
         underHzWParameterBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1264,17 +1212,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeUnderHzWParameter(openfmb.commonmodule.OperationDLFW value) {
       if (underHzWParameterBuilder_ == null) {
-        if (underHzWParameter_ != null) {
-          underHzWParameter_ =
-            openfmb.commonmodule.OperationDLFW.newBuilder(underHzWParameter_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          underHzWParameter_ != null &&
+          underHzWParameter_ != openfmb.commonmodule.OperationDLFW.getDefaultInstance()) {
+          getUnderHzWParameterBuilder().mergeFrom(value);
         } else {
           underHzWParameter_ = value;
         }
-        onChanged();
       } else {
         underHzWParameterBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1285,14 +1234,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDLFW underHzWParameter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearUnderHzWParameter() {
-      if (underHzWParameterBuilder_ == null) {
-        underHzWParameter_ = null;
-        onChanged();
-      } else {
-        underHzWParameter_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      underHzWParameter_ = null;
+      if (underHzWParameterBuilder_ != null) {
+        underHzWParameterBuilder_.dispose();
         underHzWParameterBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1303,7 +1251,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDLFW underHzWParameter = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.OperationDLFW.Builder getUnderHzWParameterBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getUnderHzWParameterFieldBuilder().getBuilder();
     }
@@ -1375,7 +1323,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new HzWAPC(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

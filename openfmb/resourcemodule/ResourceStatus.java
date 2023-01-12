@@ -38,107 +38,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private ResourceStatus(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    int mutable_bitField0_ = 0;
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.IdentifiedObject.Builder subBuilder = null;
-            if (identifiedObject_ != null) {
-              subBuilder = identifiedObject_.toBuilder();
-            }
-            identifiedObject_ = input.readMessage(openfmb.commonmodule.IdentifiedObject.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(identifiedObject_);
-              identifiedObject_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            if (!((mutable_bitField0_ & 0x00000001) != 0)) {
-              analogEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.AnalogEventAndStatusGGIO>();
-              mutable_bitField0_ |= 0x00000001;
-            }
-            analogEventAndStatusGGIO_.add(
-                input.readMessage(openfmb.commonmodule.AnalogEventAndStatusGGIO.parser(), extensionRegistry));
-            break;
-          }
-          case 26: {
-            if (!((mutable_bitField0_ & 0x00000002) != 0)) {
-              booleanEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.BooleanEventAndStatusGGIO>();
-              mutable_bitField0_ |= 0x00000002;
-            }
-            booleanEventAndStatusGGIO_.add(
-                input.readMessage(openfmb.commonmodule.BooleanEventAndStatusGGIO.parser(), extensionRegistry));
-            break;
-          }
-          case 34: {
-            if (!((mutable_bitField0_ & 0x00000004) != 0)) {
-              integerEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.IntegerEventAndStatusGGIO>();
-              mutable_bitField0_ |= 0x00000004;
-            }
-            integerEventAndStatusGGIO_.add(
-                input.readMessage(openfmb.commonmodule.IntegerEventAndStatusGGIO.parser(), extensionRegistry));
-            break;
-          }
-          case 42: {
-            if (!((mutable_bitField0_ & 0x00000008) != 0)) {
-              stringEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.StringEventAndStatusGGIO>();
-              mutable_bitField0_ |= 0x00000008;
-            }
-            stringEventAndStatusGGIO_.add(
-                input.readMessage(openfmb.commonmodule.StringEventAndStatusGGIO.parser(), extensionRegistry));
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      if (((mutable_bitField0_ & 0x00000001) != 0)) {
-        analogEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(analogEventAndStatusGGIO_);
-      }
-      if (((mutable_bitField0_ & 0x00000002) != 0)) {
-        booleanEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(booleanEventAndStatusGGIO_);
-      }
-      if (((mutable_bitField0_ & 0x00000004) != 0)) {
-        integerEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(integerEventAndStatusGGIO_);
-      }
-      if (((mutable_bitField0_ & 0x00000008) != 0)) {
-        stringEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(stringEventAndStatusGGIO_);
-      }
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.resourcemodule.Resourcemodule.internal_static_resourcemodule_ResourceStatus_descriptor;
@@ -187,10 +86,11 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
-    return getIdentifiedObject();
+    return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
   }
 
   public static final int ANALOGEVENTANDSTATUSGGIO_FIELD_NUMBER = 2;
+  @SuppressWarnings("serial")
   private java.util.List<openfmb.commonmodule.AnalogEventAndStatusGGIO> analogEventAndStatusGGIO_;
   /**
    * <pre>
@@ -251,6 +151,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int BOOLEANEVENTANDSTATUSGGIO_FIELD_NUMBER = 3;
+  @SuppressWarnings("serial")
   private java.util.List<openfmb.commonmodule.BooleanEventAndStatusGGIO> booleanEventAndStatusGGIO_;
   /**
    * <pre>
@@ -311,6 +212,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int INTEGEREVENTANDSTATUSGGIO_FIELD_NUMBER = 4;
+  @SuppressWarnings("serial")
   private java.util.List<openfmb.commonmodule.IntegerEventAndStatusGGIO> integerEventAndStatusGGIO_;
   /**
    * <pre>
@@ -371,6 +273,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int STRINGEVENTANDSTATUSGGIO_FIELD_NUMBER = 5;
+  @SuppressWarnings("serial")
   private java.util.List<openfmb.commonmodule.StringEventAndStatusGGIO> stringEventAndStatusGGIO_;
   /**
    * <pre>
@@ -459,7 +362,7 @@ private static final long serialVersionUID = 0L;
     for (int i = 0; i < stringEventAndStatusGGIO_.size(); i++) {
       output.writeMessage(5, stringEventAndStatusGGIO_.get(i));
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -488,7 +391,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(5, stringEventAndStatusGGIO_.get(i));
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -516,7 +419,7 @@ private static final long serialVersionUID = 0L;
         .equals(other.getIntegerEventAndStatusGGIOList())) return false;
     if (!getStringEventAndStatusGGIOList()
         .equals(other.getStringEventAndStatusGGIOList())) return false;
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -547,7 +450,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + STRINGEVENTANDSTATUSGGIO_FIELD_NUMBER;
       hash = (53 * hash) + getStringEventAndStatusGGIOList().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -668,56 +571,51 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.resourcemodule.ResourceStatus.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-        getAnalogEventAndStatusGGIOFieldBuilder();
-        getBooleanEventAndStatusGGIOFieldBuilder();
-        getIntegerEventAndStatusGGIOFieldBuilder();
-        getStringEventAndStatusGGIOFieldBuilder();
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (identifiedObjectBuilder_ == null) {
-        identifiedObject_ = null;
-      } else {
-        identifiedObject_ = null;
+      bitField0_ = 0;
+      identifiedObject_ = null;
+      if (identifiedObjectBuilder_ != null) {
+        identifiedObjectBuilder_.dispose();
         identifiedObjectBuilder_ = null;
       }
       if (analogEventAndStatusGGIOBuilder_ == null) {
         analogEventAndStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);
       } else {
+        analogEventAndStatusGGIO_ = null;
         analogEventAndStatusGGIOBuilder_.clear();
       }
+      bitField0_ = (bitField0_ & ~0x00000002);
       if (booleanEventAndStatusGGIOBuilder_ == null) {
         booleanEventAndStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);
       } else {
+        booleanEventAndStatusGGIO_ = null;
         booleanEventAndStatusGGIOBuilder_.clear();
       }
+      bitField0_ = (bitField0_ & ~0x00000004);
       if (integerEventAndStatusGGIOBuilder_ == null) {
         integerEventAndStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);
       } else {
+        integerEventAndStatusGGIO_ = null;
         integerEventAndStatusGGIOBuilder_.clear();
       }
+      bitField0_ = (bitField0_ & ~0x00000008);
       if (stringEventAndStatusGGIOBuilder_ == null) {
         stringEventAndStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);
       } else {
+        stringEventAndStatusGGIO_ = null;
         stringEventAndStatusGGIOBuilder_.clear();
       }
+      bitField0_ = (bitField0_ & ~0x00000010);
       return this;
     }
 
@@ -744,50 +642,58 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.resourcemodule.ResourceStatus buildPartial() {
       openfmb.resourcemodule.ResourceStatus result = new openfmb.resourcemodule.ResourceStatus(this);
-      int from_bitField0_ = bitField0_;
-      if (identifiedObjectBuilder_ == null) {
-        result.identifiedObject_ = identifiedObject_;
-      } else {
-        result.identifiedObject_ = identifiedObjectBuilder_.build();
-      }
+      buildPartialRepeatedFields(result);
+      if (bitField0_ != 0) { buildPartial0(result); }
+      onBuilt();
+      return result;
+    }
+
+    private void buildPartialRepeatedFields(openfmb.resourcemodule.ResourceStatus result) {
       if (analogEventAndStatusGGIOBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0)) {
+        if (((bitField0_ & 0x00000002) != 0)) {
           analogEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(analogEventAndStatusGGIO_);
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
         }
         result.analogEventAndStatusGGIO_ = analogEventAndStatusGGIO_;
       } else {
         result.analogEventAndStatusGGIO_ = analogEventAndStatusGGIOBuilder_.build();
       }
       if (booleanEventAndStatusGGIOBuilder_ == null) {
-        if (((bitField0_ & 0x00000002) != 0)) {
+        if (((bitField0_ & 0x00000004) != 0)) {
           booleanEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(booleanEventAndStatusGGIO_);
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
         }
         result.booleanEventAndStatusGGIO_ = booleanEventAndStatusGGIO_;
       } else {
         result.booleanEventAndStatusGGIO_ = booleanEventAndStatusGGIOBuilder_.build();
       }
       if (integerEventAndStatusGGIOBuilder_ == null) {
-        if (((bitField0_ & 0x00000004) != 0)) {
+        if (((bitField0_ & 0x00000008) != 0)) {
           integerEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(integerEventAndStatusGGIO_);
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000008);
         }
         result.integerEventAndStatusGGIO_ = integerEventAndStatusGGIO_;
       } else {
         result.integerEventAndStatusGGIO_ = integerEventAndStatusGGIOBuilder_.build();
       }
       if (stringEventAndStatusGGIOBuilder_ == null) {
-        if (((bitField0_ & 0x00000008) != 0)) {
+        if (((bitField0_ & 0x00000010) != 0)) {
           stringEventAndStatusGGIO_ = java.util.Collections.unmodifiableList(stringEventAndStatusGGIO_);
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000010);
         }
         result.stringEventAndStatusGGIO_ = stringEventAndStatusGGIO_;
       } else {
         result.stringEventAndStatusGGIO_ = stringEventAndStatusGGIOBuilder_.build();
       }
-      onBuilt();
-      return result;
+    }
+
+    private void buildPartial0(openfmb.resourcemodule.ResourceStatus result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.identifiedObject_ = identifiedObjectBuilder_ == null
+            ? identifiedObject_
+            : identifiedObjectBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -841,7 +747,7 @@ private static final long serialVersionUID = 0L;
         if (!other.analogEventAndStatusGGIO_.isEmpty()) {
           if (analogEventAndStatusGGIO_.isEmpty()) {
             analogEventAndStatusGGIO_ = other.analogEventAndStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           } else {
             ensureAnalogEventAndStatusGGIOIsMutable();
             analogEventAndStatusGGIO_.addAll(other.analogEventAndStatusGGIO_);
@@ -854,7 +760,7 @@ private static final long serialVersionUID = 0L;
             analogEventAndStatusGGIOBuilder_.dispose();
             analogEventAndStatusGGIOBuilder_ = null;
             analogEventAndStatusGGIO_ = other.analogEventAndStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
             analogEventAndStatusGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getAnalogEventAndStatusGGIOFieldBuilder() : null;
@@ -867,7 +773,7 @@ private static final long serialVersionUID = 0L;
         if (!other.booleanEventAndStatusGGIO_.isEmpty()) {
           if (booleanEventAndStatusGGIO_.isEmpty()) {
             booleanEventAndStatusGGIO_ = other.booleanEventAndStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           } else {
             ensureBooleanEventAndStatusGGIOIsMutable();
             booleanEventAndStatusGGIO_.addAll(other.booleanEventAndStatusGGIO_);
@@ -880,7 +786,7 @@ private static final long serialVersionUID = 0L;
             booleanEventAndStatusGGIOBuilder_.dispose();
             booleanEventAndStatusGGIOBuilder_ = null;
             booleanEventAndStatusGGIO_ = other.booleanEventAndStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
             booleanEventAndStatusGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getBooleanEventAndStatusGGIOFieldBuilder() : null;
@@ -893,7 +799,7 @@ private static final long serialVersionUID = 0L;
         if (!other.integerEventAndStatusGGIO_.isEmpty()) {
           if (integerEventAndStatusGGIO_.isEmpty()) {
             integerEventAndStatusGGIO_ = other.integerEventAndStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000008);
           } else {
             ensureIntegerEventAndStatusGGIOIsMutable();
             integerEventAndStatusGGIO_.addAll(other.integerEventAndStatusGGIO_);
@@ -906,7 +812,7 @@ private static final long serialVersionUID = 0L;
             integerEventAndStatusGGIOBuilder_.dispose();
             integerEventAndStatusGGIOBuilder_ = null;
             integerEventAndStatusGGIO_ = other.integerEventAndStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000008);
             integerEventAndStatusGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getIntegerEventAndStatusGGIOFieldBuilder() : null;
@@ -919,7 +825,7 @@ private static final long serialVersionUID = 0L;
         if (!other.stringEventAndStatusGGIO_.isEmpty()) {
           if (stringEventAndStatusGGIO_.isEmpty()) {
             stringEventAndStatusGGIO_ = other.stringEventAndStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000010);
           } else {
             ensureStringEventAndStatusGGIOIsMutable();
             stringEventAndStatusGGIO_.addAll(other.stringEventAndStatusGGIO_);
@@ -932,7 +838,7 @@ private static final long serialVersionUID = 0L;
             stringEventAndStatusGGIOBuilder_.dispose();
             stringEventAndStatusGGIOBuilder_ = null;
             stringEventAndStatusGGIO_ = other.stringEventAndStatusGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000010);
             stringEventAndStatusGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getStringEventAndStatusGGIOFieldBuilder() : null;
@@ -941,7 +847,7 @@ private static final long serialVersionUID = 0L;
           }
         }
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -956,17 +862,89 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.resourcemodule.ResourceStatus parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getIdentifiedObjectFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              openfmb.commonmodule.AnalogEventAndStatusGGIO m =
+                  input.readMessage(
+                      openfmb.commonmodule.AnalogEventAndStatusGGIO.parser(),
+                      extensionRegistry);
+              if (analogEventAndStatusGGIOBuilder_ == null) {
+                ensureAnalogEventAndStatusGGIOIsMutable();
+                analogEventAndStatusGGIO_.add(m);
+              } else {
+                analogEventAndStatusGGIOBuilder_.addMessage(m);
+              }
+              break;
+            } // case 18
+            case 26: {
+              openfmb.commonmodule.BooleanEventAndStatusGGIO m =
+                  input.readMessage(
+                      openfmb.commonmodule.BooleanEventAndStatusGGIO.parser(),
+                      extensionRegistry);
+              if (booleanEventAndStatusGGIOBuilder_ == null) {
+                ensureBooleanEventAndStatusGGIOIsMutable();
+                booleanEventAndStatusGGIO_.add(m);
+              } else {
+                booleanEventAndStatusGGIOBuilder_.addMessage(m);
+              }
+              break;
+            } // case 26
+            case 34: {
+              openfmb.commonmodule.IntegerEventAndStatusGGIO m =
+                  input.readMessage(
+                      openfmb.commonmodule.IntegerEventAndStatusGGIO.parser(),
+                      extensionRegistry);
+              if (integerEventAndStatusGGIOBuilder_ == null) {
+                ensureIntegerEventAndStatusGGIOIsMutable();
+                integerEventAndStatusGGIO_.add(m);
+              } else {
+                integerEventAndStatusGGIOBuilder_.addMessage(m);
+              }
+              break;
+            } // case 34
+            case 42: {
+              openfmb.commonmodule.StringEventAndStatusGGIO m =
+                  input.readMessage(
+                      openfmb.commonmodule.StringEventAndStatusGGIO.parser(),
+                      extensionRegistry);
+              if (stringEventAndStatusGGIOBuilder_ == null) {
+                ensureStringEventAndStatusGGIOIsMutable();
+                stringEventAndStatusGGIO_.add(m);
+              } else {
+                stringEventAndStatusGGIOBuilder_.addMessage(m);
+              }
+              break;
+            } // case 42
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.resourcemodule.ResourceStatus) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
     private int bitField0_;
@@ -983,7 +961,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the identifiedObject field is set.
      */
     public boolean hasIdentifiedObject() {
-      return identifiedObjectBuilder_ != null || identifiedObject_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -1013,11 +991,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         identifiedObject_ = value;
-        onChanged();
       } else {
         identifiedObjectBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1031,11 +1009,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.IdentifiedObject.Builder builderForValue) {
       if (identifiedObjectBuilder_ == null) {
         identifiedObject_ = builderForValue.build();
-        onChanged();
       } else {
         identifiedObjectBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1047,17 +1025,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeIdentifiedObject(openfmb.commonmodule.IdentifiedObject value) {
       if (identifiedObjectBuilder_ == null) {
-        if (identifiedObject_ != null) {
-          identifiedObject_ =
-            openfmb.commonmodule.IdentifiedObject.newBuilder(identifiedObject_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          identifiedObject_ != null &&
+          identifiedObject_ != openfmb.commonmodule.IdentifiedObject.getDefaultInstance()) {
+          getIdentifiedObjectBuilder().mergeFrom(value);
         } else {
           identifiedObject_ = value;
         }
-        onChanged();
       } else {
         identifiedObjectBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1068,14 +1047,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearIdentifiedObject() {
-      if (identifiedObjectBuilder_ == null) {
-        identifiedObject_ = null;
-        onChanged();
-      } else {
-        identifiedObject_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      identifiedObject_ = null;
+      if (identifiedObjectBuilder_ != null) {
+        identifiedObjectBuilder_.dispose();
         identifiedObjectBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1086,7 +1064,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.IdentifiedObject.Builder getIdentifiedObjectBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getIdentifiedObjectFieldBuilder().getBuilder();
     }
@@ -1129,9 +1107,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.commonmodule.AnalogEventAndStatusGGIO> analogEventAndStatusGGIO_ =
       java.util.Collections.emptyList();
     private void ensureAnalogEventAndStatusGGIOIsMutable() {
-      if (!((bitField0_ & 0x00000001) != 0)) {
+      if (!((bitField0_ & 0x00000002) != 0)) {
         analogEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.AnalogEventAndStatusGGIO>(analogEventAndStatusGGIO_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
        }
     }
 
@@ -1325,7 +1303,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearAnalogEventAndStatusGGIO() {
       if (analogEventAndStatusGGIOBuilder_ == null) {
         analogEventAndStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
       } else {
         analogEventAndStatusGGIOBuilder_.clear();
@@ -1430,7 +1408,7 @@ private static final long serialVersionUID = 0L;
         analogEventAndStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.commonmodule.AnalogEventAndStatusGGIO, openfmb.commonmodule.AnalogEventAndStatusGGIO.Builder, openfmb.commonmodule.AnalogEventAndStatusGGIOOrBuilder>(
                 analogEventAndStatusGGIO_,
-                ((bitField0_ & 0x00000001) != 0),
+                ((bitField0_ & 0x00000002) != 0),
                 getParentForChildren(),
                 isClean());
         analogEventAndStatusGGIO_ = null;
@@ -1441,9 +1419,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.commonmodule.BooleanEventAndStatusGGIO> booleanEventAndStatusGGIO_ =
       java.util.Collections.emptyList();
     private void ensureBooleanEventAndStatusGGIOIsMutable() {
-      if (!((bitField0_ & 0x00000002) != 0)) {
+      if (!((bitField0_ & 0x00000004) != 0)) {
         booleanEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.BooleanEventAndStatusGGIO>(booleanEventAndStatusGGIO_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
        }
     }
 
@@ -1637,7 +1615,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearBooleanEventAndStatusGGIO() {
       if (booleanEventAndStatusGGIOBuilder_ == null) {
         booleanEventAndStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
       } else {
         booleanEventAndStatusGGIOBuilder_.clear();
@@ -1742,7 +1720,7 @@ private static final long serialVersionUID = 0L;
         booleanEventAndStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.commonmodule.BooleanEventAndStatusGGIO, openfmb.commonmodule.BooleanEventAndStatusGGIO.Builder, openfmb.commonmodule.BooleanEventAndStatusGGIOOrBuilder>(
                 booleanEventAndStatusGGIO_,
-                ((bitField0_ & 0x00000002) != 0),
+                ((bitField0_ & 0x00000004) != 0),
                 getParentForChildren(),
                 isClean());
         booleanEventAndStatusGGIO_ = null;
@@ -1753,9 +1731,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.commonmodule.IntegerEventAndStatusGGIO> integerEventAndStatusGGIO_ =
       java.util.Collections.emptyList();
     private void ensureIntegerEventAndStatusGGIOIsMutable() {
-      if (!((bitField0_ & 0x00000004) != 0)) {
+      if (!((bitField0_ & 0x00000008) != 0)) {
         integerEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.IntegerEventAndStatusGGIO>(integerEventAndStatusGGIO_);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
        }
     }
 
@@ -1949,7 +1927,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearIntegerEventAndStatusGGIO() {
       if (integerEventAndStatusGGIOBuilder_ == null) {
         integerEventAndStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
       } else {
         integerEventAndStatusGGIOBuilder_.clear();
@@ -2054,7 +2032,7 @@ private static final long serialVersionUID = 0L;
         integerEventAndStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.commonmodule.IntegerEventAndStatusGGIO, openfmb.commonmodule.IntegerEventAndStatusGGIO.Builder, openfmb.commonmodule.IntegerEventAndStatusGGIOOrBuilder>(
                 integerEventAndStatusGGIO_,
-                ((bitField0_ & 0x00000004) != 0),
+                ((bitField0_ & 0x00000008) != 0),
                 getParentForChildren(),
                 isClean());
         integerEventAndStatusGGIO_ = null;
@@ -2065,9 +2043,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.commonmodule.StringEventAndStatusGGIO> stringEventAndStatusGGIO_ =
       java.util.Collections.emptyList();
     private void ensureStringEventAndStatusGGIOIsMutable() {
-      if (!((bitField0_ & 0x00000008) != 0)) {
+      if (!((bitField0_ & 0x00000010) != 0)) {
         stringEventAndStatusGGIO_ = new java.util.ArrayList<openfmb.commonmodule.StringEventAndStatusGGIO>(stringEventAndStatusGGIO_);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
        }
     }
 
@@ -2261,7 +2239,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearStringEventAndStatusGGIO() {
       if (stringEventAndStatusGGIOBuilder_ == null) {
         stringEventAndStatusGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
       } else {
         stringEventAndStatusGGIOBuilder_.clear();
@@ -2366,7 +2344,7 @@ private static final long serialVersionUID = 0L;
         stringEventAndStatusGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.commonmodule.StringEventAndStatusGGIO, openfmb.commonmodule.StringEventAndStatusGGIO.Builder, openfmb.commonmodule.StringEventAndStatusGGIOOrBuilder>(
                 stringEventAndStatusGGIO_,
-                ((bitField0_ & 0x00000008) != 0),
+                ((bitField0_ & 0x00000010) != 0),
                 getParentForChildren(),
                 isClean());
         stringEventAndStatusGGIO_ = null;
@@ -2406,7 +2384,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new ResourceStatus(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

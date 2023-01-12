@@ -34,84 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private MeterReadingProfile(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ReadingMessageInfo.Builder subBuilder = null;
-            if (readingMessageInfo_ != null) {
-              subBuilder = readingMessageInfo_.toBuilder();
-            }
-            readingMessageInfo_ = input.readMessage(openfmb.commonmodule.ReadingMessageInfo.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(readingMessageInfo_);
-              readingMessageInfo_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.Meter.Builder subBuilder = null;
-            if (meter_ != null) {
-              subBuilder = meter_.toBuilder();
-            }
-            meter_ = input.readMessage(openfmb.commonmodule.Meter.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(meter_);
-              meter_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.metermodule.MeterReading.Builder subBuilder = null;
-            if (meterReading_ != null) {
-              subBuilder = meterReading_.toBuilder();
-            }
-            meterReading_ = input.readMessage(openfmb.metermodule.MeterReading.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(meterReading_);
-              meterReading_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.metermodule.Metermodule.internal_static_metermodule_MeterReadingProfile_descriptor;
@@ -160,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfoOrBuilder getReadingMessageInfoOrBuilder() {
-    return getReadingMessageInfo();
+    return readingMessageInfo_ == null ? openfmb.commonmodule.ReadingMessageInfo.getDefaultInstance() : readingMessageInfo_;
   }
 
   public static final int METER_FIELD_NUMBER = 2;
@@ -198,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.MeterOrBuilder getMeterOrBuilder() {
-    return getMeter();
+    return meter_ == null ? openfmb.commonmodule.Meter.getDefaultInstance() : meter_;
   }
 
   public static final int METERREADING_FIELD_NUMBER = 3;
@@ -236,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.metermodule.MeterReadingOrBuilder getMeterReadingOrBuilder() {
-    return getMeterReading();
+    return meterReading_ == null ? openfmb.metermodule.MeterReading.getDefaultInstance() : meterReading_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -262,7 +184,7 @@ private static final long serialVersionUID = 0L;
     if (meterReading_ != null) {
       output.writeMessage(3, getMeterReading());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -283,7 +205,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getMeterReading());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -313,7 +235,7 @@ private static final long serialVersionUID = 0L;
       if (!getMeterReading()
           .equals(other.getMeterReading())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -336,7 +258,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + METERREADING_FIELD_NUMBER;
       hash = (53 * hash) + getMeterReading().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -457,38 +379,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.metermodule.MeterReadingProfile.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (readingMessageInfoBuilder_ == null) {
-        readingMessageInfo_ = null;
-      } else {
-        readingMessageInfo_ = null;
+      bitField0_ = 0;
+      readingMessageInfo_ = null;
+      if (readingMessageInfoBuilder_ != null) {
+        readingMessageInfoBuilder_.dispose();
         readingMessageInfoBuilder_ = null;
       }
-      if (meterBuilder_ == null) {
-        meter_ = null;
-      } else {
-        meter_ = null;
+      meter_ = null;
+      if (meterBuilder_ != null) {
+        meterBuilder_.dispose();
         meterBuilder_ = null;
       }
-      if (meterReadingBuilder_ == null) {
-        meterReading_ = null;
-      } else {
-        meterReading_ = null;
+      meterReading_ = null;
+      if (meterReadingBuilder_ != null) {
+        meterReadingBuilder_.dispose();
         meterReadingBuilder_ = null;
       }
       return this;
@@ -517,23 +432,28 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.metermodule.MeterReadingProfile buildPartial() {
       openfmb.metermodule.MeterReadingProfile result = new openfmb.metermodule.MeterReadingProfile(this);
-      if (readingMessageInfoBuilder_ == null) {
-        result.readingMessageInfo_ = readingMessageInfo_;
-      } else {
-        result.readingMessageInfo_ = readingMessageInfoBuilder_.build();
-      }
-      if (meterBuilder_ == null) {
-        result.meter_ = meter_;
-      } else {
-        result.meter_ = meterBuilder_.build();
-      }
-      if (meterReadingBuilder_ == null) {
-        result.meterReading_ = meterReading_;
-      } else {
-        result.meterReading_ = meterReadingBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.metermodule.MeterReadingProfile result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.readingMessageInfo_ = readingMessageInfoBuilder_ == null
+            ? readingMessageInfo_
+            : readingMessageInfoBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.meter_ = meterBuilder_ == null
+            ? meter_
+            : meterBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.meterReading_ = meterReadingBuilder_ == null
+            ? meterReading_
+            : meterReadingBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -589,7 +509,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasMeterReading()) {
         mergeMeterReading(other.getMeterReading());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -604,19 +524,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.metermodule.MeterReadingProfile parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getReadingMessageInfoFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getMeterFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getMeterReadingFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.metermodule.MeterReadingProfile) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ReadingMessageInfo readingMessageInfo_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -630,7 +585,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the readingMessageInfo field is set.
      */
     public boolean hasReadingMessageInfo() {
-      return readingMessageInfoBuilder_ != null || readingMessageInfo_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -660,11 +615,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         readingMessageInfo_ = value;
-        onChanged();
       } else {
         readingMessageInfoBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -678,11 +633,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ReadingMessageInfo.Builder builderForValue) {
       if (readingMessageInfoBuilder_ == null) {
         readingMessageInfo_ = builderForValue.build();
-        onChanged();
       } else {
         readingMessageInfoBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -694,17 +649,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeReadingMessageInfo(openfmb.commonmodule.ReadingMessageInfo value) {
       if (readingMessageInfoBuilder_ == null) {
-        if (readingMessageInfo_ != null) {
-          readingMessageInfo_ =
-            openfmb.commonmodule.ReadingMessageInfo.newBuilder(readingMessageInfo_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          readingMessageInfo_ != null &&
+          readingMessageInfo_ != openfmb.commonmodule.ReadingMessageInfo.getDefaultInstance()) {
+          getReadingMessageInfoBuilder().mergeFrom(value);
         } else {
           readingMessageInfo_ = value;
         }
-        onChanged();
       } else {
         readingMessageInfoBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -715,14 +671,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearReadingMessageInfo() {
-      if (readingMessageInfoBuilder_ == null) {
-        readingMessageInfo_ = null;
-        onChanged();
-      } else {
-        readingMessageInfo_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      readingMessageInfo_ = null;
+      if (readingMessageInfoBuilder_ != null) {
+        readingMessageInfoBuilder_.dispose();
         readingMessageInfoBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -733,7 +688,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.ReadingMessageInfo.Builder getReadingMessageInfoBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getReadingMessageInfoFieldBuilder().getBuilder();
     }
@@ -785,7 +740,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the meter field is set.
      */
     public boolean hasMeter() {
-      return meterBuilder_ != null || meter_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -815,11 +770,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         meter_ = value;
-        onChanged();
       } else {
         meterBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -833,11 +788,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.Meter.Builder builderForValue) {
       if (meterBuilder_ == null) {
         meter_ = builderForValue.build();
-        onChanged();
       } else {
         meterBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -849,17 +804,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeMeter(openfmb.commonmodule.Meter value) {
       if (meterBuilder_ == null) {
-        if (meter_ != null) {
-          meter_ =
-            openfmb.commonmodule.Meter.newBuilder(meter_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          meter_ != null &&
+          meter_ != openfmb.commonmodule.Meter.getDefaultInstance()) {
+          getMeterBuilder().mergeFrom(value);
         } else {
           meter_ = value;
         }
-        onChanged();
       } else {
         meterBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -870,14 +826,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearMeter() {
-      if (meterBuilder_ == null) {
-        meter_ = null;
-        onChanged();
-      } else {
-        meter_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      meter_ = null;
+      if (meterBuilder_ != null) {
+        meterBuilder_.dispose();
         meterBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -888,7 +843,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.Meter meter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.Meter.Builder getMeterBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getMeterFieldBuilder().getBuilder();
     }
@@ -940,7 +895,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the meterReading field is set.
      */
     public boolean hasMeterReading() {
-      return meterReadingBuilder_ != null || meterReading_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -970,11 +925,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         meterReading_ = value;
-        onChanged();
       } else {
         meterReadingBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -988,11 +943,11 @@ private static final long serialVersionUID = 0L;
         openfmb.metermodule.MeterReading.Builder builderForValue) {
       if (meterReadingBuilder_ == null) {
         meterReading_ = builderForValue.build();
-        onChanged();
       } else {
         meterReadingBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1004,17 +959,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeMeterReading(openfmb.metermodule.MeterReading value) {
       if (meterReadingBuilder_ == null) {
-        if (meterReading_ != null) {
-          meterReading_ =
-            openfmb.metermodule.MeterReading.newBuilder(meterReading_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          meterReading_ != null &&
+          meterReading_ != openfmb.metermodule.MeterReading.getDefaultInstance()) {
+          getMeterReadingBuilder().mergeFrom(value);
         } else {
           meterReading_ = value;
         }
-        onChanged();
       } else {
         meterReadingBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1025,14 +981,13 @@ private static final long serialVersionUID = 0L;
      * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearMeterReading() {
-      if (meterReadingBuilder_ == null) {
-        meterReading_ = null;
-        onChanged();
-      } else {
-        meterReading_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      meterReading_ = null;
+      if (meterReadingBuilder_ != null) {
+        meterReadingBuilder_.dispose();
         meterReadingBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1043,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * <code>.metermodule.MeterReading meterReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.metermodule.MeterReading.Builder getMeterReadingBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getMeterReadingFieldBuilder().getBuilder();
     }
@@ -1115,7 +1070,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new MeterReadingProfile(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

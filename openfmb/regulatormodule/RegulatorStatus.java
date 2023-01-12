@@ -34,71 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private RegulatorStatus(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.StatusValue.Builder subBuilder = null;
-            if (statusValue_ != null) {
-              subBuilder = statusValue_.toBuilder();
-            }
-            statusValue_ = input.readMessage(openfmb.commonmodule.StatusValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(statusValue_);
-              statusValue_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.regulatormodule.RegulatorEventAndStatusANCR.Builder subBuilder = null;
-            if (regulatorEventAndStatusANCR_ != null) {
-              subBuilder = regulatorEventAndStatusANCR_.toBuilder();
-            }
-            regulatorEventAndStatusANCR_ = input.readMessage(openfmb.regulatormodule.RegulatorEventAndStatusANCR.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(regulatorEventAndStatusANCR_);
-              regulatorEventAndStatusANCR_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.regulatormodule.Regulatormodule.internal_static_regulatormodule_RegulatorStatus_descriptor;
@@ -147,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.StatusValueOrBuilder getStatusValueOrBuilder() {
-    return getStatusValue();
+    return statusValue_ == null ? openfmb.commonmodule.StatusValue.getDefaultInstance() : statusValue_;
   }
 
   public static final int REGULATOREVENTANDSTATUSANCR_FIELD_NUMBER = 2;
@@ -185,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.regulatormodule.RegulatorEventAndStatusANCROrBuilder getRegulatorEventAndStatusANCROrBuilder() {
-    return getRegulatorEventAndStatusANCR();
+    return regulatorEventAndStatusANCR_ == null ? openfmb.regulatormodule.RegulatorEventAndStatusANCR.getDefaultInstance() : regulatorEventAndStatusANCR_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -208,7 +143,7 @@ private static final long serialVersionUID = 0L;
     if (regulatorEventAndStatusANCR_ != null) {
       output.writeMessage(2, getRegulatorEventAndStatusANCR());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -225,7 +160,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getRegulatorEventAndStatusANCR());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -250,7 +185,7 @@ private static final long serialVersionUID = 0L;
       if (!getRegulatorEventAndStatusANCR()
           .equals(other.getRegulatorEventAndStatusANCR())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -269,7 +204,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + REGULATOREVENTANDSTATUSANCR_FIELD_NUMBER;
       hash = (53 * hash) + getRegulatorEventAndStatusANCR().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -390,32 +325,26 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.regulatormodule.RegulatorStatus.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (statusValueBuilder_ == null) {
-        statusValue_ = null;
-      } else {
-        statusValue_ = null;
+      bitField0_ = 0;
+      statusValue_ = null;
+      if (statusValueBuilder_ != null) {
+        statusValueBuilder_.dispose();
         statusValueBuilder_ = null;
       }
-      if (regulatorEventAndStatusANCRBuilder_ == null) {
-        regulatorEventAndStatusANCR_ = null;
-      } else {
-        regulatorEventAndStatusANCR_ = null;
+      regulatorEventAndStatusANCR_ = null;
+      if (regulatorEventAndStatusANCRBuilder_ != null) {
+        regulatorEventAndStatusANCRBuilder_.dispose();
         regulatorEventAndStatusANCRBuilder_ = null;
       }
       return this;
@@ -444,18 +373,23 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.regulatormodule.RegulatorStatus buildPartial() {
       openfmb.regulatormodule.RegulatorStatus result = new openfmb.regulatormodule.RegulatorStatus(this);
-      if (statusValueBuilder_ == null) {
-        result.statusValue_ = statusValue_;
-      } else {
-        result.statusValue_ = statusValueBuilder_.build();
-      }
-      if (regulatorEventAndStatusANCRBuilder_ == null) {
-        result.regulatorEventAndStatusANCR_ = regulatorEventAndStatusANCR_;
-      } else {
-        result.regulatorEventAndStatusANCR_ = regulatorEventAndStatusANCRBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.regulatormodule.RegulatorStatus result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.statusValue_ = statusValueBuilder_ == null
+            ? statusValue_
+            : statusValueBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.regulatorEventAndStatusANCR_ = regulatorEventAndStatusANCRBuilder_ == null
+            ? regulatorEventAndStatusANCR_
+            : regulatorEventAndStatusANCRBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -508,7 +442,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasRegulatorEventAndStatusANCR()) {
         mergeRegulatorEventAndStatusANCR(other.getRegulatorEventAndStatusANCR());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -523,19 +457,47 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.regulatormodule.RegulatorStatus parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getStatusValueFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getRegulatorEventAndStatusANCRFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.regulatormodule.RegulatorStatus) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.StatusValue statusValue_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -549,7 +511,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the statusValue field is set.
      */
     public boolean hasStatusValue() {
-      return statusValueBuilder_ != null || statusValue_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -579,11 +541,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         statusValue_ = value;
-        onChanged();
       } else {
         statusValueBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -597,11 +559,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.StatusValue.Builder builderForValue) {
       if (statusValueBuilder_ == null) {
         statusValue_ = builderForValue.build();
-        onChanged();
       } else {
         statusValueBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -613,17 +575,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeStatusValue(openfmb.commonmodule.StatusValue value) {
       if (statusValueBuilder_ == null) {
-        if (statusValue_ != null) {
-          statusValue_ =
-            openfmb.commonmodule.StatusValue.newBuilder(statusValue_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          statusValue_ != null &&
+          statusValue_ != openfmb.commonmodule.StatusValue.getDefaultInstance()) {
+          getStatusValueBuilder().mergeFrom(value);
         } else {
           statusValue_ = value;
         }
-        onChanged();
       } else {
         statusValueBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -634,14 +597,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearStatusValue() {
-      if (statusValueBuilder_ == null) {
-        statusValue_ = null;
-        onChanged();
-      } else {
-        statusValue_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      statusValue_ = null;
+      if (statusValueBuilder_ != null) {
+        statusValueBuilder_.dispose();
         statusValueBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -652,7 +614,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.StatusValue statusValue = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.StatusValue.Builder getStatusValueBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getStatusValueFieldBuilder().getBuilder();
     }
@@ -704,7 +666,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the regulatorEventAndStatusANCR field is set.
      */
     public boolean hasRegulatorEventAndStatusANCR() {
-      return regulatorEventAndStatusANCRBuilder_ != null || regulatorEventAndStatusANCR_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -734,11 +696,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         regulatorEventAndStatusANCR_ = value;
-        onChanged();
       } else {
         regulatorEventAndStatusANCRBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -752,11 +714,11 @@ private static final long serialVersionUID = 0L;
         openfmb.regulatormodule.RegulatorEventAndStatusANCR.Builder builderForValue) {
       if (regulatorEventAndStatusANCRBuilder_ == null) {
         regulatorEventAndStatusANCR_ = builderForValue.build();
-        onChanged();
       } else {
         regulatorEventAndStatusANCRBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -768,17 +730,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRegulatorEventAndStatusANCR(openfmb.regulatormodule.RegulatorEventAndStatusANCR value) {
       if (regulatorEventAndStatusANCRBuilder_ == null) {
-        if (regulatorEventAndStatusANCR_ != null) {
-          regulatorEventAndStatusANCR_ =
-            openfmb.regulatormodule.RegulatorEventAndStatusANCR.newBuilder(regulatorEventAndStatusANCR_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          regulatorEventAndStatusANCR_ != null &&
+          regulatorEventAndStatusANCR_ != openfmb.regulatormodule.RegulatorEventAndStatusANCR.getDefaultInstance()) {
+          getRegulatorEventAndStatusANCRBuilder().mergeFrom(value);
         } else {
           regulatorEventAndStatusANCR_ = value;
         }
-        onChanged();
       } else {
         regulatorEventAndStatusANCRBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -789,14 +752,13 @@ private static final long serialVersionUID = 0L;
      * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
      */
     public Builder clearRegulatorEventAndStatusANCR() {
-      if (regulatorEventAndStatusANCRBuilder_ == null) {
-        regulatorEventAndStatusANCR_ = null;
-        onChanged();
-      } else {
-        regulatorEventAndStatusANCR_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      regulatorEventAndStatusANCR_ = null;
+      if (regulatorEventAndStatusANCRBuilder_ != null) {
+        regulatorEventAndStatusANCRBuilder_.dispose();
         regulatorEventAndStatusANCRBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -807,7 +769,7 @@ private static final long serialVersionUID = 0L;
      * <code>.regulatormodule.RegulatorEventAndStatusANCR regulatorEventAndStatusANCR = 2;</code>
      */
     public openfmb.regulatormodule.RegulatorEventAndStatusANCR.Builder getRegulatorEventAndStatusANCRBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getRegulatorEventAndStatusANCRFieldBuilder().getBuilder();
     }
@@ -879,7 +841,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new RegulatorStatus(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

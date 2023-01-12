@@ -34,110 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private VoltageRegulation(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (overVoltageDroop_ != null) {
-              subBuilder = overVoltageDroop_.toBuilder();
-            }
-            overVoltageDroop_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(overVoltageDroop_);
-              overVoltageDroop_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (underVoltageDroop_ != null) {
-              subBuilder = underVoltageDroop_.toBuilder();
-            }
-            underVoltageDroop_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(underVoltageDroop_);
-              underVoltageDroop_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (voltageDeadBandMinus_ != null) {
-              subBuilder = voltageDeadBandMinus_.toBuilder();
-            }
-            voltageDeadBandMinus_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(voltageDeadBandMinus_);
-              voltageDeadBandMinus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (voltageDeadBandPlus_ != null) {
-              subBuilder = voltageDeadBandPlus_.toBuilder();
-            }
-            voltageDeadBandPlus_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(voltageDeadBandPlus_);
-              voltageDeadBandPlus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (voltageSetPoint_ != null) {
-              subBuilder = voltageSetPoint_.toBuilder();
-            }
-            voltageSetPoint_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(voltageSetPoint_);
-              voltageSetPoint_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_VoltageRegulation_descriptor;
@@ -192,7 +88,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getOverVoltageDroopOrBuilder() {
-    return getOverVoltageDroop();
+    return overVoltageDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : overVoltageDroop_;
   }
 
   public static final int UNDERVOLTAGEDROOP_FIELD_NUMBER = 2;
@@ -236,7 +132,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getUnderVoltageDroopOrBuilder() {
-    return getUnderVoltageDroop();
+    return underVoltageDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : underVoltageDroop_;
   }
 
   public static final int VOLTAGEDEADBANDMINUS_FIELD_NUMBER = 3;
@@ -280,7 +176,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getVoltageDeadBandMinusOrBuilder() {
-    return getVoltageDeadBandMinus();
+    return voltageDeadBandMinus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : voltageDeadBandMinus_;
   }
 
   public static final int VOLTAGEDEADBANDPLUS_FIELD_NUMBER = 4;
@@ -324,7 +220,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getVoltageDeadBandPlusOrBuilder() {
-    return getVoltageDeadBandPlus();
+    return voltageDeadBandPlus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : voltageDeadBandPlus_;
   }
 
   public static final int VOLTAGESETPOINT_FIELD_NUMBER = 5;
@@ -368,7 +264,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getVoltageSetPointOrBuilder() {
-    return getVoltageSetPoint();
+    return voltageSetPoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : voltageSetPoint_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -400,7 +296,7 @@ private static final long serialVersionUID = 0L;
     if (voltageSetPoint_ != null) {
       output.writeMessage(5, getVoltageSetPoint());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -429,7 +325,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(5, getVoltageSetPoint());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -469,7 +365,7 @@ private static final long serialVersionUID = 0L;
       if (!getVoltageSetPoint()
           .equals(other.getVoltageSetPoint())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -500,7 +396,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + VOLTAGESETPOINT_FIELD_NUMBER;
       hash = (53 * hash) + getVoltageSetPoint().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -621,50 +517,41 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.VoltageRegulation.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (overVoltageDroopBuilder_ == null) {
-        overVoltageDroop_ = null;
-      } else {
-        overVoltageDroop_ = null;
+      bitField0_ = 0;
+      overVoltageDroop_ = null;
+      if (overVoltageDroopBuilder_ != null) {
+        overVoltageDroopBuilder_.dispose();
         overVoltageDroopBuilder_ = null;
       }
-      if (underVoltageDroopBuilder_ == null) {
-        underVoltageDroop_ = null;
-      } else {
-        underVoltageDroop_ = null;
+      underVoltageDroop_ = null;
+      if (underVoltageDroopBuilder_ != null) {
+        underVoltageDroopBuilder_.dispose();
         underVoltageDroopBuilder_ = null;
       }
-      if (voltageDeadBandMinusBuilder_ == null) {
-        voltageDeadBandMinus_ = null;
-      } else {
-        voltageDeadBandMinus_ = null;
+      voltageDeadBandMinus_ = null;
+      if (voltageDeadBandMinusBuilder_ != null) {
+        voltageDeadBandMinusBuilder_.dispose();
         voltageDeadBandMinusBuilder_ = null;
       }
-      if (voltageDeadBandPlusBuilder_ == null) {
-        voltageDeadBandPlus_ = null;
-      } else {
-        voltageDeadBandPlus_ = null;
+      voltageDeadBandPlus_ = null;
+      if (voltageDeadBandPlusBuilder_ != null) {
+        voltageDeadBandPlusBuilder_.dispose();
         voltageDeadBandPlusBuilder_ = null;
       }
-      if (voltageSetPointBuilder_ == null) {
-        voltageSetPoint_ = null;
-      } else {
-        voltageSetPoint_ = null;
+      voltageSetPoint_ = null;
+      if (voltageSetPointBuilder_ != null) {
+        voltageSetPointBuilder_.dispose();
         voltageSetPointBuilder_ = null;
       }
       return this;
@@ -693,33 +580,38 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.VoltageRegulation buildPartial() {
       openfmb.essmodule.VoltageRegulation result = new openfmb.essmodule.VoltageRegulation(this);
-      if (overVoltageDroopBuilder_ == null) {
-        result.overVoltageDroop_ = overVoltageDroop_;
-      } else {
-        result.overVoltageDroop_ = overVoltageDroopBuilder_.build();
-      }
-      if (underVoltageDroopBuilder_ == null) {
-        result.underVoltageDroop_ = underVoltageDroop_;
-      } else {
-        result.underVoltageDroop_ = underVoltageDroopBuilder_.build();
-      }
-      if (voltageDeadBandMinusBuilder_ == null) {
-        result.voltageDeadBandMinus_ = voltageDeadBandMinus_;
-      } else {
-        result.voltageDeadBandMinus_ = voltageDeadBandMinusBuilder_.build();
-      }
-      if (voltageDeadBandPlusBuilder_ == null) {
-        result.voltageDeadBandPlus_ = voltageDeadBandPlus_;
-      } else {
-        result.voltageDeadBandPlus_ = voltageDeadBandPlusBuilder_.build();
-      }
-      if (voltageSetPointBuilder_ == null) {
-        result.voltageSetPoint_ = voltageSetPoint_;
-      } else {
-        result.voltageSetPoint_ = voltageSetPointBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.essmodule.VoltageRegulation result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.overVoltageDroop_ = overVoltageDroopBuilder_ == null
+            ? overVoltageDroop_
+            : overVoltageDroopBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.underVoltageDroop_ = underVoltageDroopBuilder_ == null
+            ? underVoltageDroop_
+            : underVoltageDroopBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.voltageDeadBandMinus_ = voltageDeadBandMinusBuilder_ == null
+            ? voltageDeadBandMinus_
+            : voltageDeadBandMinusBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.voltageDeadBandPlus_ = voltageDeadBandPlusBuilder_ == null
+            ? voltageDeadBandPlus_
+            : voltageDeadBandPlusBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.voltageSetPoint_ = voltageSetPointBuilder_ == null
+            ? voltageSetPoint_
+            : voltageSetPointBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -781,7 +673,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasVoltageSetPoint()) {
         mergeVoltageSetPoint(other.getVoltageSetPoint());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -796,19 +688,68 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.VoltageRegulation parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getOverVoltageDroopFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getUnderVoltageDroopFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getVoltageDeadBandMinusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getVoltageDeadBandPlusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              input.readMessage(
+                  getVoltageSetPointFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.VoltageRegulation) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private com.google.protobuf.FloatValue overVoltageDroop_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -824,7 +765,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the overVoltageDroop field is set.
      */
     public boolean hasOverVoltageDroop() {
-      return overVoltageDroopBuilder_ != null || overVoltageDroop_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -858,11 +799,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         overVoltageDroop_ = value;
-        onChanged();
       } else {
         overVoltageDroopBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -878,11 +819,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (overVoltageDroopBuilder_ == null) {
         overVoltageDroop_ = builderForValue.build();
-        onChanged();
       } else {
         overVoltageDroopBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -896,17 +837,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeOverVoltageDroop(com.google.protobuf.FloatValue value) {
       if (overVoltageDroopBuilder_ == null) {
-        if (overVoltageDroop_ != null) {
-          overVoltageDroop_ =
-            com.google.protobuf.FloatValue.newBuilder(overVoltageDroop_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          overVoltageDroop_ != null &&
+          overVoltageDroop_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getOverVoltageDroopBuilder().mergeFrom(value);
         } else {
           overVoltageDroop_ = value;
         }
-        onChanged();
       } else {
         overVoltageDroopBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -919,14 +861,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue overVoltageDroop = 1;</code>
      */
     public Builder clearOverVoltageDroop() {
-      if (overVoltageDroopBuilder_ == null) {
-        overVoltageDroop_ = null;
-        onChanged();
-      } else {
-        overVoltageDroop_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      overVoltageDroop_ = null;
+      if (overVoltageDroopBuilder_ != null) {
+        overVoltageDroopBuilder_.dispose();
         overVoltageDroopBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -939,7 +880,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue overVoltageDroop = 1;</code>
      */
     public com.google.protobuf.FloatValue.Builder getOverVoltageDroopBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getOverVoltageDroopFieldBuilder().getBuilder();
     }
@@ -997,7 +938,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the underVoltageDroop field is set.
      */
     public boolean hasUnderVoltageDroop() {
-      return underVoltageDroopBuilder_ != null || underVoltageDroop_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -1031,11 +972,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         underVoltageDroop_ = value;
-        onChanged();
       } else {
         underVoltageDroopBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1051,11 +992,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (underVoltageDroopBuilder_ == null) {
         underVoltageDroop_ = builderForValue.build();
-        onChanged();
       } else {
         underVoltageDroopBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1069,17 +1010,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeUnderVoltageDroop(com.google.protobuf.FloatValue value) {
       if (underVoltageDroopBuilder_ == null) {
-        if (underVoltageDroop_ != null) {
-          underVoltageDroop_ =
-            com.google.protobuf.FloatValue.newBuilder(underVoltageDroop_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          underVoltageDroop_ != null &&
+          underVoltageDroop_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getUnderVoltageDroopBuilder().mergeFrom(value);
         } else {
           underVoltageDroop_ = value;
         }
-        onChanged();
       } else {
         underVoltageDroopBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1092,14 +1034,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue underVoltageDroop = 2;</code>
      */
     public Builder clearUnderVoltageDroop() {
-      if (underVoltageDroopBuilder_ == null) {
-        underVoltageDroop_ = null;
-        onChanged();
-      } else {
-        underVoltageDroop_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      underVoltageDroop_ = null;
+      if (underVoltageDroopBuilder_ != null) {
+        underVoltageDroopBuilder_.dispose();
         underVoltageDroopBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1112,7 +1053,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue underVoltageDroop = 2;</code>
      */
     public com.google.protobuf.FloatValue.Builder getUnderVoltageDroopBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getUnderVoltageDroopFieldBuilder().getBuilder();
     }
@@ -1170,7 +1111,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the voltageDeadBandMinus field is set.
      */
     public boolean hasVoltageDeadBandMinus() {
-      return voltageDeadBandMinusBuilder_ != null || voltageDeadBandMinus_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1204,11 +1145,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         voltageDeadBandMinus_ = value;
-        onChanged();
       } else {
         voltageDeadBandMinusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1224,11 +1165,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (voltageDeadBandMinusBuilder_ == null) {
         voltageDeadBandMinus_ = builderForValue.build();
-        onChanged();
       } else {
         voltageDeadBandMinusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1242,17 +1183,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVoltageDeadBandMinus(com.google.protobuf.FloatValue value) {
       if (voltageDeadBandMinusBuilder_ == null) {
-        if (voltageDeadBandMinus_ != null) {
-          voltageDeadBandMinus_ =
-            com.google.protobuf.FloatValue.newBuilder(voltageDeadBandMinus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          voltageDeadBandMinus_ != null &&
+          voltageDeadBandMinus_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getVoltageDeadBandMinusBuilder().mergeFrom(value);
         } else {
           voltageDeadBandMinus_ = value;
         }
-        onChanged();
       } else {
         voltageDeadBandMinusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1265,14 +1207,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue voltageDeadBandMinus = 3;</code>
      */
     public Builder clearVoltageDeadBandMinus() {
-      if (voltageDeadBandMinusBuilder_ == null) {
-        voltageDeadBandMinus_ = null;
-        onChanged();
-      } else {
-        voltageDeadBandMinus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      voltageDeadBandMinus_ = null;
+      if (voltageDeadBandMinusBuilder_ != null) {
+        voltageDeadBandMinusBuilder_.dispose();
         voltageDeadBandMinusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1285,7 +1226,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue voltageDeadBandMinus = 3;</code>
      */
     public com.google.protobuf.FloatValue.Builder getVoltageDeadBandMinusBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getVoltageDeadBandMinusFieldBuilder().getBuilder();
     }
@@ -1343,7 +1284,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the voltageDeadBandPlus field is set.
      */
     public boolean hasVoltageDeadBandPlus() {
-      return voltageDeadBandPlusBuilder_ != null || voltageDeadBandPlus_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1377,11 +1318,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         voltageDeadBandPlus_ = value;
-        onChanged();
       } else {
         voltageDeadBandPlusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1397,11 +1338,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (voltageDeadBandPlusBuilder_ == null) {
         voltageDeadBandPlus_ = builderForValue.build();
-        onChanged();
       } else {
         voltageDeadBandPlusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1415,17 +1356,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVoltageDeadBandPlus(com.google.protobuf.FloatValue value) {
       if (voltageDeadBandPlusBuilder_ == null) {
-        if (voltageDeadBandPlus_ != null) {
-          voltageDeadBandPlus_ =
-            com.google.protobuf.FloatValue.newBuilder(voltageDeadBandPlus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          voltageDeadBandPlus_ != null &&
+          voltageDeadBandPlus_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getVoltageDeadBandPlusBuilder().mergeFrom(value);
         } else {
           voltageDeadBandPlus_ = value;
         }
-        onChanged();
       } else {
         voltageDeadBandPlusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1438,14 +1380,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue voltageDeadBandPlus = 4;</code>
      */
     public Builder clearVoltageDeadBandPlus() {
-      if (voltageDeadBandPlusBuilder_ == null) {
-        voltageDeadBandPlus_ = null;
-        onChanged();
-      } else {
-        voltageDeadBandPlus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      voltageDeadBandPlus_ = null;
+      if (voltageDeadBandPlusBuilder_ != null) {
+        voltageDeadBandPlusBuilder_.dispose();
         voltageDeadBandPlusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1458,7 +1399,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue voltageDeadBandPlus = 4;</code>
      */
     public com.google.protobuf.FloatValue.Builder getVoltageDeadBandPlusBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getVoltageDeadBandPlusFieldBuilder().getBuilder();
     }
@@ -1516,7 +1457,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the voltageSetPoint field is set.
      */
     public boolean hasVoltageSetPoint() {
-      return voltageSetPointBuilder_ != null || voltageSetPoint_ != null;
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -1550,11 +1491,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         voltageSetPoint_ = value;
-        onChanged();
       } else {
         voltageSetPointBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1570,11 +1511,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (voltageSetPointBuilder_ == null) {
         voltageSetPoint_ = builderForValue.build();
-        onChanged();
       } else {
         voltageSetPointBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1588,17 +1529,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVoltageSetPoint(com.google.protobuf.FloatValue value) {
       if (voltageSetPointBuilder_ == null) {
-        if (voltageSetPoint_ != null) {
-          voltageSetPoint_ =
-            com.google.protobuf.FloatValue.newBuilder(voltageSetPoint_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000010) != 0) &&
+          voltageSetPoint_ != null &&
+          voltageSetPoint_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getVoltageSetPointBuilder().mergeFrom(value);
         } else {
           voltageSetPoint_ = value;
         }
-        onChanged();
       } else {
         voltageSetPointBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1611,14 +1553,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue voltageSetPoint = 5;</code>
      */
     public Builder clearVoltageSetPoint() {
-      if (voltageSetPointBuilder_ == null) {
-        voltageSetPoint_ = null;
-        onChanged();
-      } else {
-        voltageSetPoint_ = null;
+      bitField0_ = (bitField0_ & ~0x00000010);
+      voltageSetPoint_ = null;
+      if (voltageSetPointBuilder_ != null) {
+        voltageSetPointBuilder_.dispose();
         voltageSetPointBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1631,7 +1572,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue voltageSetPoint = 5;</code>
      */
     public com.google.protobuf.FloatValue.Builder getVoltageSetPointBuilder() {
-      
+      bitField0_ |= 0x00000010;
       onChanged();
       return getVoltageSetPointFieldBuilder().getBuilder();
     }
@@ -1707,7 +1648,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new VoltageRegulation(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

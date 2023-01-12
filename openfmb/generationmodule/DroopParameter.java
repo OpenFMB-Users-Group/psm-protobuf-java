@@ -34,71 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private DroopParameter(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (slope_ != null) {
-              subBuilder = slope_.toBuilder();
-            }
-            slope_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(slope_);
-              slope_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (unloadedOffset_ != null) {
-              subBuilder = unloadedOffset_.toBuilder();
-            }
-            unloadedOffset_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(unloadedOffset_);
-              unloadedOffset_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.generationmodule.Generationmodule.internal_static_generationmodule_DroopParameter_descriptor;
@@ -147,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSlopeOrBuilder() {
-    return getSlope();
+    return slope_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : slope_;
   }
 
   public static final int UNLOADEDOFFSET_FIELD_NUMBER = 2;
@@ -185,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getUnloadedOffsetOrBuilder() {
-    return getUnloadedOffset();
+    return unloadedOffset_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : unloadedOffset_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -208,7 +143,7 @@ private static final long serialVersionUID = 0L;
     if (unloadedOffset_ != null) {
       output.writeMessage(2, getUnloadedOffset());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -225,7 +160,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getUnloadedOffset());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -250,7 +185,7 @@ private static final long serialVersionUID = 0L;
       if (!getUnloadedOffset()
           .equals(other.getUnloadedOffset())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -269,7 +204,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + UNLOADEDOFFSET_FIELD_NUMBER;
       hash = (53 * hash) + getUnloadedOffset().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -390,32 +325,26 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.generationmodule.DroopParameter.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (slopeBuilder_ == null) {
-        slope_ = null;
-      } else {
-        slope_ = null;
+      bitField0_ = 0;
+      slope_ = null;
+      if (slopeBuilder_ != null) {
+        slopeBuilder_.dispose();
         slopeBuilder_ = null;
       }
-      if (unloadedOffsetBuilder_ == null) {
-        unloadedOffset_ = null;
-      } else {
-        unloadedOffset_ = null;
+      unloadedOffset_ = null;
+      if (unloadedOffsetBuilder_ != null) {
+        unloadedOffsetBuilder_.dispose();
         unloadedOffsetBuilder_ = null;
       }
       return this;
@@ -444,18 +373,23 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.generationmodule.DroopParameter buildPartial() {
       openfmb.generationmodule.DroopParameter result = new openfmb.generationmodule.DroopParameter(this);
-      if (slopeBuilder_ == null) {
-        result.slope_ = slope_;
-      } else {
-        result.slope_ = slopeBuilder_.build();
-      }
-      if (unloadedOffsetBuilder_ == null) {
-        result.unloadedOffset_ = unloadedOffset_;
-      } else {
-        result.unloadedOffset_ = unloadedOffsetBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.generationmodule.DroopParameter result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.slope_ = slopeBuilder_ == null
+            ? slope_
+            : slopeBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.unloadedOffset_ = unloadedOffsetBuilder_ == null
+            ? unloadedOffset_
+            : unloadedOffsetBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -508,7 +442,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasUnloadedOffset()) {
         mergeUnloadedOffset(other.getUnloadedOffset());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -523,19 +457,47 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.generationmodule.DroopParameter parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getSlopeFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getUnloadedOffsetFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.generationmodule.DroopParameter) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private com.google.protobuf.FloatValue slope_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -549,7 +511,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the slope field is set.
      */
     public boolean hasSlope() {
-      return slopeBuilder_ != null || slope_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -579,11 +541,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         slope_ = value;
-        onChanged();
       } else {
         slopeBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -597,11 +559,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (slopeBuilder_ == null) {
         slope_ = builderForValue.build();
-        onChanged();
       } else {
         slopeBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -613,17 +575,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSlope(com.google.protobuf.FloatValue value) {
       if (slopeBuilder_ == null) {
-        if (slope_ != null) {
-          slope_ =
-            com.google.protobuf.FloatValue.newBuilder(slope_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          slope_ != null &&
+          slope_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSlopeBuilder().mergeFrom(value);
         } else {
           slope_ = value;
         }
-        onChanged();
       } else {
         slopeBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -634,14 +597,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue slope = 1;</code>
      */
     public Builder clearSlope() {
-      if (slopeBuilder_ == null) {
-        slope_ = null;
-        onChanged();
-      } else {
-        slope_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      slope_ = null;
+      if (slopeBuilder_ != null) {
+        slopeBuilder_.dispose();
         slopeBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -652,7 +614,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue slope = 1;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSlopeBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getSlopeFieldBuilder().getBuilder();
     }
@@ -704,7 +666,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the unloadedOffset field is set.
      */
     public boolean hasUnloadedOffset() {
-      return unloadedOffsetBuilder_ != null || unloadedOffset_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -734,11 +696,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         unloadedOffset_ = value;
-        onChanged();
       } else {
         unloadedOffsetBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -752,11 +714,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (unloadedOffsetBuilder_ == null) {
         unloadedOffset_ = builderForValue.build();
-        onChanged();
       } else {
         unloadedOffsetBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -768,17 +730,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeUnloadedOffset(com.google.protobuf.FloatValue value) {
       if (unloadedOffsetBuilder_ == null) {
-        if (unloadedOffset_ != null) {
-          unloadedOffset_ =
-            com.google.protobuf.FloatValue.newBuilder(unloadedOffset_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          unloadedOffset_ != null &&
+          unloadedOffset_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getUnloadedOffsetBuilder().mergeFrom(value);
         } else {
           unloadedOffset_ = value;
         }
-        onChanged();
       } else {
         unloadedOffsetBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -789,14 +752,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue unloadedOffset = 2;</code>
      */
     public Builder clearUnloadedOffset() {
-      if (unloadedOffsetBuilder_ == null) {
-        unloadedOffset_ = null;
-        onChanged();
-      } else {
-        unloadedOffset_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      unloadedOffset_ = null;
+      if (unloadedOffsetBuilder_ != null) {
+        unloadedOffsetBuilder_.dispose();
         unloadedOffsetBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -807,7 +769,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue unloadedOffset = 2;</code>
      */
     public com.google.protobuf.FloatValue.Builder getUnloadedOffsetBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getUnloadedOffsetFieldBuilder().getBuilder();
     }
@@ -879,7 +841,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new DroopParameter(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

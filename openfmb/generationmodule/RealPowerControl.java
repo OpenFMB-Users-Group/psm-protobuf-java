@@ -34,97 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private RealPowerControl(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.generationmodule.DroopParameter.Builder subBuilder = null;
-            if (droopSetpoint_ != null) {
-              subBuilder = droopSetpoint_.toBuilder();
-            }
-            droopSetpoint_ = input.readMessage(openfmb.generationmodule.DroopParameter.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(droopSetpoint_);
-              droopSetpoint_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (isochronousSetpoint_ != null) {
-              subBuilder = isochronousSetpoint_.toBuilder();
-            }
-            isochronousSetpoint_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(isochronousSetpoint_);
-              isochronousSetpoint_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.Optional_RealPowerControlKind.Builder subBuilder = null;
-            if (realPowerControlMode_ != null) {
-              subBuilder = realPowerControlMode_.toBuilder();
-            }
-            realPowerControlMode_ = input.readMessage(openfmb.commonmodule.Optional_RealPowerControlKind.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(realPowerControlMode_);
-              realPowerControlMode_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (realPowerSetpoint_ != null) {
-              subBuilder = realPowerSetpoint_.toBuilder();
-            }
-            realPowerSetpoint_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(realPowerSetpoint_);
-              realPowerSetpoint_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.generationmodule.Generationmodule.internal_static_generationmodule_RealPowerControl_descriptor;
@@ -173,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.generationmodule.DroopParameterOrBuilder getDroopSetpointOrBuilder() {
-    return getDroopSetpoint();
+    return droopSetpoint_ == null ? openfmb.generationmodule.DroopParameter.getDefaultInstance() : droopSetpoint_;
   }
 
   public static final int ISOCHRONOUSSETPOINT_FIELD_NUMBER = 2;
@@ -211,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getIsochronousSetpointOrBuilder() {
-    return getIsochronousSetpoint();
+    return isochronousSetpoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : isochronousSetpoint_;
   }
 
   public static final int REALPOWERCONTROLMODE_FIELD_NUMBER = 3;
@@ -249,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.Optional_RealPowerControlKindOrBuilder getRealPowerControlModeOrBuilder() {
-    return getRealPowerControlMode();
+    return realPowerControlMode_ == null ? openfmb.commonmodule.Optional_RealPowerControlKind.getDefaultInstance() : realPowerControlMode_;
   }
 
   public static final int REALPOWERSETPOINT_FIELD_NUMBER = 4;
@@ -287,7 +196,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getRealPowerSetpointOrBuilder() {
-    return getRealPowerSetpoint();
+    return realPowerSetpoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : realPowerSetpoint_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -316,7 +225,7 @@ private static final long serialVersionUID = 0L;
     if (realPowerSetpoint_ != null) {
       output.writeMessage(4, getRealPowerSetpoint());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -341,7 +250,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(4, getRealPowerSetpoint());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -376,7 +285,7 @@ private static final long serialVersionUID = 0L;
       if (!getRealPowerSetpoint()
           .equals(other.getRealPowerSetpoint())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -403,7 +312,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + REALPOWERSETPOINT_FIELD_NUMBER;
       hash = (53 * hash) + getRealPowerSetpoint().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -524,44 +433,36 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.generationmodule.RealPowerControl.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (droopSetpointBuilder_ == null) {
-        droopSetpoint_ = null;
-      } else {
-        droopSetpoint_ = null;
+      bitField0_ = 0;
+      droopSetpoint_ = null;
+      if (droopSetpointBuilder_ != null) {
+        droopSetpointBuilder_.dispose();
         droopSetpointBuilder_ = null;
       }
-      if (isochronousSetpointBuilder_ == null) {
-        isochronousSetpoint_ = null;
-      } else {
-        isochronousSetpoint_ = null;
+      isochronousSetpoint_ = null;
+      if (isochronousSetpointBuilder_ != null) {
+        isochronousSetpointBuilder_.dispose();
         isochronousSetpointBuilder_ = null;
       }
-      if (realPowerControlModeBuilder_ == null) {
-        realPowerControlMode_ = null;
-      } else {
-        realPowerControlMode_ = null;
+      realPowerControlMode_ = null;
+      if (realPowerControlModeBuilder_ != null) {
+        realPowerControlModeBuilder_.dispose();
         realPowerControlModeBuilder_ = null;
       }
-      if (realPowerSetpointBuilder_ == null) {
-        realPowerSetpoint_ = null;
-      } else {
-        realPowerSetpoint_ = null;
+      realPowerSetpoint_ = null;
+      if (realPowerSetpointBuilder_ != null) {
+        realPowerSetpointBuilder_.dispose();
         realPowerSetpointBuilder_ = null;
       }
       return this;
@@ -590,28 +491,33 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.generationmodule.RealPowerControl buildPartial() {
       openfmb.generationmodule.RealPowerControl result = new openfmb.generationmodule.RealPowerControl(this);
-      if (droopSetpointBuilder_ == null) {
-        result.droopSetpoint_ = droopSetpoint_;
-      } else {
-        result.droopSetpoint_ = droopSetpointBuilder_.build();
-      }
-      if (isochronousSetpointBuilder_ == null) {
-        result.isochronousSetpoint_ = isochronousSetpoint_;
-      } else {
-        result.isochronousSetpoint_ = isochronousSetpointBuilder_.build();
-      }
-      if (realPowerControlModeBuilder_ == null) {
-        result.realPowerControlMode_ = realPowerControlMode_;
-      } else {
-        result.realPowerControlMode_ = realPowerControlModeBuilder_.build();
-      }
-      if (realPowerSetpointBuilder_ == null) {
-        result.realPowerSetpoint_ = realPowerSetpoint_;
-      } else {
-        result.realPowerSetpoint_ = realPowerSetpointBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.generationmodule.RealPowerControl result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.droopSetpoint_ = droopSetpointBuilder_ == null
+            ? droopSetpoint_
+            : droopSetpointBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.isochronousSetpoint_ = isochronousSetpointBuilder_ == null
+            ? isochronousSetpoint_
+            : isochronousSetpointBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.realPowerControlMode_ = realPowerControlModeBuilder_ == null
+            ? realPowerControlMode_
+            : realPowerControlModeBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.realPowerSetpoint_ = realPowerSetpointBuilder_ == null
+            ? realPowerSetpoint_
+            : realPowerSetpointBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -670,7 +576,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasRealPowerSetpoint()) {
         mergeRealPowerSetpoint(other.getRealPowerSetpoint());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -685,19 +591,61 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.generationmodule.RealPowerControl parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getDroopSetpointFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getIsochronousSetpointFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getRealPowerControlModeFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getRealPowerSetpointFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.generationmodule.RealPowerControl) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.generationmodule.DroopParameter droopSetpoint_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -711,7 +659,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the droopSetpoint field is set.
      */
     public boolean hasDroopSetpoint() {
-      return droopSetpointBuilder_ != null || droopSetpoint_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -741,11 +689,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         droopSetpoint_ = value;
-        onChanged();
       } else {
         droopSetpointBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -759,11 +707,11 @@ private static final long serialVersionUID = 0L;
         openfmb.generationmodule.DroopParameter.Builder builderForValue) {
       if (droopSetpointBuilder_ == null) {
         droopSetpoint_ = builderForValue.build();
-        onChanged();
       } else {
         droopSetpointBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -775,17 +723,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeDroopSetpoint(openfmb.generationmodule.DroopParameter value) {
       if (droopSetpointBuilder_ == null) {
-        if (droopSetpoint_ != null) {
-          droopSetpoint_ =
-            openfmb.generationmodule.DroopParameter.newBuilder(droopSetpoint_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          droopSetpoint_ != null &&
+          droopSetpoint_ != openfmb.generationmodule.DroopParameter.getDefaultInstance()) {
+          getDroopSetpointBuilder().mergeFrom(value);
         } else {
           droopSetpoint_ = value;
         }
-        onChanged();
       } else {
         droopSetpointBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -796,14 +745,13 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.DroopParameter droopSetpoint = 1;</code>
      */
     public Builder clearDroopSetpoint() {
-      if (droopSetpointBuilder_ == null) {
-        droopSetpoint_ = null;
-        onChanged();
-      } else {
-        droopSetpoint_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      droopSetpoint_ = null;
+      if (droopSetpointBuilder_ != null) {
+        droopSetpointBuilder_.dispose();
         droopSetpointBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -814,7 +762,7 @@ private static final long serialVersionUID = 0L;
      * <code>.generationmodule.DroopParameter droopSetpoint = 1;</code>
      */
     public openfmb.generationmodule.DroopParameter.Builder getDroopSetpointBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getDroopSetpointFieldBuilder().getBuilder();
     }
@@ -866,7 +814,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the isochronousSetpoint field is set.
      */
     public boolean hasIsochronousSetpoint() {
-      return isochronousSetpointBuilder_ != null || isochronousSetpoint_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -896,11 +844,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         isochronousSetpoint_ = value;
-        onChanged();
       } else {
         isochronousSetpointBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -914,11 +862,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (isochronousSetpointBuilder_ == null) {
         isochronousSetpoint_ = builderForValue.build();
-        onChanged();
       } else {
         isochronousSetpointBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -930,17 +878,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeIsochronousSetpoint(com.google.protobuf.FloatValue value) {
       if (isochronousSetpointBuilder_ == null) {
-        if (isochronousSetpoint_ != null) {
-          isochronousSetpoint_ =
-            com.google.protobuf.FloatValue.newBuilder(isochronousSetpoint_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          isochronousSetpoint_ != null &&
+          isochronousSetpoint_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getIsochronousSetpointBuilder().mergeFrom(value);
         } else {
           isochronousSetpoint_ = value;
         }
-        onChanged();
       } else {
         isochronousSetpointBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -951,14 +900,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue isochronousSetpoint = 2;</code>
      */
     public Builder clearIsochronousSetpoint() {
-      if (isochronousSetpointBuilder_ == null) {
-        isochronousSetpoint_ = null;
-        onChanged();
-      } else {
-        isochronousSetpoint_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      isochronousSetpoint_ = null;
+      if (isochronousSetpointBuilder_ != null) {
+        isochronousSetpointBuilder_.dispose();
         isochronousSetpointBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -969,7 +917,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue isochronousSetpoint = 2;</code>
      */
     public com.google.protobuf.FloatValue.Builder getIsochronousSetpointBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getIsochronousSetpointFieldBuilder().getBuilder();
     }
@@ -1021,7 +969,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the realPowerControlMode field is set.
      */
     public boolean hasRealPowerControlMode() {
-      return realPowerControlModeBuilder_ != null || realPowerControlMode_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1051,11 +999,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         realPowerControlMode_ = value;
-        onChanged();
       } else {
         realPowerControlModeBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1069,11 +1017,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.Optional_RealPowerControlKind.Builder builderForValue) {
       if (realPowerControlModeBuilder_ == null) {
         realPowerControlMode_ = builderForValue.build();
-        onChanged();
       } else {
         realPowerControlModeBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1085,17 +1033,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRealPowerControlMode(openfmb.commonmodule.Optional_RealPowerControlKind value) {
       if (realPowerControlModeBuilder_ == null) {
-        if (realPowerControlMode_ != null) {
-          realPowerControlMode_ =
-            openfmb.commonmodule.Optional_RealPowerControlKind.newBuilder(realPowerControlMode_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          realPowerControlMode_ != null &&
+          realPowerControlMode_ != openfmb.commonmodule.Optional_RealPowerControlKind.getDefaultInstance()) {
+          getRealPowerControlModeBuilder().mergeFrom(value);
         } else {
           realPowerControlMode_ = value;
         }
-        onChanged();
       } else {
         realPowerControlModeBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1106,14 +1055,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.Optional_RealPowerControlKind realPowerControlMode = 3;</code>
      */
     public Builder clearRealPowerControlMode() {
-      if (realPowerControlModeBuilder_ == null) {
-        realPowerControlMode_ = null;
-        onChanged();
-      } else {
-        realPowerControlMode_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      realPowerControlMode_ = null;
+      if (realPowerControlModeBuilder_ != null) {
+        realPowerControlModeBuilder_.dispose();
         realPowerControlModeBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1124,7 +1072,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.Optional_RealPowerControlKind realPowerControlMode = 3;</code>
      */
     public openfmb.commonmodule.Optional_RealPowerControlKind.Builder getRealPowerControlModeBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getRealPowerControlModeFieldBuilder().getBuilder();
     }
@@ -1176,7 +1124,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the realPowerSetpoint field is set.
      */
     public boolean hasRealPowerSetpoint() {
-      return realPowerSetpointBuilder_ != null || realPowerSetpoint_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1206,11 +1154,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         realPowerSetpoint_ = value;
-        onChanged();
       } else {
         realPowerSetpointBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1224,11 +1172,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (realPowerSetpointBuilder_ == null) {
         realPowerSetpoint_ = builderForValue.build();
-        onChanged();
       } else {
         realPowerSetpointBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1240,17 +1188,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRealPowerSetpoint(com.google.protobuf.FloatValue value) {
       if (realPowerSetpointBuilder_ == null) {
-        if (realPowerSetpoint_ != null) {
-          realPowerSetpoint_ =
-            com.google.protobuf.FloatValue.newBuilder(realPowerSetpoint_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          realPowerSetpoint_ != null &&
+          realPowerSetpoint_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getRealPowerSetpointBuilder().mergeFrom(value);
         } else {
           realPowerSetpoint_ = value;
         }
-        onChanged();
       } else {
         realPowerSetpointBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1261,14 +1210,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue realPowerSetpoint = 4;</code>
      */
     public Builder clearRealPowerSetpoint() {
-      if (realPowerSetpointBuilder_ == null) {
-        realPowerSetpoint_ = null;
-        onChanged();
-      } else {
-        realPowerSetpoint_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      realPowerSetpoint_ = null;
+      if (realPowerSetpointBuilder_ != null) {
+        realPowerSetpointBuilder_.dispose();
         realPowerSetpointBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1279,7 +1227,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue realPowerSetpoint = 4;</code>
      */
     public com.google.protobuf.FloatValue.Builder getRealPowerSetpointBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getRealPowerSetpointFieldBuilder().getBuilder();
     }
@@ -1351,7 +1299,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new RealPowerControl(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

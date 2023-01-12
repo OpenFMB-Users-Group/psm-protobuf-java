@@ -34,81 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private LimitWAPC(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.OperationDWMX.Builder subBuilder = null;
-            if (maxLimParameter_ != null) {
-              subBuilder = maxLimParameter_.toBuilder();
-            }
-            maxLimParameter_ = input.readMessage(openfmb.commonmodule.OperationDWMX.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(maxLimParameter_);
-              maxLimParameter_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.OperationDWMN.Builder subBuilder = null;
-            if (minLimParameter_ != null) {
-              subBuilder = minLimParameter_.toBuilder();
-            }
-            minLimParameter_ = input.readMessage(openfmb.commonmodule.OperationDWMN.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(minLimParameter_);
-              minLimParameter_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 29: {
-
-            wMaxSptVal_ = input.readFloat();
-            break;
-          }
-          case 37: {
-
-            wMinSptVal_ = input.readFloat();
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_LimitWAPC_descriptor;
@@ -157,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.OperationDWMXOrBuilder getMaxLimParameterOrBuilder() {
-    return getMaxLimParameter();
+    return maxLimParameter_ == null ? openfmb.commonmodule.OperationDWMX.getDefaultInstance() : maxLimParameter_;
   }
 
   public static final int MINLIMPARAMETER_FIELD_NUMBER = 2;
@@ -195,11 +120,11 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.OperationDWMNOrBuilder getMinLimParameterOrBuilder() {
-    return getMinLimParameter();
+    return minLimParameter_ == null ? openfmb.commonmodule.OperationDWMN.getDefaultInstance() : minLimParameter_;
   }
 
   public static final int WMAXSPTVAL_FIELD_NUMBER = 3;
-  private float wMaxSptVal_;
+  private float wMaxSptVal_ = 0F;
   /**
    * <pre>
    * This is an absolute value field.  Maximum Active Power
@@ -214,7 +139,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int WMINSPTVAL_FIELD_NUMBER = 4;
-  private float wMinSptVal_;
+  private float wMinSptVal_ = 0F;
   /**
    * <pre>
    * This is an absolute value field.  Minimum Active Power
@@ -254,7 +179,7 @@ private static final long serialVersionUID = 0L;
     if (java.lang.Float.floatToRawIntBits(wMinSptVal_) != 0) {
       output.writeFloat(4, wMinSptVal_);
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -279,7 +204,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeFloatSize(4, wMinSptVal_);
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -310,7 +235,7 @@ private static final long serialVersionUID = 0L;
     if (java.lang.Float.floatToIntBits(getWMinSptVal())
         != java.lang.Float.floatToIntBits(
             other.getWMinSptVal())) return false;
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -335,7 +260,7 @@ private static final long serialVersionUID = 0L;
     hash = (37 * hash) + WMINSPTVAL_FIELD_NUMBER;
     hash = (53 * hash) + java.lang.Float.floatToIntBits(
         getWMinSptVal());
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -456,38 +381,30 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.LimitWAPC.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (maxLimParameterBuilder_ == null) {
-        maxLimParameter_ = null;
-      } else {
-        maxLimParameter_ = null;
+      bitField0_ = 0;
+      maxLimParameter_ = null;
+      if (maxLimParameterBuilder_ != null) {
+        maxLimParameterBuilder_.dispose();
         maxLimParameterBuilder_ = null;
       }
-      if (minLimParameterBuilder_ == null) {
-        minLimParameter_ = null;
-      } else {
-        minLimParameter_ = null;
+      minLimParameter_ = null;
+      if (minLimParameterBuilder_ != null) {
+        minLimParameterBuilder_.dispose();
         minLimParameterBuilder_ = null;
       }
       wMaxSptVal_ = 0F;
-
       wMinSptVal_ = 0F;
-
       return this;
     }
 
@@ -514,20 +431,29 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.LimitWAPC buildPartial() {
       openfmb.commonmodule.LimitWAPC result = new openfmb.commonmodule.LimitWAPC(this);
-      if (maxLimParameterBuilder_ == null) {
-        result.maxLimParameter_ = maxLimParameter_;
-      } else {
-        result.maxLimParameter_ = maxLimParameterBuilder_.build();
-      }
-      if (minLimParameterBuilder_ == null) {
-        result.minLimParameter_ = minLimParameter_;
-      } else {
-        result.minLimParameter_ = minLimParameterBuilder_.build();
-      }
-      result.wMaxSptVal_ = wMaxSptVal_;
-      result.wMinSptVal_ = wMinSptVal_;
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.commonmodule.LimitWAPC result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.maxLimParameter_ = maxLimParameterBuilder_ == null
+            ? maxLimParameter_
+            : maxLimParameterBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.minLimParameter_ = minLimParameterBuilder_ == null
+            ? minLimParameter_
+            : minLimParameterBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.wMaxSptVal_ = wMaxSptVal_;
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.wMinSptVal_ = wMinSptVal_;
+      }
     }
 
     @java.lang.Override
@@ -586,7 +512,7 @@ private static final long serialVersionUID = 0L;
       if (other.getWMinSptVal() != 0F) {
         setWMinSptVal(other.getWMinSptVal());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -601,19 +527,57 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.LimitWAPC parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getMaxLimParameterFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getMinLimParameterFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 29: {
+              wMaxSptVal_ = input.readFloat();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 29
+            case 37: {
+              wMinSptVal_ = input.readFloat();
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 37
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.LimitWAPC) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.OperationDWMX maxLimParameter_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -627,7 +591,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the maxLimParameter field is set.
      */
     public boolean hasMaxLimParameter() {
-      return maxLimParameterBuilder_ != null || maxLimParameter_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -657,11 +621,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         maxLimParameter_ = value;
-        onChanged();
       } else {
         maxLimParameterBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -675,11 +639,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.OperationDWMX.Builder builderForValue) {
       if (maxLimParameterBuilder_ == null) {
         maxLimParameter_ = builderForValue.build();
-        onChanged();
       } else {
         maxLimParameterBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -691,17 +655,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeMaxLimParameter(openfmb.commonmodule.OperationDWMX value) {
       if (maxLimParameterBuilder_ == null) {
-        if (maxLimParameter_ != null) {
-          maxLimParameter_ =
-            openfmb.commonmodule.OperationDWMX.newBuilder(maxLimParameter_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          maxLimParameter_ != null &&
+          maxLimParameter_ != openfmb.commonmodule.OperationDWMX.getDefaultInstance()) {
+          getMaxLimParameterBuilder().mergeFrom(value);
         } else {
           maxLimParameter_ = value;
         }
-        onChanged();
       } else {
         maxLimParameterBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -712,14 +677,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDWMX maxLimParameter = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearMaxLimParameter() {
-      if (maxLimParameterBuilder_ == null) {
-        maxLimParameter_ = null;
-        onChanged();
-      } else {
-        maxLimParameter_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      maxLimParameter_ = null;
+      if (maxLimParameterBuilder_ != null) {
+        maxLimParameterBuilder_.dispose();
         maxLimParameterBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -730,7 +694,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDWMX maxLimParameter = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.OperationDWMX.Builder getMaxLimParameterBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getMaxLimParameterFieldBuilder().getBuilder();
     }
@@ -782,7 +746,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the minLimParameter field is set.
      */
     public boolean hasMinLimParameter() {
-      return minLimParameterBuilder_ != null || minLimParameter_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -812,11 +776,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         minLimParameter_ = value;
-        onChanged();
       } else {
         minLimParameterBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -830,11 +794,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.OperationDWMN.Builder builderForValue) {
       if (minLimParameterBuilder_ == null) {
         minLimParameter_ = builderForValue.build();
-        onChanged();
       } else {
         minLimParameterBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -846,17 +810,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeMinLimParameter(openfmb.commonmodule.OperationDWMN value) {
       if (minLimParameterBuilder_ == null) {
-        if (minLimParameter_ != null) {
-          minLimParameter_ =
-            openfmb.commonmodule.OperationDWMN.newBuilder(minLimParameter_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          minLimParameter_ != null &&
+          minLimParameter_ != openfmb.commonmodule.OperationDWMN.getDefaultInstance()) {
+          getMinLimParameterBuilder().mergeFrom(value);
         } else {
           minLimParameter_ = value;
         }
-        onChanged();
       } else {
         minLimParameterBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -867,14 +832,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDWMN minLimParameter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearMinLimParameter() {
-      if (minLimParameterBuilder_ == null) {
-        minLimParameter_ = null;
-        onChanged();
-      } else {
-        minLimParameter_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      minLimParameter_ = null;
+      if (minLimParameterBuilder_ != null) {
+        minLimParameterBuilder_.dispose();
         minLimParameterBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -885,7 +849,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDWMN minLimParameter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.OperationDWMN.Builder getMinLimParameterBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getMinLimParameterFieldBuilder().getBuilder();
     }
@@ -950,6 +914,7 @@ private static final long serialVersionUID = 0L;
     public Builder setWMaxSptVal(float value) {
       
       wMaxSptVal_ = value;
+      bitField0_ |= 0x00000004;
       onChanged();
       return this;
     }
@@ -962,7 +927,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearWMaxSptVal() {
-      
+      bitField0_ = (bitField0_ & ~0x00000004);
       wMaxSptVal_ = 0F;
       onChanged();
       return this;
@@ -993,6 +958,7 @@ private static final long serialVersionUID = 0L;
     public Builder setWMinSptVal(float value) {
       
       wMinSptVal_ = value;
+      bitField0_ |= 0x00000008;
       onChanged();
       return this;
     }
@@ -1005,7 +971,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearWMinSptVal() {
-      
+      bitField0_ = (bitField0_ & ~0x00000008);
       wMinSptVal_ = 0F;
       onChanged();
       return this;
@@ -1043,7 +1009,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new LimitWAPC(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

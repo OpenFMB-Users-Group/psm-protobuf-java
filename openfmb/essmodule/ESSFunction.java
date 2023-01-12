@@ -34,136 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private ESSFunction(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.essmodule.CapacityFirming.Builder subBuilder = null;
-            if (capacityFirming_ != null) {
-              subBuilder = capacityFirming_.toBuilder();
-            }
-            capacityFirming_ = input.readMessage(openfmb.essmodule.CapacityFirming.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(capacityFirming_);
-              capacityFirming_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.essmodule.FrequencyRegulation.Builder subBuilder = null;
-            if (frequencyRegulation_ != null) {
-              subBuilder = frequencyRegulation_.toBuilder();
-            }
-            frequencyRegulation_ = input.readMessage(openfmb.essmodule.FrequencyRegulation.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(frequencyRegulation_);
-              frequencyRegulation_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.essmodule.PeakShaving.Builder subBuilder = null;
-            if (peakShaving_ != null) {
-              subBuilder = peakShaving_.toBuilder();
-            }
-            peakShaving_ = input.readMessage(openfmb.essmodule.PeakShaving.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(peakShaving_);
-              peakShaving_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            openfmb.essmodule.SocLimit.Builder subBuilder = null;
-            if (socLimit_ != null) {
-              subBuilder = socLimit_.toBuilder();
-            }
-            socLimit_ = input.readMessage(openfmb.essmodule.SocLimit.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socLimit_);
-              socLimit_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            openfmb.essmodule.SOCManagement.Builder subBuilder = null;
-            if (socManagement_ != null) {
-              subBuilder = socManagement_.toBuilder();
-            }
-            socManagement_ = input.readMessage(openfmb.essmodule.SOCManagement.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socManagement_);
-              socManagement_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 50: {
-            openfmb.essmodule.VoltageDroop.Builder subBuilder = null;
-            if (voltageDroop_ != null) {
-              subBuilder = voltageDroop_.toBuilder();
-            }
-            voltageDroop_ = input.readMessage(openfmb.essmodule.VoltageDroop.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(voltageDroop_);
-              voltageDroop_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 58: {
-            openfmb.essmodule.VoltagePI.Builder subBuilder = null;
-            if (voltagePI_ != null) {
-              subBuilder = voltagePI_.toBuilder();
-            }
-            voltagePI_ = input.readMessage(openfmb.essmodule.VoltagePI.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(voltagePI_);
-              voltagePI_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_ESSFunction_descriptor;
@@ -212,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.essmodule.CapacityFirmingOrBuilder getCapacityFirmingOrBuilder() {
-    return getCapacityFirming();
+    return capacityFirming_ == null ? openfmb.essmodule.CapacityFirming.getDefaultInstance() : capacityFirming_;
   }
 
   public static final int FREQUENCYREGULATION_FIELD_NUMBER = 2;
@@ -250,7 +120,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.essmodule.FrequencyRegulationOrBuilder getFrequencyRegulationOrBuilder() {
-    return getFrequencyRegulation();
+    return frequencyRegulation_ == null ? openfmb.essmodule.FrequencyRegulation.getDefaultInstance() : frequencyRegulation_;
   }
 
   public static final int PEAKSHAVING_FIELD_NUMBER = 3;
@@ -288,7 +158,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.essmodule.PeakShavingOrBuilder getPeakShavingOrBuilder() {
-    return getPeakShaving();
+    return peakShaving_ == null ? openfmb.essmodule.PeakShaving.getDefaultInstance() : peakShaving_;
   }
 
   public static final int SOCLIMIT_FIELD_NUMBER = 4;
@@ -326,7 +196,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.essmodule.SocLimitOrBuilder getSocLimitOrBuilder() {
-    return getSocLimit();
+    return socLimit_ == null ? openfmb.essmodule.SocLimit.getDefaultInstance() : socLimit_;
   }
 
   public static final int SOCMANAGEMENT_FIELD_NUMBER = 5;
@@ -364,7 +234,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.essmodule.SOCManagementOrBuilder getSocManagementOrBuilder() {
-    return getSocManagement();
+    return socManagement_ == null ? openfmb.essmodule.SOCManagement.getDefaultInstance() : socManagement_;
   }
 
   public static final int VOLTAGEDROOP_FIELD_NUMBER = 6;
@@ -402,7 +272,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.essmodule.VoltageDroopOrBuilder getVoltageDroopOrBuilder() {
-    return getVoltageDroop();
+    return voltageDroop_ == null ? openfmb.essmodule.VoltageDroop.getDefaultInstance() : voltageDroop_;
   }
 
   public static final int VOLTAGEPI_FIELD_NUMBER = 7;
@@ -440,7 +310,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.essmodule.VoltagePIOrBuilder getVoltagePIOrBuilder() {
-    return getVoltagePI();
+    return voltagePI_ == null ? openfmb.essmodule.VoltagePI.getDefaultInstance() : voltagePI_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -478,7 +348,7 @@ private static final long serialVersionUID = 0L;
     if (voltagePI_ != null) {
       output.writeMessage(7, getVoltagePI());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -515,7 +385,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(7, getVoltagePI());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -565,7 +435,7 @@ private static final long serialVersionUID = 0L;
       if (!getVoltagePI()
           .equals(other.getVoltagePI())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -604,7 +474,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + VOLTAGEPI_FIELD_NUMBER;
       hash = (53 * hash) + getVoltagePI().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -725,62 +595,51 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.ESSFunction.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (capacityFirmingBuilder_ == null) {
-        capacityFirming_ = null;
-      } else {
-        capacityFirming_ = null;
+      bitField0_ = 0;
+      capacityFirming_ = null;
+      if (capacityFirmingBuilder_ != null) {
+        capacityFirmingBuilder_.dispose();
         capacityFirmingBuilder_ = null;
       }
-      if (frequencyRegulationBuilder_ == null) {
-        frequencyRegulation_ = null;
-      } else {
-        frequencyRegulation_ = null;
+      frequencyRegulation_ = null;
+      if (frequencyRegulationBuilder_ != null) {
+        frequencyRegulationBuilder_.dispose();
         frequencyRegulationBuilder_ = null;
       }
-      if (peakShavingBuilder_ == null) {
-        peakShaving_ = null;
-      } else {
-        peakShaving_ = null;
+      peakShaving_ = null;
+      if (peakShavingBuilder_ != null) {
+        peakShavingBuilder_.dispose();
         peakShavingBuilder_ = null;
       }
-      if (socLimitBuilder_ == null) {
-        socLimit_ = null;
-      } else {
-        socLimit_ = null;
+      socLimit_ = null;
+      if (socLimitBuilder_ != null) {
+        socLimitBuilder_.dispose();
         socLimitBuilder_ = null;
       }
-      if (socManagementBuilder_ == null) {
-        socManagement_ = null;
-      } else {
-        socManagement_ = null;
+      socManagement_ = null;
+      if (socManagementBuilder_ != null) {
+        socManagementBuilder_.dispose();
         socManagementBuilder_ = null;
       }
-      if (voltageDroopBuilder_ == null) {
-        voltageDroop_ = null;
-      } else {
-        voltageDroop_ = null;
+      voltageDroop_ = null;
+      if (voltageDroopBuilder_ != null) {
+        voltageDroopBuilder_.dispose();
         voltageDroopBuilder_ = null;
       }
-      if (voltagePIBuilder_ == null) {
-        voltagePI_ = null;
-      } else {
-        voltagePI_ = null;
+      voltagePI_ = null;
+      if (voltagePIBuilder_ != null) {
+        voltagePIBuilder_.dispose();
         voltagePIBuilder_ = null;
       }
       return this;
@@ -809,43 +668,48 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.ESSFunction buildPartial() {
       openfmb.essmodule.ESSFunction result = new openfmb.essmodule.ESSFunction(this);
-      if (capacityFirmingBuilder_ == null) {
-        result.capacityFirming_ = capacityFirming_;
-      } else {
-        result.capacityFirming_ = capacityFirmingBuilder_.build();
-      }
-      if (frequencyRegulationBuilder_ == null) {
-        result.frequencyRegulation_ = frequencyRegulation_;
-      } else {
-        result.frequencyRegulation_ = frequencyRegulationBuilder_.build();
-      }
-      if (peakShavingBuilder_ == null) {
-        result.peakShaving_ = peakShaving_;
-      } else {
-        result.peakShaving_ = peakShavingBuilder_.build();
-      }
-      if (socLimitBuilder_ == null) {
-        result.socLimit_ = socLimit_;
-      } else {
-        result.socLimit_ = socLimitBuilder_.build();
-      }
-      if (socManagementBuilder_ == null) {
-        result.socManagement_ = socManagement_;
-      } else {
-        result.socManagement_ = socManagementBuilder_.build();
-      }
-      if (voltageDroopBuilder_ == null) {
-        result.voltageDroop_ = voltageDroop_;
-      } else {
-        result.voltageDroop_ = voltageDroopBuilder_.build();
-      }
-      if (voltagePIBuilder_ == null) {
-        result.voltagePI_ = voltagePI_;
-      } else {
-        result.voltagePI_ = voltagePIBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.essmodule.ESSFunction result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.capacityFirming_ = capacityFirmingBuilder_ == null
+            ? capacityFirming_
+            : capacityFirmingBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.frequencyRegulation_ = frequencyRegulationBuilder_ == null
+            ? frequencyRegulation_
+            : frequencyRegulationBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.peakShaving_ = peakShavingBuilder_ == null
+            ? peakShaving_
+            : peakShavingBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.socLimit_ = socLimitBuilder_ == null
+            ? socLimit_
+            : socLimitBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.socManagement_ = socManagementBuilder_ == null
+            ? socManagement_
+            : socManagementBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000020) != 0)) {
+        result.voltageDroop_ = voltageDroopBuilder_ == null
+            ? voltageDroop_
+            : voltageDroopBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000040) != 0)) {
+        result.voltagePI_ = voltagePIBuilder_ == null
+            ? voltagePI_
+            : voltagePIBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -913,7 +777,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasVoltagePI()) {
         mergeVoltagePI(other.getVoltagePI());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -928,19 +792,82 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.ESSFunction parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getCapacityFirmingFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getFrequencyRegulationFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getPeakShavingFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getSocLimitFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              input.readMessage(
+                  getSocManagementFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            case 50: {
+              input.readMessage(
+                  getVoltageDroopFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 50
+            case 58: {
+              input.readMessage(
+                  getVoltagePIFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000040;
+              break;
+            } // case 58
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.ESSFunction) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.essmodule.CapacityFirming capacityFirming_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -954,7 +881,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the capacityFirming field is set.
      */
     public boolean hasCapacityFirming() {
-      return capacityFirmingBuilder_ != null || capacityFirming_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -984,11 +911,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         capacityFirming_ = value;
-        onChanged();
       } else {
         capacityFirmingBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1002,11 +929,11 @@ private static final long serialVersionUID = 0L;
         openfmb.essmodule.CapacityFirming.Builder builderForValue) {
       if (capacityFirmingBuilder_ == null) {
         capacityFirming_ = builderForValue.build();
-        onChanged();
       } else {
         capacityFirmingBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1018,17 +945,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeCapacityFirming(openfmb.essmodule.CapacityFirming value) {
       if (capacityFirmingBuilder_ == null) {
-        if (capacityFirming_ != null) {
-          capacityFirming_ =
-            openfmb.essmodule.CapacityFirming.newBuilder(capacityFirming_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          capacityFirming_ != null &&
+          capacityFirming_ != openfmb.essmodule.CapacityFirming.getDefaultInstance()) {
+          getCapacityFirmingBuilder().mergeFrom(value);
         } else {
           capacityFirming_ = value;
         }
-        onChanged();
       } else {
         capacityFirmingBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1039,14 +967,13 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.CapacityFirming capacityFirming = 1;</code>
      */
     public Builder clearCapacityFirming() {
-      if (capacityFirmingBuilder_ == null) {
-        capacityFirming_ = null;
-        onChanged();
-      } else {
-        capacityFirming_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      capacityFirming_ = null;
+      if (capacityFirmingBuilder_ != null) {
+        capacityFirmingBuilder_.dispose();
         capacityFirmingBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1057,7 +984,7 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.CapacityFirming capacityFirming = 1;</code>
      */
     public openfmb.essmodule.CapacityFirming.Builder getCapacityFirmingBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getCapacityFirmingFieldBuilder().getBuilder();
     }
@@ -1109,7 +1036,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the frequencyRegulation field is set.
      */
     public boolean hasFrequencyRegulation() {
-      return frequencyRegulationBuilder_ != null || frequencyRegulation_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -1139,11 +1066,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         frequencyRegulation_ = value;
-        onChanged();
       } else {
         frequencyRegulationBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1157,11 +1084,11 @@ private static final long serialVersionUID = 0L;
         openfmb.essmodule.FrequencyRegulation.Builder builderForValue) {
       if (frequencyRegulationBuilder_ == null) {
         frequencyRegulation_ = builderForValue.build();
-        onChanged();
       } else {
         frequencyRegulationBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1173,17 +1100,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeFrequencyRegulation(openfmb.essmodule.FrequencyRegulation value) {
       if (frequencyRegulationBuilder_ == null) {
-        if (frequencyRegulation_ != null) {
-          frequencyRegulation_ =
-            openfmb.essmodule.FrequencyRegulation.newBuilder(frequencyRegulation_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          frequencyRegulation_ != null &&
+          frequencyRegulation_ != openfmb.essmodule.FrequencyRegulation.getDefaultInstance()) {
+          getFrequencyRegulationBuilder().mergeFrom(value);
         } else {
           frequencyRegulation_ = value;
         }
-        onChanged();
       } else {
         frequencyRegulationBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1194,14 +1122,13 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.FrequencyRegulation frequencyRegulation = 2;</code>
      */
     public Builder clearFrequencyRegulation() {
-      if (frequencyRegulationBuilder_ == null) {
-        frequencyRegulation_ = null;
-        onChanged();
-      } else {
-        frequencyRegulation_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      frequencyRegulation_ = null;
+      if (frequencyRegulationBuilder_ != null) {
+        frequencyRegulationBuilder_.dispose();
         frequencyRegulationBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1212,7 +1139,7 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.FrequencyRegulation frequencyRegulation = 2;</code>
      */
     public openfmb.essmodule.FrequencyRegulation.Builder getFrequencyRegulationBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getFrequencyRegulationFieldBuilder().getBuilder();
     }
@@ -1264,7 +1191,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the peakShaving field is set.
      */
     public boolean hasPeakShaving() {
-      return peakShavingBuilder_ != null || peakShaving_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1294,11 +1221,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         peakShaving_ = value;
-        onChanged();
       } else {
         peakShavingBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1312,11 +1239,11 @@ private static final long serialVersionUID = 0L;
         openfmb.essmodule.PeakShaving.Builder builderForValue) {
       if (peakShavingBuilder_ == null) {
         peakShaving_ = builderForValue.build();
-        onChanged();
       } else {
         peakShavingBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1328,17 +1255,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePeakShaving(openfmb.essmodule.PeakShaving value) {
       if (peakShavingBuilder_ == null) {
-        if (peakShaving_ != null) {
-          peakShaving_ =
-            openfmb.essmodule.PeakShaving.newBuilder(peakShaving_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          peakShaving_ != null &&
+          peakShaving_ != openfmb.essmodule.PeakShaving.getDefaultInstance()) {
+          getPeakShavingBuilder().mergeFrom(value);
         } else {
           peakShaving_ = value;
         }
-        onChanged();
       } else {
         peakShavingBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1349,14 +1277,13 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.PeakShaving peakShaving = 3;</code>
      */
     public Builder clearPeakShaving() {
-      if (peakShavingBuilder_ == null) {
-        peakShaving_ = null;
-        onChanged();
-      } else {
-        peakShaving_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      peakShaving_ = null;
+      if (peakShavingBuilder_ != null) {
+        peakShavingBuilder_.dispose();
         peakShavingBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1367,7 +1294,7 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.PeakShaving peakShaving = 3;</code>
      */
     public openfmb.essmodule.PeakShaving.Builder getPeakShavingBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getPeakShavingFieldBuilder().getBuilder();
     }
@@ -1419,7 +1346,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socLimit field is set.
      */
     public boolean hasSocLimit() {
-      return socLimitBuilder_ != null || socLimit_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1449,11 +1376,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socLimit_ = value;
-        onChanged();
       } else {
         socLimitBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1467,11 +1394,11 @@ private static final long serialVersionUID = 0L;
         openfmb.essmodule.SocLimit.Builder builderForValue) {
       if (socLimitBuilder_ == null) {
         socLimit_ = builderForValue.build();
-        onChanged();
       } else {
         socLimitBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1483,17 +1410,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocLimit(openfmb.essmodule.SocLimit value) {
       if (socLimitBuilder_ == null) {
-        if (socLimit_ != null) {
-          socLimit_ =
-            openfmb.essmodule.SocLimit.newBuilder(socLimit_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          socLimit_ != null &&
+          socLimit_ != openfmb.essmodule.SocLimit.getDefaultInstance()) {
+          getSocLimitBuilder().mergeFrom(value);
         } else {
           socLimit_ = value;
         }
-        onChanged();
       } else {
         socLimitBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1504,14 +1432,13 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.SocLimit socLimit = 4;</code>
      */
     public Builder clearSocLimit() {
-      if (socLimitBuilder_ == null) {
-        socLimit_ = null;
-        onChanged();
-      } else {
-        socLimit_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      socLimit_ = null;
+      if (socLimitBuilder_ != null) {
+        socLimitBuilder_.dispose();
         socLimitBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1522,7 +1449,7 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.SocLimit socLimit = 4;</code>
      */
     public openfmb.essmodule.SocLimit.Builder getSocLimitBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getSocLimitFieldBuilder().getBuilder();
     }
@@ -1574,7 +1501,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socManagement field is set.
      */
     public boolean hasSocManagement() {
-      return socManagementBuilder_ != null || socManagement_ != null;
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -1604,11 +1531,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socManagement_ = value;
-        onChanged();
       } else {
         socManagementBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1622,11 +1549,11 @@ private static final long serialVersionUID = 0L;
         openfmb.essmodule.SOCManagement.Builder builderForValue) {
       if (socManagementBuilder_ == null) {
         socManagement_ = builderForValue.build();
-        onChanged();
       } else {
         socManagementBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1638,17 +1565,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocManagement(openfmb.essmodule.SOCManagement value) {
       if (socManagementBuilder_ == null) {
-        if (socManagement_ != null) {
-          socManagement_ =
-            openfmb.essmodule.SOCManagement.newBuilder(socManagement_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000010) != 0) &&
+          socManagement_ != null &&
+          socManagement_ != openfmb.essmodule.SOCManagement.getDefaultInstance()) {
+          getSocManagementBuilder().mergeFrom(value);
         } else {
           socManagement_ = value;
         }
-        onChanged();
       } else {
         socManagementBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1659,14 +1587,13 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.SOCManagement socManagement = 5;</code>
      */
     public Builder clearSocManagement() {
-      if (socManagementBuilder_ == null) {
-        socManagement_ = null;
-        onChanged();
-      } else {
-        socManagement_ = null;
+      bitField0_ = (bitField0_ & ~0x00000010);
+      socManagement_ = null;
+      if (socManagementBuilder_ != null) {
+        socManagementBuilder_.dispose();
         socManagementBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1677,7 +1604,7 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.SOCManagement socManagement = 5;</code>
      */
     public openfmb.essmodule.SOCManagement.Builder getSocManagementBuilder() {
-      
+      bitField0_ |= 0x00000010;
       onChanged();
       return getSocManagementFieldBuilder().getBuilder();
     }
@@ -1729,7 +1656,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the voltageDroop field is set.
      */
     public boolean hasVoltageDroop() {
-      return voltageDroopBuilder_ != null || voltageDroop_ != null;
+      return ((bitField0_ & 0x00000020) != 0);
     }
     /**
      * <pre>
@@ -1759,11 +1686,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         voltageDroop_ = value;
-        onChanged();
       } else {
         voltageDroopBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -1777,11 +1704,11 @@ private static final long serialVersionUID = 0L;
         openfmb.essmodule.VoltageDroop.Builder builderForValue) {
       if (voltageDroopBuilder_ == null) {
         voltageDroop_ = builderForValue.build();
-        onChanged();
       } else {
         voltageDroopBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -1793,17 +1720,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVoltageDroop(openfmb.essmodule.VoltageDroop value) {
       if (voltageDroopBuilder_ == null) {
-        if (voltageDroop_ != null) {
-          voltageDroop_ =
-            openfmb.essmodule.VoltageDroop.newBuilder(voltageDroop_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000020) != 0) &&
+          voltageDroop_ != null &&
+          voltageDroop_ != openfmb.essmodule.VoltageDroop.getDefaultInstance()) {
+          getVoltageDroopBuilder().mergeFrom(value);
         } else {
           voltageDroop_ = value;
         }
-        onChanged();
       } else {
         voltageDroopBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -1814,14 +1742,13 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.VoltageDroop voltageDroop = 6;</code>
      */
     public Builder clearVoltageDroop() {
-      if (voltageDroopBuilder_ == null) {
-        voltageDroop_ = null;
-        onChanged();
-      } else {
-        voltageDroop_ = null;
+      bitField0_ = (bitField0_ & ~0x00000020);
+      voltageDroop_ = null;
+      if (voltageDroopBuilder_ != null) {
+        voltageDroopBuilder_.dispose();
         voltageDroopBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1832,7 +1759,7 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.VoltageDroop voltageDroop = 6;</code>
      */
     public openfmb.essmodule.VoltageDroop.Builder getVoltageDroopBuilder() {
-      
+      bitField0_ |= 0x00000020;
       onChanged();
       return getVoltageDroopFieldBuilder().getBuilder();
     }
@@ -1884,7 +1811,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the voltagePI field is set.
      */
     public boolean hasVoltagePI() {
-      return voltagePIBuilder_ != null || voltagePI_ != null;
+      return ((bitField0_ & 0x00000040) != 0);
     }
     /**
      * <pre>
@@ -1914,11 +1841,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         voltagePI_ = value;
-        onChanged();
       } else {
         voltagePIBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -1932,11 +1859,11 @@ private static final long serialVersionUID = 0L;
         openfmb.essmodule.VoltagePI.Builder builderForValue) {
       if (voltagePIBuilder_ == null) {
         voltagePI_ = builderForValue.build();
-        onChanged();
       } else {
         voltagePIBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -1948,17 +1875,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVoltagePI(openfmb.essmodule.VoltagePI value) {
       if (voltagePIBuilder_ == null) {
-        if (voltagePI_ != null) {
-          voltagePI_ =
-            openfmb.essmodule.VoltagePI.newBuilder(voltagePI_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000040) != 0) &&
+          voltagePI_ != null &&
+          voltagePI_ != openfmb.essmodule.VoltagePI.getDefaultInstance()) {
+          getVoltagePIBuilder().mergeFrom(value);
         } else {
           voltagePI_ = value;
         }
-        onChanged();
       } else {
         voltagePIBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -1969,14 +1897,13 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.VoltagePI voltagePI = 7;</code>
      */
     public Builder clearVoltagePI() {
-      if (voltagePIBuilder_ == null) {
-        voltagePI_ = null;
-        onChanged();
-      } else {
-        voltagePI_ = null;
+      bitField0_ = (bitField0_ & ~0x00000040);
+      voltagePI_ = null;
+      if (voltagePIBuilder_ != null) {
+        voltagePIBuilder_.dispose();
         voltagePIBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1987,7 +1914,7 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.VoltagePI voltagePI = 7;</code>
      */
     public openfmb.essmodule.VoltagePI.Builder getVoltagePIBuilder() {
-      
+      bitField0_ |= 0x00000040;
       onChanged();
       return getVoltagePIFieldBuilder().getBuilder();
     }
@@ -2059,7 +1986,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new ESSFunction(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

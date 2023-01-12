@@ -35,71 +35,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private VoltWCSG(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    int mutable_bitField0_ = 0;
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            if (!((mutable_bitField0_ & 0x00000001) != 0)) {
-              crvPts_ = new java.util.ArrayList<openfmb.commonmodule.VoltWPoint>();
-              mutable_bitField0_ |= 0x00000001;
-            }
-            crvPts_.add(
-                input.readMessage(openfmb.commonmodule.VoltWPoint.parser(), extensionRegistry));
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.OperationDVWC.Builder subBuilder = null;
-            if (voltWParameter_ != null) {
-              subBuilder = voltWParameter_.toBuilder();
-            }
-            voltWParameter_ = input.readMessage(openfmb.commonmodule.OperationDVWC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(voltWParameter_);
-              voltWParameter_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      if (((mutable_bitField0_ & 0x00000001) != 0)) {
-        crvPts_ = java.util.Collections.unmodifiableList(crvPts_);
-      }
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_VoltWCSG_descriptor;
@@ -114,6 +49,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int CRVPTS_FIELD_NUMBER = 1;
+  @SuppressWarnings("serial")
   private java.util.List<openfmb.commonmodule.VoltWPoint> crvPts_;
   /**
    * <pre>
@@ -208,7 +144,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.OperationDVWCOrBuilder getVoltWParameterOrBuilder() {
-    return getVoltWParameter();
+    return voltWParameter_ == null ? openfmb.commonmodule.OperationDVWC.getDefaultInstance() : voltWParameter_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -231,7 +167,7 @@ private static final long serialVersionUID = 0L;
     if (voltWParameter_ != null) {
       output.writeMessage(2, getVoltWParameter());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -248,7 +184,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getVoltWParameter());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -270,7 +206,7 @@ private static final long serialVersionUID = 0L;
       if (!getVoltWParameter()
           .equals(other.getVoltWParameter())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -289,7 +225,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + VOLTWPARAMETER_FIELD_NUMBER;
       hash = (53 * hash) + getVoltWParameter().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -410,33 +346,28 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.VoltWCSG.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-        getCrvPtsFieldBuilder();
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
+      bitField0_ = 0;
       if (crvPtsBuilder_ == null) {
         crvPts_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);
       } else {
+        crvPts_ = null;
         crvPtsBuilder_.clear();
       }
-      if (voltWParameterBuilder_ == null) {
-        voltWParameter_ = null;
-      } else {
-        voltWParameter_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      voltWParameter_ = null;
+      if (voltWParameterBuilder_ != null) {
+        voltWParameterBuilder_.dispose();
         voltWParameterBuilder_ = null;
       }
       return this;
@@ -465,7 +396,13 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.VoltWCSG buildPartial() {
       openfmb.commonmodule.VoltWCSG result = new openfmb.commonmodule.VoltWCSG(this);
-      int from_bitField0_ = bitField0_;
+      buildPartialRepeatedFields(result);
+      if (bitField0_ != 0) { buildPartial0(result); }
+      onBuilt();
+      return result;
+    }
+
+    private void buildPartialRepeatedFields(openfmb.commonmodule.VoltWCSG result) {
       if (crvPtsBuilder_ == null) {
         if (((bitField0_ & 0x00000001) != 0)) {
           crvPts_ = java.util.Collections.unmodifiableList(crvPts_);
@@ -475,13 +412,15 @@ private static final long serialVersionUID = 0L;
       } else {
         result.crvPts_ = crvPtsBuilder_.build();
       }
-      if (voltWParameterBuilder_ == null) {
-        result.voltWParameter_ = voltWParameter_;
-      } else {
-        result.voltWParameter_ = voltWParameterBuilder_.build();
+    }
+
+    private void buildPartial0(openfmb.commonmodule.VoltWCSG result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.voltWParameter_ = voltWParameterBuilder_ == null
+            ? voltWParameter_
+            : voltWParameterBuilder_.build();
       }
-      onBuilt();
-      return result;
     }
 
     @java.lang.Override
@@ -557,7 +496,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasVoltWParameter()) {
         mergeVoltWParameter(other.getVoltWParameter());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -572,17 +511,50 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.VoltWCSG parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              openfmb.commonmodule.VoltWPoint m =
+                  input.readMessage(
+                      openfmb.commonmodule.VoltWPoint.parser(),
+                      extensionRegistry);
+              if (crvPtsBuilder_ == null) {
+                ensureCrvPtsIsMutable();
+                crvPts_.add(m);
+              } else {
+                crvPtsBuilder_.addMessage(m);
+              }
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getVoltWParameterFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.VoltWCSG) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
     private int bitField0_;
@@ -911,7 +883,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the voltWParameter field is set.
      */
     public boolean hasVoltWParameter() {
-      return voltWParameterBuilder_ != null || voltWParameter_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -941,11 +913,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         voltWParameter_ = value;
-        onChanged();
       } else {
         voltWParameterBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -959,11 +931,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.OperationDVWC.Builder builderForValue) {
       if (voltWParameterBuilder_ == null) {
         voltWParameter_ = builderForValue.build();
-        onChanged();
       } else {
         voltWParameterBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -975,17 +947,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVoltWParameter(openfmb.commonmodule.OperationDVWC value) {
       if (voltWParameterBuilder_ == null) {
-        if (voltWParameter_ != null) {
-          voltWParameter_ =
-            openfmb.commonmodule.OperationDVWC.newBuilder(voltWParameter_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          voltWParameter_ != null &&
+          voltWParameter_ != openfmb.commonmodule.OperationDVWC.getDefaultInstance()) {
+          getVoltWParameterBuilder().mergeFrom(value);
         } else {
           voltWParameter_ = value;
         }
-        onChanged();
       } else {
         voltWParameterBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -996,14 +969,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDVWC voltWParameter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearVoltWParameter() {
-      if (voltWParameterBuilder_ == null) {
-        voltWParameter_ = null;
-        onChanged();
-      } else {
-        voltWParameter_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      voltWParameter_ = null;
+      if (voltWParameterBuilder_ != null) {
+        voltWParameterBuilder_.dispose();
         voltWParameterBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1014,7 +986,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.OperationDVWC voltWParameter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.OperationDVWC.Builder getVoltWParameterBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getVoltWParameterFieldBuilder().getBuilder();
     }
@@ -1086,7 +1058,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new VoltWCSG(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

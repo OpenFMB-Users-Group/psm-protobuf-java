@@ -36,252 +36,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private SourceCapabilityRatings(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.LogicalNode.Builder subBuilder = null;
-            if (logicalNode_ != null) {
-              subBuilder = logicalNode_.toBuilder();
-            }
-            logicalNode_ = input.readMessage(openfmb.commonmodule.LogicalNode.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(logicalNode_);
-              logicalNode_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 16: {
-            int rawValue = input.readEnum();
-
-            abnOpCatRtg_ = rawValue;
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (aMaxRtg_ != null) {
-              subBuilder = aMaxRtg_.toBuilder();
-            }
-            aMaxRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(aMaxRtg_);
-              aMaxRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (freqNomRtg_ != null) {
-              subBuilder = freqNomRtg_.toBuilder();
-            }
-            freqNomRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(freqNomRtg_);
-              freqNomRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 40: {
-            int rawValue = input.readEnum();
-
-            norOpCatRtg_ = rawValue;
-            break;
-          }
-          case 50: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (reactSusceptRtg_ != null) {
-              subBuilder = reactSusceptRtg_.toBuilder();
-            }
-            reactSusceptRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(reactSusceptRtg_);
-              reactSusceptRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 58: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (vAMaxRtg_ != null) {
-              subBuilder = vAMaxRtg_.toBuilder();
-            }
-            vAMaxRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(vAMaxRtg_);
-              vAMaxRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 66: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (varMaxAbsRtg_ != null) {
-              subBuilder = varMaxAbsRtg_.toBuilder();
-            }
-            varMaxAbsRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(varMaxAbsRtg_);
-              varMaxAbsRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 74: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (varMaxInjRtg_ != null) {
-              subBuilder = varMaxInjRtg_.toBuilder();
-            }
-            varMaxInjRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(varMaxInjRtg_);
-              varMaxInjRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 82: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (vMaxRtg_ != null) {
-              subBuilder = vMaxRtg_.toBuilder();
-            }
-            vMaxRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(vMaxRtg_);
-              vMaxRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 90: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (vMinRtg_ != null) {
-              subBuilder = vMinRtg_.toBuilder();
-            }
-            vMinRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(vMinRtg_);
-              vMinRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 98: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (vNomRtg_ != null) {
-              subBuilder = vNomRtg_.toBuilder();
-            }
-            vNomRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(vNomRtg_);
-              vNomRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 106: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (wMaxRtg_ != null) {
-              subBuilder = wMaxRtg_.toBuilder();
-            }
-            wMaxRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(wMaxRtg_);
-              wMaxRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 114: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (wOvrExtRtg_ != null) {
-              subBuilder = wOvrExtRtg_.toBuilder();
-            }
-            wOvrExtRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(wOvrExtRtg_);
-              wOvrExtRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 122: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (wOvrExtRtgPF_ != null) {
-              subBuilder = wOvrExtRtgPF_.toBuilder();
-            }
-            wOvrExtRtgPF_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(wOvrExtRtgPF_);
-              wOvrExtRtgPF_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 130: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (wUndExtRtg_ != null) {
-              subBuilder = wUndExtRtg_.toBuilder();
-            }
-            wUndExtRtg_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(wUndExtRtg_);
-              wUndExtRtg_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 138: {
-            openfmb.commonmodule.ASG.Builder subBuilder = null;
-            if (wUndExtRtgPF_ != null) {
-              subBuilder = wUndExtRtgPF_.toBuilder();
-            }
-            wUndExtRtgPF_ = input.readMessage(openfmb.commonmodule.ASG.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(wUndExtRtgPF_);
-              wUndExtRtgPF_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_SourceCapabilityRatings_descriptor;
@@ -330,11 +84,11 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.LogicalNodeOrBuilder getLogicalNodeOrBuilder() {
-    return getLogicalNode();
+    return logicalNode_ == null ? openfmb.commonmodule.LogicalNode.getDefaultInstance() : logicalNode_;
   }
 
   public static final int ABNOPCATRTG_FIELD_NUMBER = 2;
-  private int abnOpCatRtg_;
+  private int abnOpCatRtg_ = 0;
   /**
    * <pre>
    * Abnormal Operating Performance Category  Text stating: “IEEE 1547:2018 Either “I”, “II”, or
@@ -357,8 +111,7 @@ private static final long serialVersionUID = 0L;
    * @return The abnOpCatRtg.
    */
   @java.lang.Override public openfmb.commonmodule.AbnOpCatKind getAbnOpCatRtg() {
-    @SuppressWarnings("deprecation")
-    openfmb.commonmodule.AbnOpCatKind result = openfmb.commonmodule.AbnOpCatKind.valueOf(abnOpCatRtg_);
+    openfmb.commonmodule.AbnOpCatKind result = openfmb.commonmodule.AbnOpCatKind.forNumber(abnOpCatRtg_);
     return result == null ? openfmb.commonmodule.AbnOpCatKind.UNRECOGNIZED : result;
   }
 
@@ -397,7 +150,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getAMaxRtgOrBuilder() {
-    return getAMaxRtg();
+    return aMaxRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : aMaxRtg_;
   }
 
   public static final int FREQNOMRTG_FIELD_NUMBER = 4;
@@ -435,11 +188,11 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getFreqNomRtgOrBuilder() {
-    return getFreqNomRtg();
+    return freqNomRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : freqNomRtg_;
   }
 
   public static final int NOROPCATRTG_FIELD_NUMBER = 5;
-  private int norOpCatRtg_;
+  private int norOpCatRtg_ = 0;
   /**
    * <pre>
    * Normal operating performance category
@@ -460,8 +213,7 @@ private static final long serialVersionUID = 0L;
    * @return The norOpCatRtg.
    */
   @java.lang.Override public openfmb.commonmodule.NorOpCatKind getNorOpCatRtg() {
-    @SuppressWarnings("deprecation")
-    openfmb.commonmodule.NorOpCatKind result = openfmb.commonmodule.NorOpCatKind.valueOf(norOpCatRtg_);
+    openfmb.commonmodule.NorOpCatKind result = openfmb.commonmodule.NorOpCatKind.forNumber(norOpCatRtg_);
     return result == null ? openfmb.commonmodule.NorOpCatKind.UNRECOGNIZED : result;
   }
 
@@ -500,7 +252,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getReactSusceptRtgOrBuilder() {
-    return getReactSusceptRtg();
+    return reactSusceptRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : reactSusceptRtg_;
   }
 
   public static final int VAMAXRTG_FIELD_NUMBER = 7;
@@ -538,7 +290,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getVAMaxRtgOrBuilder() {
-    return getVAMaxRtg();
+    return vAMaxRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : vAMaxRtg_;
   }
 
   public static final int VARMAXABSRTG_FIELD_NUMBER = 8;
@@ -576,7 +328,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getVarMaxAbsRtgOrBuilder() {
-    return getVarMaxAbsRtg();
+    return varMaxAbsRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : varMaxAbsRtg_;
   }
 
   public static final int VARMAXINJRTG_FIELD_NUMBER = 9;
@@ -614,7 +366,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getVarMaxInjRtgOrBuilder() {
-    return getVarMaxInjRtg();
+    return varMaxInjRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : varMaxInjRtg_;
   }
 
   public static final int VMAXRTG_FIELD_NUMBER = 10;
@@ -652,7 +404,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getVMaxRtgOrBuilder() {
-    return getVMaxRtg();
+    return vMaxRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : vMaxRtg_;
   }
 
   public static final int VMINRTG_FIELD_NUMBER = 11;
@@ -690,7 +442,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getVMinRtgOrBuilder() {
-    return getVMinRtg();
+    return vMinRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : vMinRtg_;
   }
 
   public static final int VNOMRTG_FIELD_NUMBER = 12;
@@ -728,7 +480,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getVNomRtgOrBuilder() {
-    return getVNomRtg();
+    return vNomRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : vNomRtg_;
   }
 
   public static final int WMAXRTG_FIELD_NUMBER = 13;
@@ -766,7 +518,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getWMaxRtgOrBuilder() {
-    return getWMaxRtg();
+    return wMaxRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : wMaxRtg_;
   }
 
   public static final int WOVREXTRTG_FIELD_NUMBER = 14;
@@ -804,7 +556,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getWOvrExtRtgOrBuilder() {
-    return getWOvrExtRtg();
+    return wOvrExtRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : wOvrExtRtg_;
   }
 
   public static final int WOVREXTRTGPF_FIELD_NUMBER = 15;
@@ -842,7 +594,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getWOvrExtRtgPFOrBuilder() {
-    return getWOvrExtRtgPF();
+    return wOvrExtRtgPF_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : wOvrExtRtgPF_;
   }
 
   public static final int WUNDEXTRTG_FIELD_NUMBER = 16;
@@ -880,7 +632,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getWUndExtRtgOrBuilder() {
-    return getWUndExtRtg();
+    return wUndExtRtg_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : wUndExtRtg_;
   }
 
   public static final int WUNDEXTRTGPF_FIELD_NUMBER = 17;
@@ -918,7 +670,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ASGOrBuilder getWUndExtRtgPFOrBuilder() {
-    return getWUndExtRtgPF();
+    return wUndExtRtgPF_ == null ? openfmb.commonmodule.ASG.getDefaultInstance() : wUndExtRtgPF_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -986,7 +738,7 @@ private static final long serialVersionUID = 0L;
     if (wUndExtRtgPF_ != null) {
       output.writeMessage(17, getWUndExtRtgPF());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -1063,7 +815,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(17, getWUndExtRtgPF());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -1155,7 +907,7 @@ private static final long serialVersionUID = 0L;
       if (!getWUndExtRtgPF()
           .equals(other.getWUndExtRtgPF())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -1230,7 +982,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + WUNDEXTRTGPF_FIELD_NUMBER;
       hash = (53 * hash) + getWUndExtRtgPF().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -1351,114 +1103,93 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.SourceCapabilityRatings.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (logicalNodeBuilder_ == null) {
-        logicalNode_ = null;
-      } else {
-        logicalNode_ = null;
+      bitField0_ = 0;
+      logicalNode_ = null;
+      if (logicalNodeBuilder_ != null) {
+        logicalNodeBuilder_.dispose();
         logicalNodeBuilder_ = null;
       }
       abnOpCatRtg_ = 0;
-
-      if (aMaxRtgBuilder_ == null) {
-        aMaxRtg_ = null;
-      } else {
-        aMaxRtg_ = null;
+      aMaxRtg_ = null;
+      if (aMaxRtgBuilder_ != null) {
+        aMaxRtgBuilder_.dispose();
         aMaxRtgBuilder_ = null;
       }
-      if (freqNomRtgBuilder_ == null) {
-        freqNomRtg_ = null;
-      } else {
-        freqNomRtg_ = null;
+      freqNomRtg_ = null;
+      if (freqNomRtgBuilder_ != null) {
+        freqNomRtgBuilder_.dispose();
         freqNomRtgBuilder_ = null;
       }
       norOpCatRtg_ = 0;
-
-      if (reactSusceptRtgBuilder_ == null) {
-        reactSusceptRtg_ = null;
-      } else {
-        reactSusceptRtg_ = null;
+      reactSusceptRtg_ = null;
+      if (reactSusceptRtgBuilder_ != null) {
+        reactSusceptRtgBuilder_.dispose();
         reactSusceptRtgBuilder_ = null;
       }
-      if (vAMaxRtgBuilder_ == null) {
-        vAMaxRtg_ = null;
-      } else {
-        vAMaxRtg_ = null;
+      vAMaxRtg_ = null;
+      if (vAMaxRtgBuilder_ != null) {
+        vAMaxRtgBuilder_.dispose();
         vAMaxRtgBuilder_ = null;
       }
-      if (varMaxAbsRtgBuilder_ == null) {
-        varMaxAbsRtg_ = null;
-      } else {
-        varMaxAbsRtg_ = null;
+      varMaxAbsRtg_ = null;
+      if (varMaxAbsRtgBuilder_ != null) {
+        varMaxAbsRtgBuilder_.dispose();
         varMaxAbsRtgBuilder_ = null;
       }
-      if (varMaxInjRtgBuilder_ == null) {
-        varMaxInjRtg_ = null;
-      } else {
-        varMaxInjRtg_ = null;
+      varMaxInjRtg_ = null;
+      if (varMaxInjRtgBuilder_ != null) {
+        varMaxInjRtgBuilder_.dispose();
         varMaxInjRtgBuilder_ = null;
       }
-      if (vMaxRtgBuilder_ == null) {
-        vMaxRtg_ = null;
-      } else {
-        vMaxRtg_ = null;
+      vMaxRtg_ = null;
+      if (vMaxRtgBuilder_ != null) {
+        vMaxRtgBuilder_.dispose();
         vMaxRtgBuilder_ = null;
       }
-      if (vMinRtgBuilder_ == null) {
-        vMinRtg_ = null;
-      } else {
-        vMinRtg_ = null;
+      vMinRtg_ = null;
+      if (vMinRtgBuilder_ != null) {
+        vMinRtgBuilder_.dispose();
         vMinRtgBuilder_ = null;
       }
-      if (vNomRtgBuilder_ == null) {
-        vNomRtg_ = null;
-      } else {
-        vNomRtg_ = null;
+      vNomRtg_ = null;
+      if (vNomRtgBuilder_ != null) {
+        vNomRtgBuilder_.dispose();
         vNomRtgBuilder_ = null;
       }
-      if (wMaxRtgBuilder_ == null) {
-        wMaxRtg_ = null;
-      } else {
-        wMaxRtg_ = null;
+      wMaxRtg_ = null;
+      if (wMaxRtgBuilder_ != null) {
+        wMaxRtgBuilder_.dispose();
         wMaxRtgBuilder_ = null;
       }
-      if (wOvrExtRtgBuilder_ == null) {
-        wOvrExtRtg_ = null;
-      } else {
-        wOvrExtRtg_ = null;
+      wOvrExtRtg_ = null;
+      if (wOvrExtRtgBuilder_ != null) {
+        wOvrExtRtgBuilder_.dispose();
         wOvrExtRtgBuilder_ = null;
       }
-      if (wOvrExtRtgPFBuilder_ == null) {
-        wOvrExtRtgPF_ = null;
-      } else {
-        wOvrExtRtgPF_ = null;
+      wOvrExtRtgPF_ = null;
+      if (wOvrExtRtgPFBuilder_ != null) {
+        wOvrExtRtgPFBuilder_.dispose();
         wOvrExtRtgPFBuilder_ = null;
       }
-      if (wUndExtRtgBuilder_ == null) {
-        wUndExtRtg_ = null;
-      } else {
-        wUndExtRtg_ = null;
+      wUndExtRtg_ = null;
+      if (wUndExtRtgBuilder_ != null) {
+        wUndExtRtgBuilder_.dispose();
         wUndExtRtgBuilder_ = null;
       }
-      if (wUndExtRtgPFBuilder_ == null) {
-        wUndExtRtgPF_ = null;
-      } else {
-        wUndExtRtgPF_ = null;
+      wUndExtRtgPF_ = null;
+      if (wUndExtRtgPFBuilder_ != null) {
+        wUndExtRtgPFBuilder_.dispose();
         wUndExtRtgPFBuilder_ = null;
       }
       return this;
@@ -1487,85 +1218,94 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.SourceCapabilityRatings buildPartial() {
       openfmb.commonmodule.SourceCapabilityRatings result = new openfmb.commonmodule.SourceCapabilityRatings(this);
-      if (logicalNodeBuilder_ == null) {
-        result.logicalNode_ = logicalNode_;
-      } else {
-        result.logicalNode_ = logicalNodeBuilder_.build();
-      }
-      result.abnOpCatRtg_ = abnOpCatRtg_;
-      if (aMaxRtgBuilder_ == null) {
-        result.aMaxRtg_ = aMaxRtg_;
-      } else {
-        result.aMaxRtg_ = aMaxRtgBuilder_.build();
-      }
-      if (freqNomRtgBuilder_ == null) {
-        result.freqNomRtg_ = freqNomRtg_;
-      } else {
-        result.freqNomRtg_ = freqNomRtgBuilder_.build();
-      }
-      result.norOpCatRtg_ = norOpCatRtg_;
-      if (reactSusceptRtgBuilder_ == null) {
-        result.reactSusceptRtg_ = reactSusceptRtg_;
-      } else {
-        result.reactSusceptRtg_ = reactSusceptRtgBuilder_.build();
-      }
-      if (vAMaxRtgBuilder_ == null) {
-        result.vAMaxRtg_ = vAMaxRtg_;
-      } else {
-        result.vAMaxRtg_ = vAMaxRtgBuilder_.build();
-      }
-      if (varMaxAbsRtgBuilder_ == null) {
-        result.varMaxAbsRtg_ = varMaxAbsRtg_;
-      } else {
-        result.varMaxAbsRtg_ = varMaxAbsRtgBuilder_.build();
-      }
-      if (varMaxInjRtgBuilder_ == null) {
-        result.varMaxInjRtg_ = varMaxInjRtg_;
-      } else {
-        result.varMaxInjRtg_ = varMaxInjRtgBuilder_.build();
-      }
-      if (vMaxRtgBuilder_ == null) {
-        result.vMaxRtg_ = vMaxRtg_;
-      } else {
-        result.vMaxRtg_ = vMaxRtgBuilder_.build();
-      }
-      if (vMinRtgBuilder_ == null) {
-        result.vMinRtg_ = vMinRtg_;
-      } else {
-        result.vMinRtg_ = vMinRtgBuilder_.build();
-      }
-      if (vNomRtgBuilder_ == null) {
-        result.vNomRtg_ = vNomRtg_;
-      } else {
-        result.vNomRtg_ = vNomRtgBuilder_.build();
-      }
-      if (wMaxRtgBuilder_ == null) {
-        result.wMaxRtg_ = wMaxRtg_;
-      } else {
-        result.wMaxRtg_ = wMaxRtgBuilder_.build();
-      }
-      if (wOvrExtRtgBuilder_ == null) {
-        result.wOvrExtRtg_ = wOvrExtRtg_;
-      } else {
-        result.wOvrExtRtg_ = wOvrExtRtgBuilder_.build();
-      }
-      if (wOvrExtRtgPFBuilder_ == null) {
-        result.wOvrExtRtgPF_ = wOvrExtRtgPF_;
-      } else {
-        result.wOvrExtRtgPF_ = wOvrExtRtgPFBuilder_.build();
-      }
-      if (wUndExtRtgBuilder_ == null) {
-        result.wUndExtRtg_ = wUndExtRtg_;
-      } else {
-        result.wUndExtRtg_ = wUndExtRtgBuilder_.build();
-      }
-      if (wUndExtRtgPFBuilder_ == null) {
-        result.wUndExtRtgPF_ = wUndExtRtgPF_;
-      } else {
-        result.wUndExtRtgPF_ = wUndExtRtgPFBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.commonmodule.SourceCapabilityRatings result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.logicalNode_ = logicalNodeBuilder_ == null
+            ? logicalNode_
+            : logicalNodeBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.abnOpCatRtg_ = abnOpCatRtg_;
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.aMaxRtg_ = aMaxRtgBuilder_ == null
+            ? aMaxRtg_
+            : aMaxRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.freqNomRtg_ = freqNomRtgBuilder_ == null
+            ? freqNomRtg_
+            : freqNomRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.norOpCatRtg_ = norOpCatRtg_;
+      }
+      if (((from_bitField0_ & 0x00000020) != 0)) {
+        result.reactSusceptRtg_ = reactSusceptRtgBuilder_ == null
+            ? reactSusceptRtg_
+            : reactSusceptRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000040) != 0)) {
+        result.vAMaxRtg_ = vAMaxRtgBuilder_ == null
+            ? vAMaxRtg_
+            : vAMaxRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000080) != 0)) {
+        result.varMaxAbsRtg_ = varMaxAbsRtgBuilder_ == null
+            ? varMaxAbsRtg_
+            : varMaxAbsRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000100) != 0)) {
+        result.varMaxInjRtg_ = varMaxInjRtgBuilder_ == null
+            ? varMaxInjRtg_
+            : varMaxInjRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000200) != 0)) {
+        result.vMaxRtg_ = vMaxRtgBuilder_ == null
+            ? vMaxRtg_
+            : vMaxRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000400) != 0)) {
+        result.vMinRtg_ = vMinRtgBuilder_ == null
+            ? vMinRtg_
+            : vMinRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000800) != 0)) {
+        result.vNomRtg_ = vNomRtgBuilder_ == null
+            ? vNomRtg_
+            : vNomRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00001000) != 0)) {
+        result.wMaxRtg_ = wMaxRtgBuilder_ == null
+            ? wMaxRtg_
+            : wMaxRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00002000) != 0)) {
+        result.wOvrExtRtg_ = wOvrExtRtgBuilder_ == null
+            ? wOvrExtRtg_
+            : wOvrExtRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00004000) != 0)) {
+        result.wOvrExtRtgPF_ = wOvrExtRtgPFBuilder_ == null
+            ? wOvrExtRtgPF_
+            : wOvrExtRtgPFBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00008000) != 0)) {
+        result.wUndExtRtg_ = wUndExtRtgBuilder_ == null
+            ? wUndExtRtg_
+            : wUndExtRtgBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00010000) != 0)) {
+        result.wUndExtRtgPF_ = wUndExtRtgPFBuilder_ == null
+            ? wUndExtRtgPF_
+            : wUndExtRtgPFBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -1663,7 +1403,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasWUndExtRtgPF()) {
         mergeWUndExtRtgPF(other.getWUndExtRtgPF());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -1678,19 +1418,148 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.SourceCapabilityRatings parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getLogicalNodeFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 16: {
+              abnOpCatRtg_ = input.readEnum();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 16
+            case 26: {
+              input.readMessage(
+                  getAMaxRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getFreqNomRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 40: {
+              norOpCatRtg_ = input.readEnum();
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 40
+            case 50: {
+              input.readMessage(
+                  getReactSusceptRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 50
+            case 58: {
+              input.readMessage(
+                  getVAMaxRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000040;
+              break;
+            } // case 58
+            case 66: {
+              input.readMessage(
+                  getVarMaxAbsRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000080;
+              break;
+            } // case 66
+            case 74: {
+              input.readMessage(
+                  getVarMaxInjRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000100;
+              break;
+            } // case 74
+            case 82: {
+              input.readMessage(
+                  getVMaxRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000200;
+              break;
+            } // case 82
+            case 90: {
+              input.readMessage(
+                  getVMinRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000400;
+              break;
+            } // case 90
+            case 98: {
+              input.readMessage(
+                  getVNomRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000800;
+              break;
+            } // case 98
+            case 106: {
+              input.readMessage(
+                  getWMaxRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00001000;
+              break;
+            } // case 106
+            case 114: {
+              input.readMessage(
+                  getWOvrExtRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00002000;
+              break;
+            } // case 114
+            case 122: {
+              input.readMessage(
+                  getWOvrExtRtgPFFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00004000;
+              break;
+            } // case 122
+            case 130: {
+              input.readMessage(
+                  getWUndExtRtgFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00008000;
+              break;
+            } // case 130
+            case 138: {
+              input.readMessage(
+                  getWUndExtRtgPFFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00010000;
+              break;
+            } // case 138
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.SourceCapabilityRatings) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.LogicalNode logicalNode_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -1704,7 +1573,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the logicalNode field is set.
      */
     public boolean hasLogicalNode() {
-      return logicalNodeBuilder_ != null || logicalNode_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -1734,11 +1603,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         logicalNode_ = value;
-        onChanged();
       } else {
         logicalNodeBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1752,11 +1621,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.LogicalNode.Builder builderForValue) {
       if (logicalNodeBuilder_ == null) {
         logicalNode_ = builderForValue.build();
-        onChanged();
       } else {
         logicalNodeBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1768,17 +1637,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLogicalNode(openfmb.commonmodule.LogicalNode value) {
       if (logicalNodeBuilder_ == null) {
-        if (logicalNode_ != null) {
-          logicalNode_ =
-            openfmb.commonmodule.LogicalNode.newBuilder(logicalNode_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          logicalNode_ != null &&
+          logicalNode_ != openfmb.commonmodule.LogicalNode.getDefaultInstance()) {
+          getLogicalNodeBuilder().mergeFrom(value);
         } else {
           logicalNode_ = value;
         }
-        onChanged();
       } else {
         logicalNodeBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1789,14 +1659,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearLogicalNode() {
-      if (logicalNodeBuilder_ == null) {
-        logicalNode_ = null;
-        onChanged();
-      } else {
-        logicalNode_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      logicalNode_ = null;
+      if (logicalNodeBuilder_ != null) {
+        logicalNodeBuilder_.dispose();
         logicalNodeBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1807,7 +1676,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.LogicalNode logicalNode = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.LogicalNode.Builder getLogicalNodeBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getLogicalNodeFieldBuilder().getBuilder();
     }
@@ -1871,8 +1740,8 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setAbnOpCatRtgValue(int value) {
-      
       abnOpCatRtg_ = value;
+      bitField0_ |= 0x00000002;
       onChanged();
       return this;
     }
@@ -1887,8 +1756,7 @@ private static final long serialVersionUID = 0L;
      */
     @java.lang.Override
     public openfmb.commonmodule.AbnOpCatKind getAbnOpCatRtg() {
-      @SuppressWarnings("deprecation")
-      openfmb.commonmodule.AbnOpCatKind result = openfmb.commonmodule.AbnOpCatKind.valueOf(abnOpCatRtg_);
+      openfmb.commonmodule.AbnOpCatKind result = openfmb.commonmodule.AbnOpCatKind.forNumber(abnOpCatRtg_);
       return result == null ? openfmb.commonmodule.AbnOpCatKind.UNRECOGNIZED : result;
     }
     /**
@@ -1905,7 +1773,7 @@ private static final long serialVersionUID = 0L;
       if (value == null) {
         throw new NullPointerException();
       }
-      
+      bitField0_ |= 0x00000002;
       abnOpCatRtg_ = value.getNumber();
       onChanged();
       return this;
@@ -1920,7 +1788,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearAbnOpCatRtg() {
-      
+      bitField0_ = (bitField0_ & ~0x00000002);
       abnOpCatRtg_ = 0;
       onChanged();
       return this;
@@ -1938,7 +1806,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the aMaxRtg field is set.
      */
     public boolean hasAMaxRtg() {
-      return aMaxRtgBuilder_ != null || aMaxRtg_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1968,11 +1836,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         aMaxRtg_ = value;
-        onChanged();
       } else {
         aMaxRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1986,11 +1854,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (aMaxRtgBuilder_ == null) {
         aMaxRtg_ = builderForValue.build();
-        onChanged();
       } else {
         aMaxRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -2002,17 +1870,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeAMaxRtg(openfmb.commonmodule.ASG value) {
       if (aMaxRtgBuilder_ == null) {
-        if (aMaxRtg_ != null) {
-          aMaxRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(aMaxRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          aMaxRtg_ != null &&
+          aMaxRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getAMaxRtgBuilder().mergeFrom(value);
         } else {
           aMaxRtg_ = value;
         }
-        onChanged();
       } else {
         aMaxRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -2023,14 +1892,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG AMaxRtg = 3;</code>
      */
     public Builder clearAMaxRtg() {
-      if (aMaxRtgBuilder_ == null) {
-        aMaxRtg_ = null;
-        onChanged();
-      } else {
-        aMaxRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      aMaxRtg_ = null;
+      if (aMaxRtgBuilder_ != null) {
+        aMaxRtgBuilder_.dispose();
         aMaxRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2041,7 +1909,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG AMaxRtg = 3;</code>
      */
     public openfmb.commonmodule.ASG.Builder getAMaxRtgBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getAMaxRtgFieldBuilder().getBuilder();
     }
@@ -2093,7 +1961,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the freqNomRtg field is set.
      */
     public boolean hasFreqNomRtg() {
-      return freqNomRtgBuilder_ != null || freqNomRtg_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -2123,11 +1991,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         freqNomRtg_ = value;
-        onChanged();
       } else {
         freqNomRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -2141,11 +2009,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (freqNomRtgBuilder_ == null) {
         freqNomRtg_ = builderForValue.build();
-        onChanged();
       } else {
         freqNomRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -2157,17 +2025,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeFreqNomRtg(openfmb.commonmodule.ASG value) {
       if (freqNomRtgBuilder_ == null) {
-        if (freqNomRtg_ != null) {
-          freqNomRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(freqNomRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          freqNomRtg_ != null &&
+          freqNomRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getFreqNomRtgBuilder().mergeFrom(value);
         } else {
           freqNomRtg_ = value;
         }
-        onChanged();
       } else {
         freqNomRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -2178,14 +2047,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG FreqNomRtg = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearFreqNomRtg() {
-      if (freqNomRtgBuilder_ == null) {
-        freqNomRtg_ = null;
-        onChanged();
-      } else {
-        freqNomRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      freqNomRtg_ = null;
+      if (freqNomRtgBuilder_ != null) {
+        freqNomRtgBuilder_.dispose();
         freqNomRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2196,7 +2064,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG FreqNomRtg = 4 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getFreqNomRtgBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getFreqNomRtgFieldBuilder().getBuilder();
     }
@@ -2258,8 +2126,8 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setNorOpCatRtgValue(int value) {
-      
       norOpCatRtg_ = value;
+      bitField0_ |= 0x00000010;
       onChanged();
       return this;
     }
@@ -2273,8 +2141,7 @@ private static final long serialVersionUID = 0L;
      */
     @java.lang.Override
     public openfmb.commonmodule.NorOpCatKind getNorOpCatRtg() {
-      @SuppressWarnings("deprecation")
-      openfmb.commonmodule.NorOpCatKind result = openfmb.commonmodule.NorOpCatKind.valueOf(norOpCatRtg_);
+      openfmb.commonmodule.NorOpCatKind result = openfmb.commonmodule.NorOpCatKind.forNumber(norOpCatRtg_);
       return result == null ? openfmb.commonmodule.NorOpCatKind.UNRECOGNIZED : result;
     }
     /**
@@ -2290,7 +2157,7 @@ private static final long serialVersionUID = 0L;
       if (value == null) {
         throw new NullPointerException();
       }
-      
+      bitField0_ |= 0x00000010;
       norOpCatRtg_ = value.getNumber();
       onChanged();
       return this;
@@ -2304,7 +2171,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearNorOpCatRtg() {
-      
+      bitField0_ = (bitField0_ & ~0x00000010);
       norOpCatRtg_ = 0;
       onChanged();
       return this;
@@ -2322,7 +2189,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the reactSusceptRtg field is set.
      */
     public boolean hasReactSusceptRtg() {
-      return reactSusceptRtgBuilder_ != null || reactSusceptRtg_ != null;
+      return ((bitField0_ & 0x00000020) != 0);
     }
     /**
      * <pre>
@@ -2352,11 +2219,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         reactSusceptRtg_ = value;
-        onChanged();
       } else {
         reactSusceptRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -2370,11 +2237,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (reactSusceptRtgBuilder_ == null) {
         reactSusceptRtg_ = builderForValue.build();
-        onChanged();
       } else {
         reactSusceptRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -2386,17 +2253,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeReactSusceptRtg(openfmb.commonmodule.ASG value) {
       if (reactSusceptRtgBuilder_ == null) {
-        if (reactSusceptRtg_ != null) {
-          reactSusceptRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(reactSusceptRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000020) != 0) &&
+          reactSusceptRtg_ != null &&
+          reactSusceptRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getReactSusceptRtgBuilder().mergeFrom(value);
         } else {
           reactSusceptRtg_ = value;
         }
-        onChanged();
       } else {
         reactSusceptRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -2407,14 +2275,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG ReactSusceptRtg = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearReactSusceptRtg() {
-      if (reactSusceptRtgBuilder_ == null) {
-        reactSusceptRtg_ = null;
-        onChanged();
-      } else {
-        reactSusceptRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00000020);
+      reactSusceptRtg_ = null;
+      if (reactSusceptRtgBuilder_ != null) {
+        reactSusceptRtgBuilder_.dispose();
         reactSusceptRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2425,7 +2292,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG ReactSusceptRtg = 6 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getReactSusceptRtgBuilder() {
-      
+      bitField0_ |= 0x00000020;
       onChanged();
       return getReactSusceptRtgFieldBuilder().getBuilder();
     }
@@ -2477,7 +2344,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the vAMaxRtg field is set.
      */
     public boolean hasVAMaxRtg() {
-      return vAMaxRtgBuilder_ != null || vAMaxRtg_ != null;
+      return ((bitField0_ & 0x00000040) != 0);
     }
     /**
      * <pre>
@@ -2507,11 +2374,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         vAMaxRtg_ = value;
-        onChanged();
       } else {
         vAMaxRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -2525,11 +2392,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (vAMaxRtgBuilder_ == null) {
         vAMaxRtg_ = builderForValue.build();
-        onChanged();
       } else {
         vAMaxRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -2541,17 +2408,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVAMaxRtg(openfmb.commonmodule.ASG value) {
       if (vAMaxRtgBuilder_ == null) {
-        if (vAMaxRtg_ != null) {
-          vAMaxRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(vAMaxRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000040) != 0) &&
+          vAMaxRtg_ != null &&
+          vAMaxRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getVAMaxRtgBuilder().mergeFrom(value);
         } else {
           vAMaxRtg_ = value;
         }
-        onChanged();
       } else {
         vAMaxRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -2562,14 +2430,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VAMaxRtg = 7 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearVAMaxRtg() {
-      if (vAMaxRtgBuilder_ == null) {
-        vAMaxRtg_ = null;
-        onChanged();
-      } else {
-        vAMaxRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00000040);
+      vAMaxRtg_ = null;
+      if (vAMaxRtgBuilder_ != null) {
+        vAMaxRtgBuilder_.dispose();
         vAMaxRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2580,7 +2447,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VAMaxRtg = 7 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getVAMaxRtgBuilder() {
-      
+      bitField0_ |= 0x00000040;
       onChanged();
       return getVAMaxRtgFieldBuilder().getBuilder();
     }
@@ -2632,7 +2499,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the varMaxAbsRtg field is set.
      */
     public boolean hasVarMaxAbsRtg() {
-      return varMaxAbsRtgBuilder_ != null || varMaxAbsRtg_ != null;
+      return ((bitField0_ & 0x00000080) != 0);
     }
     /**
      * <pre>
@@ -2662,11 +2529,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         varMaxAbsRtg_ = value;
-        onChanged();
       } else {
         varMaxAbsRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000080;
+      onChanged();
       return this;
     }
     /**
@@ -2680,11 +2547,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (varMaxAbsRtgBuilder_ == null) {
         varMaxAbsRtg_ = builderForValue.build();
-        onChanged();
       } else {
         varMaxAbsRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000080;
+      onChanged();
       return this;
     }
     /**
@@ -2696,17 +2563,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVarMaxAbsRtg(openfmb.commonmodule.ASG value) {
       if (varMaxAbsRtgBuilder_ == null) {
-        if (varMaxAbsRtg_ != null) {
-          varMaxAbsRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(varMaxAbsRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000080) != 0) &&
+          varMaxAbsRtg_ != null &&
+          varMaxAbsRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getVarMaxAbsRtgBuilder().mergeFrom(value);
         } else {
           varMaxAbsRtg_ = value;
         }
-        onChanged();
       } else {
         varMaxAbsRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000080;
+      onChanged();
       return this;
     }
     /**
@@ -2717,14 +2585,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VarMaxAbsRtg = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearVarMaxAbsRtg() {
-      if (varMaxAbsRtgBuilder_ == null) {
-        varMaxAbsRtg_ = null;
-        onChanged();
-      } else {
-        varMaxAbsRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00000080);
+      varMaxAbsRtg_ = null;
+      if (varMaxAbsRtgBuilder_ != null) {
+        varMaxAbsRtgBuilder_.dispose();
         varMaxAbsRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2735,7 +2602,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VarMaxAbsRtg = 8 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getVarMaxAbsRtgBuilder() {
-      
+      bitField0_ |= 0x00000080;
       onChanged();
       return getVarMaxAbsRtgFieldBuilder().getBuilder();
     }
@@ -2787,7 +2654,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the varMaxInjRtg field is set.
      */
     public boolean hasVarMaxInjRtg() {
-      return varMaxInjRtgBuilder_ != null || varMaxInjRtg_ != null;
+      return ((bitField0_ & 0x00000100) != 0);
     }
     /**
      * <pre>
@@ -2817,11 +2684,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         varMaxInjRtg_ = value;
-        onChanged();
       } else {
         varMaxInjRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000100;
+      onChanged();
       return this;
     }
     /**
@@ -2835,11 +2702,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (varMaxInjRtgBuilder_ == null) {
         varMaxInjRtg_ = builderForValue.build();
-        onChanged();
       } else {
         varMaxInjRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000100;
+      onChanged();
       return this;
     }
     /**
@@ -2851,17 +2718,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVarMaxInjRtg(openfmb.commonmodule.ASG value) {
       if (varMaxInjRtgBuilder_ == null) {
-        if (varMaxInjRtg_ != null) {
-          varMaxInjRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(varMaxInjRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000100) != 0) &&
+          varMaxInjRtg_ != null &&
+          varMaxInjRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getVarMaxInjRtgBuilder().mergeFrom(value);
         } else {
           varMaxInjRtg_ = value;
         }
-        onChanged();
       } else {
         varMaxInjRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000100;
+      onChanged();
       return this;
     }
     /**
@@ -2872,14 +2740,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VarMaxInjRtg = 9 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearVarMaxInjRtg() {
-      if (varMaxInjRtgBuilder_ == null) {
-        varMaxInjRtg_ = null;
-        onChanged();
-      } else {
-        varMaxInjRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00000100);
+      varMaxInjRtg_ = null;
+      if (varMaxInjRtgBuilder_ != null) {
+        varMaxInjRtgBuilder_.dispose();
         varMaxInjRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2890,7 +2757,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VarMaxInjRtg = 9 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getVarMaxInjRtgBuilder() {
-      
+      bitField0_ |= 0x00000100;
       onChanged();
       return getVarMaxInjRtgFieldBuilder().getBuilder();
     }
@@ -2942,7 +2809,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the vMaxRtg field is set.
      */
     public boolean hasVMaxRtg() {
-      return vMaxRtgBuilder_ != null || vMaxRtg_ != null;
+      return ((bitField0_ & 0x00000200) != 0);
     }
     /**
      * <pre>
@@ -2972,11 +2839,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         vMaxRtg_ = value;
-        onChanged();
       } else {
         vMaxRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000200;
+      onChanged();
       return this;
     }
     /**
@@ -2990,11 +2857,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (vMaxRtgBuilder_ == null) {
         vMaxRtg_ = builderForValue.build();
-        onChanged();
       } else {
         vMaxRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000200;
+      onChanged();
       return this;
     }
     /**
@@ -3006,17 +2873,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVMaxRtg(openfmb.commonmodule.ASG value) {
       if (vMaxRtgBuilder_ == null) {
-        if (vMaxRtg_ != null) {
-          vMaxRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(vMaxRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000200) != 0) &&
+          vMaxRtg_ != null &&
+          vMaxRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getVMaxRtgBuilder().mergeFrom(value);
         } else {
           vMaxRtg_ = value;
         }
-        onChanged();
       } else {
         vMaxRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000200;
+      onChanged();
       return this;
     }
     /**
@@ -3027,14 +2895,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VMaxRtg = 10 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearVMaxRtg() {
-      if (vMaxRtgBuilder_ == null) {
-        vMaxRtg_ = null;
-        onChanged();
-      } else {
-        vMaxRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00000200);
+      vMaxRtg_ = null;
+      if (vMaxRtgBuilder_ != null) {
+        vMaxRtgBuilder_.dispose();
         vMaxRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -3045,7 +2912,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VMaxRtg = 10 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getVMaxRtgBuilder() {
-      
+      bitField0_ |= 0x00000200;
       onChanged();
       return getVMaxRtgFieldBuilder().getBuilder();
     }
@@ -3097,7 +2964,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the vMinRtg field is set.
      */
     public boolean hasVMinRtg() {
-      return vMinRtgBuilder_ != null || vMinRtg_ != null;
+      return ((bitField0_ & 0x00000400) != 0);
     }
     /**
      * <pre>
@@ -3127,11 +2994,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         vMinRtg_ = value;
-        onChanged();
       } else {
         vMinRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000400;
+      onChanged();
       return this;
     }
     /**
@@ -3145,11 +3012,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (vMinRtgBuilder_ == null) {
         vMinRtg_ = builderForValue.build();
-        onChanged();
       } else {
         vMinRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000400;
+      onChanged();
       return this;
     }
     /**
@@ -3161,17 +3028,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVMinRtg(openfmb.commonmodule.ASG value) {
       if (vMinRtgBuilder_ == null) {
-        if (vMinRtg_ != null) {
-          vMinRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(vMinRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000400) != 0) &&
+          vMinRtg_ != null &&
+          vMinRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getVMinRtgBuilder().mergeFrom(value);
         } else {
           vMinRtg_ = value;
         }
-        onChanged();
       } else {
         vMinRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000400;
+      onChanged();
       return this;
     }
     /**
@@ -3182,14 +3050,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VMinRtg = 11 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearVMinRtg() {
-      if (vMinRtgBuilder_ == null) {
-        vMinRtg_ = null;
-        onChanged();
-      } else {
-        vMinRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00000400);
+      vMinRtg_ = null;
+      if (vMinRtgBuilder_ != null) {
+        vMinRtgBuilder_.dispose();
         vMinRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -3200,7 +3067,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VMinRtg = 11 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getVMinRtgBuilder() {
-      
+      bitField0_ |= 0x00000400;
       onChanged();
       return getVMinRtgFieldBuilder().getBuilder();
     }
@@ -3252,7 +3119,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the vNomRtg field is set.
      */
     public boolean hasVNomRtg() {
-      return vNomRtgBuilder_ != null || vNomRtg_ != null;
+      return ((bitField0_ & 0x00000800) != 0);
     }
     /**
      * <pre>
@@ -3282,11 +3149,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         vNomRtg_ = value;
-        onChanged();
       } else {
         vNomRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000800;
+      onChanged();
       return this;
     }
     /**
@@ -3300,11 +3167,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (vNomRtgBuilder_ == null) {
         vNomRtg_ = builderForValue.build();
-        onChanged();
       } else {
         vNomRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000800;
+      onChanged();
       return this;
     }
     /**
@@ -3316,17 +3183,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVNomRtg(openfmb.commonmodule.ASG value) {
       if (vNomRtgBuilder_ == null) {
-        if (vNomRtg_ != null) {
-          vNomRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(vNomRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000800) != 0) &&
+          vNomRtg_ != null &&
+          vNomRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getVNomRtgBuilder().mergeFrom(value);
         } else {
           vNomRtg_ = value;
         }
-        onChanged();
       } else {
         vNomRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000800;
+      onChanged();
       return this;
     }
     /**
@@ -3337,14 +3205,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VNomRtg = 12 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearVNomRtg() {
-      if (vNomRtgBuilder_ == null) {
-        vNomRtg_ = null;
-        onChanged();
-      } else {
-        vNomRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00000800);
+      vNomRtg_ = null;
+      if (vNomRtgBuilder_ != null) {
+        vNomRtgBuilder_.dispose();
         vNomRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -3355,7 +3222,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG VNomRtg = 12 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getVNomRtgBuilder() {
-      
+      bitField0_ |= 0x00000800;
       onChanged();
       return getVNomRtgFieldBuilder().getBuilder();
     }
@@ -3407,7 +3274,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the wMaxRtg field is set.
      */
     public boolean hasWMaxRtg() {
-      return wMaxRtgBuilder_ != null || wMaxRtg_ != null;
+      return ((bitField0_ & 0x00001000) != 0);
     }
     /**
      * <pre>
@@ -3437,11 +3304,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         wMaxRtg_ = value;
-        onChanged();
       } else {
         wMaxRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00001000;
+      onChanged();
       return this;
     }
     /**
@@ -3455,11 +3322,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (wMaxRtgBuilder_ == null) {
         wMaxRtg_ = builderForValue.build();
-        onChanged();
       } else {
         wMaxRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00001000;
+      onChanged();
       return this;
     }
     /**
@@ -3471,17 +3338,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeWMaxRtg(openfmb.commonmodule.ASG value) {
       if (wMaxRtgBuilder_ == null) {
-        if (wMaxRtg_ != null) {
-          wMaxRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(wMaxRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00001000) != 0) &&
+          wMaxRtg_ != null &&
+          wMaxRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getWMaxRtgBuilder().mergeFrom(value);
         } else {
           wMaxRtg_ = value;
         }
-        onChanged();
       } else {
         wMaxRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00001000;
+      onChanged();
       return this;
     }
     /**
@@ -3492,14 +3360,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WMaxRtg = 13 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearWMaxRtg() {
-      if (wMaxRtgBuilder_ == null) {
-        wMaxRtg_ = null;
-        onChanged();
-      } else {
-        wMaxRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00001000);
+      wMaxRtg_ = null;
+      if (wMaxRtgBuilder_ != null) {
+        wMaxRtgBuilder_.dispose();
         wMaxRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -3510,7 +3377,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WMaxRtg = 13 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getWMaxRtgBuilder() {
-      
+      bitField0_ |= 0x00001000;
       onChanged();
       return getWMaxRtgFieldBuilder().getBuilder();
     }
@@ -3562,7 +3429,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the wOvrExtRtg field is set.
      */
     public boolean hasWOvrExtRtg() {
-      return wOvrExtRtgBuilder_ != null || wOvrExtRtg_ != null;
+      return ((bitField0_ & 0x00002000) != 0);
     }
     /**
      * <pre>
@@ -3592,11 +3459,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         wOvrExtRtg_ = value;
-        onChanged();
       } else {
         wOvrExtRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00002000;
+      onChanged();
       return this;
     }
     /**
@@ -3610,11 +3477,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (wOvrExtRtgBuilder_ == null) {
         wOvrExtRtg_ = builderForValue.build();
-        onChanged();
       } else {
         wOvrExtRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00002000;
+      onChanged();
       return this;
     }
     /**
@@ -3626,17 +3493,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeWOvrExtRtg(openfmb.commonmodule.ASG value) {
       if (wOvrExtRtgBuilder_ == null) {
-        if (wOvrExtRtg_ != null) {
-          wOvrExtRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(wOvrExtRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00002000) != 0) &&
+          wOvrExtRtg_ != null &&
+          wOvrExtRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getWOvrExtRtgBuilder().mergeFrom(value);
         } else {
           wOvrExtRtg_ = value;
         }
-        onChanged();
       } else {
         wOvrExtRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00002000;
+      onChanged();
       return this;
     }
     /**
@@ -3647,14 +3515,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WOvrExtRtg = 14 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearWOvrExtRtg() {
-      if (wOvrExtRtgBuilder_ == null) {
-        wOvrExtRtg_ = null;
-        onChanged();
-      } else {
-        wOvrExtRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00002000);
+      wOvrExtRtg_ = null;
+      if (wOvrExtRtgBuilder_ != null) {
+        wOvrExtRtgBuilder_.dispose();
         wOvrExtRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -3665,7 +3532,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WOvrExtRtg = 14 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getWOvrExtRtgBuilder() {
-      
+      bitField0_ |= 0x00002000;
       onChanged();
       return getWOvrExtRtgFieldBuilder().getBuilder();
     }
@@ -3717,7 +3584,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the wOvrExtRtgPF field is set.
      */
     public boolean hasWOvrExtRtgPF() {
-      return wOvrExtRtgPFBuilder_ != null || wOvrExtRtgPF_ != null;
+      return ((bitField0_ & 0x00004000) != 0);
     }
     /**
      * <pre>
@@ -3747,11 +3614,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         wOvrExtRtgPF_ = value;
-        onChanged();
       } else {
         wOvrExtRtgPFBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00004000;
+      onChanged();
       return this;
     }
     /**
@@ -3765,11 +3632,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (wOvrExtRtgPFBuilder_ == null) {
         wOvrExtRtgPF_ = builderForValue.build();
-        onChanged();
       } else {
         wOvrExtRtgPFBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00004000;
+      onChanged();
       return this;
     }
     /**
@@ -3781,17 +3648,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeWOvrExtRtgPF(openfmb.commonmodule.ASG value) {
       if (wOvrExtRtgPFBuilder_ == null) {
-        if (wOvrExtRtgPF_ != null) {
-          wOvrExtRtgPF_ =
-            openfmb.commonmodule.ASG.newBuilder(wOvrExtRtgPF_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00004000) != 0) &&
+          wOvrExtRtgPF_ != null &&
+          wOvrExtRtgPF_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getWOvrExtRtgPFBuilder().mergeFrom(value);
         } else {
           wOvrExtRtgPF_ = value;
         }
-        onChanged();
       } else {
         wOvrExtRtgPFBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00004000;
+      onChanged();
       return this;
     }
     /**
@@ -3802,14 +3670,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WOvrExtRtgPF = 15 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearWOvrExtRtgPF() {
-      if (wOvrExtRtgPFBuilder_ == null) {
-        wOvrExtRtgPF_ = null;
-        onChanged();
-      } else {
-        wOvrExtRtgPF_ = null;
+      bitField0_ = (bitField0_ & ~0x00004000);
+      wOvrExtRtgPF_ = null;
+      if (wOvrExtRtgPFBuilder_ != null) {
+        wOvrExtRtgPFBuilder_.dispose();
         wOvrExtRtgPFBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -3820,7 +3687,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WOvrExtRtgPF = 15 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getWOvrExtRtgPFBuilder() {
-      
+      bitField0_ |= 0x00004000;
       onChanged();
       return getWOvrExtRtgPFFieldBuilder().getBuilder();
     }
@@ -3872,7 +3739,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the wUndExtRtg field is set.
      */
     public boolean hasWUndExtRtg() {
-      return wUndExtRtgBuilder_ != null || wUndExtRtg_ != null;
+      return ((bitField0_ & 0x00008000) != 0);
     }
     /**
      * <pre>
@@ -3902,11 +3769,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         wUndExtRtg_ = value;
-        onChanged();
       } else {
         wUndExtRtgBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00008000;
+      onChanged();
       return this;
     }
     /**
@@ -3920,11 +3787,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (wUndExtRtgBuilder_ == null) {
         wUndExtRtg_ = builderForValue.build();
-        onChanged();
       } else {
         wUndExtRtgBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00008000;
+      onChanged();
       return this;
     }
     /**
@@ -3936,17 +3803,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeWUndExtRtg(openfmb.commonmodule.ASG value) {
       if (wUndExtRtgBuilder_ == null) {
-        if (wUndExtRtg_ != null) {
-          wUndExtRtg_ =
-            openfmb.commonmodule.ASG.newBuilder(wUndExtRtg_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00008000) != 0) &&
+          wUndExtRtg_ != null &&
+          wUndExtRtg_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getWUndExtRtgBuilder().mergeFrom(value);
         } else {
           wUndExtRtg_ = value;
         }
-        onChanged();
       } else {
         wUndExtRtgBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00008000;
+      onChanged();
       return this;
     }
     /**
@@ -3957,14 +3825,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WUndExtRtg = 16 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearWUndExtRtg() {
-      if (wUndExtRtgBuilder_ == null) {
-        wUndExtRtg_ = null;
-        onChanged();
-      } else {
-        wUndExtRtg_ = null;
+      bitField0_ = (bitField0_ & ~0x00008000);
+      wUndExtRtg_ = null;
+      if (wUndExtRtgBuilder_ != null) {
+        wUndExtRtgBuilder_.dispose();
         wUndExtRtgBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -3975,7 +3842,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WUndExtRtg = 16 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getWUndExtRtgBuilder() {
-      
+      bitField0_ |= 0x00008000;
       onChanged();
       return getWUndExtRtgFieldBuilder().getBuilder();
     }
@@ -4027,7 +3894,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the wUndExtRtgPF field is set.
      */
     public boolean hasWUndExtRtgPF() {
-      return wUndExtRtgPFBuilder_ != null || wUndExtRtgPF_ != null;
+      return ((bitField0_ & 0x00010000) != 0);
     }
     /**
      * <pre>
@@ -4057,11 +3924,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         wUndExtRtgPF_ = value;
-        onChanged();
       } else {
         wUndExtRtgPFBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00010000;
+      onChanged();
       return this;
     }
     /**
@@ -4075,11 +3942,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ASG.Builder builderForValue) {
       if (wUndExtRtgPFBuilder_ == null) {
         wUndExtRtgPF_ = builderForValue.build();
-        onChanged();
       } else {
         wUndExtRtgPFBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00010000;
+      onChanged();
       return this;
     }
     /**
@@ -4091,17 +3958,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeWUndExtRtgPF(openfmb.commonmodule.ASG value) {
       if (wUndExtRtgPFBuilder_ == null) {
-        if (wUndExtRtgPF_ != null) {
-          wUndExtRtgPF_ =
-            openfmb.commonmodule.ASG.newBuilder(wUndExtRtgPF_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00010000) != 0) &&
+          wUndExtRtgPF_ != null &&
+          wUndExtRtgPF_ != openfmb.commonmodule.ASG.getDefaultInstance()) {
+          getWUndExtRtgPFBuilder().mergeFrom(value);
         } else {
           wUndExtRtgPF_ = value;
         }
-        onChanged();
       } else {
         wUndExtRtgPFBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00010000;
+      onChanged();
       return this;
     }
     /**
@@ -4112,14 +3980,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WUndExtRtgPF = 17 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearWUndExtRtgPF() {
-      if (wUndExtRtgPFBuilder_ == null) {
-        wUndExtRtgPF_ = null;
-        onChanged();
-      } else {
-        wUndExtRtgPF_ = null;
+      bitField0_ = (bitField0_ & ~0x00010000);
+      wUndExtRtgPF_ = null;
+      if (wUndExtRtgPFBuilder_ != null) {
+        wUndExtRtgPFBuilder_.dispose();
         wUndExtRtgPFBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -4130,7 +3997,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ASG WUndExtRtgPF = 17 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ASG.Builder getWUndExtRtgPFBuilder() {
-      
+      bitField0_ |= 0x00010000;
       onChanged();
       return getWUndExtRtgPFFieldBuilder().getBuilder();
     }
@@ -4202,7 +4069,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new SourceCapabilityRatings(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

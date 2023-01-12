@@ -35,58 +35,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private RecloserDiscreteControlXCBR(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.DiscreteControlXCBR.Builder subBuilder = null;
-            if (discreteControlXCBR_ != null) {
-              subBuilder = discreteControlXCBR_.toBuilder();
-            }
-            discreteControlXCBR_ = input.readMessage(openfmb.commonmodule.DiscreteControlXCBR.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(discreteControlXCBR_);
-              discreteControlXCBR_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.reclosermodule.Reclosermodule.internal_static_reclosermodule_RecloserDiscreteControlXCBR_descriptor;
@@ -135,7 +83,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.DiscreteControlXCBROrBuilder getDiscreteControlXCBROrBuilder() {
-    return getDiscreteControlXCBR();
+    return discreteControlXCBR_ == null ? openfmb.commonmodule.DiscreteControlXCBR.getDefaultInstance() : discreteControlXCBR_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -155,7 +103,7 @@ private static final long serialVersionUID = 0L;
     if (discreteControlXCBR_ != null) {
       output.writeMessage(1, getDiscreteControlXCBR());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -168,7 +116,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getDiscreteControlXCBR());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -188,7 +136,7 @@ private static final long serialVersionUID = 0L;
       if (!getDiscreteControlXCBR()
           .equals(other.getDiscreteControlXCBR())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -203,7 +151,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + DISCRETECONTROLXCBR_FIELD_NUMBER;
       hash = (53 * hash) + getDiscreteControlXCBR().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -325,26 +273,21 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.reclosermodule.RecloserDiscreteControlXCBR.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (discreteControlXCBRBuilder_ == null) {
-        discreteControlXCBR_ = null;
-      } else {
-        discreteControlXCBR_ = null;
+      bitField0_ = 0;
+      discreteControlXCBR_ = null;
+      if (discreteControlXCBRBuilder_ != null) {
+        discreteControlXCBRBuilder_.dispose();
         discreteControlXCBRBuilder_ = null;
       }
       return this;
@@ -373,13 +316,18 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.reclosermodule.RecloserDiscreteControlXCBR buildPartial() {
       openfmb.reclosermodule.RecloserDiscreteControlXCBR result = new openfmb.reclosermodule.RecloserDiscreteControlXCBR(this);
-      if (discreteControlXCBRBuilder_ == null) {
-        result.discreteControlXCBR_ = discreteControlXCBR_;
-      } else {
-        result.discreteControlXCBR_ = discreteControlXCBRBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.reclosermodule.RecloserDiscreteControlXCBR result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.discreteControlXCBR_ = discreteControlXCBRBuilder_ == null
+            ? discreteControlXCBR_
+            : discreteControlXCBRBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -429,7 +377,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasDiscreteControlXCBR()) {
         mergeDiscreteControlXCBR(other.getDiscreteControlXCBR());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -444,19 +392,40 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.reclosermodule.RecloserDiscreteControlXCBR parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getDiscreteControlXCBRFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.reclosermodule.RecloserDiscreteControlXCBR) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.DiscreteControlXCBR discreteControlXCBR_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -470,7 +439,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the discreteControlXCBR field is set.
      */
     public boolean hasDiscreteControlXCBR() {
-      return discreteControlXCBRBuilder_ != null || discreteControlXCBR_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -500,11 +469,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         discreteControlXCBR_ = value;
-        onChanged();
       } else {
         discreteControlXCBRBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -518,11 +487,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.DiscreteControlXCBR.Builder builderForValue) {
       if (discreteControlXCBRBuilder_ == null) {
         discreteControlXCBR_ = builderForValue.build();
-        onChanged();
       } else {
         discreteControlXCBRBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -534,17 +503,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeDiscreteControlXCBR(openfmb.commonmodule.DiscreteControlXCBR value) {
       if (discreteControlXCBRBuilder_ == null) {
-        if (discreteControlXCBR_ != null) {
-          discreteControlXCBR_ =
-            openfmb.commonmodule.DiscreteControlXCBR.newBuilder(discreteControlXCBR_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          discreteControlXCBR_ != null &&
+          discreteControlXCBR_ != openfmb.commonmodule.DiscreteControlXCBR.getDefaultInstance()) {
+          getDiscreteControlXCBRBuilder().mergeFrom(value);
         } else {
           discreteControlXCBR_ = value;
         }
-        onChanged();
       } else {
         discreteControlXCBRBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -555,14 +525,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearDiscreteControlXCBR() {
-      if (discreteControlXCBRBuilder_ == null) {
-        discreteControlXCBR_ = null;
-        onChanged();
-      } else {
-        discreteControlXCBR_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      discreteControlXCBR_ = null;
+      if (discreteControlXCBRBuilder_ != null) {
+        discreteControlXCBRBuilder_.dispose();
         discreteControlXCBRBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -573,7 +542,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.DiscreteControlXCBR discreteControlXCBR = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.DiscreteControlXCBR.Builder getDiscreteControlXCBRBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getDiscreteControlXCBRFieldBuilder().getBuilder();
     }
@@ -645,7 +614,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new RecloserDiscreteControlXCBR(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

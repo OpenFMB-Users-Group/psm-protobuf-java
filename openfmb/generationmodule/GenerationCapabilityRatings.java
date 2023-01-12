@@ -34,58 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private GenerationCapabilityRatings(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.SourceCapabilityRatings.Builder subBuilder = null;
-            if (sourceCapabilityRatings_ != null) {
-              subBuilder = sourceCapabilityRatings_.toBuilder();
-            }
-            sourceCapabilityRatings_ = input.readMessage(openfmb.commonmodule.SourceCapabilityRatings.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(sourceCapabilityRatings_);
-              sourceCapabilityRatings_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.generationmodule.Generationmodule.internal_static_generationmodule_GenerationCapabilityRatings_descriptor;
@@ -134,7 +82,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.SourceCapabilityRatingsOrBuilder getSourceCapabilityRatingsOrBuilder() {
-    return getSourceCapabilityRatings();
+    return sourceCapabilityRatings_ == null ? openfmb.commonmodule.SourceCapabilityRatings.getDefaultInstance() : sourceCapabilityRatings_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -154,7 +102,7 @@ private static final long serialVersionUID = 0L;
     if (sourceCapabilityRatings_ != null) {
       output.writeMessage(1, getSourceCapabilityRatings());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -167,7 +115,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getSourceCapabilityRatings());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -187,7 +135,7 @@ private static final long serialVersionUID = 0L;
       if (!getSourceCapabilityRatings()
           .equals(other.getSourceCapabilityRatings())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -202,7 +150,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + SOURCECAPABILITYRATINGS_FIELD_NUMBER;
       hash = (53 * hash) + getSourceCapabilityRatings().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -323,26 +271,21 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.generationmodule.GenerationCapabilityRatings.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (sourceCapabilityRatingsBuilder_ == null) {
-        sourceCapabilityRatings_ = null;
-      } else {
-        sourceCapabilityRatings_ = null;
+      bitField0_ = 0;
+      sourceCapabilityRatings_ = null;
+      if (sourceCapabilityRatingsBuilder_ != null) {
+        sourceCapabilityRatingsBuilder_.dispose();
         sourceCapabilityRatingsBuilder_ = null;
       }
       return this;
@@ -371,13 +314,18 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.generationmodule.GenerationCapabilityRatings buildPartial() {
       openfmb.generationmodule.GenerationCapabilityRatings result = new openfmb.generationmodule.GenerationCapabilityRatings(this);
-      if (sourceCapabilityRatingsBuilder_ == null) {
-        result.sourceCapabilityRatings_ = sourceCapabilityRatings_;
-      } else {
-        result.sourceCapabilityRatings_ = sourceCapabilityRatingsBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.generationmodule.GenerationCapabilityRatings result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.sourceCapabilityRatings_ = sourceCapabilityRatingsBuilder_ == null
+            ? sourceCapabilityRatings_
+            : sourceCapabilityRatingsBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -427,7 +375,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasSourceCapabilityRatings()) {
         mergeSourceCapabilityRatings(other.getSourceCapabilityRatings());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -442,19 +390,40 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.generationmodule.GenerationCapabilityRatings parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getSourceCapabilityRatingsFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.generationmodule.GenerationCapabilityRatings) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.SourceCapabilityRatings sourceCapabilityRatings_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -468,7 +437,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the sourceCapabilityRatings field is set.
      */
     public boolean hasSourceCapabilityRatings() {
-      return sourceCapabilityRatingsBuilder_ != null || sourceCapabilityRatings_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -498,11 +467,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         sourceCapabilityRatings_ = value;
-        onChanged();
       } else {
         sourceCapabilityRatingsBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -516,11 +485,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.SourceCapabilityRatings.Builder builderForValue) {
       if (sourceCapabilityRatingsBuilder_ == null) {
         sourceCapabilityRatings_ = builderForValue.build();
-        onChanged();
       } else {
         sourceCapabilityRatingsBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -532,17 +501,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSourceCapabilityRatings(openfmb.commonmodule.SourceCapabilityRatings value) {
       if (sourceCapabilityRatingsBuilder_ == null) {
-        if (sourceCapabilityRatings_ != null) {
-          sourceCapabilityRatings_ =
-            openfmb.commonmodule.SourceCapabilityRatings.newBuilder(sourceCapabilityRatings_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          sourceCapabilityRatings_ != null &&
+          sourceCapabilityRatings_ != openfmb.commonmodule.SourceCapabilityRatings.getDefaultInstance()) {
+          getSourceCapabilityRatingsBuilder().mergeFrom(value);
         } else {
           sourceCapabilityRatings_ = value;
         }
-        onChanged();
       } else {
         sourceCapabilityRatingsBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -553,14 +523,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.SourceCapabilityRatings sourceCapabilityRatings = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearSourceCapabilityRatings() {
-      if (sourceCapabilityRatingsBuilder_ == null) {
-        sourceCapabilityRatings_ = null;
-        onChanged();
-      } else {
-        sourceCapabilityRatings_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      sourceCapabilityRatings_ = null;
+      if (sourceCapabilityRatingsBuilder_ != null) {
+        sourceCapabilityRatingsBuilder_.dispose();
         sourceCapabilityRatingsBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -571,7 +540,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.SourceCapabilityRatings sourceCapabilityRatings = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.SourceCapabilityRatings.Builder getSourceCapabilityRatingsBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getSourceCapabilityRatingsFieldBuilder().getBuilder();
     }
@@ -643,7 +612,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new GenerationCapabilityRatings(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

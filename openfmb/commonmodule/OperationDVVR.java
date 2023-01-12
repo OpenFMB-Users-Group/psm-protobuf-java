@@ -34,78 +34,6 @@ private static final long serialVersionUID = 0L;
   getUnknownFields() {
     return this.unknownFields;
   }
-  private OperationDVVR(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 8: {
-
-            modEna_ = input.readBool();
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.ClearingTime.Builder subBuilder = null;
-            if (oplTmmsMax_ != null) {
-              subBuilder = oplTmmsMax_.toBuilder();
-            }
-            oplTmmsMax_ = input.readMessage(openfmb.commonmodule.ClearingTime.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(oplTmmsMax_);
-              oplTmmsMax_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 29: {
-
-            vRef_ = input.readFloat();
-            break;
-          }
-          case 32: {
-
-            vRefAdjEna_ = input.readBool();
-            break;
-          }
-          case 45: {
-
-            vRefTmms_ = input.readFloat();
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (com.google.protobuf.UninitializedMessageException e) {
-      throw e.asInvalidProtocolBufferException().setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_OperationDVVR_descriptor;
@@ -120,7 +48,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int MODENA_FIELD_NUMBER = 1;
-  private boolean modEna_;
+  private boolean modEna_ = false;
   /**
    * <pre>
    * Voltage-Reactive Power Mode Enable
@@ -169,11 +97,11 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ClearingTimeOrBuilder getOplTmmsMaxOrBuilder() {
-    return getOplTmmsMax();
+    return oplTmmsMax_ == null ? openfmb.commonmodule.ClearingTime.getDefaultInstance() : oplTmmsMax_;
   }
 
   public static final int VREF_FIELD_NUMBER = 3;
-  private float vRef_;
+  private float vRef_ = 0F;
   /**
    * <pre>
    * V&lt;sub&gt;Ref&lt;/sub&gt; Reference voltage
@@ -188,7 +116,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int VREFADJENA_FIELD_NUMBER = 4;
-  private boolean vRefAdjEna_;
+  private boolean vRefAdjEna_ = false;
   /**
    * <pre>
    * Autonomous &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment enable
@@ -203,7 +131,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int VREFTMMS_FIELD_NUMBER = 5;
-  private float vRefTmms_;
+  private float vRefTmms_ = 0F;
   /**
    * <pre>
    * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
@@ -246,7 +174,7 @@ private static final long serialVersionUID = 0L;
     if (java.lang.Float.floatToRawIntBits(vRefTmms_) != 0) {
       output.writeFloat(5, vRefTmms_);
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -275,7 +203,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeFloatSize(5, vRefTmms_);
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -305,7 +233,7 @@ private static final long serialVersionUID = 0L;
     if (java.lang.Float.floatToIntBits(getVRefTmms())
         != java.lang.Float.floatToIntBits(
             other.getVRefTmms())) return false;
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -332,7 +260,7 @@ private static final long serialVersionUID = 0L;
     hash = (37 * hash) + VREFTMMS_FIELD_NUMBER;
     hash = (53 * hash) + java.lang.Float.floatToIntBits(
         getVRefTmms());
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -453,36 +381,27 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.OperationDVVR.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
+      bitField0_ = 0;
       modEna_ = false;
-
-      if (oplTmmsMaxBuilder_ == null) {
-        oplTmmsMax_ = null;
-      } else {
-        oplTmmsMax_ = null;
+      oplTmmsMax_ = null;
+      if (oplTmmsMaxBuilder_ != null) {
+        oplTmmsMaxBuilder_.dispose();
         oplTmmsMaxBuilder_ = null;
       }
       vRef_ = 0F;
-
       vRefAdjEna_ = false;
-
       vRefTmms_ = 0F;
-
       return this;
     }
 
@@ -509,17 +428,30 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.OperationDVVR buildPartial() {
       openfmb.commonmodule.OperationDVVR result = new openfmb.commonmodule.OperationDVVR(this);
-      result.modEna_ = modEna_;
-      if (oplTmmsMaxBuilder_ == null) {
-        result.oplTmmsMax_ = oplTmmsMax_;
-      } else {
-        result.oplTmmsMax_ = oplTmmsMaxBuilder_.build();
-      }
-      result.vRef_ = vRef_;
-      result.vRefAdjEna_ = vRefAdjEna_;
-      result.vRefTmms_ = vRefTmms_;
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
+    }
+
+    private void buildPartial0(openfmb.commonmodule.OperationDVVR result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.modEna_ = modEna_;
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.oplTmmsMax_ = oplTmmsMaxBuilder_ == null
+            ? oplTmmsMax_
+            : oplTmmsMaxBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.vRef_ = vRef_;
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.vRefAdjEna_ = vRefAdjEna_;
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.vRefTmms_ = vRefTmms_;
+      }
     }
 
     @java.lang.Override
@@ -581,7 +513,7 @@ private static final long serialVersionUID = 0L;
       if (other.getVRefTmms() != 0F) {
         setVRefTmms(other.getVRefTmms());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -596,19 +528,60 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.OperationDVVR parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              modEna_ = input.readBool();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 18: {
+              input.readMessage(
+                  getOplTmmsMaxFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 29: {
+              vRef_ = input.readFloat();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 29
+            case 32: {
+              vRefAdjEna_ = input.readBool();
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 32
+            case 45: {
+              vRefTmms_ = input.readFloat();
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 45
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.OperationDVVR) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private boolean modEna_ ;
     /**
@@ -635,6 +608,7 @@ private static final long serialVersionUID = 0L;
     public Builder setModEna(boolean value) {
       
       modEna_ = value;
+      bitField0_ |= 0x00000001;
       onChanged();
       return this;
     }
@@ -647,7 +621,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearModEna() {
-      
+      bitField0_ = (bitField0_ & ~0x00000001);
       modEna_ = false;
       onChanged();
       return this;
@@ -665,7 +639,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the oplTmmsMax field is set.
      */
     public boolean hasOplTmmsMax() {
-      return oplTmmsMaxBuilder_ != null || oplTmmsMax_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -695,11 +669,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         oplTmmsMax_ = value;
-        onChanged();
       } else {
         oplTmmsMaxBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -713,11 +687,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ClearingTime.Builder builderForValue) {
       if (oplTmmsMaxBuilder_ == null) {
         oplTmmsMax_ = builderForValue.build();
-        onChanged();
       } else {
         oplTmmsMaxBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -729,17 +703,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeOplTmmsMax(openfmb.commonmodule.ClearingTime value) {
       if (oplTmmsMaxBuilder_ == null) {
-        if (oplTmmsMax_ != null) {
-          oplTmmsMax_ =
-            openfmb.commonmodule.ClearingTime.newBuilder(oplTmmsMax_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          oplTmmsMax_ != null &&
+          oplTmmsMax_ != openfmb.commonmodule.ClearingTime.getDefaultInstance()) {
+          getOplTmmsMaxBuilder().mergeFrom(value);
         } else {
           oplTmmsMax_ = value;
         }
-        onChanged();
       } else {
         oplTmmsMaxBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -750,14 +725,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ClearingTime OplTmmsMax = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearOplTmmsMax() {
-      if (oplTmmsMaxBuilder_ == null) {
-        oplTmmsMax_ = null;
-        onChanged();
-      } else {
-        oplTmmsMax_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      oplTmmsMax_ = null;
+      if (oplTmmsMaxBuilder_ != null) {
+        oplTmmsMaxBuilder_.dispose();
         oplTmmsMaxBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -768,7 +742,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ClearingTime OplTmmsMax = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.ClearingTime.Builder getOplTmmsMaxBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getOplTmmsMaxFieldBuilder().getBuilder();
     }
@@ -833,6 +807,7 @@ private static final long serialVersionUID = 0L;
     public Builder setVRef(float value) {
       
       vRef_ = value;
+      bitField0_ |= 0x00000004;
       onChanged();
       return this;
     }
@@ -845,7 +820,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearVRef() {
-      
+      bitField0_ = (bitField0_ & ~0x00000004);
       vRef_ = 0F;
       onChanged();
       return this;
@@ -876,6 +851,7 @@ private static final long serialVersionUID = 0L;
     public Builder setVRefAdjEna(boolean value) {
       
       vRefAdjEna_ = value;
+      bitField0_ |= 0x00000008;
       onChanged();
       return this;
     }
@@ -888,7 +864,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearVRefAdjEna() {
-      
+      bitField0_ = (bitField0_ & ~0x00000008);
       vRefAdjEna_ = false;
       onChanged();
       return this;
@@ -919,6 +895,7 @@ private static final long serialVersionUID = 0L;
     public Builder setVRefTmms(float value) {
       
       vRefTmms_ = value;
+      bitField0_ |= 0x00000010;
       onChanged();
       return this;
     }
@@ -931,7 +908,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearVRefTmms() {
-      
+      bitField0_ = (bitField0_ & ~0x00000010);
       vRefTmms_ = 0F;
       onChanged();
       return this;
@@ -969,7 +946,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new OperationDVVR(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 
