@@ -5,46 +5,41 @@ package openfmb.interconnectionmodule;
 
 /**
  * <pre>
- * Planned interconnection schedule profile
+ * Requested interconnection schedule profile
  * </pre>
  *
- * Protobuf type {@code interconnectionmodule.PlannedInterconnectionScheduleProfile}
+ * Protobuf type {@code interconnectionmodule.InterconnectionRequestedScheduleProfile}
  */
-public final class PlannedInterconnectionScheduleProfile extends
+public final class InterconnectionRequestedScheduleProfile extends
     com.google.protobuf.GeneratedMessageV3 implements
-    // @@protoc_insertion_point(message_implements:interconnectionmodule.PlannedInterconnectionScheduleProfile)
-    PlannedInterconnectionScheduleProfileOrBuilder {
+    // @@protoc_insertion_point(message_implements:interconnectionmodule.InterconnectionRequestedScheduleProfile)
+    InterconnectionRequestedScheduleProfileOrBuilder {
 private static final long serialVersionUID = 0L;
-  // Use PlannedInterconnectionScheduleProfile.newBuilder() to construct.
-  private PlannedInterconnectionScheduleProfile(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+  // Use InterconnectionRequestedScheduleProfile.newBuilder() to construct.
+  private InterconnectionRequestedScheduleProfile(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
     super(builder);
   }
-  private PlannedInterconnectionScheduleProfile() {
+  private InterconnectionRequestedScheduleProfile() {
   }
 
   @java.lang.Override
   @SuppressWarnings({"unused"})
   protected java.lang.Object newInstance(
       UnusedPrivateParameter unused) {
-    return new PlannedInterconnectionScheduleProfile();
+    return new InterconnectionRequestedScheduleProfile();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
-    return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_descriptor;
+    return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_descriptor;
   }
 
   @java.lang.Override
   protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internalGetFieldAccessorTable() {
-    return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_fieldAccessorTable
+    return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_fieldAccessorTable
         .ensureFieldAccessorsInitialized(
-            openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile.class, openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile.Builder.class);
+            openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile.class, openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile.Builder.class);
   }
 
   public static final int CONTROLMESSAGEINFO_FIELD_NUMBER = 1;
@@ -305,10 +300,10 @@ private static final long serialVersionUID = 0L;
     if (obj == this) {
      return true;
     }
-    if (!(obj instanceof openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile)) {
+    if (!(obj instanceof openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile)) {
       return super.equals(obj);
     }
-    openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile other = (openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile) obj;
+    openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile other = (openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile) obj;
 
     if (hasControlMessageInfo() != other.hasControlMessageInfo()) return false;
     if (hasControlMessageInfo()) {
@@ -371,69 +366,69 @@ private static final long serialVersionUID = 0L;
     return hash;
   }
 
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(
       java.nio.ByteBuffer data)
       throws com.google.protobuf.InvalidProtocolBufferException {
     return PARSER.parseFrom(data);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(
       java.nio.ByteBuffer data,
       com.google.protobuf.ExtensionRegistryLite extensionRegistry)
       throws com.google.protobuf.InvalidProtocolBufferException {
     return PARSER.parseFrom(data, extensionRegistry);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(
       com.google.protobuf.ByteString data)
       throws com.google.protobuf.InvalidProtocolBufferException {
     return PARSER.parseFrom(data);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(
       com.google.protobuf.ByteString data,
       com.google.protobuf.ExtensionRegistryLite extensionRegistry)
       throws com.google.protobuf.InvalidProtocolBufferException {
     return PARSER.parseFrom(data, extensionRegistry);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(byte[] data)
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(byte[] data)
       throws com.google.protobuf.InvalidProtocolBufferException {
     return PARSER.parseFrom(data);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(
       byte[] data,
       com.google.protobuf.ExtensionRegistryLite extensionRegistry)
       throws com.google.protobuf.InvalidProtocolBufferException {
     return PARSER.parseFrom(data, extensionRegistry);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(java.io.InputStream input)
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(java.io.InputStream input)
       throws java.io.IOException {
     return com.google.protobuf.GeneratedMessageV3
         .parseWithIOException(PARSER, input);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(
       java.io.InputStream input,
       com.google.protobuf.ExtensionRegistryLite extensionRegistry)
       throws java.io.IOException {
     return com.google.protobuf.GeneratedMessageV3
         .parseWithIOException(PARSER, input, extensionRegistry);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseDelimitedFrom(java.io.InputStream input)
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseDelimitedFrom(java.io.InputStream input)
       throws java.io.IOException {
     return com.google.protobuf.GeneratedMessageV3
         .parseDelimitedWithIOException(PARSER, input);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseDelimitedFrom(
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseDelimitedFrom(
       java.io.InputStream input,
       com.google.protobuf.ExtensionRegistryLite extensionRegistry)
       throws java.io.IOException {
     return com.google.protobuf.GeneratedMessageV3
         .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(
       com.google.protobuf.CodedInputStream input)
       throws java.io.IOException {
     return com.google.protobuf.GeneratedMessageV3
         .parseWithIOException(PARSER, input);
   }
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile parseFrom(
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile parseFrom(
       com.google.protobuf.CodedInputStream input,
       com.google.protobuf.ExtensionRegistryLite extensionRegistry)
       throws java.io.IOException {
@@ -446,7 +441,7 @@ private static final long serialVersionUID = 0L;
   public static Builder newBuilder() {
     return DEFAULT_INSTANCE.toBuilder();
   }
-  public static Builder newBuilder(openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile prototype) {
+  public static Builder newBuilder(openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile prototype) {
     return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
   }
   @java.lang.Override
@@ -463,29 +458,29 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Planned interconnection schedule profile
+   * Requested interconnection schedule profile
    * </pre>
    *
-   * Protobuf type {@code interconnectionmodule.PlannedInterconnectionScheduleProfile}
+   * Protobuf type {@code interconnectionmodule.InterconnectionRequestedScheduleProfile}
    */
   public static final class Builder extends
       com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:interconnectionmodule.PlannedInterconnectionScheduleProfile)
-      openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfileOrBuilder {
+      // @@protoc_insertion_point(builder_implements:interconnectionmodule.InterconnectionRequestedScheduleProfile)
+      openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfileOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_descriptor;
+      return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_fieldAccessorTable
+      return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile.class, openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile.Builder.class);
+              openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile.class, openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile.Builder.class);
     }
 
-    // Construct using openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile.newBuilder()
+    // Construct using openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile.newBuilder()
     private Builder() {
 
     }
@@ -530,17 +525,17 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public com.google.protobuf.Descriptors.Descriptor
         getDescriptorForType() {
-      return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_descriptor;
+      return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_descriptor;
     }
 
     @java.lang.Override
-    public openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile getDefaultInstanceForType() {
-      return openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile.getDefaultInstance();
+    public openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile getDefaultInstanceForType() {
+      return openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile.getDefaultInstance();
     }
 
     @java.lang.Override
-    public openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile build() {
-      openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile result = buildPartial();
+    public openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile build() {
+      openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile result = buildPartial();
       if (!result.isInitialized()) {
         throw newUninitializedMessageException(result);
       }
@@ -548,14 +543,14 @@ private static final long serialVersionUID = 0L;
     }
 
     @java.lang.Override
-    public openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile buildPartial() {
-      openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile result = new openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile(this);
+    public openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile buildPartial() {
+      openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile result = new openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile(this);
       if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    private void buildPartial0(openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile result) {
+    private void buildPartial0(openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile result) {
       int from_bitField0_ = bitField0_;
       if (((from_bitField0_ & 0x00000001) != 0)) {
         result.controlMessageInfo_ = controlMessageInfoBuilder_ == null
@@ -585,49 +580,17 @@ private static final long serialVersionUID = 0L;
     }
 
     @java.lang.Override
-    public Builder clone() {
-      return super.clone();
-    }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
-    @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile) {
-        return mergeFrom((openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile)other);
+      if (other instanceof openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile) {
+        return mergeFrom((openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile)other);
       } else {
         super.mergeFrom(other);
         return this;
       }
     }
 
-    public Builder mergeFrom(openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile other) {
-      if (other == openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile.getDefaultInstance()) return this;
+    public Builder mergeFrom(openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile other) {
+      if (other == openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile.getDefaultInstance()) return this;
       if (other.hasControlMessageInfo()) {
         mergeControlMessageInfo(other.getControlMessageInfo());
       }
@@ -1508,23 +1471,23 @@ private static final long serialVersionUID = 0L;
     }
 
 
-    // @@protoc_insertion_point(builder_scope:interconnectionmodule.PlannedInterconnectionScheduleProfile)
+    // @@protoc_insertion_point(builder_scope:interconnectionmodule.InterconnectionRequestedScheduleProfile)
   }
 
-  // @@protoc_insertion_point(class_scope:interconnectionmodule.PlannedInterconnectionScheduleProfile)
-  private static final openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile DEFAULT_INSTANCE;
+  // @@protoc_insertion_point(class_scope:interconnectionmodule.InterconnectionRequestedScheduleProfile)
+  private static final openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile DEFAULT_INSTANCE;
   static {
-    DEFAULT_INSTANCE = new openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile();
+    DEFAULT_INSTANCE = new openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile();
   }
 
-  public static openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile getDefaultInstance() {
+  public static openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile getDefaultInstance() {
     return DEFAULT_INSTANCE;
   }
 
-  private static final com.google.protobuf.Parser<PlannedInterconnectionScheduleProfile>
-      PARSER = new com.google.protobuf.AbstractParser<PlannedInterconnectionScheduleProfile>() {
+  private static final com.google.protobuf.Parser<InterconnectionRequestedScheduleProfile>
+      PARSER = new com.google.protobuf.AbstractParser<InterconnectionRequestedScheduleProfile>() {
     @java.lang.Override
-    public PlannedInterconnectionScheduleProfile parsePartialFrom(
+    public InterconnectionRequestedScheduleProfile parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
@@ -1543,17 +1506,17 @@ private static final long serialVersionUID = 0L;
     }
   };
 
-  public static com.google.protobuf.Parser<PlannedInterconnectionScheduleProfile> parser() {
+  public static com.google.protobuf.Parser<InterconnectionRequestedScheduleProfile> parser() {
     return PARSER;
   }
 
   @java.lang.Override
-  public com.google.protobuf.Parser<PlannedInterconnectionScheduleProfile> getParserForType() {
+  public com.google.protobuf.Parser<InterconnectionRequestedScheduleProfile> getParserForType() {
     return PARSER;
   }
 
   @java.lang.Override
-  public openfmb.interconnectionmodule.PlannedInterconnectionScheduleProfile getDefaultInstanceForType() {
+  public openfmb.interconnectionmodule.InterconnectionRequestedScheduleProfile getDefaultInstanceForType() {
     return DEFAULT_INSTANCE;
   }
 

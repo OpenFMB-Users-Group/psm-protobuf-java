@@ -3,8 +3,8 @@
 
 package openfmb.interconnectionmodule;
 
-public interface RequestedInterconnectionScheduleProfileOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:interconnectionmodule.RequestedInterconnectionScheduleProfile)
+public interface InterconnectionPlannedScheduleProfileOrBuilder extends
+    // @@protoc_insertion_point(interface_extends:interconnectionmodule.InterconnectionPlannedScheduleProfile)
     com.google.protobuf.MessageOrBuilder {
 
   /**

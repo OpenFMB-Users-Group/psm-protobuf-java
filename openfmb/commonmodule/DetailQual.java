@@ -29,11 +29,6 @@ private static final long serialVersionUID = 0L;
     return new DetailQual();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_DetailQual_descriptor;
@@ -537,38 +532,6 @@ private static final long serialVersionUID = 0L;
     }
 
     @java.lang.Override
-    public Builder clone() {
-      return super.clone();
-    }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
-    @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.commonmodule.DetailQual) {
         return mergeFrom((openfmb.commonmodule.DetailQual)other);
@@ -714,7 +677,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setBadReference(boolean value) {
-      
+
       badReference_ = value;
       bitField0_ |= 0x00000001;
       onChanged();
@@ -760,7 +723,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setFailure(boolean value) {
-      
+
       failure_ = value;
       bitField0_ |= 0x00000002;
       onChanged();
@@ -806,7 +769,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setInaccurate(boolean value) {
-      
+
       inaccurate_ = value;
       bitField0_ |= 0x00000004;
       onChanged();
@@ -851,7 +814,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setInconsistent(boolean value) {
-      
+
       inconsistent_ = value;
       bitField0_ |= 0x00000008;
       onChanged();
@@ -901,7 +864,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setOldData(boolean value) {
-      
+
       oldData_ = value;
       bitField0_ |= 0x00000010;
       onChanged();
@@ -968,7 +931,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setOscillatory(boolean value) {
-      
+
       oscillatory_ = value;
       bitField0_ |= 0x00000020;
       onChanged();
@@ -1032,7 +995,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setOutOfRange(boolean value) {
-      
+
       outOfRange_ = value;
       bitField0_ |= 0x00000040;
       onChanged();
@@ -1087,7 +1050,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setOverflow(boolean value) {
-      
+
       overflow_ = value;
       bitField0_ |= 0x00000080;
       onChanged();

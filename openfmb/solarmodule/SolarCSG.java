@@ -30,11 +30,6 @@ private static final long serialVersionUID = 0L;
     return new SolarCSG();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.solarmodule.Solarmodule.internal_static_solarmodule_SolarCSG_descriptor;
@@ -50,16 +45,16 @@ private static final long serialVersionUID = 0L;
 
   public static final int CRVPTS_FIELD_NUMBER = 1;
   @SuppressWarnings("serial")
-  private java.util.List<openfmb.solarmodule.SolarPoint> crvPts_;
+  private java.util.List<openfmb.solarmodule.SolarCurvePoint> crvPts_;
   /**
    * <pre>
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
-  public java.util.List<openfmb.solarmodule.SolarPoint> getCrvPtsList() {
+  public java.util.List<openfmb.solarmodule.SolarCurvePoint> getCrvPtsList() {
     return crvPts_;
   }
   /**
@@ -67,10 +62,10 @@ private static final long serialVersionUID = 0L;
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
-  public java.util.List<? extends openfmb.solarmodule.SolarPointOrBuilder> 
+  public java.util.List<? extends openfmb.solarmodule.SolarCurvePointOrBuilder> 
       getCrvPtsOrBuilderList() {
     return crvPts_;
   }
@@ -79,7 +74,7 @@ private static final long serialVersionUID = 0L;
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
   public int getCrvPtsCount() {
@@ -90,10 +85,10 @@ private static final long serialVersionUID = 0L;
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
-  public openfmb.solarmodule.SolarPoint getCrvPts(int index) {
+  public openfmb.solarmodule.SolarCurvePoint getCrvPts(int index) {
     return crvPts_.get(index);
   }
   /**
@@ -101,10 +96,10 @@ private static final long serialVersionUID = 0L;
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
-  public openfmb.solarmodule.SolarPointOrBuilder getCrvPtsOrBuilder(
+  public openfmb.solarmodule.SolarCurvePointOrBuilder getCrvPtsOrBuilder(
       int index) {
     return crvPts_.get(index);
   }
@@ -360,38 +355,6 @@ private static final long serialVersionUID = 0L;
     }
 
     @java.lang.Override
-    public Builder clone() {
-      return super.clone();
-    }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
-    @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.solarmodule.SolarCSG) {
         return mergeFrom((openfmb.solarmodule.SolarCSG)other);
@@ -456,9 +419,9 @@ private static final long serialVersionUID = 0L;
               done = true;
               break;
             case 10: {
-              openfmb.solarmodule.SolarPoint m =
+              openfmb.solarmodule.SolarCurvePoint m =
                   input.readMessage(
-                      openfmb.solarmodule.SolarPoint.parser(),
+                      openfmb.solarmodule.SolarCurvePoint.parser(),
                       extensionRegistry);
               if (crvPtsBuilder_ == null) {
                 ensureCrvPtsIsMutable();
@@ -485,26 +448,26 @@ private static final long serialVersionUID = 0L;
     }
     private int bitField0_;
 
-    private java.util.List<openfmb.solarmodule.SolarPoint> crvPts_ =
+    private java.util.List<openfmb.solarmodule.SolarCurvePoint> crvPts_ =
       java.util.Collections.emptyList();
     private void ensureCrvPtsIsMutable() {
       if (!((bitField0_ & 0x00000001) != 0)) {
-        crvPts_ = new java.util.ArrayList<openfmb.solarmodule.SolarPoint>(crvPts_);
+        crvPts_ = new java.util.ArrayList<openfmb.solarmodule.SolarCurvePoint>(crvPts_);
         bitField0_ |= 0x00000001;
        }
     }
 
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.solarmodule.SolarPoint, openfmb.solarmodule.SolarPoint.Builder, openfmb.solarmodule.SolarPointOrBuilder> crvPtsBuilder_;
+        openfmb.solarmodule.SolarCurvePoint, openfmb.solarmodule.SolarCurvePoint.Builder, openfmb.solarmodule.SolarCurvePointOrBuilder> crvPtsBuilder_;
 
     /**
      * <pre>
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public java.util.List<openfmb.solarmodule.SolarPoint> getCrvPtsList() {
+    public java.util.List<openfmb.solarmodule.SolarCurvePoint> getCrvPtsList() {
       if (crvPtsBuilder_ == null) {
         return java.util.Collections.unmodifiableList(crvPts_);
       } else {
@@ -516,7 +479,7 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public int getCrvPtsCount() {
       if (crvPtsBuilder_ == null) {
@@ -530,9 +493,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.solarmodule.SolarPoint getCrvPts(int index) {
+    public openfmb.solarmodule.SolarCurvePoint getCrvPts(int index) {
       if (crvPtsBuilder_ == null) {
         return crvPts_.get(index);
       } else {
@@ -544,10 +507,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setCrvPts(
-        int index, openfmb.solarmodule.SolarPoint value) {
+        int index, openfmb.solarmodule.SolarCurvePoint value) {
       if (crvPtsBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -565,10 +528,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setCrvPts(
-        int index, openfmb.solarmodule.SolarPoint.Builder builderForValue) {
+        int index, openfmb.solarmodule.SolarCurvePoint.Builder builderForValue) {
       if (crvPtsBuilder_ == null) {
         ensureCrvPtsIsMutable();
         crvPts_.set(index, builderForValue.build());
@@ -583,9 +546,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder addCrvPts(openfmb.solarmodule.SolarPoint value) {
+    public Builder addCrvPts(openfmb.solarmodule.SolarCurvePoint value) {
       if (crvPtsBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -603,10 +566,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder addCrvPts(
-        int index, openfmb.solarmodule.SolarPoint value) {
+        int index, openfmb.solarmodule.SolarCurvePoint value) {
       if (crvPtsBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -624,10 +587,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder addCrvPts(
-        openfmb.solarmodule.SolarPoint.Builder builderForValue) {
+        openfmb.solarmodule.SolarCurvePoint.Builder builderForValue) {
       if (crvPtsBuilder_ == null) {
         ensureCrvPtsIsMutable();
         crvPts_.add(builderForValue.build());
@@ -642,10 +605,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder addCrvPts(
-        int index, openfmb.solarmodule.SolarPoint.Builder builderForValue) {
+        int index, openfmb.solarmodule.SolarCurvePoint.Builder builderForValue) {
       if (crvPtsBuilder_ == null) {
         ensureCrvPtsIsMutable();
         crvPts_.add(index, builderForValue.build());
@@ -660,10 +623,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder addAllCrvPts(
-        java.lang.Iterable<? extends openfmb.solarmodule.SolarPoint> values) {
+        java.lang.Iterable<? extends openfmb.solarmodule.SolarCurvePoint> values) {
       if (crvPtsBuilder_ == null) {
         ensureCrvPtsIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -679,7 +642,7 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearCrvPts() {
       if (crvPtsBuilder_ == null) {
@@ -696,7 +659,7 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder removeCrvPts(int index) {
       if (crvPtsBuilder_ == null) {
@@ -713,9 +676,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.solarmodule.SolarPoint.Builder getCrvPtsBuilder(
+    public openfmb.solarmodule.SolarCurvePoint.Builder getCrvPtsBuilder(
         int index) {
       return getCrvPtsFieldBuilder().getBuilder(index);
     }
@@ -724,9 +687,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.solarmodule.SolarPointOrBuilder getCrvPtsOrBuilder(
+    public openfmb.solarmodule.SolarCurvePointOrBuilder getCrvPtsOrBuilder(
         int index) {
       if (crvPtsBuilder_ == null) {
         return crvPts_.get(index);  } else {
@@ -738,9 +701,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public java.util.List<? extends openfmb.solarmodule.SolarPointOrBuilder> 
+    public java.util.List<? extends openfmb.solarmodule.SolarCurvePointOrBuilder> 
          getCrvPtsOrBuilderList() {
       if (crvPtsBuilder_ != null) {
         return crvPtsBuilder_.getMessageOrBuilderList();
@@ -753,41 +716,41 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.solarmodule.SolarPoint.Builder addCrvPtsBuilder() {
+    public openfmb.solarmodule.SolarCurvePoint.Builder addCrvPtsBuilder() {
       return getCrvPtsFieldBuilder().addBuilder(
-          openfmb.solarmodule.SolarPoint.getDefaultInstance());
+          openfmb.solarmodule.SolarCurvePoint.getDefaultInstance());
     }
     /**
      * <pre>
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.solarmodule.SolarPoint.Builder addCrvPtsBuilder(
+    public openfmb.solarmodule.SolarCurvePoint.Builder addCrvPtsBuilder(
         int index) {
       return getCrvPtsFieldBuilder().addBuilder(
-          index, openfmb.solarmodule.SolarPoint.getDefaultInstance());
+          index, openfmb.solarmodule.SolarCurvePoint.getDefaultInstance());
     }
     /**
      * <pre>
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public java.util.List<openfmb.solarmodule.SolarPoint.Builder> 
+    public java.util.List<openfmb.solarmodule.SolarCurvePoint.Builder> 
          getCrvPtsBuilderList() {
       return getCrvPtsFieldBuilder().getBuilderList();
     }
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.solarmodule.SolarPoint, openfmb.solarmodule.SolarPoint.Builder, openfmb.solarmodule.SolarPointOrBuilder> 
+        openfmb.solarmodule.SolarCurvePoint, openfmb.solarmodule.SolarCurvePoint.Builder, openfmb.solarmodule.SolarCurvePointOrBuilder> 
         getCrvPtsFieldBuilder() {
       if (crvPtsBuilder_ == null) {
         crvPtsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-            openfmb.solarmodule.SolarPoint, openfmb.solarmodule.SolarPoint.Builder, openfmb.solarmodule.SolarPointOrBuilder>(
+            openfmb.solarmodule.SolarCurvePoint, openfmb.solarmodule.SolarCurvePoint.Builder, openfmb.solarmodule.SolarCurvePointOrBuilder>(
                 crvPts_,
                 ((bitField0_ & 0x00000001) != 0),
                 getParentForChildren(),

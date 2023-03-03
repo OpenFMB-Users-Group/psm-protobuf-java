@@ -30,11 +30,6 @@ private static final long serialVersionUID = 0L;
     return new ESSCSG();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_ESSCSG_descriptor;
@@ -50,16 +45,16 @@ private static final long serialVersionUID = 0L;
 
   public static final int CRVPTS_FIELD_NUMBER = 1;
   @SuppressWarnings("serial")
-  private java.util.List<openfmb.essmodule.ESSPoint> crvPts_;
+  private java.util.List<openfmb.essmodule.ESSCurvePoint> crvPts_;
   /**
    * <pre>
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
-  public java.util.List<openfmb.essmodule.ESSPoint> getCrvPtsList() {
+  public java.util.List<openfmb.essmodule.ESSCurvePoint> getCrvPtsList() {
     return crvPts_;
   }
   /**
@@ -67,10 +62,10 @@ private static final long serialVersionUID = 0L;
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
-  public java.util.List<? extends openfmb.essmodule.ESSPointOrBuilder> 
+  public java.util.List<? extends openfmb.essmodule.ESSCurvePointOrBuilder> 
       getCrvPtsOrBuilderList() {
     return crvPts_;
   }
@@ -79,7 +74,7 @@ private static final long serialVersionUID = 0L;
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
   public int getCrvPtsCount() {
@@ -90,10 +85,10 @@ private static final long serialVersionUID = 0L;
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
-  public openfmb.essmodule.ESSPoint getCrvPts(int index) {
+  public openfmb.essmodule.ESSCurvePoint getCrvPts(int index) {
     return crvPts_.get(index);
   }
   /**
@@ -101,10 +96,10 @@ private static final long serialVersionUID = 0L;
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   @java.lang.Override
-  public openfmb.essmodule.ESSPointOrBuilder getCrvPtsOrBuilder(
+  public openfmb.essmodule.ESSCurvePointOrBuilder getCrvPtsOrBuilder(
       int index) {
     return crvPts_.get(index);
   }
@@ -360,38 +355,6 @@ private static final long serialVersionUID = 0L;
     }
 
     @java.lang.Override
-    public Builder clone() {
-      return super.clone();
-    }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
-    @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.essmodule.ESSCSG) {
         return mergeFrom((openfmb.essmodule.ESSCSG)other);
@@ -456,9 +419,9 @@ private static final long serialVersionUID = 0L;
               done = true;
               break;
             case 10: {
-              openfmb.essmodule.ESSPoint m =
+              openfmb.essmodule.ESSCurvePoint m =
                   input.readMessage(
-                      openfmb.essmodule.ESSPoint.parser(),
+                      openfmb.essmodule.ESSCurvePoint.parser(),
                       extensionRegistry);
               if (crvPtsBuilder_ == null) {
                 ensureCrvPtsIsMutable();
@@ -485,26 +448,26 @@ private static final long serialVersionUID = 0L;
     }
     private int bitField0_;
 
-    private java.util.List<openfmb.essmodule.ESSPoint> crvPts_ =
+    private java.util.List<openfmb.essmodule.ESSCurvePoint> crvPts_ =
       java.util.Collections.emptyList();
     private void ensureCrvPtsIsMutable() {
       if (!((bitField0_ & 0x00000001) != 0)) {
-        crvPts_ = new java.util.ArrayList<openfmb.essmodule.ESSPoint>(crvPts_);
+        crvPts_ = new java.util.ArrayList<openfmb.essmodule.ESSCurvePoint>(crvPts_);
         bitField0_ |= 0x00000001;
        }
     }
 
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.essmodule.ESSPoint, openfmb.essmodule.ESSPoint.Builder, openfmb.essmodule.ESSPointOrBuilder> crvPtsBuilder_;
+        openfmb.essmodule.ESSCurvePoint, openfmb.essmodule.ESSCurvePoint.Builder, openfmb.essmodule.ESSCurvePointOrBuilder> crvPtsBuilder_;
 
     /**
      * <pre>
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public java.util.List<openfmb.essmodule.ESSPoint> getCrvPtsList() {
+    public java.util.List<openfmb.essmodule.ESSCurvePoint> getCrvPtsList() {
       if (crvPtsBuilder_ == null) {
         return java.util.Collections.unmodifiableList(crvPts_);
       } else {
@@ -516,7 +479,7 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public int getCrvPtsCount() {
       if (crvPtsBuilder_ == null) {
@@ -530,9 +493,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.essmodule.ESSPoint getCrvPts(int index) {
+    public openfmb.essmodule.ESSCurvePoint getCrvPts(int index) {
       if (crvPtsBuilder_ == null) {
         return crvPts_.get(index);
       } else {
@@ -544,10 +507,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setCrvPts(
-        int index, openfmb.essmodule.ESSPoint value) {
+        int index, openfmb.essmodule.ESSCurvePoint value) {
       if (crvPtsBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -565,10 +528,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder setCrvPts(
-        int index, openfmb.essmodule.ESSPoint.Builder builderForValue) {
+        int index, openfmb.essmodule.ESSCurvePoint.Builder builderForValue) {
       if (crvPtsBuilder_ == null) {
         ensureCrvPtsIsMutable();
         crvPts_.set(index, builderForValue.build());
@@ -583,9 +546,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder addCrvPts(openfmb.essmodule.ESSPoint value) {
+    public Builder addCrvPts(openfmb.essmodule.ESSCurvePoint value) {
       if (crvPtsBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -603,10 +566,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder addCrvPts(
-        int index, openfmb.essmodule.ESSPoint value) {
+        int index, openfmb.essmodule.ESSCurvePoint value) {
       if (crvPtsBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
@@ -624,10 +587,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder addCrvPts(
-        openfmb.essmodule.ESSPoint.Builder builderForValue) {
+        openfmb.essmodule.ESSCurvePoint.Builder builderForValue) {
       if (crvPtsBuilder_ == null) {
         ensureCrvPtsIsMutable();
         crvPts_.add(builderForValue.build());
@@ -642,10 +605,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder addCrvPts(
-        int index, openfmb.essmodule.ESSPoint.Builder builderForValue) {
+        int index, openfmb.essmodule.ESSCurvePoint.Builder builderForValue) {
       if (crvPtsBuilder_ == null) {
         ensureCrvPtsIsMutable();
         crvPts_.add(index, builderForValue.build());
@@ -660,10 +623,10 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder addAllCrvPts(
-        java.lang.Iterable<? extends openfmb.essmodule.ESSPoint> values) {
+        java.lang.Iterable<? extends openfmb.essmodule.ESSCurvePoint> values) {
       if (crvPtsBuilder_ == null) {
         ensureCrvPtsIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -679,7 +642,7 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearCrvPts() {
       if (crvPtsBuilder_ == null) {
@@ -696,7 +659,7 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder removeCrvPts(int index) {
       if (crvPtsBuilder_ == null) {
@@ -713,9 +676,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.essmodule.ESSPoint.Builder getCrvPtsBuilder(
+    public openfmb.essmodule.ESSCurvePoint.Builder getCrvPtsBuilder(
         int index) {
       return getCrvPtsFieldBuilder().getBuilder(index);
     }
@@ -724,9 +687,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.essmodule.ESSPointOrBuilder getCrvPtsOrBuilder(
+    public openfmb.essmodule.ESSCurvePointOrBuilder getCrvPtsOrBuilder(
         int index) {
       if (crvPtsBuilder_ == null) {
         return crvPts_.get(index);  } else {
@@ -738,9 +701,9 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public java.util.List<? extends openfmb.essmodule.ESSPointOrBuilder> 
+    public java.util.List<? extends openfmb.essmodule.ESSCurvePointOrBuilder> 
          getCrvPtsOrBuilderList() {
       if (crvPtsBuilder_ != null) {
         return crvPtsBuilder_.getMessageOrBuilderList();
@@ -753,41 +716,41 @@ private static final long serialVersionUID = 0L;
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.essmodule.ESSPoint.Builder addCrvPtsBuilder() {
+    public openfmb.essmodule.ESSCurvePoint.Builder addCrvPtsBuilder() {
       return getCrvPtsFieldBuilder().addBuilder(
-          openfmb.essmodule.ESSPoint.getDefaultInstance());
+          openfmb.essmodule.ESSCurvePoint.getDefaultInstance());
     }
     /**
      * <pre>
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public openfmb.essmodule.ESSPoint.Builder addCrvPtsBuilder(
+    public openfmb.essmodule.ESSCurvePoint.Builder addCrvPtsBuilder(
         int index) {
       return getCrvPtsFieldBuilder().addBuilder(
-          index, openfmb.essmodule.ESSPoint.getDefaultInstance());
+          index, openfmb.essmodule.ESSCurvePoint.getDefaultInstance());
     }
     /**
      * <pre>
      * The array with the points specifying a curve shape.
      * </pre>
      *
-     * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public java.util.List<openfmb.essmodule.ESSPoint.Builder> 
+    public java.util.List<openfmb.essmodule.ESSCurvePoint.Builder> 
          getCrvPtsBuilderList() {
       return getCrvPtsFieldBuilder().getBuilderList();
     }
     private com.google.protobuf.RepeatedFieldBuilderV3<
-        openfmb.essmodule.ESSPoint, openfmb.essmodule.ESSPoint.Builder, openfmb.essmodule.ESSPointOrBuilder> 
+        openfmb.essmodule.ESSCurvePoint, openfmb.essmodule.ESSCurvePoint.Builder, openfmb.essmodule.ESSCurvePointOrBuilder> 
         getCrvPtsFieldBuilder() {
       if (crvPtsBuilder_ == null) {
         crvPtsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-            openfmb.essmodule.ESSPoint, openfmb.essmodule.ESSPoint.Builder, openfmb.essmodule.ESSPointOrBuilder>(
+            openfmb.essmodule.ESSCurvePoint, openfmb.essmodule.ESSCurvePoint.Builder, openfmb.essmodule.ESSCurvePointOrBuilder>(
                 crvPts_,
                 ((bitField0_ & 0x00000001) != 0),
                 getParentForChildren(),

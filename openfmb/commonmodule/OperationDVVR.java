@@ -29,11 +29,6 @@ private static final long serialVersionUID = 0L;
     return new OperationDVVR();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_OperationDVVR_descriptor;
@@ -131,18 +126,41 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int VREFTMMS_FIELD_NUMBER = 5;
-  private float vRefTmms_ = 0F;
+  private openfmb.commonmodule.ControlING vRefTmms_;
   /**
    * <pre>
    * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
    * </pre>
    *
-   * <code>float VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the vRefTmms field is set.
+   */
+  @java.lang.Override
+  public boolean hasVRefTmms() {
+    return vRefTmms_ != null;
+  }
+  /**
+   * <pre>
+   * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    * @return The vRefTmms.
    */
   @java.lang.Override
-  public float getVRefTmms() {
-    return vRefTmms_;
+  public openfmb.commonmodule.ControlING getVRefTmms() {
+    return vRefTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : vRefTmms_;
+  }
+  /**
+   * <pre>
+   * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlINGOrBuilder getVRefTmmsOrBuilder() {
+    return vRefTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : vRefTmms_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -171,8 +189,8 @@ private static final long serialVersionUID = 0L;
     if (vRefAdjEna_ != false) {
       output.writeBool(4, vRefAdjEna_);
     }
-    if (java.lang.Float.floatToRawIntBits(vRefTmms_) != 0) {
-      output.writeFloat(5, vRefTmms_);
+    if (vRefTmms_ != null) {
+      output.writeMessage(5, getVRefTmms());
     }
     getUnknownFields().writeTo(output);
   }
@@ -199,9 +217,9 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeBoolSize(4, vRefAdjEna_);
     }
-    if (java.lang.Float.floatToRawIntBits(vRefTmms_) != 0) {
+    if (vRefTmms_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(5, vRefTmms_);
+        .computeMessageSize(5, getVRefTmms());
     }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
@@ -230,9 +248,11 @@ private static final long serialVersionUID = 0L;
             other.getVRef())) return false;
     if (getVRefAdjEna()
         != other.getVRefAdjEna()) return false;
-    if (java.lang.Float.floatToIntBits(getVRefTmms())
-        != java.lang.Float.floatToIntBits(
-            other.getVRefTmms())) return false;
+    if (hasVRefTmms() != other.hasVRefTmms()) return false;
+    if (hasVRefTmms()) {
+      if (!getVRefTmms()
+          .equals(other.getVRefTmms())) return false;
+    }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -257,9 +277,10 @@ private static final long serialVersionUID = 0L;
     hash = (37 * hash) + VREFADJENA_FIELD_NUMBER;
     hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
         getVRefAdjEna());
-    hash = (37 * hash) + VREFTMMS_FIELD_NUMBER;
-    hash = (53 * hash) + java.lang.Float.floatToIntBits(
-        getVRefTmms());
+    if (hasVRefTmms()) {
+      hash = (37 * hash) + VREFTMMS_FIELD_NUMBER;
+      hash = (53 * hash) + getVRefTmms().hashCode();
+    }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
@@ -401,7 +422,11 @@ private static final long serialVersionUID = 0L;
       }
       vRef_ = 0F;
       vRefAdjEna_ = false;
-      vRefTmms_ = 0F;
+      vRefTmms_ = null;
+      if (vRefTmmsBuilder_ != null) {
+        vRefTmmsBuilder_.dispose();
+        vRefTmmsBuilder_ = null;
+      }
       return this;
     }
 
@@ -450,42 +475,12 @@ private static final long serialVersionUID = 0L;
         result.vRefAdjEna_ = vRefAdjEna_;
       }
       if (((from_bitField0_ & 0x00000010) != 0)) {
-        result.vRefTmms_ = vRefTmms_;
+        result.vRefTmms_ = vRefTmmsBuilder_ == null
+            ? vRefTmms_
+            : vRefTmmsBuilder_.build();
       }
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
-    }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.commonmodule.OperationDVVR) {
@@ -510,8 +505,8 @@ private static final long serialVersionUID = 0L;
       if (other.getVRefAdjEna() != false) {
         setVRefAdjEna(other.getVRefAdjEna());
       }
-      if (other.getVRefTmms() != 0F) {
-        setVRefTmms(other.getVRefTmms());
+      if (other.hasVRefTmms()) {
+        mergeVRefTmms(other.getVRefTmms());
       }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
@@ -561,11 +556,13 @@ private static final long serialVersionUID = 0L;
               bitField0_ |= 0x00000008;
               break;
             } // case 32
-            case 45: {
-              vRefTmms_ = input.readFloat();
+            case 42: {
+              input.readMessage(
+                  getVRefTmmsFieldBuilder().getBuilder(),
+                  extensionRegistry);
               bitField0_ |= 0x00000010;
               break;
-            } // case 45
+            } // case 42
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -606,7 +603,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setModEna(boolean value) {
-      
+
       modEna_ = value;
       bitField0_ |= 0x00000001;
       onChanged();
@@ -805,7 +802,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setVRef(float value) {
-      
+
       vRef_ = value;
       bitField0_ |= 0x00000004;
       onChanged();
@@ -849,7 +846,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setVRefAdjEna(boolean value) {
-      
+
       vRefAdjEna_ = value;
       bitField0_ |= 0x00000008;
       onChanged();
@@ -870,31 +867,51 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private float vRefTmms_ ;
+    private openfmb.commonmodule.ControlING vRefTmms_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> vRefTmmsBuilder_;
     /**
      * <pre>
      * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
      * </pre>
      *
-     * <code>float VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @return The vRefTmms.
+     * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the vRefTmms field is set.
      */
-    @java.lang.Override
-    public float getVRefTmms() {
-      return vRefTmms_;
+    public boolean hasVRefTmms() {
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
      * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
      * </pre>
      *
-     * <code>float VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @param value The vRefTmms to set.
-     * @return This builder for chaining.
+     * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The vRefTmms.
      */
-    public Builder setVRefTmms(float value) {
-      
-      vRefTmms_ = value;
+    public openfmb.commonmodule.ControlING getVRefTmms() {
+      if (vRefTmmsBuilder_ == null) {
+        return vRefTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : vRefTmms_;
+      } else {
+        return vRefTmmsBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setVRefTmms(openfmb.commonmodule.ControlING value) {
+      if (vRefTmmsBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        vRefTmms_ = value;
+      } else {
+        vRefTmmsBuilder_.setMessage(value);
+      }
       bitField0_ |= 0x00000010;
       onChanged();
       return this;
@@ -904,14 +921,105 @@ private static final long serialVersionUID = 0L;
      * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
      * </pre>
      *
-     * <code>float VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @return This builder for chaining.
+     * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setVRefTmms(
+        openfmb.commonmodule.ControlING.Builder builderForValue) {
+      if (vRefTmmsBuilder_ == null) {
+        vRefTmms_ = builderForValue.build();
+      } else {
+        vRefTmmsBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000010;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder mergeVRefTmms(openfmb.commonmodule.ControlING value) {
+      if (vRefTmmsBuilder_ == null) {
+        if (((bitField0_ & 0x00000010) != 0) &&
+          vRefTmms_ != null &&
+          vRefTmms_ != openfmb.commonmodule.ControlING.getDefaultInstance()) {
+          getVRefTmmsBuilder().mergeFrom(value);
+        } else {
+          vRefTmms_ = value;
+        }
+      } else {
+        vRefTmmsBuilder_.mergeFrom(value);
+      }
+      bitField0_ |= 0x00000010;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearVRefTmms() {
       bitField0_ = (bitField0_ & ~0x00000010);
-      vRefTmms_ = 0F;
+      vRefTmms_ = null;
+      if (vRefTmmsBuilder_ != null) {
+        vRefTmmsBuilder_.dispose();
+        vRefTmmsBuilder_ = null;
+      }
       onChanged();
       return this;
+    }
+    /**
+     * <pre>
+     * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ControlING.Builder getVRefTmmsBuilder() {
+      bitField0_ |= 0x00000010;
+      onChanged();
+      return getVRefTmmsFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ControlINGOrBuilder getVRefTmmsOrBuilder() {
+      if (vRefTmmsBuilder_ != null) {
+        return vRefTmmsBuilder_.getMessageOrBuilder();
+      } else {
+        return vRefTmms_ == null ?
+            openfmb.commonmodule.ControlING.getDefaultInstance() : vRefTmms_;
+      }
+    }
+    /**
+     * <pre>
+     * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> 
+        getVRefTmmsFieldBuilder() {
+      if (vRefTmmsBuilder_ == null) {
+        vRefTmmsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder>(
+                getVRefTmms(),
+                getParentForChildren(),
+                isClean());
+        vRefTmms_ = null;
+      }
+      return vRefTmmsBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

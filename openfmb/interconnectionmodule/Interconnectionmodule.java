@@ -40,15 +40,15 @@ public final class Interconnectionmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_interconnectionmodule_InterconnectionSchedule_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_descriptor;
+    internal_static_interconnectionmodule_InterconnectionPlannedScheduleProfile_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_fieldAccessorTable;
+      internal_static_interconnectionmodule_InterconnectionPlannedScheduleProfile_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_interconnectionmodule_RequestedInterconnectionScheduleProfile_descriptor;
+    internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_interconnectionmodule_RequestedInterconnectionScheduleProfile_fieldAccessorTable;
+      internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -91,8 +91,8 @@ public final class Interconnectionmodule {
       "\002 \001(\0132\035.commonmodule.CheckConditions\022a\n\033" +
       "interconnectionScheduleFSCC\030\003 \001(\01322.inte" +
       "rconnectionmodule.InterconnectionSchedul" +
-      "eFSCCB\010\210\265\030\001\220\265\030\001\"\261\003\n%PlannedInterconnecti" +
-      "onScheduleProfile\022B\n\022controlMessageInfo\030" +
+      "eFSCCB\010\210\265\030\001\220\265\030\001\"\261\003\n%InterconnectionPlann" +
+      "edScheduleProfile\022B\n\022controlMessageInfo\030" +
       "\001 \001(\0132 .commonmodule.ControlMessageInfoB" +
       "\004\200\265\030\001\022Q\n\036requesterCircuitSegmentService\030" +
       "\002 \001(\0132\037.commonmodule.ApplicationSystemB\010" +
@@ -102,7 +102,7 @@ public final class Interconnectionmodule {
       "commonmodule.ConductingEquipmentB\010\210\265\030\001\220\265" +
       "\030\001\022Q\n\036responderCircuitSegmentService\030\005 \001" +
       "(\0132\037.commonmodule.ApplicationSystemB\010\210\265\030" +
-      "\001\220\265\030\001:\004\300\363\030\001\"\263\003\n\'RequestedInterconnection" +
+      "\001\220\265\030\001:\004\300\363\030\001\"\263\003\n\'InterconnectionRequested" +
       "ScheduleProfile\022B\n\022controlMessageInfo\030\001 " +
       "\001(\0132 .commonmodule.ControlMessageInfoB\004\200" +
       "\265\030\001\022Q\n\036requesterCircuitSegmentService\030\002 " +
@@ -156,17 +156,17 @@ public final class Interconnectionmodule {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_interconnectionmodule_InterconnectionSchedule_descriptor,
         new java.lang.String[] { "IdentifiedObject", "Check", "InterconnectionScheduleFSCC", });
-    internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_descriptor =
+    internal_static_interconnectionmodule_InterconnectionPlannedScheduleProfile_descriptor =
       getDescriptor().getMessageTypes().get(5);
-    internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_fieldAccessorTable = new
+    internal_static_interconnectionmodule_InterconnectionPlannedScheduleProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_interconnectionmodule_PlannedInterconnectionScheduleProfile_descriptor,
+        internal_static_interconnectionmodule_InterconnectionPlannedScheduleProfile_descriptor,
         new java.lang.String[] { "ControlMessageInfo", "RequesterCircuitSegmentService", "InterconnectionSchedule", "TiePoint", "ResponderCircuitSegmentService", });
-    internal_static_interconnectionmodule_RequestedInterconnectionScheduleProfile_descriptor =
+    internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_interconnectionmodule_RequestedInterconnectionScheduleProfile_fieldAccessorTable = new
+    internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_interconnectionmodule_RequestedInterconnectionScheduleProfile_descriptor,
+        internal_static_interconnectionmodule_InterconnectionRequestedScheduleProfile_descriptor,
         new java.lang.String[] { "ControlMessageInfo", "RequesterCircuitSegmentService", "InterconnectionSchedule", "TiePoint", "ResponderCircuitSegmentService", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

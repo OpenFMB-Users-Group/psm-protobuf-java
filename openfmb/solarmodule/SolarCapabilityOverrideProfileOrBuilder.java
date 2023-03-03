@@ -12,27 +12,27 @@ public interface SolarCapabilityOverrideProfileOrBuilder extends
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
-   * @return Whether the capabilityOverrideMessageInfo field is set.
+   * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the capabilityMessageInfo field is set.
    */
-  boolean hasCapabilityOverrideMessageInfo();
+  boolean hasCapabilityMessageInfo();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
-   * @return The capabilityOverrideMessageInfo.
+   * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The capabilityMessageInfo.
    */
-  openfmb.commonmodule.CapabilityOverrideMessageInfo getCapabilityOverrideMessageInfo();
+  openfmb.commonmodule.CapabilityMessageInfo getCapabilityMessageInfo();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
-  openfmb.commonmodule.CapabilityOverrideMessageInfoOrBuilder getCapabilityOverrideMessageInfoOrBuilder();
+  openfmb.commonmodule.CapabilityMessageInfoOrBuilder getCapabilityMessageInfoOrBuilder();
 
   /**
    * <pre>

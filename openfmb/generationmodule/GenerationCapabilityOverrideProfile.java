@@ -29,11 +29,6 @@ private static final long serialVersionUID = 0L;
     return new GenerationCapabilityOverrideProfile();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.generationmodule.Generationmodule.internal_static_generationmodule_GenerationCapabilityOverrideProfile_descriptor;
@@ -47,42 +42,42 @@ private static final long serialVersionUID = 0L;
             openfmb.generationmodule.GenerationCapabilityOverrideProfile.class, openfmb.generationmodule.GenerationCapabilityOverrideProfile.Builder.class);
   }
 
-  public static final int CAPABILITYOVERRIDEMESSAGEINFO_FIELD_NUMBER = 1;
-  private openfmb.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo_;
+  public static final int CAPABILITYMESSAGEINFO_FIELD_NUMBER = 1;
+  private openfmb.commonmodule.CapabilityMessageInfo capabilityMessageInfo_;
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
-   * @return Whether the capabilityOverrideMessageInfo field is set.
+   * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the capabilityMessageInfo field is set.
    */
   @java.lang.Override
-  public boolean hasCapabilityOverrideMessageInfo() {
-    return capabilityOverrideMessageInfo_ != null;
+  public boolean hasCapabilityMessageInfo() {
+    return capabilityMessageInfo_ != null;
   }
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
-   * @return The capabilityOverrideMessageInfo.
+   * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The capabilityMessageInfo.
    */
   @java.lang.Override
-  public openfmb.commonmodule.CapabilityOverrideMessageInfo getCapabilityOverrideMessageInfo() {
-    return capabilityOverrideMessageInfo_ == null ? openfmb.commonmodule.CapabilityOverrideMessageInfo.getDefaultInstance() : capabilityOverrideMessageInfo_;
+  public openfmb.commonmodule.CapabilityMessageInfo getCapabilityMessageInfo() {
+    return capabilityMessageInfo_ == null ? openfmb.commonmodule.CapabilityMessageInfo.getDefaultInstance() : capabilityMessageInfo_;
   }
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
   @java.lang.Override
-  public openfmb.commonmodule.CapabilityOverrideMessageInfoOrBuilder getCapabilityOverrideMessageInfoOrBuilder() {
-    return capabilityOverrideMessageInfo_ == null ? openfmb.commonmodule.CapabilityOverrideMessageInfo.getDefaultInstance() : capabilityOverrideMessageInfo_;
+  public openfmb.commonmodule.CapabilityMessageInfoOrBuilder getCapabilityMessageInfoOrBuilder() {
+    return capabilityMessageInfo_ == null ? openfmb.commonmodule.CapabilityMessageInfo.getDefaultInstance() : capabilityMessageInfo_;
   }
 
   public static final int GENERATIONCAPABILITYOVERRIDE_FIELD_NUMBER = 2;
@@ -175,8 +170,8 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (capabilityOverrideMessageInfo_ != null) {
-      output.writeMessage(1, getCapabilityOverrideMessageInfo());
+    if (capabilityMessageInfo_ != null) {
+      output.writeMessage(1, getCapabilityMessageInfo());
     }
     if (generationCapabilityOverride_ != null) {
       output.writeMessage(2, getGenerationCapabilityOverride());
@@ -193,9 +188,9 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (capabilityOverrideMessageInfo_ != null) {
+    if (capabilityMessageInfo_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getCapabilityOverrideMessageInfo());
+        .computeMessageSize(1, getCapabilityMessageInfo());
     }
     if (generationCapabilityOverride_ != null) {
       size += com.google.protobuf.CodedOutputStream
@@ -220,10 +215,10 @@ private static final long serialVersionUID = 0L;
     }
     openfmb.generationmodule.GenerationCapabilityOverrideProfile other = (openfmb.generationmodule.GenerationCapabilityOverrideProfile) obj;
 
-    if (hasCapabilityOverrideMessageInfo() != other.hasCapabilityOverrideMessageInfo()) return false;
-    if (hasCapabilityOverrideMessageInfo()) {
-      if (!getCapabilityOverrideMessageInfo()
-          .equals(other.getCapabilityOverrideMessageInfo())) return false;
+    if (hasCapabilityMessageInfo() != other.hasCapabilityMessageInfo()) return false;
+    if (hasCapabilityMessageInfo()) {
+      if (!getCapabilityMessageInfo()
+          .equals(other.getCapabilityMessageInfo())) return false;
     }
     if (hasGenerationCapabilityOverride() != other.hasGenerationCapabilityOverride()) return false;
     if (hasGenerationCapabilityOverride()) {
@@ -246,9 +241,9 @@ private static final long serialVersionUID = 0L;
     }
     int hash = 41;
     hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasCapabilityOverrideMessageInfo()) {
-      hash = (37 * hash) + CAPABILITYOVERRIDEMESSAGEINFO_FIELD_NUMBER;
-      hash = (53 * hash) + getCapabilityOverrideMessageInfo().hashCode();
+    if (hasCapabilityMessageInfo()) {
+      hash = (37 * hash) + CAPABILITYMESSAGEINFO_FIELD_NUMBER;
+      hash = (53 * hash) + getCapabilityMessageInfo().hashCode();
     }
     if (hasGenerationCapabilityOverride()) {
       hash = (37 * hash) + GENERATIONCAPABILITYOVERRIDE_FIELD_NUMBER;
@@ -391,10 +386,10 @@ private static final long serialVersionUID = 0L;
     public Builder clear() {
       super.clear();
       bitField0_ = 0;
-      capabilityOverrideMessageInfo_ = null;
-      if (capabilityOverrideMessageInfoBuilder_ != null) {
-        capabilityOverrideMessageInfoBuilder_.dispose();
-        capabilityOverrideMessageInfoBuilder_ = null;
+      capabilityMessageInfo_ = null;
+      if (capabilityMessageInfoBuilder_ != null) {
+        capabilityMessageInfoBuilder_.dispose();
+        capabilityMessageInfoBuilder_ = null;
       }
       generationCapabilityOverride_ = null;
       if (generationCapabilityOverrideBuilder_ != null) {
@@ -440,9 +435,9 @@ private static final long serialVersionUID = 0L;
     private void buildPartial0(openfmb.generationmodule.GenerationCapabilityOverrideProfile result) {
       int from_bitField0_ = bitField0_;
       if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.capabilityOverrideMessageInfo_ = capabilityOverrideMessageInfoBuilder_ == null
-            ? capabilityOverrideMessageInfo_
-            : capabilityOverrideMessageInfoBuilder_.build();
+        result.capabilityMessageInfo_ = capabilityMessageInfoBuilder_ == null
+            ? capabilityMessageInfo_
+            : capabilityMessageInfoBuilder_.build();
       }
       if (((from_bitField0_ & 0x00000002) != 0)) {
         result.generationCapabilityOverride_ = generationCapabilityOverrideBuilder_ == null
@@ -457,38 +452,6 @@ private static final long serialVersionUID = 0L;
     }
 
     @java.lang.Override
-    public Builder clone() {
-      return super.clone();
-    }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
-    @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.generationmodule.GenerationCapabilityOverrideProfile) {
         return mergeFrom((openfmb.generationmodule.GenerationCapabilityOverrideProfile)other);
@@ -500,8 +463,8 @@ private static final long serialVersionUID = 0L;
 
     public Builder mergeFrom(openfmb.generationmodule.GenerationCapabilityOverrideProfile other) {
       if (other == openfmb.generationmodule.GenerationCapabilityOverrideProfile.getDefaultInstance()) return this;
-      if (other.hasCapabilityOverrideMessageInfo()) {
-        mergeCapabilityOverrideMessageInfo(other.getCapabilityOverrideMessageInfo());
+      if (other.hasCapabilityMessageInfo()) {
+        mergeCapabilityMessageInfo(other.getCapabilityMessageInfo());
       }
       if (other.hasGenerationCapabilityOverride()) {
         mergeGenerationCapabilityOverride(other.getGenerationCapabilityOverride());
@@ -537,7 +500,7 @@ private static final long serialVersionUID = 0L;
               break;
             case 10: {
               input.readMessage(
-                  getCapabilityOverrideMessageInfoFieldBuilder().getBuilder(),
+                  getCapabilityMessageInfoFieldBuilder().getBuilder(),
                   extensionRegistry);
               bitField0_ |= 0x00000001;
               break;
@@ -573,18 +536,18 @@ private static final long serialVersionUID = 0L;
     }
     private int bitField0_;
 
-    private openfmb.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo_;
+    private openfmb.commonmodule.CapabilityMessageInfo capabilityMessageInfo_;
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.CapabilityOverrideMessageInfo, openfmb.commonmodule.CapabilityOverrideMessageInfo.Builder, openfmb.commonmodule.CapabilityOverrideMessageInfoOrBuilder> capabilityOverrideMessageInfoBuilder_;
+        openfmb.commonmodule.CapabilityMessageInfo, openfmb.commonmodule.CapabilityMessageInfo.Builder, openfmb.commonmodule.CapabilityMessageInfoOrBuilder> capabilityMessageInfoBuilder_;
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
-     * @return Whether the capabilityOverrideMessageInfo field is set.
+     * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return Whether the capabilityMessageInfo field is set.
      */
-    public boolean hasCapabilityOverrideMessageInfo() {
+    public boolean hasCapabilityMessageInfo() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
@@ -592,14 +555,14 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
-     * @return The capabilityOverrideMessageInfo.
+     * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * @return The capabilityMessageInfo.
      */
-    public openfmb.commonmodule.CapabilityOverrideMessageInfo getCapabilityOverrideMessageInfo() {
-      if (capabilityOverrideMessageInfoBuilder_ == null) {
-        return capabilityOverrideMessageInfo_ == null ? openfmb.commonmodule.CapabilityOverrideMessageInfo.getDefaultInstance() : capabilityOverrideMessageInfo_;
+    public openfmb.commonmodule.CapabilityMessageInfo getCapabilityMessageInfo() {
+      if (capabilityMessageInfoBuilder_ == null) {
+        return capabilityMessageInfo_ == null ? openfmb.commonmodule.CapabilityMessageInfo.getDefaultInstance() : capabilityMessageInfo_;
       } else {
-        return capabilityOverrideMessageInfoBuilder_.getMessage();
+        return capabilityMessageInfoBuilder_.getMessage();
       }
     }
     /**
@@ -607,16 +570,16 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setCapabilityOverrideMessageInfo(openfmb.commonmodule.CapabilityOverrideMessageInfo value) {
-      if (capabilityOverrideMessageInfoBuilder_ == null) {
+    public Builder setCapabilityMessageInfo(openfmb.commonmodule.CapabilityMessageInfo value) {
+      if (capabilityMessageInfoBuilder_ == null) {
         if (value == null) {
           throw new NullPointerException();
         }
-        capabilityOverrideMessageInfo_ = value;
+        capabilityMessageInfo_ = value;
       } else {
-        capabilityOverrideMessageInfoBuilder_.setMessage(value);
+        capabilityMessageInfoBuilder_.setMessage(value);
       }
       bitField0_ |= 0x00000001;
       onChanged();
@@ -627,14 +590,14 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder setCapabilityOverrideMessageInfo(
-        openfmb.commonmodule.CapabilityOverrideMessageInfo.Builder builderForValue) {
-      if (capabilityOverrideMessageInfoBuilder_ == null) {
-        capabilityOverrideMessageInfo_ = builderForValue.build();
+    public Builder setCapabilityMessageInfo(
+        openfmb.commonmodule.CapabilityMessageInfo.Builder builderForValue) {
+      if (capabilityMessageInfoBuilder_ == null) {
+        capabilityMessageInfo_ = builderForValue.build();
       } else {
-        capabilityOverrideMessageInfoBuilder_.setMessage(builderForValue.build());
+        capabilityMessageInfoBuilder_.setMessage(builderForValue.build());
       }
       bitField0_ |= 0x00000001;
       onChanged();
@@ -645,19 +608,19 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder mergeCapabilityOverrideMessageInfo(openfmb.commonmodule.CapabilityOverrideMessageInfo value) {
-      if (capabilityOverrideMessageInfoBuilder_ == null) {
+    public Builder mergeCapabilityMessageInfo(openfmb.commonmodule.CapabilityMessageInfo value) {
+      if (capabilityMessageInfoBuilder_ == null) {
         if (((bitField0_ & 0x00000001) != 0) &&
-          capabilityOverrideMessageInfo_ != null &&
-          capabilityOverrideMessageInfo_ != openfmb.commonmodule.CapabilityOverrideMessageInfo.getDefaultInstance()) {
-          getCapabilityOverrideMessageInfoBuilder().mergeFrom(value);
+          capabilityMessageInfo_ != null &&
+          capabilityMessageInfo_ != openfmb.commonmodule.CapabilityMessageInfo.getDefaultInstance()) {
+          getCapabilityMessageInfoBuilder().mergeFrom(value);
         } else {
-          capabilityOverrideMessageInfo_ = value;
+          capabilityMessageInfo_ = value;
         }
       } else {
-        capabilityOverrideMessageInfoBuilder_.mergeFrom(value);
+        capabilityMessageInfoBuilder_.mergeFrom(value);
       }
       bitField0_ |= 0x00000001;
       onChanged();
@@ -668,14 +631,14 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public Builder clearCapabilityOverrideMessageInfo() {
+    public Builder clearCapabilityMessageInfo() {
       bitField0_ = (bitField0_ & ~0x00000001);
-      capabilityOverrideMessageInfo_ = null;
-      if (capabilityOverrideMessageInfoBuilder_ != null) {
-        capabilityOverrideMessageInfoBuilder_.dispose();
-        capabilityOverrideMessageInfoBuilder_ = null;
+      capabilityMessageInfo_ = null;
+      if (capabilityMessageInfoBuilder_ != null) {
+        capabilityMessageInfoBuilder_.dispose();
+        capabilityMessageInfoBuilder_ = null;
       }
       onChanged();
       return this;
@@ -685,26 +648,26 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.CapabilityOverrideMessageInfo.Builder getCapabilityOverrideMessageInfoBuilder() {
+    public openfmb.commonmodule.CapabilityMessageInfo.Builder getCapabilityMessageInfoBuilder() {
       bitField0_ |= 0x00000001;
       onChanged();
-      return getCapabilityOverrideMessageInfoFieldBuilder().getBuilder();
+      return getCapabilityMessageInfoFieldBuilder().getBuilder();
     }
     /**
      * <pre>
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
-    public openfmb.commonmodule.CapabilityOverrideMessageInfoOrBuilder getCapabilityOverrideMessageInfoOrBuilder() {
-      if (capabilityOverrideMessageInfoBuilder_ != null) {
-        return capabilityOverrideMessageInfoBuilder_.getMessageOrBuilder();
+    public openfmb.commonmodule.CapabilityMessageInfoOrBuilder getCapabilityMessageInfoOrBuilder() {
+      if (capabilityMessageInfoBuilder_ != null) {
+        return capabilityMessageInfoBuilder_.getMessageOrBuilder();
       } else {
-        return capabilityOverrideMessageInfo_ == null ?
-            openfmb.commonmodule.CapabilityOverrideMessageInfo.getDefaultInstance() : capabilityOverrideMessageInfo_;
+        return capabilityMessageInfo_ == null ?
+            openfmb.commonmodule.CapabilityMessageInfo.getDefaultInstance() : capabilityMessageInfo_;
       }
     }
     /**
@@ -712,20 +675,20 @@ private static final long serialVersionUID = 0L;
      * UML inherited base object
      * </pre>
      *
-     * <code>.commonmodule.CapabilityOverrideMessageInfo capabilityOverrideMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+     * <code>.commonmodule.CapabilityMessageInfo capabilityMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     private com.google.protobuf.SingleFieldBuilderV3<
-        openfmb.commonmodule.CapabilityOverrideMessageInfo, openfmb.commonmodule.CapabilityOverrideMessageInfo.Builder, openfmb.commonmodule.CapabilityOverrideMessageInfoOrBuilder> 
-        getCapabilityOverrideMessageInfoFieldBuilder() {
-      if (capabilityOverrideMessageInfoBuilder_ == null) {
-        capabilityOverrideMessageInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-            openfmb.commonmodule.CapabilityOverrideMessageInfo, openfmb.commonmodule.CapabilityOverrideMessageInfo.Builder, openfmb.commonmodule.CapabilityOverrideMessageInfoOrBuilder>(
-                getCapabilityOverrideMessageInfo(),
+        openfmb.commonmodule.CapabilityMessageInfo, openfmb.commonmodule.CapabilityMessageInfo.Builder, openfmb.commonmodule.CapabilityMessageInfoOrBuilder> 
+        getCapabilityMessageInfoFieldBuilder() {
+      if (capabilityMessageInfoBuilder_ == null) {
+        capabilityMessageInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.CapabilityMessageInfo, openfmb.commonmodule.CapabilityMessageInfo.Builder, openfmb.commonmodule.CapabilityMessageInfoOrBuilder>(
+                getCapabilityMessageInfo(),
                 getParentForChildren(),
                 isClean());
-        capabilityOverrideMessageInfo_ = null;
+        capabilityMessageInfo_ = null;
       }
-      return capabilityOverrideMessageInfoBuilder_;
+      return capabilityMessageInfoBuilder_;
     }
 
     private openfmb.generationmodule.GenerationCapabilityOverride generationCapabilityOverride_;

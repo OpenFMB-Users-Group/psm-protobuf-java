@@ -29,11 +29,6 @@ private static final long serialVersionUID = 0L;
     return new OperationDCTE();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_OperationDCTE_descriptor;
@@ -48,48 +43,117 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int RNDDLTMMS_FIELD_NUMBER = 1;
-  private float rndDlTmms_ = 0F;
+  private openfmb.commonmodule.ControlING rndDlTmms_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>float rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the rndDlTmms field is set.
+   */
+  @java.lang.Override
+  public boolean hasRndDlTmms() {
+    return rndDlTmms_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    * @return The rndDlTmms.
    */
   @java.lang.Override
-  public float getRndDlTmms() {
-    return rndDlTmms_;
+  public openfmb.commonmodule.ControlING getRndDlTmms() {
+    return rndDlTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : rndDlTmms_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlINGOrBuilder getRndDlTmmsOrBuilder() {
+    return rndDlTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : rndDlTmms_;
   }
 
   public static final int RTNDLTMMS_FIELD_NUMBER = 2;
-  private float rtnDlTmms_ = 0F;
+  private openfmb.commonmodule.ControlING rtnDlTmms_;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>float rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the rtnDlTmms field is set.
+   */
+  @java.lang.Override
+  public boolean hasRtnDlTmms() {
+    return rtnDlTmms_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    * @return The rtnDlTmms.
    */
   @java.lang.Override
-  public float getRtnDlTmms() {
-    return rtnDlTmms_;
+  public openfmb.commonmodule.ControlING getRtnDlTmms() {
+    return rtnDlTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : rtnDlTmms_;
   }
-
-  public static final int RTNRMPTMMS_FIELD_NUMBER = 3;
-  private float rtnRmpTmms_ = 0F;
   /**
    * <pre>
    * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>float rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlINGOrBuilder getRtnDlTmmsOrBuilder() {
+    return rtnDlTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : rtnDlTmms_;
+  }
+
+  public static final int RTNRMPTMMS_FIELD_NUMBER = 3;
+  private openfmb.commonmodule.ControlING rtnRmpTmms_;
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the rtnRmpTmms field is set.
+   */
+  @java.lang.Override
+  public boolean hasRtnRmpTmms() {
+    return rtnRmpTmms_ != null;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    * @return The rtnRmpTmms.
    */
   @java.lang.Override
-  public float getRtnRmpTmms() {
-    return rtnRmpTmms_;
+  public openfmb.commonmodule.ControlING getRtnRmpTmms() {
+    return rtnRmpTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : rtnRmpTmms_;
+  }
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.ControlINGOrBuilder getRtnRmpTmmsOrBuilder() {
+    return rtnRmpTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : rtnRmpTmms_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -106,14 +170,14 @@ private static final long serialVersionUID = 0L;
   @java.lang.Override
   public void writeTo(com.google.protobuf.CodedOutputStream output)
                       throws java.io.IOException {
-    if (java.lang.Float.floatToRawIntBits(rndDlTmms_) != 0) {
-      output.writeFloat(1, rndDlTmms_);
+    if (rndDlTmms_ != null) {
+      output.writeMessage(1, getRndDlTmms());
     }
-    if (java.lang.Float.floatToRawIntBits(rtnDlTmms_) != 0) {
-      output.writeFloat(2, rtnDlTmms_);
+    if (rtnDlTmms_ != null) {
+      output.writeMessage(2, getRtnDlTmms());
     }
-    if (java.lang.Float.floatToRawIntBits(rtnRmpTmms_) != 0) {
-      output.writeFloat(3, rtnRmpTmms_);
+    if (rtnRmpTmms_ != null) {
+      output.writeMessage(3, getRtnRmpTmms());
     }
     getUnknownFields().writeTo(output);
   }
@@ -124,17 +188,17 @@ private static final long serialVersionUID = 0L;
     if (size != -1) return size;
 
     size = 0;
-    if (java.lang.Float.floatToRawIntBits(rndDlTmms_) != 0) {
+    if (rndDlTmms_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(1, rndDlTmms_);
+        .computeMessageSize(1, getRndDlTmms());
     }
-    if (java.lang.Float.floatToRawIntBits(rtnDlTmms_) != 0) {
+    if (rtnDlTmms_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(2, rtnDlTmms_);
+        .computeMessageSize(2, getRtnDlTmms());
     }
-    if (java.lang.Float.floatToRawIntBits(rtnRmpTmms_) != 0) {
+    if (rtnRmpTmms_ != null) {
       size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(3, rtnRmpTmms_);
+        .computeMessageSize(3, getRtnRmpTmms());
     }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
@@ -151,15 +215,21 @@ private static final long serialVersionUID = 0L;
     }
     openfmb.commonmodule.OperationDCTE other = (openfmb.commonmodule.OperationDCTE) obj;
 
-    if (java.lang.Float.floatToIntBits(getRndDlTmms())
-        != java.lang.Float.floatToIntBits(
-            other.getRndDlTmms())) return false;
-    if (java.lang.Float.floatToIntBits(getRtnDlTmms())
-        != java.lang.Float.floatToIntBits(
-            other.getRtnDlTmms())) return false;
-    if (java.lang.Float.floatToIntBits(getRtnRmpTmms())
-        != java.lang.Float.floatToIntBits(
-            other.getRtnRmpTmms())) return false;
+    if (hasRndDlTmms() != other.hasRndDlTmms()) return false;
+    if (hasRndDlTmms()) {
+      if (!getRndDlTmms()
+          .equals(other.getRndDlTmms())) return false;
+    }
+    if (hasRtnDlTmms() != other.hasRtnDlTmms()) return false;
+    if (hasRtnDlTmms()) {
+      if (!getRtnDlTmms()
+          .equals(other.getRtnDlTmms())) return false;
+    }
+    if (hasRtnRmpTmms() != other.hasRtnRmpTmms()) return false;
+    if (hasRtnRmpTmms()) {
+      if (!getRtnRmpTmms()
+          .equals(other.getRtnRmpTmms())) return false;
+    }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -171,15 +241,18 @@ private static final long serialVersionUID = 0L;
     }
     int hash = 41;
     hash = (19 * hash) + getDescriptor().hashCode();
-    hash = (37 * hash) + RNDDLTMMS_FIELD_NUMBER;
-    hash = (53 * hash) + java.lang.Float.floatToIntBits(
-        getRndDlTmms());
-    hash = (37 * hash) + RTNDLTMMS_FIELD_NUMBER;
-    hash = (53 * hash) + java.lang.Float.floatToIntBits(
-        getRtnDlTmms());
-    hash = (37 * hash) + RTNRMPTMMS_FIELD_NUMBER;
-    hash = (53 * hash) + java.lang.Float.floatToIntBits(
-        getRtnRmpTmms());
+    if (hasRndDlTmms()) {
+      hash = (37 * hash) + RNDDLTMMS_FIELD_NUMBER;
+      hash = (53 * hash) + getRndDlTmms().hashCode();
+    }
+    if (hasRtnDlTmms()) {
+      hash = (37 * hash) + RTNDLTMMS_FIELD_NUMBER;
+      hash = (53 * hash) + getRtnDlTmms().hashCode();
+    }
+    if (hasRtnRmpTmms()) {
+      hash = (37 * hash) + RTNRMPTMMS_FIELD_NUMBER;
+      hash = (53 * hash) + getRtnRmpTmms().hashCode();
+    }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
@@ -313,9 +386,21 @@ private static final long serialVersionUID = 0L;
     public Builder clear() {
       super.clear();
       bitField0_ = 0;
-      rndDlTmms_ = 0F;
-      rtnDlTmms_ = 0F;
-      rtnRmpTmms_ = 0F;
+      rndDlTmms_ = null;
+      if (rndDlTmmsBuilder_ != null) {
+        rndDlTmmsBuilder_.dispose();
+        rndDlTmmsBuilder_ = null;
+      }
+      rtnDlTmms_ = null;
+      if (rtnDlTmmsBuilder_ != null) {
+        rtnDlTmmsBuilder_.dispose();
+        rtnDlTmmsBuilder_ = null;
+      }
+      rtnRmpTmms_ = null;
+      if (rtnRmpTmmsBuilder_ != null) {
+        rtnRmpTmmsBuilder_.dispose();
+        rtnRmpTmmsBuilder_ = null;
+      }
       return this;
     }
 
@@ -350,48 +435,22 @@ private static final long serialVersionUID = 0L;
     private void buildPartial0(openfmb.commonmodule.OperationDCTE result) {
       int from_bitField0_ = bitField0_;
       if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.rndDlTmms_ = rndDlTmms_;
+        result.rndDlTmms_ = rndDlTmmsBuilder_ == null
+            ? rndDlTmms_
+            : rndDlTmmsBuilder_.build();
       }
       if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.rtnDlTmms_ = rtnDlTmms_;
+        result.rtnDlTmms_ = rtnDlTmmsBuilder_ == null
+            ? rtnDlTmms_
+            : rtnDlTmmsBuilder_.build();
       }
       if (((from_bitField0_ & 0x00000004) != 0)) {
-        result.rtnRmpTmms_ = rtnRmpTmms_;
+        result.rtnRmpTmms_ = rtnRmpTmmsBuilder_ == null
+            ? rtnRmpTmms_
+            : rtnRmpTmmsBuilder_.build();
       }
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
-    }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.commonmodule.OperationDCTE) {
@@ -404,14 +463,14 @@ private static final long serialVersionUID = 0L;
 
     public Builder mergeFrom(openfmb.commonmodule.OperationDCTE other) {
       if (other == openfmb.commonmodule.OperationDCTE.getDefaultInstance()) return this;
-      if (other.getRndDlTmms() != 0F) {
-        setRndDlTmms(other.getRndDlTmms());
+      if (other.hasRndDlTmms()) {
+        mergeRndDlTmms(other.getRndDlTmms());
       }
-      if (other.getRtnDlTmms() != 0F) {
-        setRtnDlTmms(other.getRtnDlTmms());
+      if (other.hasRtnDlTmms()) {
+        mergeRtnDlTmms(other.getRtnDlTmms());
       }
-      if (other.getRtnRmpTmms() != 0F) {
-        setRtnRmpTmms(other.getRtnRmpTmms());
+      if (other.hasRtnRmpTmms()) {
+        mergeRtnRmpTmms(other.getRtnRmpTmms());
       }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
@@ -439,21 +498,27 @@ private static final long serialVersionUID = 0L;
             case 0:
               done = true;
               break;
-            case 13: {
-              rndDlTmms_ = input.readFloat();
+            case 10: {
+              input.readMessage(
+                  getRndDlTmmsFieldBuilder().getBuilder(),
+                  extensionRegistry);
               bitField0_ |= 0x00000001;
               break;
-            } // case 13
-            case 21: {
-              rtnDlTmms_ = input.readFloat();
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getRtnDlTmmsFieldBuilder().getBuilder(),
+                  extensionRegistry);
               bitField0_ |= 0x00000002;
               break;
-            } // case 21
-            case 29: {
-              rtnRmpTmms_ = input.readFloat();
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getRtnRmpTmmsFieldBuilder().getBuilder(),
+                  extensionRegistry);
               bitField0_ |= 0x00000004;
               break;
-            } // case 29
+            } // case 26
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -471,31 +536,51 @@ private static final long serialVersionUID = 0L;
     }
     private int bitField0_;
 
-    private float rndDlTmms_ ;
+    private openfmb.commonmodule.ControlING rndDlTmms_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> rndDlTmmsBuilder_;
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @return The rndDlTmms.
+     * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the rndDlTmms field is set.
      */
-    @java.lang.Override
-    public float getRndDlTmms() {
-      return rndDlTmms_;
+    public boolean hasRndDlTmms() {
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @param value The rndDlTmms to set.
-     * @return This builder for chaining.
+     * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The rndDlTmms.
      */
-    public Builder setRndDlTmms(float value) {
-      
-      rndDlTmms_ = value;
+    public openfmb.commonmodule.ControlING getRndDlTmms() {
+      if (rndDlTmmsBuilder_ == null) {
+        return rndDlTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : rndDlTmms_;
+      } else {
+        return rndDlTmmsBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setRndDlTmms(openfmb.commonmodule.ControlING value) {
+      if (rndDlTmmsBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        rndDlTmms_ = value;
+      } else {
+        rndDlTmmsBuilder_.setMessage(value);
+      }
       bitField0_ |= 0x00000001;
       onChanged();
       return this;
@@ -505,41 +590,152 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @return This builder for chaining.
+     * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder clearRndDlTmms() {
-      bitField0_ = (bitField0_ & ~0x00000001);
-      rndDlTmms_ = 0F;
+    public Builder setRndDlTmms(
+        openfmb.commonmodule.ControlING.Builder builderForValue) {
+      if (rndDlTmmsBuilder_ == null) {
+        rndDlTmms_ = builderForValue.build();
+      } else {
+        rndDlTmmsBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000001;
       onChanged();
       return this;
     }
-
-    private float rtnDlTmms_ ;
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @return The rtnDlTmms.
+     * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    @java.lang.Override
-    public float getRtnDlTmms() {
-      return rtnDlTmms_;
+    public Builder mergeRndDlTmms(openfmb.commonmodule.ControlING value) {
+      if (rndDlTmmsBuilder_ == null) {
+        if (((bitField0_ & 0x00000001) != 0) &&
+          rndDlTmms_ != null &&
+          rndDlTmms_ != openfmb.commonmodule.ControlING.getDefaultInstance()) {
+          getRndDlTmmsBuilder().mergeFrom(value);
+        } else {
+          rndDlTmms_ = value;
+        }
+      } else {
+        rndDlTmmsBuilder_.mergeFrom(value);
+      }
+      bitField0_ |= 0x00000001;
+      onChanged();
+      return this;
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @param value The rtnDlTmms to set.
-     * @return This builder for chaining.
+     * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder setRtnDlTmms(float value) {
-      
-      rtnDlTmms_ = value;
+    public Builder clearRndDlTmms() {
+      bitField0_ = (bitField0_ & ~0x00000001);
+      rndDlTmms_ = null;
+      if (rndDlTmmsBuilder_ != null) {
+        rndDlTmmsBuilder_.dispose();
+        rndDlTmmsBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ControlING.Builder getRndDlTmmsBuilder() {
+      bitField0_ |= 0x00000001;
+      onChanged();
+      return getRndDlTmmsFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ControlINGOrBuilder getRndDlTmmsOrBuilder() {
+      if (rndDlTmmsBuilder_ != null) {
+        return rndDlTmmsBuilder_.getMessageOrBuilder();
+      } else {
+        return rndDlTmms_ == null ?
+            openfmb.commonmodule.ControlING.getDefaultInstance() : rndDlTmms_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rndDlTmms = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> 
+        getRndDlTmmsFieldBuilder() {
+      if (rndDlTmmsBuilder_ == null) {
+        rndDlTmmsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder>(
+                getRndDlTmms(),
+                getParentForChildren(),
+                isClean());
+        rndDlTmms_ = null;
+      }
+      return rndDlTmmsBuilder_;
+    }
+
+    private openfmb.commonmodule.ControlING rtnDlTmms_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> rtnDlTmmsBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the rtnDlTmms field is set.
+     */
+    public boolean hasRtnDlTmms() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The rtnDlTmms.
+     */
+    public openfmb.commonmodule.ControlING getRtnDlTmms() {
+      if (rtnDlTmmsBuilder_ == null) {
+        return rtnDlTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : rtnDlTmms_;
+      } else {
+        return rtnDlTmmsBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setRtnDlTmms(openfmb.commonmodule.ControlING value) {
+      if (rtnDlTmmsBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        rtnDlTmms_ = value;
+      } else {
+        rtnDlTmmsBuilder_.setMessage(value);
+      }
       bitField0_ |= 0x00000002;
       onChanged();
       return this;
@@ -549,41 +745,152 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @return This builder for chaining.
+     * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder clearRtnDlTmms() {
-      bitField0_ = (bitField0_ & ~0x00000002);
-      rtnDlTmms_ = 0F;
+    public Builder setRtnDlTmms(
+        openfmb.commonmodule.ControlING.Builder builderForValue) {
+      if (rtnDlTmmsBuilder_ == null) {
+        rtnDlTmms_ = builderForValue.build();
+      } else {
+        rtnDlTmmsBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000002;
       onChanged();
       return this;
     }
-
-    private float rtnRmpTmms_ ;
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @return The rtnRmpTmms.
+     * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    @java.lang.Override
-    public float getRtnRmpTmms() {
-      return rtnRmpTmms_;
+    public Builder mergeRtnDlTmms(openfmb.commonmodule.ControlING value) {
+      if (rtnDlTmmsBuilder_ == null) {
+        if (((bitField0_ & 0x00000002) != 0) &&
+          rtnDlTmms_ != null &&
+          rtnDlTmms_ != openfmb.commonmodule.ControlING.getDefaultInstance()) {
+          getRtnDlTmmsBuilder().mergeFrom(value);
+        } else {
+          rtnDlTmms_ = value;
+        }
+      } else {
+        rtnDlTmmsBuilder_.mergeFrom(value);
+      }
+      bitField0_ |= 0x00000002;
+      onChanged();
+      return this;
     }
     /**
      * <pre>
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @param value The rtnRmpTmms to set.
-     * @return This builder for chaining.
+     * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
-    public Builder setRtnRmpTmms(float value) {
-      
-      rtnRmpTmms_ = value;
+    public Builder clearRtnDlTmms() {
+      bitField0_ = (bitField0_ & ~0x00000002);
+      rtnDlTmms_ = null;
+      if (rtnDlTmmsBuilder_ != null) {
+        rtnDlTmmsBuilder_.dispose();
+        rtnDlTmmsBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ControlING.Builder getRtnDlTmmsBuilder() {
+      bitField0_ |= 0x00000002;
+      onChanged();
+      return getRtnDlTmmsFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ControlINGOrBuilder getRtnDlTmmsOrBuilder() {
+      if (rtnDlTmmsBuilder_ != null) {
+        return rtnDlTmmsBuilder_.getMessageOrBuilder();
+      } else {
+        return rtnDlTmms_ == null ?
+            openfmb.commonmodule.ControlING.getDefaultInstance() : rtnDlTmms_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnDlTmms = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> 
+        getRtnDlTmmsFieldBuilder() {
+      if (rtnDlTmmsBuilder_ == null) {
+        rtnDlTmmsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder>(
+                getRtnDlTmms(),
+                getParentForChildren(),
+                isClean());
+        rtnDlTmms_ = null;
+      }
+      return rtnDlTmmsBuilder_;
+    }
+
+    private openfmb.commonmodule.ControlING rtnRmpTmms_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> rtnRmpTmmsBuilder_;
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return Whether the rtnRmpTmms field is set.
+     */
+    public boolean hasRtnRmpTmms() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     * @return The rtnRmpTmms.
+     */
+    public openfmb.commonmodule.ControlING getRtnRmpTmms() {
+      if (rtnRmpTmmsBuilder_ == null) {
+        return rtnRmpTmms_ == null ? openfmb.commonmodule.ControlING.getDefaultInstance() : rtnRmpTmms_;
+      } else {
+        return rtnRmpTmmsBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setRtnRmpTmms(openfmb.commonmodule.ControlING value) {
+      if (rtnRmpTmmsBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        rtnRmpTmms_ = value;
+      } else {
+        rtnRmpTmmsBuilder_.setMessage(value);
+      }
       bitField0_ |= 0x00000004;
       onChanged();
       return this;
@@ -593,14 +900,105 @@ private static final long serialVersionUID = 0L;
      * MISSING DOCUMENTATION!!!
      * </pre>
      *
-     * <code>float rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-     * @return This builder for chaining.
+     * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder setRtnRmpTmms(
+        openfmb.commonmodule.ControlING.Builder builderForValue) {
+      if (rtnRmpTmmsBuilder_ == null) {
+        rtnRmpTmms_ = builderForValue.build();
+      } else {
+        rtnRmpTmmsBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000004;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public Builder mergeRtnRmpTmms(openfmb.commonmodule.ControlING value) {
+      if (rtnRmpTmmsBuilder_ == null) {
+        if (((bitField0_ & 0x00000004) != 0) &&
+          rtnRmpTmms_ != null &&
+          rtnRmpTmms_ != openfmb.commonmodule.ControlING.getDefaultInstance()) {
+          getRtnRmpTmmsBuilder().mergeFrom(value);
+        } else {
+          rtnRmpTmms_ = value;
+        }
+      } else {
+        rtnRmpTmmsBuilder_.mergeFrom(value);
+      }
+      bitField0_ |= 0x00000004;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearRtnRmpTmms() {
       bitField0_ = (bitField0_ & ~0x00000004);
-      rtnRmpTmms_ = 0F;
+      rtnRmpTmms_ = null;
+      if (rtnRmpTmmsBuilder_ != null) {
+        rtnRmpTmmsBuilder_.dispose();
+        rtnRmpTmmsBuilder_ = null;
+      }
       onChanged();
       return this;
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ControlING.Builder getRtnRmpTmmsBuilder() {
+      bitField0_ |= 0x00000004;
+      onChanged();
+      return getRtnRmpTmmsFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    public openfmb.commonmodule.ControlINGOrBuilder getRtnRmpTmmsOrBuilder() {
+      if (rtnRmpTmmsBuilder_ != null) {
+        return rtnRmpTmmsBuilder_.getMessageOrBuilder();
+      } else {
+        return rtnRmpTmms_ == null ?
+            openfmb.commonmodule.ControlING.getDefaultInstance() : rtnRmpTmms_;
+      }
+    }
+    /**
+     * <pre>
+     * MISSING DOCUMENTATION!!!
+     * </pre>
+     *
+     * <code>.commonmodule.ControlING rtnRmpTmms = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder> 
+        getRtnRmpTmmsFieldBuilder() {
+      if (rtnRmpTmmsBuilder_ == null) {
+        rtnRmpTmmsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.ControlING, openfmb.commonmodule.ControlING.Builder, openfmb.commonmodule.ControlINGOrBuilder>(
+                getRtnRmpTmms(),
+                getParentForChildren(),
+                isClean());
+        rtnRmpTmms_ = null;
+      }
+      return rtnRmpTmmsBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

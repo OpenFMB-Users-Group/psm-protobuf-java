@@ -5,7 +5,12 @@ package openfmb.commonmodule;
 
 /**
  * <pre>
- * [OpenFMB CDC extension] Per Phase DPC.
+ * [OpenFMB CDC extension] Per Phase DPC. Because objects in OpenFMB are optional fields, OpenFMB
+ * has elected to send a "True" or "False" control state when a DPC state is sent. In a poll-based
+ * system, the DPC will have two Booleans for "close" and "open", allowing a 'no-op' state if neither
+ * are true, and a winning state (usually open) if both are true. OpenFMB simply elects to not populate
+ * the control when no op is required. All state being sent will either be commanding a close or open
+ * for the PhaseDPS &amp;amp; StatusDPS.
  * </pre>
  *
  * Protobuf type {@code commonmodule.PhaseDPC}
@@ -29,11 +34,6 @@ private static final long serialVersionUID = 0L;
     return new PhaseDPC();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_PhaseDPC_descriptor;
@@ -409,7 +409,12 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * [OpenFMB CDC extension] Per Phase DPC.
+   * [OpenFMB CDC extension] Per Phase DPC. Because objects in OpenFMB are optional fields, OpenFMB
+   * has elected to send a "True" or "False" control state when a DPC state is sent. In a poll-based
+   * system, the DPC will have two Booleans for "close" and "open", allowing a 'no-op' state if neither
+   * are true, and a winning state (usually open) if both are true. OpenFMB simply elects to not populate
+   * the control when no op is required. All state being sent will either be commanding a close or open
+   * for the PhaseDPS &amp;amp; StatusDPS.
    * </pre>
    *
    * Protobuf type {@code commonmodule.PhaseDPC}
@@ -520,38 +525,6 @@ private static final long serialVersionUID = 0L;
       }
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
-    }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.commonmodule.PhaseDPC) {

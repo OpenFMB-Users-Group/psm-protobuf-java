@@ -69,8 +69,25 @@ public interface OperationDVVROrBuilder extends
    * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
    * </pre>
    *
-   * <code>float VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * @return Whether the vRefTmms field is set.
+   */
+  boolean hasVRefTmms();
+  /**
+   * <pre>
+   * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    * @return The vRefTmms.
    */
-  float getVRefTmms();
+  openfmb.commonmodule.ControlING getVRefTmms();
+  /**
+   * <pre>
+   * &lt;i&gt;V&lt;/i&gt;&lt;i&gt;&lt;sub&gt;Ref&lt;/sub&gt;&lt;/i&gt;&lt;i&gt;  &lt;/i&gt;adjustment time constant
+   * </pre>
+   *
+   * <code>.commonmodule.ControlING VRefTmms = 5 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   */
+  openfmb.commonmodule.ControlINGOrBuilder getVRefTmmsOrBuilder();
 }

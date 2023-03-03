@@ -36,33 +36,6 @@ public interface ESSPointOrBuilder extends
 
   /**
    * <pre>
-   * Enable frequency set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
-   * @return Whether the frequencySetPointEnabled field is set.
-   */
-  boolean hasFrequencySetPointEnabled();
-  /**
-   * <pre>
-   * Enable frequency set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
-   * @return The frequencySetPointEnabled.
-   */
-  openfmb.commonmodule.ControlSPC getFrequencySetPointEnabled();
-  /**
-   * <pre>
-   * Enable frequency set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
-   */
-  openfmb.commonmodule.ControlSPCOrBuilder getFrequencySetPointEnabledOrBuilder();
-
-  /**
-   * <pre>
    * ESS function parameter
    * </pre>
    *
@@ -117,60 +90,6 @@ public interface ESSPointOrBuilder extends
 
   /**
    * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctHzDroop = 5;</code>
-   * @return Whether the pctHzDroop field is set.
-   */
-  boolean hasPctHzDroop();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctHzDroop = 5;</code>
-   * @return The pctHzDroop.
-   */
-  com.google.protobuf.FloatValue getPctHzDroop();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctHzDroop = 5;</code>
-   */
-  com.google.protobuf.FloatValueOrBuilder getPctHzDroopOrBuilder();
-
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 6;</code>
-   * @return Whether the pctVDroop field is set.
-   */
-  boolean hasPctVDroop();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 6;</code>
-   * @return The pctVDroop.
-   */
-  com.google.protobuf.FloatValue getPctVDroop();
-  /**
-   * <pre>
-   * MISSING DOCUMENTATION!!!
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 6;</code>
-   */
-  com.google.protobuf.FloatValueOrBuilder getPctVDroopOrBuilder();
-
-  /**
-   * <pre>
    * Ramp rates
    * </pre>
    *
@@ -195,60 +114,6 @@ public interface ESSPointOrBuilder extends
    * <code>.commonmodule.RampRate rampRates = 7;</code>
    */
   openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder();
-
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 8;</code>
-   * @return Whether the reactivePwrSetPointEnabled field is set.
-   */
-  boolean hasReactivePwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 8;</code>
-   * @return The reactivePwrSetPointEnabled.
-   */
-  openfmb.commonmodule.ControlSPC getReactivePwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 8;</code>
-   */
-  openfmb.commonmodule.ControlSPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
-
-  /**
-   * <pre>
-   * Enable real power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 9;</code>
-   * @return Whether the realPwrSetPointEnabled field is set.
-   */
-  boolean hasRealPwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable real power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 9;</code>
-   * @return The realPwrSetPointEnabled.
-   */
-  openfmb.commonmodule.ControlSPC getRealPwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable real power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 9;</code>
-   */
-  openfmb.commonmodule.ControlSPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
 
   /**
    * <pre>
@@ -306,33 +171,6 @@ public interface ESSPointOrBuilder extends
 
   /**
    * <pre>
-   * Synchronize back to grid
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC syncBackToGrid = 12;</code>
-   * @return Whether the syncBackToGrid field is set.
-   */
-  boolean hasSyncBackToGrid();
-  /**
-   * <pre>
-   * Synchronize back to grid
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC syncBackToGrid = 12;</code>
-   * @return The syncBackToGrid.
-   */
-  openfmb.commonmodule.ControlSPC getSyncBackToGrid();
-  /**
-   * <pre>
-   * Synchronize back to grid
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC syncBackToGrid = 12;</code>
-   */
-  openfmb.commonmodule.ControlSPCOrBuilder getSyncBackToGridOrBuilder();
-
-  /**
-   * <pre>
    * Transition to island on grid loss enable
    * </pre>
    *
@@ -357,60 +195,6 @@ public interface ESSPointOrBuilder extends
    * <code>.commonmodule.ControlSPC transToIslndOnGridLossEnabled = 13;</code>
    */
   openfmb.commonmodule.ControlSPCOrBuilder getTransToIslndOnGridLossEnabledOrBuilder();
-
-  /**
-   * <pre>
-   * Enable voltage set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 14;</code>
-   * @return Whether the voltageSetPointEnabled field is set.
-   */
-  boolean hasVoltageSetPointEnabled();
-  /**
-   * <pre>
-   * Enable voltage set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 14;</code>
-   * @return The voltageSetPointEnabled.
-   */
-  openfmb.commonmodule.ControlSPC getVoltageSetPointEnabled();
-  /**
-   * <pre>
-   * Enable voltage set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 14;</code>
-   */
-  openfmb.commonmodule.ControlSPCOrBuilder getVoltageSetPointEnabledOrBuilder();
-
-  /**
-   * <pre>
-   * Start time
-   * </pre>
-   *
-   * <code>.commonmodule.ControlTimestamp startTime = 15 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   * @return Whether the startTime field is set.
-   */
-  boolean hasStartTime();
-  /**
-   * <pre>
-   * Start time
-   * </pre>
-   *
-   * <code>.commonmodule.ControlTimestamp startTime = 15 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   * @return The startTime.
-   */
-  openfmb.commonmodule.ControlTimestamp getStartTime();
-  /**
-   * <pre>
-   * Start time
-   * </pre>
-   *
-   * <code>.commonmodule.ControlTimestamp startTime = 15 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   */
-  openfmb.commonmodule.ControlTimestampOrBuilder getStartTimeOrBuilder();
 
   /**
    * <pre>
@@ -681,4 +465,31 @@ public interface ESSPointOrBuilder extends
    * <code>.commonmodule.WVarCSG wVarOperation = 25;</code>
    */
   openfmb.commonmodule.WVarCSGOrBuilder getWVarOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WSPC wOperation = 26;</code>
+   * @return Whether the wOperation field is set.
+   */
+  boolean hasWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WSPC wOperation = 26;</code>
+   * @return The wOperation.
+   */
+  openfmb.commonmodule.WSPC getWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WSPC wOperation = 26;</code>
+   */
+  openfmb.commonmodule.WSPCOrBuilder getWOperationOrBuilder();
 }
