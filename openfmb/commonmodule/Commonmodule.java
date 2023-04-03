@@ -1186,381 +1186,381 @@ public final class Commonmodule {
       "ommonmodule.BCR\022!\n\006TotVAh\030\010 \001(\0132\021.common" +
       "module.BCR\022\"\n\007TotVArh\030\t \001(\0132\021.commonmodu" +
       "le.BCR\022 \n\005TotWh\030\n \001(\0132\021.commonmodule.BCR" +
-      "\"\251\001\n\003WYE\022\036\n\003net\030\001 \001(\0132\021.commonmodule.CMV" +
+      "\"\311\001\n\003WYE\022\036\n\003net\030\001 \001(\0132\021.commonmodule.CMV" +
       "\022\037\n\004neut\030\002 \001(\0132\021.commonmodule.CMV\022\037\n\004phs" +
       "A\030\003 \001(\0132\021.commonmodule.CMV\022\037\n\004phsB\030\004 \001(\013" +
       "2\021.commonmodule.CMV\022\037\n\004phsC\030\005 \001(\0132\021.comm" +
-      "onmodule.CMV\"\233\003\n\013ReadingMMXU\0224\n\013logicalN" +
-      "ode\030\001 \001(\0132\031.commonmodule.LogicalNodeB\004\200\265" +
-      "\030\001\022\034\n\001A\030\002 \001(\0132\021.commonmodule.WYE\0220\n\006ClcM" +
-      "th\030\003 \001(\0132 .commonmodule.ENG_CalcMethodKi" +
-      "nd\022\034\n\002Hz\030\004 \001(\0132\020.commonmodule.MV\022\035\n\002PF\030\005" +
-      " \001(\0132\021.commonmodule.WYE\022,\n\006PFSign\030\006 \001(\0132" +
-      "\034.commonmodule.ENG_PFSignKind\022\036\n\003PhV\030\007 \001" +
-      "(\0132\021.commonmodule.WYE\022\036\n\003PPV\030\010 \001(\0132\021.com" +
-      "monmodule.DEL\022\035\n\002VA\030\t \001(\0132\021.commonmodule" +
-      ".WYE\022\036\n\003VAr\030\n \001(\0132\021.commonmodule.WYE\022\034\n\001" +
-      "W\030\013 \001(\0132\021.commonmodule.WYE\"\374\003\n\035SourceCap" +
-      "abilityConfiguration\0224\n\013logicalNode\030\001 \001(" +
-      "\0132\031.commonmodule.LogicalNodeB\004\200\265\030\001\022\037\n\004AM",
-      "ax\030\002 \001(\0132\021.commonmodule.ASG\022 \n\005VAMax\030\003 \001" +
-      "(\0132\021.commonmodule.ASG\022$\n\tVarMaxAbs\030\004 \001(\013" +
-      "2\021.commonmodule.ASG\022$\n\tVarMaxInj\030\005 \001(\0132\021" +
-      ".commonmodule.ASG\022\037\n\004VMax\030\006 \001(\0132\021.common" +
-      "module.ASG\022\037\n\004VMin\030\007 \001(\0132\021.commonmodule." +
-      "ASG\022\037\n\004VNom\030\010 \001(\0132\021.commonmodule.ASG\022\037\n\004" +
-      "WMax\030\t \001(\0132\021.commonmodule.ASG\022\"\n\007WOvrExt" +
-      "\030\n \001(\0132\021.commonmodule.ASG\022$\n\tWOvrExtPF\030\013" +
-      " \001(\0132\021.commonmodule.ASG\022\"\n\007WUndExt\030\014 \001(\013" +
-      "2\021.commonmodule.ASG\022$\n\tWUndExtPF\030\r \001(\0132\021" +
-      ".commonmodule.ASG\"B\n\025Optional_NorOpCatKi" +
-      "nd\022)\n\005value\030\001 \001(\0162\032.commonmodule.NorOpCa" +
-      "tKind\"B\n\025Optional_AbnOpCatKind\022)\n\005value\030" +
-      "\001 \001(\0162\032.commonmodule.AbnOpCatKind\"\345\006\n\027So" +
-      "urceCapabilityRatings\0224\n\013logicalNode\030\001 \001" +
-      "(\0132\031.commonmodule.LogicalNodeB\004\200\265\030\001\0229\n\013A" +
-      "bnOpCatRtg\030\002 \001(\0162\032.commonmodule.AbnOpCat" +
-      "KindB\010\210\265\030\001\220\265\030\001\022\"\n\007AMaxRtg\030\003 \001(\0132\021.common" +
-      "module.ASG\022/\n\nFreqNomRtg\030\004 \001(\0132\021.commonm" +
-      "odule.ASGB\010\210\265\030\001\220\265\030\001\0229\n\013NorOpCatRtg\030\005 \001(\016" +
-      "2\032.commonmodule.NorOpCatKindB\010\210\265\030\001\220\265\030\001\0224" +
-      "\n\017ReactSusceptRtg\030\006 \001(\0132\021.commonmodule.A" +
-      "SGB\010\210\265\030\001\220\265\030\001\022-\n\010VAMaxRtg\030\007 \001(\0132\021.commonm" +
-      "odule.ASGB\010\210\265\030\001\220\265\030\001\0221\n\014VarMaxAbsRtg\030\010 \001(" +
-      "\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\0221\n\014VarMax" +
-      "InjRtg\030\t \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030" +
-      "\001\022,\n\007VMaxRtg\030\n \001(\0132\021.commonmodule.ASGB\010\210" +
-      "\265\030\001\220\265\030\001\022,\n\007VMinRtg\030\013 \001(\0132\021.commonmodule." +
-      "ASGB\010\210\265\030\001\220\265\030\001\022,\n\007VNomRtg\030\014 \001(\0132\021.commonm" +
-      "odule.ASGB\010\210\265\030\001\220\265\030\001\022,\n\007WMaxRtg\030\r \001(\0132\021.c" +
-      "ommonmodule.ASGB\010\210\265\030\001\220\265\030\001\022/\n\nWOvrExtRtg\030" +
-      "\016 \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\0221\n\014WO" +
-      "vrExtRtgPF\030\017 \001(\0132\021.commonmodule.ASGB\010\210\265\030" +
-      "\001\220\265\030\001\022/\n\nWUndExtRtg\030\020 \001(\0132\021.commonmodule" +
-      ".ASGB\010\210\265\030\001\220\265\030\001\0221\n\014WUndExtRtgPF\030\021 \001(\0132\021.c" +
-      "ommonmodule.ASGB\010\210\265\030\001\220\265\030\001\"\222\003\n\022StatusAndE" +
-      "ventXCBR\022V\n\034logicalNodeForEventAndStatus" +
-      "\030\001 \001(\0132*.commonmodule.LogicalNodeForEven" +
-      "tAndStatusB\004\200\265\030\001\0226\n\013DynamicTest\030\002 \001(\0132!." +
-      "commonmodule.ENS_DynamicTestKind\022#\n\003Pos\030" +
-      "\003 \001(\0132\026.commonmodule.PhaseDPS\022+\n\020Protect" +
-      "ionPickup\030\004 \001(\0132\021.commonmodule.ACD\022/\n\016Pr" +
-      "otectionMode\030\005 \001(\0132\027.commonmodule.Status" +
-      "INS\022.\n\016RecloseEnabled\030\006 \001(\0132\026.commonmodu" +
-      "le.PhaseSPS\0229\n\017ReclosingAction\030\007 \001(\0132 .c" +
-      "ommonmodule.PhaseRecloseAction\"j\n\tStatus" +
-      "INC\022 \n\001q\030\001 \001(\0132\025.commonmodule.Quality\022\027\n" +
-      "\005stVal\030\002 \001(\005B\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.comm" +
-      "onmodule.Timestamp\"j\n\tStatusISC\022 \n\001q\030\001 \001" +
-      "(\0132\025.commonmodule.Quality\022\027\n\005stVal\030\002 \001(\005" +
-      "B\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodule.Tim" +
-      "estamp\"I\n\021StatusMessageInfo\0224\n\013messageIn" +
-      "fo\030\001 \001(\0132\031.commonmodule.MessageInfoB\004\200\265\030" +
-      "\001\"y\n\013StatusValue\022>\n\020identifiedObject\030\001 \001" +
-      "(\0132\036.commonmodule.IdentifiedObjectB\004\200\265\030\001" +
-      "\022*\n\006modBlk\030\002 \001(\0132\032.google.protobuf.BoolV" +
-      "alue\"d\n\003VSS\022 \n\001q\030\001 \001(\0132\025.commonmodule.Qu" +
-      "ality\022\027\n\005stVal\030\002 \001(\tB\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(" +
-      "\0132\027.commonmodule.Timestamp\"\261\001\n\030StringEve" +
-      "ntAndStatusGGIO\0224\n\013logicalNode\030\001 \001(\0132\031.c" +
-      "ommonmodule.LogicalNodeB\004\200\265\030\001\0223\n\005Phase\030\002" +
-      " \001(\0132$.commonmodule.Optional_PhaseCodeKi" +
-      "nd\022*\n\005StrIn\030\003 \001(\0132\021.commonmodule.VSSB\010\210\265" +
-      "\030\001\220\265\030\001\"{\n\013SwitchPoint\022/\n\003Pos\030\001 \001(\0132\030.com" +
-      "monmodule.ControlDPCB\010\210\265\030\001\220\265\030\001\022;\n\tstartT" +
-      "ime\030\002 \001(\0132\036.commonmodule.ControlTimestam" +
-      "pB\010\210\265\030\001\220\265\030\001\"@\n\tSwitchCSG\0223\n\006crvPts\030\001 \003(\013" +
-      "2\031.commonmodule.SwitchPointB\010\210\265\030\001\220\265\030\001\"Y\n" +
-      "\tTmHzPoint\022\027\n\005hzVal\030\001 \001(\002B\010\210\265\030\001\220\265\030\001\0223\n\005t" +
-      "mVal\030\002 \001(\0132\032.commonmodule.ClearingTimeB\010" +
-      "\210\265\030\001\220\265\030\001\"x\n\007TmHzCSG\0225\n\noverCrvPts\030\001 \003(\0132" +
-      "\027.commonmodule.TmHzPointB\010\210\265\030\001\220\265\030\001\0226\n\013un" +
-      "derCrvPts\030\002 \003(\0132\027.commonmodule.TmHzPoint" +
-      "B\010\210\265\030\001\220\265\030\001\"]\n\013TmVoltPoint\0223\n\005tmVal\030\001 \001(\013" +
-      "2\032.commonmodule.ClearingTimeB\010\210\265\030\001\220\265\030\001\022\031" +
-      "\n\007voltVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"~\n\tTmVoltCSG\0227" +
-      "\n\noverCrvPts\030\001 \003(\0132\031.commonmodule.TmVolt" +
-      "PointB\010\210\265\030\001\220\265\030\001\0228\n\013underCrvPts\030\002 \003(\0132\031.c" +
-      "ommonmodule.TmVoltPointB\010\210\265\030\001\220\265\030\001\"_\n\006Var" +
-      "SPC\022\030\n\006modEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\022;\n\014varPara" +
-      "meter\030\002 \001(\0132\033.commonmodule.OperationDVAR" +
-      "B\010\210\265\030\001\220\265\030\001\"C\n\014VoltVarPoint\022\030\n\006varVal\030\001 \001" +
-      "(\002B\010\210\265\030\001\220\265\030\001\022\031\n\007voltVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"" +
-      "\200\001\n\nVoltVarCSG\0224\n\006crvPts\030\001 \003(\0132\032.commonm" +
-      "odule.VoltVarPointB\010\210\265\030\001\220\265\030\001\022<\n\rvVarPara" +
-      "meter\030\002 \001(\0132\033.commonmodule.OperationDVVR" +
-      "B\010\210\265\030\001\220\265\030\001\"?\n\nVoltWPoint\022\031\n\007voltVal\030\001 \001(" +
-      "\002B\010\210\265\030\001\220\265\030\001\022\026\n\004wVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"}\n\010V" +
-      "oltWCSG\0222\n\006crvPts\030\001 \003(\0132\030.commonmodule.V" +
-      "oltWPointB\010\210\265\030\001\220\265\030\001\022=\n\016voltWParameter\030\002 " +
-      "\001(\0132\033.commonmodule.OperationDVWCB\010\210\265\030\001\220\265" +
-      "\030\001\"\037\n\003VSC\022\030\n\006ctlVal\030\001 \001(\tB\010\210\265\030\001\220\265\030\001\"[\n\004W" +
-      "SPC\022\030\n\006modEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\0229\n\nwParame" +
-      "ter\030\002 \001(\0132\033.commonmodule.OperationDWGCB\010" +
-      "\210\265\030\001\220\265\030\001\"=\n\tWVarPoint\022\030\n\006varVal\030\001 \001(\002B\010\210" +
-      "\265\030\001\220\265\030\001\022\026\n\004wVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"z\n\007WVarC" +
-      "SG\0221\n\006crvPts\030\001 \003(\0132\027.commonmodule.WVarPo" +
-      "intB\010\210\265\030\001\220\265\030\001\022<\n\rwVarParameter\030\002 \001(\0132\033.c" +
-      "ommonmodule.OperationDWVRB\010\210\265\030\001\220\265\030\001\":\n\021O" +
-      "ptional_AlrmKind\022%\n\005value\030\001 \001(\0162\026.common" +
-      "module.AlrmKind\"H\n\030Optional_ControlModeK" +
-      "ind\022,\n\005value\030\001 \001(\0162\035.commonmodule.Contro" +
-      "lModeKind\"L\n\032Optional_DirectionModeKind\022" +
-      ".\n\005value\030\001 \001(\0162\037.commonmodule.DirectionM" +
-      "odeKind\"X\n Optional_GridConnectionStateK" +
-      "ind\0224\n\005value\030\001 \001(\0162%.commonmodule.GridCo" +
-      "nnectionStateKind\"N\n\033Optional_OperatingS" +
-      "tateKind\022/\n\005value\030\001 \001(\0162 .commonmodule.O" +
-      "peratingStateKind\"Z\n!Optional_ReactivePo" +
-      "werControlKind\0225\n\005value\030\001 \001(\0162&.commonmo" +
-      "dule.ReactivePowerControlKind\"R\n\035Optiona" +
-      "l_RealPowerControlKind\0221\n\005value\030\001 \001(\0162\"." +
-      "commonmodule.RealPowerControlKind\"<\n\022Opt" +
-      "ional_StateKind\022&\n\005value\030\001 \001(\0162\027.commonm" +
-      "odule.StateKind\"L\n\032Optional_VoltLimitMod" +
-      "eKind\022.\n\005value\030\001 \001(\0162\037.commonmodule.Volt" +
-      "LimitModeKind*\264\001\n\022FaultDirectionKind\022 \n\034" +
-      "FaultDirectionKind_UNDEFINED\020\000\022\036\n\032FaultD" +
-      "irectionKind_unknown\020\001\022\036\n\032FaultDirection" +
-      "Kind_forward\020\002\022\037\n\033FaultDirectionKind_bac" +
-      "kward\020\003\022\033\n\027FaultDirectionKind_both\020\004*\260\001\n" +
-      "\027PhaseFaultDirectionKind\022%\n!PhaseFaultDi" +
-      "rectionKind_UNDEFINED\020\000\022#\n\037PhaseFaultDir" +
-      "ectionKind_unknown\020\001\022#\n\037PhaseFaultDirect" +
-      "ionKind_forward\020\002\022$\n PhaseFaultDirection" +
-      "Kind_backward\020\003*\365\006\n\016UnitSymbolKind\022\027\n\023Un" +
-      "itSymbolKind_none\020\000\022\030\n\024UnitSymbolKind_me" +
-      "ter\020\002\022\027\n\023UnitSymbolKind_gram\020\003\022\026\n\022UnitSy" +
-      "mbolKind_Amp\020\005\022\026\n\022UnitSymbolKind_deg\020\t\022\026" +
-      "\n\022UnitSymbolKind_rad\020\n\022\027\n\023UnitSymbolKind" +
-      "_degC\020\027\022\030\n\024UnitSymbolKind_Farad\020\031\022\026\n\022Uni" +
-      "tSymbolKind_sec\020\033\022\030\n\024UnitSymbolKind_Henr" +
-      "y\020\034\022\024\n\020UnitSymbolKind_V\020\035\022\026\n\022UnitSymbolK" +
-      "ind_ohm\020\036\022\030\n\024UnitSymbolKind_Joule\020\037\022\031\n\025U" +
-      "nitSymbolKind_Newton\020 \022\025\n\021UnitSymbolKind" +
-      "_Hz\020!\022\024\n\020UnitSymbolKind_W\020&\022\025\n\021UnitSymbo" +
-      "lKind_Pa\020\'\022\025\n\021UnitSymbolKind_m2\020)\022\032\n\026Uni" +
-      "tSymbolKind_Siemens\0205\022\025\n\021UnitSymbolKind_" +
-      "VA\020=\022\026\n\022UnitSymbolKind_VAr\020?\022\031\n\025UnitSymb" +
-      "olKind_wPerVA\020A\022\026\n\022UnitSymbolKind_VAh\020G\022" +
-      "\025\n\021UnitSymbolKind_Wh\020H\022\027\n\023UnitSymbolKind" +
-      "_VArh\020I\022\031\n\025UnitSymbolKind_hzPerS\020K\022\030\n\024Un" +
-      "itSymbolKind_wPerS\020Q\022\030\n\024UnitSymbolKind_o" +
-      "ther\020d\022\025\n\021UnitSymbolKind_Ah\020j\022\027\n\022UnitSym" +
-      "bolKind_min\020\237\001\022\030\n\023UnitSymbolKind_hour\020\240\001" +
-      "\022\026\n\021UnitSymbolKind_m3\020\246\001\022\032\n\025UnitSymbolKi" +
-      "nd_wPerM2\020\263\001\022\030\n\023UnitSymbolKind_degF\020\227\002\022\027" +
-      "\n\022UnitSymbolKind_mph\020\364\003*\226\003\n\022UnitMultipli" +
-      "erKind\022 \n\034UnitMultiplierKind_UNDEFINED\020\000" +
-      "\022\033\n\027UnitMultiplierKind_none\020\001\022\034\n\030UnitMul" +
-      "tiplierKind_other\020\002\022\034\n\030UnitMultiplierKin" +
-      "d_centi\020\003\022\033\n\027UnitMultiplierKind_deci\020\004\022\033" +
-      "\n\027UnitMultiplierKind_Giga\020\005\022\033\n\027UnitMulti" +
-      "plierKind_kilo\020\006\022\033\n\027UnitMultiplierKind_M" +
-      "ega\020\007\022\034\n\030UnitMultiplierKind_micro\020\010\022\034\n\030U" +
-      "nitMultiplierKind_milli\020\t\022\033\n\027UnitMultipl" +
-      "ierKind_nano\020\n\022\033\n\027UnitMultiplierKind_pic" +
-      "o\020\013\022\033\n\027UnitMultiplierKind_Tera\020\014*\241\004\n\rPha" +
-      "seCodeKind\022\026\n\022PhaseCodeKind_none\020\000\022\027\n\023Ph" +
-      "aseCodeKind_other\020\001\022\023\n\017PhaseCodeKind_N\020\020" +
-      "\022\023\n\017PhaseCodeKind_C\020 \022\024\n\020PhaseCodeKind_C" +
-      "N\020!\022\024\n\020PhaseCodeKind_AC\020(\022\025\n\021PhaseCodeKi" +
-      "nd_ACN\020)\022\023\n\017PhaseCodeKind_B\020@\022\024\n\020PhaseCo" +
-      "deKind_BN\020A\022\024\n\020PhaseCodeKind_BC\020B\022\025\n\021Pha" +
-      "seCodeKind_BCN\020a\022\024\n\017PhaseCodeKind_A\020\200\001\022\025" +
-      "\n\020PhaseCodeKind_AN\020\201\001\022\025\n\020PhaseCodeKind_A" +
-      "B\020\204\001\022\026\n\021PhaseCodeKind_ABN\020\301\001\022\026\n\021PhaseCod" +
-      "eKind_ABC\020\340\001\022\027\n\022PhaseCodeKind_ABCN\020\341\001\022\025\n" +
-      "\020PhaseCodeKind_s2\020\200\002\022\026\n\021PhaseCodeKind_s2" +
-      "N\020\201\002\022\025\n\020PhaseCodeKind_s1\020\200\004\022\026\n\021PhaseCode" +
-      "Kind_s1N\020\201\004\022\026\n\021PhaseCodeKind_s12\020\200\006\022\027\n\022P" +
-      "haseCodeKind_s12N\020\201\006*\225\001\n\014ValidityKind\022\032\n" +
-      "\026ValidityKind_UNDEFINED\020\000\022\025\n\021ValidityKin" +
-      "d_good\020\001\022\030\n\024ValidityKind_invalid\020\002\022\031\n\025Va" +
-      "lidityKind_reserved\020\003\022\035\n\031ValidityKind_qu" +
-      "estionable\020\004*Z\n\nSourceKind\022\030\n\024SourceKind" +
-      "_UNDEFINED\020\000\022\026\n\022SourceKind_process\020\001\022\032\n\026" +
-      "SourceKind_substituted\020\002*\352\001\n\020TimeAccurac" +
-      "yKind\022\036\n\032TimeAccuracyKind_UNDEFINED\020\000\022\027\n" +
-      "\023TimeAccuracyKind_T0\020\007\022\027\n\023TimeAccuracyKi" +
-      "nd_T1\020\n\022\027\n\023TimeAccuracyKind_T2\020\016\022\027\n\023Time" +
-      "AccuracyKind_T3\020\020\022\027\n\023TimeAccuracyKind_T4" +
-      "\020\022\022\027\n\023TimeAccuracyKind_T5\020\024\022 \n\034TimeAccur" +
-      "acyKind_unspecified\020\037*\350\r\n\025ScheduleParame" +
-      "terKind\022#\n\037ScheduleParameterKind_UNDEFIN" +
-      "ED\020\000\022\036\n\032ScheduleParameterKind_none\020\001\022\037\n\033" +
-      "ScheduleParameterKind_other\020\002\022#\n\037Schedul" +
-      "eParameterKind_A_net_mag\020\003\022$\n SchedulePa" +
-      "rameterKind_A_neut_mag\020\004\022$\n SchedulePara" +
-      "meterKind_A_phsA_mag\020\005\022$\n ScheduleParame" +
-      "terKind_A_phsB_mag\020\006\022$\n ScheduleParamete" +
-      "rKind_A_phsC_mag\020\007\022 \n\034ScheduleParameterK" +
-      "ind_Hz_mag\020\010\022$\n ScheduleParameterKind_PF" +
-      "_net_mag\020\t\022%\n!ScheduleParameterKind_PF_n" +
-      "eut_mag\020\n\022%\n!ScheduleParameterKind_PF_ph" +
-      "sA_mag\020\013\022%\n!ScheduleParameterKind_PF_phs" +
-      "B_mag\020\014\022%\n!ScheduleParameterKind_PF_phsC" +
-      "_mag\020\r\022%\n!ScheduleParameterKind_PhV_net_" +
-      "ang\020\016\022%\n!ScheduleParameterKind_PhV_net_m" +
-      "ag\020\017\022&\n\"ScheduleParameterKind_PhV_neut_a" +
-      "ng\020\020\022&\n\"ScheduleParameterKind_PhV_neut_m" +
-      "ag\020\021\022&\n\"ScheduleParameterKind_PhV_phsA_a" +
-      "ng\020\022\022&\n\"ScheduleParameterKind_PhV_phsA_m" +
-      "ag\020\023\022&\n\"ScheduleParameterKind_PhV_phsB_a" +
-      "ng\020\024\022&\n\"ScheduleParameterKind_PhV_phsB_m" +
-      "ag\020\025\022&\n\"ScheduleParameterKind_PhV_phsC_a" +
-      "ng\020\026\022&\n\"ScheduleParameterKind_PhV_phsC_m" +
-      "ag\020\027\022\'\n#ScheduleParameterKind_PPV_phsAB_" +
-      "ang\020\030\022\'\n#ScheduleParameterKind_PPV_phsAB" +
-      "_mag\020\031\022\'\n#ScheduleParameterKind_PPV_phsB" +
-      "C_ang\020\032\022\'\n#ScheduleParameterKind_PPV_phs" +
-      "BC_mag\020\033\022\'\n#ScheduleParameterKind_PPV_ph" +
-      "sCA_ang\020\034\022\'\n#ScheduleParameterKind_PPV_p" +
-      "hsCA_mag\020\035\022$\n ScheduleParameterKind_VA_n" +
-      "et_mag\020\036\022%\n!ScheduleParameterKind_VA_neu" +
-      "t_mag\020\037\022%\n!ScheduleParameterKind_VA_phsA" +
-      "_mag\020 \022%\n!ScheduleParameterKind_VA_phsB_" +
-      "mag\020!\022%\n!ScheduleParameterKind_VA_phsC_m" +
-      "ag\020\"\022%\n!ScheduleParameterKind_VAr_net_ma" +
-      "g\020#\022&\n\"ScheduleParameterKind_VAr_neut_ma" +
-      "g\020$\022&\n\"ScheduleParameterKind_VAr_phsA_ma" +
-      "g\020%\022&\n\"ScheduleParameterKind_VAr_phsB_ma" +
-      "g\020&\022&\n\"ScheduleParameterKind_VAr_phsC_ma" +
-      "g\020\'\022#\n\037ScheduleParameterKind_W_net_mag\020(" +
-      "\022$\n ScheduleParameterKind_W_neut_mag\020)\022$" +
-      "\n ScheduleParameterKind_W_phsA_mag\020*\022$\n " +
-      "ScheduleParameterKind_W_phsB_mag\020+\022$\n Sc" +
-      "heduleParameterKind_W_phsC_mag\020,*\177\n\016Calc" +
-      "MethodKind\022\034\n\030CalcMethodKind_UNDEFINED\020\000" +
-      "\022\032\n\026CalcMethodKind_P_CLASS\020\013\022\032\n\026CalcMeth" +
-      "odKind_M_CLASS\020\014\022\027\n\023CalcMethodKind_DIFF\020" +
-      "\r*\266\002\n\023GridConnectModeKind\022!\n\035GridConnect" +
-      "ModeKind_UNDEFINED\020\000\022\033\n\027GridConnectModeK" +
-      "ind_CSI\020\001\022\036\n\032GridConnectModeKind_VC_VSI\020" +
-      "\002\022\036\n\032GridConnectModeKind_CC_VSI\020\003\022\034\n\030Gri" +
-      "dConnectModeKind_none\020b\022\035\n\031GridConnectMo" +
-      "deKind_other\020c\022\037\n\032GridConnectModeKind_VS" +
-      "I_PQ\020\320\017\022\037\n\032GridConnectModeKind_VSI_VF\020\321\017" +
-      "\022 \n\033GridConnectModeKind_VSI_ISO\020\322\017*N\n\nPF" +
-      "SignKind\022\030\n\024PFSignKind_UNDEFINED\020\000\022\022\n\016PF" +
-      "SignKind_IEC\020\001\022\022\n\016PFSignKind_EEI\020\002*\310\001\n\021B" +
-      "ehaviourModeKind\022\037\n\033BehaviourModeKind_UN" +
-      "DEFINED\020\000\022\030\n\024BehaviourModeKind_on\020\001\022\035\n\031B" +
-      "ehaviourModeKind_blocked\020\002\022\032\n\026BehaviourM" +
-      "odeKind_test\020\003\022\"\n\036BehaviourModeKind_test" +
-      "_blocked\020\004\022\031\n\025BehaviourModeKind_off\020\005*\340\003" +
-      "\n\025DERGeneratorStateKind\022#\n\037DERGeneratorS" +
-      "tateKind_UNDEFINED\020\000\022\'\n#DERGeneratorStat" +
-      "eKind_Not_operating\020\001\022#\n\037DERGeneratorSta" +
-      "teKind_Operating\020\002\022%\n!DERGeneratorStateK" +
-      "ind_Starting_up\020\003\022\'\n#DERGeneratorStateKi" +
-      "nd_Shutting_down\020\004\022-\n)DERGeneratorStateK" +
-      "ind_At_disconnect_level\020\005\022*\n&DERGenerato" +
-      "rStateKind_Ramping_in_power\020\006\0223\n/DERGene" +
-      "ratorStateKind_Ramping_in_reactive_power" +
-      "\020\007\022!\n\035DERGeneratorStateKind_Standby\020\010\0220\n" +
-      ",DERGeneratorStateKind_Not_applicable_Un" +
-      "known\020b\022\037\n\033DERGeneratorStateKind_Other\020c" +
-      "*\242\001\n\017DynamicTestKind\022\035\n\031DynamicTestKind_" +
-      "UNDEFINED\020\000\022\030\n\024DynamicTestKind_none\020\001\022\033\n" +
-      "\027DynamicTestKind_testing\020\002\022\035\n\031DynamicTes" +
-      "tKind_operating\020\003\022\032\n\026DynamicTestKind_fai" +
-      "led\020\004*|\n\nHealthKind\022\030\n\024HealthKind_UNDEFI" +
-      "NED\020\000\022\023\n\017HealthKind_none\020\001\022\021\n\rHealthKind" +
-      "_OK\020\002\022\026\n\022HealthKind_Warning\020\003\022\024\n\020HealthK" +
-      "ind_Alarm\020\004*\323\001\n\027SwitchingCapabilityKind\022" +
-      "%\n!SwitchingCapabilityKind_UNDEFINED\020\000\022 " +
-      "\n\034SwitchingCapabilityKind_none\020\001\022 \n\034Swit" +
-      "chingCapabilityKind_open\020\002\022!\n\035SwitchingC" +
-      "apabilityKind_close\020\003\022*\n&SwitchingCapabi" +
-      "lityKind_open_and_close\020\004*~\n\tDbPosKind\022\027" +
-      "\n\023DbPosKind_UNDEFINED\020\000\022\027\n\023DbPosKind_tra" +
-      "nsient\020\001\022\024\n\020DbPosKind_closed\020\002\022\022\n\016DbPosK" +
-      "ind_open\020\003\022\025\n\021DbPosKind_invalid\020\004*\216\001\n\021Re" +
-      "closeActionKind\022\037\n\033RecloseActionKind_UND" +
-      "EFINED\020\000\022\032\n\026RecloseActionKind_idle\020\001\022\035\n\031" +
-      "RecloseActionKind_cycling\020\002\022\035\n\031RecloseAc" +
-      "tionKind_lockout\020\003*R\n\014NorOpCatKind\022\032\n\026No" +
-      "rOpCatKind_UNDEFINED\020\000\022\022\n\016NorOpCatKind_A" +
-      "\020\001\022\022\n\016NorOpCatKind_B\020\002*i\n\014AbnOpCatKind\022\032" +
-      "\n\026AbnOpCatKind_UNDEFINED\020\000\022\022\n\016AbnOpCatKi" +
-      "nd_I\020\001\022\023\n\017AbnOpCatKind_II\020\002\022\024\n\020AbnOpCatK" +
-      "ind_III\020\003*\317\004\n\010AlrmKind\022\031\n\025AlrmKind_groun" +
-      "d_fault\020\000\022\034\n\030AlrmKind_dc_over_voltage\020\001\022" +
-      "\037\n\033AlrmKind_ac_disconnect_open\020\002\022\037\n\033Alrm" +
-      "Kind_dc_disconnect_open\020\003\022\034\n\030AlrmKind_gr" +
-      "id_disconnect\020\004\022\031\n\025AlrmKind_cabinet_open" +
-      "\020\005\022\034\n\030AlrmKind_manual_shutdown\020\006\022\035\n\031Alrm" +
-      "Kind_over_temperature\020\007\022\"\n\036AlrmKind_freq" +
-      "uency_above_limit\020\010\022\"\n\036AlrmKind_frequenc" +
-      "y_under_limit\020\t\022#\n\037AlrmKind_ac_voltage_a" +
-      "bove_limit\020\n\022#\n\037AlrmKind_ac_voltage_unde" +
-      "r_limit\020\013\022\'\n#AlrmKind_blown_string_fuse_" +
-      "on_input\020\014\022\036\n\032AlrmKind_under_temperature" +
-      "\020\r\0222\n.AlrmKind_generic_memory_or_communi" +
-      "cation_error\020\016\022\"\n\036AlrmKind_hardware_test" +
-      "_failure\020\017\022\037\n\033AlrmKind_manufacturer_alar" +
-      "m\020\020*\240\001\n\017ControlModeKind\022\035\n\031ControlModeKi" +
-      "nd_UNDEFINED\020\000\022\030\n\024ControlModeKind_auto\020\001" +
-      "\022\032\n\026ControlModeKind_manual\020\002\022\034\n\030ControlM" +
-      "odeKind_override\020\003\022\032\n\026ControlModeKind_re" +
-      "mote\020\004*\276\003\n\021DirectionModeKind\022\037\n\033Directio" +
-      "nModeKind_UNDEFINED\020\000\022$\n DirectionModeKi" +
-      "nd_locked_forward\020\001\022$\n DirectionModeKind" +
-      "_locked_reverse\020\002\022\"\n\036DirectionModeKind_r" +
-      "everse_idle\020\003\022#\n\037DirectionModeKind_bidir" +
-      "ectional\020\004\022\"\n\036DirectionModeKind_neutral_" +
-      "idle\020\005\022\"\n\036DirectionModeKind_cogeneration" +
-      "\020\006\022,\n(DirectionModeKind_reactive_bidirec" +
-      "tional\020\007\022(\n$DirectionModeKind_bias_bidir" +
-      "ectional\020\010\022\'\n#DirectionModeKind_bias_cog" +
-      "eneration\020\t\022*\n&DirectionModeKind_reverse" +
-      "_cogeneration\020\n*j\n\027GridConnectionStateKi" +
-      "nd\022(\n$GridConnectionStateKind_disconnect" +
-      "ed\020\000\022%\n!GridConnectionStateKind_connecte" +
-      "d\020\001*\375\004\n\022OperatingStateKind\022 \n\034OperatingS" +
-      "tateKind_UNDEFINED\020\000\022\032\n\026OperatingStateKi" +
-      "nd_off\020\001\022/\n+OperatingStateKind_disconnec" +
-      "ted_and_standby\020\002\0221\n-OperatingStateKind_" +
-      "disconnected_and_available\020\003\0222\n.Operatin" +
-      "gStateKind_disconnected_and_authorized\020\004" +
-      "\0221\n-OperatingStateKind_starting_and_sync" +
-      "hronizing\020\005\022)\n%OperatingStateKind_connec" +
-      "ted_and_idle\020\006\022/\n+OperatingStateKind_con" +
-      "nected_and_generating\020\007\022.\n*OperatingStat" +
-      "eKind_connected_and_consuming\020\010\022\037\n\033Opera" +
-      "tingStateKind_stopping\020\t\022/\n+OperatingSta" +
-      "teKind_disconnected_and_blocked\020\n\0226\n2Ope" +
-      "ratingStateKind_disconnected_and_in_main" +
-      "tenance\020\013\022)\n%OperatingStateKind_ceased_t" +
-      "o_energize\020\014\022\035\n\031OperatingStateKind_faile" +
-      "d\020\r*\211\002\n\030ReactivePowerControlKind\022&\n\"Reac" +
-      "tivePowerControlKind_UNDEFINED\020\000\022%\n!Reac" +
-      "tivePowerControlKind_advanced\020\001\022\"\n\036React" +
-      "ivePowerControlKind_droop\020\002\022$\n ReactiveP" +
-      "owerControlKind_voltage\020\003\022*\n&ReactivePow" +
-      "erControlKind_reactivePower\020\004\022(\n$Reactiv" +
-      "ePowerControlKind_powerFactor\020\005*\307\001\n\024Real" +
-      "PowerControlKind\022\"\n\036RealPowerControlKind" +
-      "_UNDEFINED\020\000\022!\n\035RealPowerControlKind_adv" +
-      "anced\020\001\022\036\n\032RealPowerControlKind_droop\020\002\022" +
-      "$\n RealPowerControlKind_isochronous\020\003\022\"\n" +
-      "\036RealPowerControlKind_realPower\020\004*`\n\tSta" +
-      "teKind\022\027\n\023StateKind_UNDEFINED\020\000\022\021\n\rState" +
-      "Kind_off\020\001\022\020\n\014StateKind_on\020\002\022\025\n\021StateKin" +
-      "d_standby\020\003*\306\002\n\021VoltLimitModeKind\022\037\n\033Vol" +
-      "tLimitModeKind_UNDEFINED\020\000\022\031\n\025VoltLimitM" +
-      "odeKind_off\020\001\022%\n!VoltLimitModeKind_high_" +
-      "limit_only\020\002\022$\n VoltLimitModeKind_low_li" +
-      "mit_only\020\003\022%\n!VoltLimitModeKind_high_low" +
-      "_limits\020\004\022*\n&VoltLimitModeKind_ivvc_high" +
-      "_limit_only\020\005\022)\n%VoltLimitModeKind_ivvc_" +
-      "low_limit_only\020\006\022*\n&VoltLimitModeKind_iv" +
-      "vc_high_low_limits\020\007B\204\001\n\024openfmb.commonm" +
-      "oduleP\001ZSgitlab.com/openfmb/psm/ops/prot" +
-      "obuf/go-openfmb-ops-protobuf/v2/openfmb/" +
-      "commonmodule\252\002\024openfmb.commonmoduleb\006pro" +
-      "to3"
+      "onmodule.CMV\022\036\n\003res\030\006 \001(\0132\021.commonmodule" +
+      ".CMV\"\233\003\n\013ReadingMMXU\0224\n\013logicalNode\030\001 \001(" +
+      "\0132\031.commonmodule.LogicalNodeB\004\200\265\030\001\022\034\n\001A\030" +
+      "\002 \001(\0132\021.commonmodule.WYE\0220\n\006ClcMth\030\003 \001(\013" +
+      "2 .commonmodule.ENG_CalcMethodKind\022\034\n\002Hz" +
+      "\030\004 \001(\0132\020.commonmodule.MV\022\035\n\002PF\030\005 \001(\0132\021.c" +
+      "ommonmodule.WYE\022,\n\006PFSign\030\006 \001(\0132\034.common" +
+      "module.ENG_PFSignKind\022\036\n\003PhV\030\007 \001(\0132\021.com" +
+      "monmodule.WYE\022\036\n\003PPV\030\010 \001(\0132\021.commonmodul" +
+      "e.DEL\022\035\n\002VA\030\t \001(\0132\021.commonmodule.WYE\022\036\n\003" +
+      "VAr\030\n \001(\0132\021.commonmodule.WYE\022\034\n\001W\030\013 \001(\0132" +
+      "\021.commonmodule.WYE\"\374\003\n\035SourceCapabilityC" +
+      "onfiguration\0224\n\013logicalNode\030\001 \001(\0132\031.comm",
+      "onmodule.LogicalNodeB\004\200\265\030\001\022\037\n\004AMax\030\002 \001(\013" +
+      "2\021.commonmodule.ASG\022 \n\005VAMax\030\003 \001(\0132\021.com" +
+      "monmodule.ASG\022$\n\tVarMaxAbs\030\004 \001(\0132\021.commo" +
+      "nmodule.ASG\022$\n\tVarMaxInj\030\005 \001(\0132\021.commonm" +
+      "odule.ASG\022\037\n\004VMax\030\006 \001(\0132\021.commonmodule.A" +
+      "SG\022\037\n\004VMin\030\007 \001(\0132\021.commonmodule.ASG\022\037\n\004V" +
+      "Nom\030\010 \001(\0132\021.commonmodule.ASG\022\037\n\004WMax\030\t \001" +
+      "(\0132\021.commonmodule.ASG\022\"\n\007WOvrExt\030\n \001(\0132\021" +
+      ".commonmodule.ASG\022$\n\tWOvrExtPF\030\013 \001(\0132\021.c" +
+      "ommonmodule.ASG\022\"\n\007WUndExt\030\014 \001(\0132\021.commo" +
+      "nmodule.ASG\022$\n\tWUndExtPF\030\r \001(\0132\021.commonm" +
+      "odule.ASG\"B\n\025Optional_NorOpCatKind\022)\n\005va" +
+      "lue\030\001 \001(\0162\032.commonmodule.NorOpCatKind\"B\n" +
+      "\025Optional_AbnOpCatKind\022)\n\005value\030\001 \001(\0162\032." +
+      "commonmodule.AbnOpCatKind\"\345\006\n\027SourceCapa" +
+      "bilityRatings\0224\n\013logicalNode\030\001 \001(\0132\031.com" +
+      "monmodule.LogicalNodeB\004\200\265\030\001\0229\n\013AbnOpCatR" +
+      "tg\030\002 \001(\0162\032.commonmodule.AbnOpCatKindB\010\210\265" +
+      "\030\001\220\265\030\001\022\"\n\007AMaxRtg\030\003 \001(\0132\021.commonmodule.A" +
+      "SG\022/\n\nFreqNomRtg\030\004 \001(\0132\021.commonmodule.AS" +
+      "GB\010\210\265\030\001\220\265\030\001\0229\n\013NorOpCatRtg\030\005 \001(\0162\032.commo" +
+      "nmodule.NorOpCatKindB\010\210\265\030\001\220\265\030\001\0224\n\017ReactS" +
+      "usceptRtg\030\006 \001(\0132\021.commonmodule.ASGB\010\210\265\030\001" +
+      "\220\265\030\001\022-\n\010VAMaxRtg\030\007 \001(\0132\021.commonmodule.AS" +
+      "GB\010\210\265\030\001\220\265\030\001\0221\n\014VarMaxAbsRtg\030\010 \001(\0132\021.comm" +
+      "onmodule.ASGB\010\210\265\030\001\220\265\030\001\0221\n\014VarMaxInjRtg\030\t" +
+      " \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\022,\n\007VMa" +
+      "xRtg\030\n \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\022" +
+      ",\n\007VMinRtg\030\013 \001(\0132\021.commonmodule.ASGB\010\210\265\030" +
+      "\001\220\265\030\001\022,\n\007VNomRtg\030\014 \001(\0132\021.commonmodule.AS" +
+      "GB\010\210\265\030\001\220\265\030\001\022,\n\007WMaxRtg\030\r \001(\0132\021.commonmod" +
+      "ule.ASGB\010\210\265\030\001\220\265\030\001\022/\n\nWOvrExtRtg\030\016 \001(\0132\021." +
+      "commonmodule.ASGB\010\210\265\030\001\220\265\030\001\0221\n\014WOvrExtRtg" +
+      "PF\030\017 \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\022/\n" +
+      "\nWUndExtRtg\030\020 \001(\0132\021.commonmodule.ASGB\010\210\265" +
+      "\030\001\220\265\030\001\0221\n\014WUndExtRtgPF\030\021 \001(\0132\021.commonmod" +
+      "ule.ASGB\010\210\265\030\001\220\265\030\001\"\222\003\n\022StatusAndEventXCBR" +
+      "\022V\n\034logicalNodeForEventAndStatus\030\001 \001(\0132*" +
+      ".commonmodule.LogicalNodeForEventAndStat" +
+      "usB\004\200\265\030\001\0226\n\013DynamicTest\030\002 \001(\0132!.commonmo" +
+      "dule.ENS_DynamicTestKind\022#\n\003Pos\030\003 \001(\0132\026." +
+      "commonmodule.PhaseDPS\022+\n\020ProtectionPicku" +
+      "p\030\004 \001(\0132\021.commonmodule.ACD\022/\n\016Protection" +
+      "Mode\030\005 \001(\0132\027.commonmodule.StatusINS\022.\n\016R" +
+      "ecloseEnabled\030\006 \001(\0132\026.commonmodule.Phase" +
+      "SPS\0229\n\017ReclosingAction\030\007 \001(\0132 .commonmod" +
+      "ule.PhaseRecloseAction\"j\n\tStatusINC\022 \n\001q" +
+      "\030\001 \001(\0132\025.commonmodule.Quality\022\027\n\005stVal\030\002" +
+      " \001(\005B\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodule" +
+      ".Timestamp\"j\n\tStatusISC\022 \n\001q\030\001 \001(\0132\025.com" +
+      "monmodule.Quality\022\027\n\005stVal\030\002 \001(\005B\010\210\265\030\001\220\265" +
+      "\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodule.Timestamp\"I" +
+      "\n\021StatusMessageInfo\0224\n\013messageInfo\030\001 \001(\013" +
+      "2\031.commonmodule.MessageInfoB\004\200\265\030\001\"y\n\013Sta" +
+      "tusValue\022>\n\020identifiedObject\030\001 \001(\0132\036.com" +
+      "monmodule.IdentifiedObjectB\004\200\265\030\001\022*\n\006modB" +
+      "lk\030\002 \001(\0132\032.google.protobuf.BoolValue\"d\n\003" +
+      "VSS\022 \n\001q\030\001 \001(\0132\025.commonmodule.Quality\022\027\n" +
+      "\005stVal\030\002 \001(\tB\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.comm" +
+      "onmodule.Timestamp\"\261\001\n\030StringEventAndSta" +
+      "tusGGIO\0224\n\013logicalNode\030\001 \001(\0132\031.commonmod" +
+      "ule.LogicalNodeB\004\200\265\030\001\0223\n\005Phase\030\002 \001(\0132$.c" +
+      "ommonmodule.Optional_PhaseCodeKind\022*\n\005St" +
+      "rIn\030\003 \001(\0132\021.commonmodule.VSSB\010\210\265\030\001\220\265\030\001\"{" +
+      "\n\013SwitchPoint\022/\n\003Pos\030\001 \001(\0132\030.commonmodul" +
+      "e.ControlDPCB\010\210\265\030\001\220\265\030\001\022;\n\tstartTime\030\002 \001(" +
+      "\0132\036.commonmodule.ControlTimestampB\010\210\265\030\001\220" +
+      "\265\030\001\"@\n\tSwitchCSG\0223\n\006crvPts\030\001 \003(\0132\031.commo" +
+      "nmodule.SwitchPointB\010\210\265\030\001\220\265\030\001\"Y\n\tTmHzPoi" +
+      "nt\022\027\n\005hzVal\030\001 \001(\002B\010\210\265\030\001\220\265\030\001\0223\n\005tmVal\030\002 \001" +
+      "(\0132\032.commonmodule.ClearingTimeB\010\210\265\030\001\220\265\030\001" +
+      "\"x\n\007TmHzCSG\0225\n\noverCrvPts\030\001 \003(\0132\027.common" +
+      "module.TmHzPointB\010\210\265\030\001\220\265\030\001\0226\n\013underCrvPt" +
+      "s\030\002 \003(\0132\027.commonmodule.TmHzPointB\010\210\265\030\001\220\265" +
+      "\030\001\"]\n\013TmVoltPoint\0223\n\005tmVal\030\001 \001(\0132\032.commo" +
+      "nmodule.ClearingTimeB\010\210\265\030\001\220\265\030\001\022\031\n\007voltVa" +
+      "l\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"~\n\tTmVoltCSG\0227\n\noverCr" +
+      "vPts\030\001 \003(\0132\031.commonmodule.TmVoltPointB\010\210" +
+      "\265\030\001\220\265\030\001\0228\n\013underCrvPts\030\002 \003(\0132\031.commonmod" +
+      "ule.TmVoltPointB\010\210\265\030\001\220\265\030\001\"_\n\006VarSPC\022\030\n\006m" +
+      "odEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\022;\n\014varParameter\030\002 " +
+      "\001(\0132\033.commonmodule.OperationDVARB\010\210\265\030\001\220\265" +
+      "\030\001\"C\n\014VoltVarPoint\022\030\n\006varVal\030\001 \001(\002B\010\210\265\030\001" +
+      "\220\265\030\001\022\031\n\007voltVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"\200\001\n\nVolt" +
+      "VarCSG\0224\n\006crvPts\030\001 \003(\0132\032.commonmodule.Vo" +
+      "ltVarPointB\010\210\265\030\001\220\265\030\001\022<\n\rvVarParameter\030\002 " +
+      "\001(\0132\033.commonmodule.OperationDVVRB\010\210\265\030\001\220\265" +
+      "\030\001\"?\n\nVoltWPoint\022\031\n\007voltVal\030\001 \001(\002B\010\210\265\030\001\220" +
+      "\265\030\001\022\026\n\004wVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"}\n\010VoltWCSG\022" +
+      "2\n\006crvPts\030\001 \003(\0132\030.commonmodule.VoltWPoin" +
+      "tB\010\210\265\030\001\220\265\030\001\022=\n\016voltWParameter\030\002 \001(\0132\033.co" +
+      "mmonmodule.OperationDVWCB\010\210\265\030\001\220\265\030\001\"\037\n\003VS" +
+      "C\022\030\n\006ctlVal\030\001 \001(\tB\010\210\265\030\001\220\265\030\001\"[\n\004WSPC\022\030\n\006m" +
+      "odEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\0229\n\nwParameter\030\002 \001(" +
+      "\0132\033.commonmodule.OperationDWGCB\010\210\265\030\001\220\265\030\001" +
+      "\"=\n\tWVarPoint\022\030\n\006varVal\030\001 \001(\002B\010\210\265\030\001\220\265\030\001\022" +
+      "\026\n\004wVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"z\n\007WVarCSG\0221\n\006cr" +
+      "vPts\030\001 \003(\0132\027.commonmodule.WVarPointB\010\210\265\030" +
+      "\001\220\265\030\001\022<\n\rwVarParameter\030\002 \001(\0132\033.commonmod" +
+      "ule.OperationDWVRB\010\210\265\030\001\220\265\030\001\":\n\021Optional_" +
+      "AlrmKind\022%\n\005value\030\001 \001(\0162\026.commonmodule.A" +
+      "lrmKind\"H\n\030Optional_ControlModeKind\022,\n\005v" +
+      "alue\030\001 \001(\0162\035.commonmodule.ControlModeKin" +
+      "d\"L\n\032Optional_DirectionModeKind\022.\n\005value" +
+      "\030\001 \001(\0162\037.commonmodule.DirectionModeKind\"" +
+      "X\n Optional_GridConnectionStateKind\0224\n\005v" +
+      "alue\030\001 \001(\0162%.commonmodule.GridConnection" +
+      "StateKind\"N\n\033Optional_OperatingStateKind" +
+      "\022/\n\005value\030\001 \001(\0162 .commonmodule.Operating" +
+      "StateKind\"Z\n!Optional_ReactivePowerContr" +
+      "olKind\0225\n\005value\030\001 \001(\0162&.commonmodule.Rea" +
+      "ctivePowerControlKind\"R\n\035Optional_RealPo" +
+      "werControlKind\0221\n\005value\030\001 \001(\0162\".commonmo" +
+      "dule.RealPowerControlKind\"<\n\022Optional_St" +
+      "ateKind\022&\n\005value\030\001 \001(\0162\027.commonmodule.St" +
+      "ateKind\"L\n\032Optional_VoltLimitModeKind\022.\n" +
+      "\005value\030\001 \001(\0162\037.commonmodule.VoltLimitMod" +
+      "eKind*\264\001\n\022FaultDirectionKind\022 \n\034FaultDir" +
+      "ectionKind_UNDEFINED\020\000\022\036\n\032FaultDirection" +
+      "Kind_unknown\020\001\022\036\n\032FaultDirectionKind_for" +
+      "ward\020\002\022\037\n\033FaultDirectionKind_backward\020\003\022" +
+      "\033\n\027FaultDirectionKind_both\020\004*\260\001\n\027PhaseFa" +
+      "ultDirectionKind\022%\n!PhaseFaultDirectionK" +
+      "ind_UNDEFINED\020\000\022#\n\037PhaseFaultDirectionKi" +
+      "nd_unknown\020\001\022#\n\037PhaseFaultDirectionKind_" +
+      "forward\020\002\022$\n PhaseFaultDirectionKind_bac" +
+      "kward\020\003*\365\006\n\016UnitSymbolKind\022\027\n\023UnitSymbol" +
+      "Kind_none\020\000\022\030\n\024UnitSymbolKind_meter\020\002\022\027\n" +
+      "\023UnitSymbolKind_gram\020\003\022\026\n\022UnitSymbolKind" +
+      "_Amp\020\005\022\026\n\022UnitSymbolKind_deg\020\t\022\026\n\022UnitSy" +
+      "mbolKind_rad\020\n\022\027\n\023UnitSymbolKind_degC\020\027\022" +
+      "\030\n\024UnitSymbolKind_Farad\020\031\022\026\n\022UnitSymbolK" +
+      "ind_sec\020\033\022\030\n\024UnitSymbolKind_Henry\020\034\022\024\n\020U" +
+      "nitSymbolKind_V\020\035\022\026\n\022UnitSymbolKind_ohm\020" +
+      "\036\022\030\n\024UnitSymbolKind_Joule\020\037\022\031\n\025UnitSymbo" +
+      "lKind_Newton\020 \022\025\n\021UnitSymbolKind_Hz\020!\022\024\n" +
+      "\020UnitSymbolKind_W\020&\022\025\n\021UnitSymbolKind_Pa" +
+      "\020\'\022\025\n\021UnitSymbolKind_m2\020)\022\032\n\026UnitSymbolK" +
+      "ind_Siemens\0205\022\025\n\021UnitSymbolKind_VA\020=\022\026\n\022" +
+      "UnitSymbolKind_VAr\020?\022\031\n\025UnitSymbolKind_w" +
+      "PerVA\020A\022\026\n\022UnitSymbolKind_VAh\020G\022\025\n\021UnitS" +
+      "ymbolKind_Wh\020H\022\027\n\023UnitSymbolKind_VArh\020I\022" +
+      "\031\n\025UnitSymbolKind_hzPerS\020K\022\030\n\024UnitSymbol" +
+      "Kind_wPerS\020Q\022\030\n\024UnitSymbolKind_other\020d\022\025" +
+      "\n\021UnitSymbolKind_Ah\020j\022\027\n\022UnitSymbolKind_" +
+      "min\020\237\001\022\030\n\023UnitSymbolKind_hour\020\240\001\022\026\n\021Unit" +
+      "SymbolKind_m3\020\246\001\022\032\n\025UnitSymbolKind_wPerM" +
+      "2\020\263\001\022\030\n\023UnitSymbolKind_degF\020\227\002\022\027\n\022UnitSy" +
+      "mbolKind_mph\020\364\003*\226\003\n\022UnitMultiplierKind\022 " +
+      "\n\034UnitMultiplierKind_UNDEFINED\020\000\022\033\n\027Unit" +
+      "MultiplierKind_none\020\001\022\034\n\030UnitMultiplierK" +
+      "ind_other\020\002\022\034\n\030UnitMultiplierKind_centi\020" +
+      "\003\022\033\n\027UnitMultiplierKind_deci\020\004\022\033\n\027UnitMu" +
+      "ltiplierKind_Giga\020\005\022\033\n\027UnitMultiplierKin" +
+      "d_kilo\020\006\022\033\n\027UnitMultiplierKind_Mega\020\007\022\034\n" +
+      "\030UnitMultiplierKind_micro\020\010\022\034\n\030UnitMulti" +
+      "plierKind_milli\020\t\022\033\n\027UnitMultiplierKind_" +
+      "nano\020\n\022\033\n\027UnitMultiplierKind_pico\020\013\022\033\n\027U" +
+      "nitMultiplierKind_Tera\020\014*\241\004\n\rPhaseCodeKi" +
+      "nd\022\026\n\022PhaseCodeKind_none\020\000\022\027\n\023PhaseCodeK" +
+      "ind_other\020\001\022\023\n\017PhaseCodeKind_N\020\020\022\023\n\017Phas" +
+      "eCodeKind_C\020 \022\024\n\020PhaseCodeKind_CN\020!\022\024\n\020P" +
+      "haseCodeKind_AC\020(\022\025\n\021PhaseCodeKind_ACN\020)" +
+      "\022\023\n\017PhaseCodeKind_B\020@\022\024\n\020PhaseCodeKind_B" +
+      "N\020A\022\024\n\020PhaseCodeKind_BC\020B\022\025\n\021PhaseCodeKi" +
+      "nd_BCN\020a\022\024\n\017PhaseCodeKind_A\020\200\001\022\025\n\020PhaseC" +
+      "odeKind_AN\020\201\001\022\025\n\020PhaseCodeKind_AB\020\204\001\022\026\n\021" +
+      "PhaseCodeKind_ABN\020\301\001\022\026\n\021PhaseCodeKind_AB" +
+      "C\020\340\001\022\027\n\022PhaseCodeKind_ABCN\020\341\001\022\025\n\020PhaseCo" +
+      "deKind_s2\020\200\002\022\026\n\021PhaseCodeKind_s2N\020\201\002\022\025\n\020" +
+      "PhaseCodeKind_s1\020\200\004\022\026\n\021PhaseCodeKind_s1N" +
+      "\020\201\004\022\026\n\021PhaseCodeKind_s12\020\200\006\022\027\n\022PhaseCode" +
+      "Kind_s12N\020\201\006*\225\001\n\014ValidityKind\022\032\n\026Validit" +
+      "yKind_UNDEFINED\020\000\022\025\n\021ValidityKind_good\020\001" +
+      "\022\030\n\024ValidityKind_invalid\020\002\022\031\n\025ValidityKi" +
+      "nd_reserved\020\003\022\035\n\031ValidityKind_questionab" +
+      "le\020\004*Z\n\nSourceKind\022\030\n\024SourceKind_UNDEFIN" +
+      "ED\020\000\022\026\n\022SourceKind_process\020\001\022\032\n\026SourceKi" +
+      "nd_substituted\020\002*\352\001\n\020TimeAccuracyKind\022\036\n" +
+      "\032TimeAccuracyKind_UNDEFINED\020\000\022\027\n\023TimeAcc" +
+      "uracyKind_T0\020\007\022\027\n\023TimeAccuracyKind_T1\020\n\022" +
+      "\027\n\023TimeAccuracyKind_T2\020\016\022\027\n\023TimeAccuracy" +
+      "Kind_T3\020\020\022\027\n\023TimeAccuracyKind_T4\020\022\022\027\n\023Ti" +
+      "meAccuracyKind_T5\020\024\022 \n\034TimeAccuracyKind_" +
+      "unspecified\020\037*\350\r\n\025ScheduleParameterKind\022" +
+      "#\n\037ScheduleParameterKind_UNDEFINED\020\000\022\036\n\032" +
+      "ScheduleParameterKind_none\020\001\022\037\n\033Schedule" +
+      "ParameterKind_other\020\002\022#\n\037ScheduleParamet" +
+      "erKind_A_net_mag\020\003\022$\n ScheduleParameterK" +
+      "ind_A_neut_mag\020\004\022$\n ScheduleParameterKin" +
+      "d_A_phsA_mag\020\005\022$\n ScheduleParameterKind_" +
+      "A_phsB_mag\020\006\022$\n ScheduleParameterKind_A_" +
+      "phsC_mag\020\007\022 \n\034ScheduleParameterKind_Hz_m" +
+      "ag\020\010\022$\n ScheduleParameterKind_PF_net_mag" +
+      "\020\t\022%\n!ScheduleParameterKind_PF_neut_mag\020" +
+      "\n\022%\n!ScheduleParameterKind_PF_phsA_mag\020\013" +
+      "\022%\n!ScheduleParameterKind_PF_phsB_mag\020\014\022" +
+      "%\n!ScheduleParameterKind_PF_phsC_mag\020\r\022%" +
+      "\n!ScheduleParameterKind_PhV_net_ang\020\016\022%\n" +
+      "!ScheduleParameterKind_PhV_net_mag\020\017\022&\n\"" +
+      "ScheduleParameterKind_PhV_neut_ang\020\020\022&\n\"" +
+      "ScheduleParameterKind_PhV_neut_mag\020\021\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsA_ang\020\022\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsA_mag\020\023\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsB_ang\020\024\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsB_mag\020\025\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsC_ang\020\026\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsC_mag\020\027\022\'\n#" +
+      "ScheduleParameterKind_PPV_phsAB_ang\020\030\022\'\n" +
+      "#ScheduleParameterKind_PPV_phsAB_mag\020\031\022\'" +
+      "\n#ScheduleParameterKind_PPV_phsBC_ang\020\032\022" +
+      "\'\n#ScheduleParameterKind_PPV_phsBC_mag\020\033" +
+      "\022\'\n#ScheduleParameterKind_PPV_phsCA_ang\020" +
+      "\034\022\'\n#ScheduleParameterKind_PPV_phsCA_mag" +
+      "\020\035\022$\n ScheduleParameterKind_VA_net_mag\020\036" +
+      "\022%\n!ScheduleParameterKind_VA_neut_mag\020\037\022" +
+      "%\n!ScheduleParameterKind_VA_phsA_mag\020 \022%" +
+      "\n!ScheduleParameterKind_VA_phsB_mag\020!\022%\n" +
+      "!ScheduleParameterKind_VA_phsC_mag\020\"\022%\n!" +
+      "ScheduleParameterKind_VAr_net_mag\020#\022&\n\"S" +
+      "cheduleParameterKind_VAr_neut_mag\020$\022&\n\"S" +
+      "cheduleParameterKind_VAr_phsA_mag\020%\022&\n\"S" +
+      "cheduleParameterKind_VAr_phsB_mag\020&\022&\n\"S" +
+      "cheduleParameterKind_VAr_phsC_mag\020\'\022#\n\037S" +
+      "cheduleParameterKind_W_net_mag\020(\022$\n Sche" +
+      "duleParameterKind_W_neut_mag\020)\022$\n Schedu" +
+      "leParameterKind_W_phsA_mag\020*\022$\n Schedule" +
+      "ParameterKind_W_phsB_mag\020+\022$\n SchedulePa" +
+      "rameterKind_W_phsC_mag\020,*\177\n\016CalcMethodKi" +
+      "nd\022\034\n\030CalcMethodKind_UNDEFINED\020\000\022\032\n\026Calc" +
+      "MethodKind_P_CLASS\020\013\022\032\n\026CalcMethodKind_M" +
+      "_CLASS\020\014\022\027\n\023CalcMethodKind_DIFF\020\r*\266\002\n\023Gr" +
+      "idConnectModeKind\022!\n\035GridConnectModeKind" +
+      "_UNDEFINED\020\000\022\033\n\027GridConnectModeKind_CSI\020" +
+      "\001\022\036\n\032GridConnectModeKind_VC_VSI\020\002\022\036\n\032Gri" +
+      "dConnectModeKind_CC_VSI\020\003\022\034\n\030GridConnect" +
+      "ModeKind_none\020b\022\035\n\031GridConnectModeKind_o" +
+      "ther\020c\022\037\n\032GridConnectModeKind_VSI_PQ\020\320\017\022" +
+      "\037\n\032GridConnectModeKind_VSI_VF\020\321\017\022 \n\033Grid" +
+      "ConnectModeKind_VSI_ISO\020\322\017*N\n\nPFSignKind" +
+      "\022\030\n\024PFSignKind_UNDEFINED\020\000\022\022\n\016PFSignKind" +
+      "_IEC\020\001\022\022\n\016PFSignKind_EEI\020\002*\310\001\n\021Behaviour" +
+      "ModeKind\022\037\n\033BehaviourModeKind_UNDEFINED\020" +
+      "\000\022\030\n\024BehaviourModeKind_on\020\001\022\035\n\031Behaviour" +
+      "ModeKind_blocked\020\002\022\032\n\026BehaviourModeKind_" +
+      "test\020\003\022\"\n\036BehaviourModeKind_test_blocked" +
+      "\020\004\022\031\n\025BehaviourModeKind_off\020\005*\340\003\n\025DERGen" +
+      "eratorStateKind\022#\n\037DERGeneratorStateKind" +
+      "_UNDEFINED\020\000\022\'\n#DERGeneratorStateKind_No" +
+      "t_operating\020\001\022#\n\037DERGeneratorStateKind_O" +
+      "perating\020\002\022%\n!DERGeneratorStateKind_Star" +
+      "ting_up\020\003\022\'\n#DERGeneratorStateKind_Shutt" +
+      "ing_down\020\004\022-\n)DERGeneratorStateKind_At_d" +
+      "isconnect_level\020\005\022*\n&DERGeneratorStateKi" +
+      "nd_Ramping_in_power\020\006\0223\n/DERGeneratorSta" +
+      "teKind_Ramping_in_reactive_power\020\007\022!\n\035DE" +
+      "RGeneratorStateKind_Standby\020\010\0220\n,DERGene" +
+      "ratorStateKind_Not_applicable_Unknown\020b\022" +
+      "\037\n\033DERGeneratorStateKind_Other\020c*\242\001\n\017Dyn" +
+      "amicTestKind\022\035\n\031DynamicTestKind_UNDEFINE" +
+      "D\020\000\022\030\n\024DynamicTestKind_none\020\001\022\033\n\027Dynamic" +
+      "TestKind_testing\020\002\022\035\n\031DynamicTestKind_op" +
+      "erating\020\003\022\032\n\026DynamicTestKind_failed\020\004*|\n" +
+      "\nHealthKind\022\030\n\024HealthKind_UNDEFINED\020\000\022\023\n" +
+      "\017HealthKind_none\020\001\022\021\n\rHealthKind_OK\020\002\022\026\n" +
+      "\022HealthKind_Warning\020\003\022\024\n\020HealthKind_Alar" +
+      "m\020\004*\323\001\n\027SwitchingCapabilityKind\022%\n!Switc" +
+      "hingCapabilityKind_UNDEFINED\020\000\022 \n\034Switch" +
+      "ingCapabilityKind_none\020\001\022 \n\034SwitchingCap" +
+      "abilityKind_open\020\002\022!\n\035SwitchingCapabilit" +
+      "yKind_close\020\003\022*\n&SwitchingCapabilityKind" +
+      "_open_and_close\020\004*~\n\tDbPosKind\022\027\n\023DbPosK" +
+      "ind_UNDEFINED\020\000\022\027\n\023DbPosKind_transient\020\001" +
+      "\022\024\n\020DbPosKind_closed\020\002\022\022\n\016DbPosKind_open" +
+      "\020\003\022\025\n\021DbPosKind_invalid\020\004*\216\001\n\021RecloseAct" +
+      "ionKind\022\037\n\033RecloseActionKind_UNDEFINED\020\000" +
+      "\022\032\n\026RecloseActionKind_idle\020\001\022\035\n\031RecloseA" +
+      "ctionKind_cycling\020\002\022\035\n\031RecloseActionKind" +
+      "_lockout\020\003*R\n\014NorOpCatKind\022\032\n\026NorOpCatKi" +
+      "nd_UNDEFINED\020\000\022\022\n\016NorOpCatKind_A\020\001\022\022\n\016No" +
+      "rOpCatKind_B\020\002*i\n\014AbnOpCatKind\022\032\n\026AbnOpC" +
+      "atKind_UNDEFINED\020\000\022\022\n\016AbnOpCatKind_I\020\001\022\023" +
+      "\n\017AbnOpCatKind_II\020\002\022\024\n\020AbnOpCatKind_III\020" +
+      "\003*\317\004\n\010AlrmKind\022\031\n\025AlrmKind_ground_fault\020" +
+      "\000\022\034\n\030AlrmKind_dc_over_voltage\020\001\022\037\n\033AlrmK" +
+      "ind_ac_disconnect_open\020\002\022\037\n\033AlrmKind_dc_" +
+      "disconnect_open\020\003\022\034\n\030AlrmKind_grid_disco" +
+      "nnect\020\004\022\031\n\025AlrmKind_cabinet_open\020\005\022\034\n\030Al" +
+      "rmKind_manual_shutdown\020\006\022\035\n\031AlrmKind_ove" +
+      "r_temperature\020\007\022\"\n\036AlrmKind_frequency_ab" +
+      "ove_limit\020\010\022\"\n\036AlrmKind_frequency_under_" +
+      "limit\020\t\022#\n\037AlrmKind_ac_voltage_above_lim" +
+      "it\020\n\022#\n\037AlrmKind_ac_voltage_under_limit\020" +
+      "\013\022\'\n#AlrmKind_blown_string_fuse_on_input" +
+      "\020\014\022\036\n\032AlrmKind_under_temperature\020\r\0222\n.Al" +
+      "rmKind_generic_memory_or_communication_e" +
+      "rror\020\016\022\"\n\036AlrmKind_hardware_test_failure" +
+      "\020\017\022\037\n\033AlrmKind_manufacturer_alarm\020\020*\240\001\n\017" +
+      "ControlModeKind\022\035\n\031ControlModeKind_UNDEF" +
+      "INED\020\000\022\030\n\024ControlModeKind_auto\020\001\022\032\n\026Cont" +
+      "rolModeKind_manual\020\002\022\034\n\030ControlModeKind_" +
+      "override\020\003\022\032\n\026ControlModeKind_remote\020\004*\276" +
+      "\003\n\021DirectionModeKind\022\037\n\033DirectionModeKin" +
+      "d_UNDEFINED\020\000\022$\n DirectionModeKind_locke" +
+      "d_forward\020\001\022$\n DirectionModeKind_locked_" +
+      "reverse\020\002\022\"\n\036DirectionModeKind_reverse_i" +
+      "dle\020\003\022#\n\037DirectionModeKind_bidirectional" +
+      "\020\004\022\"\n\036DirectionModeKind_neutral_idle\020\005\022\"" +
+      "\n\036DirectionModeKind_cogeneration\020\006\022,\n(Di" +
+      "rectionModeKind_reactive_bidirectional\020\007" +
+      "\022(\n$DirectionModeKind_bias_bidirectional" +
+      "\020\010\022\'\n#DirectionModeKind_bias_cogeneratio" +
+      "n\020\t\022*\n&DirectionModeKind_reverse_cogener" +
+      "ation\020\n*j\n\027GridConnectionStateKind\022(\n$Gr" +
+      "idConnectionStateKind_disconnected\020\000\022%\n!" +
+      "GridConnectionStateKind_connected\020\001*\375\004\n\022" +
+      "OperatingStateKind\022 \n\034OperatingStateKind" +
+      "_UNDEFINED\020\000\022\032\n\026OperatingStateKind_off\020\001" +
+      "\022/\n+OperatingStateKind_disconnected_and_" +
+      "standby\020\002\0221\n-OperatingStateKind_disconne" +
+      "cted_and_available\020\003\0222\n.OperatingStateKi" +
+      "nd_disconnected_and_authorized\020\004\0221\n-Oper" +
+      "atingStateKind_starting_and_synchronizin" +
+      "g\020\005\022)\n%OperatingStateKind_connected_and_" +
+      "idle\020\006\022/\n+OperatingStateKind_connected_a" +
+      "nd_generating\020\007\022.\n*OperatingStateKind_co" +
+      "nnected_and_consuming\020\010\022\037\n\033OperatingStat" +
+      "eKind_stopping\020\t\022/\n+OperatingStateKind_d" +
+      "isconnected_and_blocked\020\n\0226\n2OperatingSt" +
+      "ateKind_disconnected_and_in_maintenance\020" +
+      "\013\022)\n%OperatingStateKind_ceased_to_energi" +
+      "ze\020\014\022\035\n\031OperatingStateKind_failed\020\r*\211\002\n\030" +
+      "ReactivePowerControlKind\022&\n\"ReactivePowe" +
+      "rControlKind_UNDEFINED\020\000\022%\n!ReactivePowe" +
+      "rControlKind_advanced\020\001\022\"\n\036ReactivePower" +
+      "ControlKind_droop\020\002\022$\n ReactivePowerCont" +
+      "rolKind_voltage\020\003\022*\n&ReactivePowerContro" +
+      "lKind_reactivePower\020\004\022(\n$ReactivePowerCo" +
+      "ntrolKind_powerFactor\020\005*\307\001\n\024RealPowerCon" +
+      "trolKind\022\"\n\036RealPowerControlKind_UNDEFIN" +
+      "ED\020\000\022!\n\035RealPowerControlKind_advanced\020\001\022" +
+      "\036\n\032RealPowerControlKind_droop\020\002\022$\n RealP" +
+      "owerControlKind_isochronous\020\003\022\"\n\036RealPow" +
+      "erControlKind_realPower\020\004*`\n\tStateKind\022\027" +
+      "\n\023StateKind_UNDEFINED\020\000\022\021\n\rStateKind_off" +
+      "\020\001\022\020\n\014StateKind_on\020\002\022\025\n\021StateKind_standb" +
+      "y\020\003*\306\002\n\021VoltLimitModeKind\022\037\n\033VoltLimitMo" +
+      "deKind_UNDEFINED\020\000\022\031\n\025VoltLimitModeKind_" +
+      "off\020\001\022%\n!VoltLimitModeKind_high_limit_on" +
+      "ly\020\002\022$\n VoltLimitModeKind_low_limit_only" +
+      "\020\003\022%\n!VoltLimitModeKind_high_low_limits\020" +
+      "\004\022*\n&VoltLimitModeKind_ivvc_high_limit_o" +
+      "nly\020\005\022)\n%VoltLimitModeKind_ivvc_low_limi" +
+      "t_only\020\006\022*\n&VoltLimitModeKind_ivvc_high_" +
+      "low_limits\020\007B\204\001\n\024openfmb.commonmoduleP\001Z" +
+      "Sgitlab.com/openfmb/psm/ops/protobuf/go-" +
+      "openfmb-ops-protobuf/v2/openfmb/commonmo" +
+      "dule\252\002\024openfmb.commonmoduleb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2287,7 +2287,7 @@ public final class Commonmodule {
     internal_static_commonmodule_WYE_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_WYE_descriptor,
-        new java.lang.String[] { "Net", "Neut", "PhsA", "PhsB", "PhsC", });
+        new java.lang.String[] { "Net", "Neut", "PhsA", "PhsB", "PhsC", "Res", });
     internal_static_commonmodule_ReadingMMXU_descriptor =
       getDescriptor().getMessageTypes().get(120);
     internal_static_commonmodule_ReadingMMXU_fieldAccessorTable = new

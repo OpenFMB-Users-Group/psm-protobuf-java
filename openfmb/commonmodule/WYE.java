@@ -247,6 +247,50 @@ private static final long serialVersionUID = 0L;
     return phsC_ == null ? openfmb.commonmodule.CMV.getDefaultInstance() : phsC_;
   }
 
+  public static final int RES_FIELD_NUMBER = 6;
+  private openfmb.commonmodule.CMV res_;
+  /**
+   * <pre>
+   * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+   * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+   * instCVal'+'phsC.instCVal').
+   * </pre>
+   *
+   * <code>.commonmodule.CMV res = 6;</code>
+   * @return Whether the res field is set.
+   */
+  @java.lang.Override
+  public boolean hasRes() {
+    return res_ != null;
+  }
+  /**
+   * <pre>
+   * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+   * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+   * instCVal'+'phsC.instCVal').
+   * </pre>
+   *
+   * <code>.commonmodule.CMV res = 6;</code>
+   * @return The res.
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.CMV getRes() {
+    return res_ == null ? openfmb.commonmodule.CMV.getDefaultInstance() : res_;
+  }
+  /**
+   * <pre>
+   * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+   * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+   * instCVal'+'phsC.instCVal').
+   * </pre>
+   *
+   * <code>.commonmodule.CMV res = 6;</code>
+   */
+  @java.lang.Override
+  public openfmb.commonmodule.CMVOrBuilder getResOrBuilder() {
+    return res_ == null ? openfmb.commonmodule.CMV.getDefaultInstance() : res_;
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -276,6 +320,9 @@ private static final long serialVersionUID = 0L;
     if (phsC_ != null) {
       output.writeMessage(5, getPhsC());
     }
+    if (res_ != null) {
+      output.writeMessage(6, getRes());
+    }
     getUnknownFields().writeTo(output);
   }
 
@@ -304,6 +351,10 @@ private static final long serialVersionUID = 0L;
     if (phsC_ != null) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(5, getPhsC());
+    }
+    if (res_ != null) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(6, getRes());
     }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
@@ -345,6 +396,11 @@ private static final long serialVersionUID = 0L;
       if (!getPhsC()
           .equals(other.getPhsC())) return false;
     }
+    if (hasRes() != other.hasRes()) return false;
+    if (hasRes()) {
+      if (!getRes()
+          .equals(other.getRes())) return false;
+    }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -375,6 +431,10 @@ private static final long serialVersionUID = 0L;
     if (hasPhsC()) {
       hash = (37 * hash) + PHSC_FIELD_NUMBER;
       hash = (53 * hash) + getPhsC().hashCode();
+    }
+    if (hasRes()) {
+      hash = (37 * hash) + RES_FIELD_NUMBER;
+      hash = (53 * hash) + getRes().hashCode();
     }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
@@ -534,6 +594,11 @@ private static final long serialVersionUID = 0L;
         phsCBuilder_.dispose();
         phsCBuilder_ = null;
       }
+      res_ = null;
+      if (resBuilder_ != null) {
+        resBuilder_.dispose();
+        resBuilder_ = null;
+      }
       return this;
     }
 
@@ -592,6 +657,11 @@ private static final long serialVersionUID = 0L;
             ? phsC_
             : phsCBuilder_.build();
       }
+      if (((from_bitField0_ & 0x00000020) != 0)) {
+        result.res_ = resBuilder_ == null
+            ? res_
+            : resBuilder_.build();
+      }
     }
 
     @java.lang.Override
@@ -620,6 +690,9 @@ private static final long serialVersionUID = 0L;
       }
       if (other.hasPhsC()) {
         mergePhsC(other.getPhsC());
+      }
+      if (other.hasRes()) {
+        mergeRes(other.getRes());
       }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
@@ -682,6 +755,13 @@ private static final long serialVersionUID = 0L;
               bitField0_ |= 0x00000010;
               break;
             } // case 42
+            case 50: {
+              input.readMessage(
+                  getResFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 50
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -1517,6 +1597,179 @@ private static final long serialVersionUID = 0L;
         phsC_ = null;
       }
       return phsCBuilder_;
+    }
+
+    private openfmb.commonmodule.CMV res_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.CMV, openfmb.commonmodule.CMV.Builder, openfmb.commonmodule.CMVOrBuilder> resBuilder_;
+    /**
+     * <pre>
+     * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+     * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+     * instCVal'+'phsC.instCVal').
+     * </pre>
+     *
+     * <code>.commonmodule.CMV res = 6;</code>
+     * @return Whether the res field is set.
+     */
+    public boolean hasRes() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+     * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+     * instCVal'+'phsC.instCVal').
+     * </pre>
+     *
+     * <code>.commonmodule.CMV res = 6;</code>
+     * @return The res.
+     */
+    public openfmb.commonmodule.CMV getRes() {
+      if (resBuilder_ == null) {
+        return res_ == null ? openfmb.commonmodule.CMV.getDefaultInstance() : res_;
+      } else {
+        return resBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+     * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+     * instCVal'+'phsC.instCVal').
+     * </pre>
+     *
+     * <code>.commonmodule.CMV res = 6;</code>
+     */
+    public Builder setRes(openfmb.commonmodule.CMV value) {
+      if (resBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        res_ = value;
+      } else {
+        resBuilder_.setMessage(value);
+      }
+      bitField0_ |= 0x00000020;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+     * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+     * instCVal'+'phsC.instCVal').
+     * </pre>
+     *
+     * <code>.commonmodule.CMV res = 6;</code>
+     */
+    public Builder setRes(
+        openfmb.commonmodule.CMV.Builder builderForValue) {
+      if (resBuilder_ == null) {
+        res_ = builderForValue.build();
+      } else {
+        resBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000020;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+     * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+     * instCVal'+'phsC.instCVal').
+     * </pre>
+     *
+     * <code>.commonmodule.CMV res = 6;</code>
+     */
+    public Builder mergeRes(openfmb.commonmodule.CMV value) {
+      if (resBuilder_ == null) {
+        if (((bitField0_ & 0x00000020) != 0) &&
+          res_ != null &&
+          res_ != openfmb.commonmodule.CMV.getDefaultInstance()) {
+          getResBuilder().mergeFrom(value);
+        } else {
+          res_ = value;
+        }
+      } else {
+        resBuilder_.mergeFrom(value);
+      }
+      bitField0_ |= 0x00000020;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+     * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+     * instCVal'+'phsC.instCVal').
+     * </pre>
+     *
+     * <code>.commonmodule.CMV res = 6;</code>
+     */
+    public Builder clearRes() {
+      bitField0_ = (bitField0_ & ~0x00000020);
+      res_ = null;
+      if (resBuilder_ != null) {
+        resBuilder_.dispose();
+        resBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+     * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+     * instCVal'+'phsC.instCVal').
+     * </pre>
+     *
+     * <code>.commonmodule.CMV res = 6;</code>
+     */
+    public openfmb.commonmodule.CMV.Builder getResBuilder() {
+      bitField0_ |= 0x00000020;
+      onChanged();
+      return getResFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+     * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+     * instCVal'+'phsC.instCVal').
+     * </pre>
+     *
+     * <code>.commonmodule.CMV res = 6;</code>
+     */
+    public openfmb.commonmodule.CMVOrBuilder getResOrBuilder() {
+      if (resBuilder_ != null) {
+        return resBuilder_.getMessageOrBuilder();
+      } else {
+        return res_ == null ?
+            openfmb.commonmodule.CMV.getDefaultInstance() : res_;
+      }
+    }
+    /**
+     * <pre>
+     * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+     * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+     * instCVal'+'phsC.instCVal').
+     * </pre>
+     *
+     * <code>.commonmodule.CMV res = 6;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        openfmb.commonmodule.CMV, openfmb.commonmodule.CMV.Builder, openfmb.commonmodule.CMVOrBuilder> 
+        getResFieldBuilder() {
+      if (resBuilder_ == null) {
+        resBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            openfmb.commonmodule.CMV, openfmb.commonmodule.CMV.Builder, openfmb.commonmodule.CMVOrBuilder>(
+                getRes(),
+                getParentForChildren(),
+                isClean());
+        res_ = null;
+      }
+      return resBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(
