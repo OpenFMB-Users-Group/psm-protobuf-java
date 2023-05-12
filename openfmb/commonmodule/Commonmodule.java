@@ -145,10 +145,25 @@ public final class Commonmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_BooleanEventAndStatusGGIO_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_MessageInfo_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_MessageInfo_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_CapabilityMessageInfo_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_CapabilityMessageInfo_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_CheckConditions_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_CheckConditions_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_ClearingTime_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_ClearingTime_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_Vector_descriptor;
   static final 
@@ -240,11 +255,6 @@ public final class Commonmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_ControlISC_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_commonmodule_MessageInfo_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_commonmodule_MessageInfo_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_ControlMessageInfo_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -259,6 +269,11 @@ public final class Commonmodule {
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_ControlValue_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_CumulativeTime_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_CumulativeTime_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_DateTimeInterval_descriptor;
   static final 
@@ -370,6 +385,16 @@ public final class Commonmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_ENS_SwitchingCapabilityKind_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDCTE_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDCTE_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_EnterServiceAPC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_EnterServiceAPC_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_ESS_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -400,6 +425,26 @@ public final class Commonmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_ForecastValue_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDHFW_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDHFW_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDLFW_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDLFW_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_HzWPoint_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_HzWPoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_HzWAPC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_HzWAPC_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_StatusINS_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -409,6 +454,21 @@ public final class Commonmodule {
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_IntegerEventAndStatusGGIO_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDWMX_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDWMX_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDWMN_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDWMN_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_LimitWAPC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_LimitWAPC_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_LogicalNodeForEventAndStatus_descriptor;
   static final 
@@ -425,10 +485,50 @@ public final class Commonmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_Meter_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_NameplateValue_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_NameplateValue_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDFPF_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDFPF_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDVAR_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDVAR_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDVVR_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDVVR_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDVWC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDVWC_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDWGC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDWGC_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_OperationDWVR_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_OperationDWVR_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_OptimizationMessageInfo_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_OptimizationMessageInfo_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_PFSPC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_PFSPC_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_PhaseAPC_descriptor;
   static final 
@@ -520,6 +620,26 @@ public final class Commonmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_ReadingMMXU_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_SourceCapabilityConfiguration_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_SourceCapabilityConfiguration_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_Optional_NorOpCatKind_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_Optional_NorOpCatKind_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_Optional_AbnOpCatKind_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_Optional_AbnOpCatKind_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_SourceCapabilityRatings_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_SourceCapabilityRatings_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_StatusAndEventXCBR_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -565,10 +685,75 @@ public final class Commonmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_SwitchCSG_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_TmHzPoint_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_TmHzPoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_TmHzCSG_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_TmHzCSG_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_TmVoltPoint_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_TmVoltPoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_TmVoltCSG_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_TmVoltCSG_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_VarSPC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_VarSPC_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_VoltVarPoint_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_VoltVarPoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_VoltVarCSG_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_VoltVarCSG_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_VoltWPoint_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_VoltWPoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_VoltWCSG_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_VoltWCSG_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_VSC_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_VSC_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_WSPC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_WSPC_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_WVarPoint_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_WVarPoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_WVarCSG_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_WVarCSG_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_Optional_AlrmKind_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_Optional_AlrmKind_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_Optional_ControlModeKind_descriptor;
   static final 
@@ -579,6 +764,16 @@ public final class Commonmodule {
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_commonmodule_Optional_DirectionModeKind_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_Optional_GridConnectionStateKind_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_Optional_GridConnectionStateKind_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_commonmodule_Optional_OperatingStateKind_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_commonmodule_Optional_OperatingStateKind_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_commonmodule_Optional_ReactivePowerControlKind_descriptor;
   static final 
@@ -689,7 +884,7 @@ public final class Commonmodule {
       "name\030\002 \001(\0132\034.google.protobuf.StringValue" +
       "\"e\n\021ApplicationSystem\0224\n\013namedObject\030\001 \001" +
       "(\0132\031.commonmodule.NamedObjectB\004\200\265\030\001\022\032\n\004m" +
-      "RID\030\002 \001(\tB\014\240\265\030\001\210\265\030\001\220\265\030\001\"\037\n\003ASG\022\030\n\006setMag" +
+      "RID\030\002 \001(\tB\014\210\265\030\001\220\265\030\001\240\265\030\001\"\037\n\003ASG\022\030\n\006setMag" +
       "\030\001 \001(\001B\010\210\265\030\001\220\265\030\001\"k\n\003BCR\022\030\n\006actVal\030\001 \001(\003B" +
       "\010\210\265\030\001\220\265\030\001\022 \n\001q\030\002 \001(\0132\025.commonmodule.Qual" +
       "ity\022\"\n\001t\030\003 \001(\0132\027.commonmodule.TimestampJ" +
@@ -700,229 +895,243 @@ public final class Commonmodule {
       " \001(\0132\031.commonmodule.LogicalNodeB\004\200\265\030\001\022.\n" +
       "\003Ind\030\002 \001(\0132\027.commonmodule.StatusSPSB\010\210\265\030" +
       "\001\220\265\030\001\0223\n\005Phase\030\003 \001(\0132$.commonmodule.Opti" +
-      "onal_PhaseCodeKind\"w\n\017CheckConditions\0222\n" +
-      "\016interlockCheck\030\001 \001(\0132\032.google.protobuf." +
-      "BoolValue\0220\n\014synchroCheck\030\002 \001(\0132\032.google" +
-      ".protobuf.BoolValue\"J\n\006Vector\022)\n\003ang\030\001 \001" +
-      "(\0132\034.google.protobuf.DoubleValue\022\025\n\003mag\030" +
-      "\002 \001(\001B\010\210\265\030\001\220\265\030\001\"\177\n\003CMV\022,\n\004cVal\030\001 \001(\0132\024.c" +
-      "ommonmodule.VectorB\010\210\265\030\001\220\265\030\001\022 \n\001q\030\002 \001(\0132" +
-      "\025.commonmodule.Quality\022\"\n\001t\030\003 \001(\0132\027.comm" +
-      "onmodule.TimestampJ\004\010\004\020\005\"k\n\023ConductingEq" +
-      "uipment\0224\n\013namedObject\030\001 \001(\0132\031.commonmod" +
-      "ule.NamedObjectB\004\200\265\030\001\022\036\n\004mRID\030\002 \001(\tB\020\250\265\030" +
-      "\001\240\265\030\001\210\265\030\001\220\265\030\001\"x\n\010Terminal\0226\n\014aCDCTermina" +
-      "l\030\001 \001(\0132\032.commonmodule.ACDCTerminalB\004\200\265\030" +
-      "\001\0224\n\006phases\030\002 \001(\0132$.commonmodule.Optiona" +
-      "l_PhaseCodeKind\"X\n\"ConductingEquipmentTe" +
-      "rminalReading\0222\n\010terminal\030\001 \001(\0132\026.common" +
-      "module.TerminalB\010\210\265\030\001\220\265\030\001\"&\n\nControlAPC\022" +
-      "\030\n\006ctlVal\030\001 \001(\001B\010\210\265\030\001\220\265\030\001\"&\n\nControlDPC\022" +
-      "\030\n\006ctlVal\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\"R\n\020ControlTime" +
-      "stamp\022\031\n\007seconds\030\002 \001(\004B\010\210\265\030\001\220\265\030\001\022\035\n\013nano" +
-      "seconds\030\003 \001(\rB\010\210\265\030\001\220\265\030\001J\004\010\001\020\002\"T\n\036Optiona" +
-      "l_ScheduleParameterKind\0222\n\005value\030\001 \001(\0162#" +
-      ".commonmodule.ScheduleParameterKind\"~\n\025E" +
-      "NG_ScheduleParameter\022L\n\025scheduleParamete" +
-      "rType\030\001 \001(\0162#.commonmodule.ScheduleParam" +
-      "eterKindB\010\210\265\030\001\220\265\030\001\022\027\n\005value\030\002 \001(\001B\010\210\265\030\001\220" +
-      "\265\030\001\"\226\001\n\rSchedulePoint\022H\n\021scheduleParamet" +
-      "er\030\001 \003(\0132#.commonmodule.ENG_SchedulePara" +
-      "meterB\010\210\265\030\001\220\265\030\001\022;\n\tstartTime\030\002 \001(\0132\036.com" +
-      "monmodule.ControlTimestampB\010\210\265\030\001\220\265\030\001\"D\n\013" +
-      "ScheduleCSG\0225\n\006schPts\030\001 \003(\0132\033.commonmodu" +
-      "le.SchedulePointB\010\210\265\030\001\220\265\030\001\"K\n\023ControlSch" +
-      "eduleFSCH\0224\n\007ValACSG\030\001 \001(\0132\031.commonmodul" +
-      "e.ScheduleCSGB\010\210\265\030\001\220\265\030\001\"M\n\025LogicalNodeFo" +
-      "rControl\0224\n\013logicalNode\030\001 \001(\0132\031.commonmo" +
-      "dule.LogicalNodeB\004\200\265\030\001\"\335\001\n\013ControlFSCC\022H" +
-      "\n\025logicalNodeForControl\030\001 \001(\0132#.commonmo" +
-      "dule.LogicalNodeForControlB\004\200\265\030\001\022>\n\023cont" +
-      "rolScheduleFSCH\030\002 \001(\0132!.commonmodule.Con" +
-      "trolScheduleFSCH\022D\n\031islandControlSchedul" +
-      "eFSCH\030\003 \001(\0132!.commonmodule.ControlSchedu" +
-      "leFSCH\"&\n\nControlINC\022\030\n\006ctlVal\030\001 \001(\005B\010\210\265" +
-      "\030\001\220\265\030\001\"I\n\nControlING\022\030\n\006setVal\030\001 \001(\005B\010\210\265" +
-      "\030\001\220\265\030\001\022!\n\005units\030\002 \001(\0132\022.commonmodule.Uni" +
-      "t\"&\n\nControlISC\022\030\n\006ctlVal\030\001 \001(\005B\010\210\265\030\001\220\265\030" +
-      "\001\"\212\001\n\013MessageInfo\022>\n\020identifiedObject\030\001 " +
-      "\001(\0132\036.commonmodule.IdentifiedObjectB\004\200\265\030" +
-      "\001\022;\n\020messageTimeStamp\030\002 \001(\0132\027.commonmodu" +
-      "le.TimestampB\010\210\265\030\001\220\265\030\001\"J\n\022ControlMessage" +
-      "Info\0224\n\013messageInfo\030\001 \001(\0132\031.commonmodule" +
-      ".MessageInfoB\004\200\265\030\001\"&\n\nControlSPC\022\030\n\006ctlV" +
-      "al\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\"\245\001\n\014ControlValue\022>\n\020i" +
-      "dentifiedObject\030\001 \001(\0132\036.commonmodule.Ide" +
-      "ntifiedObjectB\004\200\265\030\001\022*\n\006modBlk\030\003 \001(\0132\032.go" +
-      "ogle.protobuf.BoolValue\022)\n\005reset\030\004 \001(\0132\032" +
-      ".google.protobuf.BoolValue\"h\n\020DateTimeIn" +
-      "terval\022(\n\003end\030\001 \001(\0132\033.google.protobuf.In" +
-      "t64Value\022*\n\005start\030\002 \001(\0132\033.google.protobu" +
-      "f.Int64Value\"k\n\003DEL\022 \n\005phsAB\030\001 \001(\0132\021.com" +
-      "monmodule.CMV\022 \n\005phsBC\030\002 \001(\0132\021.commonmod" +
-      "ule.CMV\022 \n\005phsCA\030\003 \001(\0132\021.commonmodule.CM" +
-      "V\"\252\001\n\010PhaseDPC\022&\n\004phs3\030\001 \001(\0132\030.commonmod" +
-      "ule.ControlDPC\022&\n\004phsA\030\002 \001(\0132\030.commonmod" +
-      "ule.ControlDPC\022&\n\004phsB\030\003 \001(\0132\030.commonmod" +
-      "ule.ControlDPC\022&\n\004phsC\030\004 \001(\0132\030.commonmod" +
-      "ule.ControlDPC\"\241\002\n\023DiscreteControlXCBR\022H" +
-      "\n\025logicalNodeForControl\030\001 \001(\0132#.commonmo" +
-      "dule.LogicalNodeForControlB\004\200\265\030\001\022#\n\003Pos\030" +
-      "\002 \001(\0132\026.commonmodule.PhaseDPC\0220\n\016Protect" +
-      "ionMode\030\003 \001(\0132\030.commonmodule.ControlINC\022" +
-      "0\n\016RecloseEnabled\030\004 \001(\0132\030.commonmodule.C" +
-      "ontrolSPC\0227\n\025ResetProtectionPickup\030\005 \001(\013" +
-      "2\030.commonmodule.ControlSPC\"\214\001\n\016EnergyCon" +
-      "sumer\022D\n\023conductingEquipment\030\001 \001(\0132!.com" +
-      "monmodule.ConductingEquipmentB\004\200\265\030\001\0224\n\016o" +
-      "peratingLimit\030\002 \001(\0132\034.google.protobuf.St" +
-      "ringValue\"F\n\027Optional_CalcMethodKind\022+\n\005" +
-      "value\030\001 \001(\0162\034.commonmodule.CalcMethodKin" +
-      "d\"L\n\022ENG_CalcMethodKind\0226\n\006setVal\030\001 \001(\0162" +
-      "\034.commonmodule.CalcMethodKindB\010\210\265\030\001\220\265\030\001\"" +
-      "P\n\034Optional_GridConnectModeKind\0220\n\005value" +
+      "onal_PhaseCodeKind\"\212\001\n\013MessageInfo\022>\n\020id" +
+      "entifiedObject\030\001 \001(\0132\036.commonmodule.Iden" +
+      "tifiedObjectB\004\200\265\030\001\022;\n\020messageTimeStamp\030\002" +
+      " \001(\0132\027.commonmodule.TimestampB\010\210\265\030\001\220\265\030\001\"" +
+      "M\n\025CapabilityMessageInfo\0224\n\013messageInfo\030" +
+      "\001 \001(\0132\031.commonmodule.MessageInfoB\004\200\265\030\001\"w" +
+      "\n\017CheckConditions\0222\n\016interlockCheck\030\001 \001(" +
+      "\0132\032.google.protobuf.BoolValue\0220\n\014synchro" +
+      "Check\030\002 \001(\0132\032.google.protobuf.BoolValue\"" +
+      "N\n\014ClearingTime\022\031\n\007seconds\030\002 \001(\004B\010\210\265\030\001\220\265" +
+      "\030\001\022\035\n\013nanoseconds\030\003 \001(\rB\010\210\265\030\001\220\265\030\001J\004\010\001\020\002\"" +
+      "J\n\006Vector\022)\n\003ang\030\001 \001(\0132\034.google.protobuf" +
+      ".DoubleValue\022\025\n\003mag\030\002 \001(\001B\010\210\265\030\001\220\265\030\001\"\177\n\003C" +
+      "MV\022,\n\004cVal\030\001 \001(\0132\024.commonmodule.VectorB\010" +
+      "\210\265\030\001\220\265\030\001\022 \n\001q\030\002 \001(\0132\025.commonmodule.Quali" +
+      "ty\022\"\n\001t\030\003 \001(\0132\027.commonmodule.TimestampJ\004" +
+      "\010\004\020\005\"k\n\023ConductingEquipment\0224\n\013namedObje" +
+      "ct\030\001 \001(\0132\031.commonmodule.NamedObjectB\004\200\265\030" +
+      "\001\022\036\n\004mRID\030\002 \001(\tB\020\210\265\030\001\220\265\030\001\240\265\030\001\250\265\030\001\"x\n\010Ter" +
+      "minal\0226\n\014aCDCTerminal\030\001 \001(\0132\032.commonmodu" +
+      "le.ACDCTerminalB\004\200\265\030\001\0224\n\006phases\030\002 \001(\0132$." +
+      "commonmodule.Optional_PhaseCodeKind\"X\n\"C" +
+      "onductingEquipmentTerminalReading\0222\n\010ter" +
+      "minal\030\001 \001(\0132\026.commonmodule.TerminalB\010\210\265\030" +
+      "\001\220\265\030\001\"&\n\nControlAPC\022\030\n\006ctlVal\030\001 \001(\001B\010\210\265\030" +
+      "\001\220\265\030\001\"&\n\nControlDPC\022\030\n\006ctlVal\030\001 \001(\010B\010\210\265\030" +
+      "\001\220\265\030\001\"R\n\020ControlTimestamp\022\031\n\007seconds\030\002 \001" +
+      "(\004B\010\210\265\030\001\220\265\030\001\022\035\n\013nanoseconds\030\003 \001(\rB\010\210\265\030\001\220" +
+      "\265\030\001J\004\010\001\020\002\"T\n\036Optional_ScheduleParameterK" +
+      "ind\0222\n\005value\030\001 \001(\0162#.commonmodule.Schedu" +
+      "leParameterKind\"~\n\025ENG_ScheduleParameter" +
+      "\022L\n\025scheduleParameterType\030\001 \001(\0162#.common" +
+      "module.ScheduleParameterKindB\010\210\265\030\001\220\265\030\001\022\027" +
+      "\n\005value\030\002 \001(\001B\010\210\265\030\001\220\265\030\001\"\226\001\n\rSchedulePoin" +
+      "t\022H\n\021scheduleParameter\030\001 \003(\0132#.commonmod" +
+      "ule.ENG_ScheduleParameterB\010\210\265\030\001\220\265\030\001\022;\n\ts" +
+      "tartTime\030\002 \001(\0132\036.commonmodule.ControlTim" +
+      "estampB\010\210\265\030\001\220\265\030\001\"D\n\013ScheduleCSG\0225\n\006schPt" +
+      "s\030\001 \003(\0132\033.commonmodule.SchedulePointB\010\210\265" +
+      "\030\001\220\265\030\001\"K\n\023ControlScheduleFSCH\0224\n\007ValACSG" +
+      "\030\001 \001(\0132\031.commonmodule.ScheduleCSGB\010\210\265\030\001\220" +
+      "\265\030\001\"M\n\025LogicalNodeForControl\0224\n\013logicalN" +
+      "ode\030\001 \001(\0132\031.commonmodule.LogicalNodeB\004\200\265" +
+      "\030\001\"\335\001\n\013ControlFSCC\022H\n\025logicalNodeForCont" +
+      "rol\030\001 \001(\0132#.commonmodule.LogicalNodeForC" +
+      "ontrolB\004\200\265\030\001\022>\n\023controlScheduleFSCH\030\002 \001(" +
+      "\0132!.commonmodule.ControlScheduleFSCH\022D\n\031" +
+      "islandControlScheduleFSCH\030\003 \001(\0132!.common" +
+      "module.ControlScheduleFSCH\"&\n\nControlINC" +
+      "\022\030\n\006ctlVal\030\001 \001(\005B\010\210\265\030\001\220\265\030\001\"I\n\nControlING" +
+      "\022\030\n\006setVal\030\001 \001(\005B\010\210\265\030\001\220\265\030\001\022!\n\005units\030\002 \001(" +
+      "\0132\022.commonmodule.Unit\"&\n\nControlISC\022\030\n\006c" +
+      "tlVal\030\001 \001(\005B\010\210\265\030\001\220\265\030\001\"J\n\022ControlMessageI" +
+      "nfo\0224\n\013messageInfo\030\001 \001(\0132\031.commonmodule." +
+      "MessageInfoB\004\200\265\030\001\"&\n\nControlSPC\022\030\n\006ctlVa" +
+      "l\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\"\245\001\n\014ControlValue\022>\n\020id" +
+      "entifiedObject\030\001 \001(\0132\036.commonmodule.Iden" +
+      "tifiedObjectB\004\200\265\030\001\022*\n\006modBlk\030\003 \001(\0132\032.goo" +
+      "gle.protobuf.BoolValue\022)\n\005reset\030\004 \001(\0132\032." +
+      "google.protobuf.BoolValue\"P\n\016CumulativeT" +
+      "ime\022\031\n\007seconds\030\002 \001(\004B\010\210\265\030\001\220\265\030\001\022\035\n\013nanose" +
+      "conds\030\003 \001(\rB\010\210\265\030\001\220\265\030\001J\004\010\001\020\002\"h\n\020DateTimeI" +
+      "nterval\022(\n\003end\030\001 \001(\0132\033.google.protobuf.I" +
+      "nt64Value\022*\n\005start\030\002 \001(\0132\033.google.protob" +
+      "uf.Int64Value\"k\n\003DEL\022 \n\005phsAB\030\001 \001(\0132\021.co" +
+      "mmonmodule.CMV\022 \n\005phsBC\030\002 \001(\0132\021.commonmo" +
+      "dule.CMV\022 \n\005phsCA\030\003 \001(\0132\021.commonmodule.C" +
+      "MV\"\252\001\n\010PhaseDPC\022&\n\004phs3\030\001 \001(\0132\030.commonmo" +
+      "dule.ControlDPC\022&\n\004phsA\030\002 \001(\0132\030.commonmo" +
+      "dule.ControlDPC\022&\n\004phsB\030\003 \001(\0132\030.commonmo" +
+      "dule.ControlDPC\022&\n\004phsC\030\004 \001(\0132\030.commonmo" +
+      "dule.ControlDPC\"\241\002\n\023DiscreteControlXCBR\022" +
+      "H\n\025logicalNodeForControl\030\001 \001(\0132#.commonm" +
+      "odule.LogicalNodeForControlB\004\200\265\030\001\022#\n\003Pos" +
+      "\030\002 \001(\0132\026.commonmodule.PhaseDPC\0220\n\016Protec" +
+      "tionMode\030\003 \001(\0132\030.commonmodule.ControlINC" +
+      "\0220\n\016RecloseEnabled\030\004 \001(\0132\030.commonmodule." +
+      "ControlSPC\0227\n\025ResetProtectionPickup\030\005 \001(" +
+      "\0132\030.commonmodule.ControlSPC\"\214\001\n\016EnergyCo" +
+      "nsumer\022D\n\023conductingEquipment\030\001 \001(\0132!.co" +
+      "mmonmodule.ConductingEquipmentB\004\200\265\030\001\0224\n\016" +
+      "operatingLimit\030\002 \001(\0132\034.google.protobuf.S" +
+      "tringValue\"F\n\027Optional_CalcMethodKind\022+\n" +
+      "\005value\030\001 \001(\0162\034.commonmodule.CalcMethodKi" +
+      "nd\"L\n\022ENG_CalcMethodKind\0226\n\006setVal\030\001 \001(\016" +
+      "2\034.commonmodule.CalcMethodKindB\010\210\265\030\001\220\265\030\001" +
+      "\"P\n\034Optional_GridConnectModeKind\0220\n\005valu" +
+      "e\030\001 \001(\0162!.commonmodule.GridConnectModeKi" +
+      "nd\"\215\001\n\027ENG_GridConnectModeKind\022;\n\006setVal" +
       "\030\001 \001(\0162!.commonmodule.GridConnectModeKin" +
-      "d\"\215\001\n\027ENG_GridConnectModeKind\022;\n\006setVal\030" +
-      "\001 \001(\0162!.commonmodule.GridConnectModeKind" +
-      "B\010\210\265\030\001\220\265\030\001\0225\n\017setValExtension\030\002 \001(\0132\034.go" +
-      "ogle.protobuf.StringValue\">\n\023Optional_PF" +
-      "SignKind\022\'\n\005value\030\001 \001(\0162\030.commonmodule.P" +
-      "FSignKind\"D\n\016ENG_PFSignKind\0222\n\006setVal\030\001 " +
-      "\001(\0162\030.commonmodule.PFSignKindB\010\210\265\030\001\220\265\030\001\"" +
-      "L\n\032Optional_BehaviourModeKind\022.\n\005value\030\001" +
-      " \001(\0162\037.commonmodule.BehaviourModeKind\"\227\001" +
-      "\n\025ENS_BehaviourModeKind\022 \n\001q\030\001 \001(\0132\025.com" +
-      "monmodule.Quality\0228\n\005stVal\030\002 \001(\0162\037.commo" +
-      "nmodule.BehaviourModeKindB\010\210\265\030\001\220\265\030\001\022\"\n\001t" +
-      "\030\003 \001(\0132\027.commonmodule.Timestamp\"T\n\036Optio" +
-      "nal_DERGeneratorStateKind\0222\n\005value\030\001 \001(\016" +
-      "2#.commonmodule.DERGeneratorStateKind\"\237\001" +
-      "\n\031ENS_DERGeneratorStateKind\022 \n\001q\030\001 \001(\0132\025" +
-      ".commonmodule.Quality\022<\n\005stVal\030\002 \001(\0162#.c" +
-      "ommonmodule.DERGeneratorStateKindB\010\210\265\030\001\220" +
-      "\265\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodule.Timestamp\"" +
-      "H\n\030Optional_DynamicTestKind\022,\n\005value\030\001 \001" +
-      "(\0162\035.commonmodule.DynamicTestKind\"\223\001\n\023EN" +
-      "S_DynamicTestKind\022 \n\001q\030\001 \001(\0132\025.commonmod" +
-      "ule.Quality\0226\n\005stVal\030\002 \001(\0162\035.commonmodul" +
-      "e.DynamicTestKindB\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027" +
-      ".commonmodule.Timestamp\"w\n\027ENS_GridConne" +
-      "ctModeKind\022:\n\005stVal\030\001 \001(\0162!.commonmodule" +
-      ".GridConnectModeKindB\010\210\265\030\001\220\265\030\001\022 \n\016stValE" +
-      "xtension\030\002 \001(\tB\010\210\265\030\001\220\265\030\001\">\n\023Optional_Hea" +
-      "lthKind\022\'\n\005value\030\001 \001(\0162\030.commonmodule.He" +
-      "althKind\"l\n\016ENS_HealthKind\022\'\n\001d\030\001 \001(\0132\034." +
-      "google.protobuf.StringValue\0221\n\005stVal\030\002 \001" +
-      "(\0162\030.commonmodule.HealthKindB\010\210\265\030\001\220\265\030\001\"X" +
-      "\n Optional_SwitchingCapabilityKind\0224\n\005va" +
-      "lue\030\001 \001(\0162%.commonmodule.SwitchingCapabi" +
-      "lityKind\"\211\001\n\033ENS_SwitchingCapabilityKind" +
-      "\022*\n\006blkEna\030\001 \001(\0132\032.google.protobuf.BoolV" +
-      "alue\022>\n\005stVal\030\002 \001(\0162%.commonmodule.Switc" +
-      "hingCapabilityKindB\010\210\265\030\001\220\265\030\001\"K\n\003ESS\022D\n\023c" +
-      "onductingEquipment\030\001 \001(\0132!.commonmodule." +
-      "ConductingEquipmentB\004\200\265\030\001\"H\n\020EventMessag" +
-      "eInfo\0224\n\013messageInfo\030\001 \001(\0132\031.commonmodul" +
-      "e.MessageInfoB\004\200\265\030\001\"x\n\nEventValue\022>\n\020ide" +
-      "ntifiedObject\030\001 \001(\0132\036.commonmodule.Ident" +
-      "ifiedObjectB\004\200\265\030\001\022*\n\006modBlk\030\002 \001(\0132\032.goog" +
-      "le.protobuf.BoolValue\"U\n\023ForecastValueSo" +
-      "urce\022>\n\020identifiedObject\030\001 \001(\0132\036.commonm" +
-      "odule.IdentifiedObjectB\004\200\265\030\001\"\234\001\n\013Forecas" +
-      "tIED\022D\n\023forecastValueSource\030\001 \001(\0132!.comm" +
-      "onmodule.ForecastValueSourceB\004\200\265\030\001\022%\n\023so" +
-      "urceApplicationID\030\002 \001(\tB\010\210\265\030\001\220\265\030\001\022 \n\016sou" +
-      "rceDateTime\030\003 \001(\003B\010\210\265\030\001\220\265\030\001\"O\n\rForecastV" +
+      "dB\010\210\265\030\001\220\265\030\001\0225\n\017setValExtension\030\002 \001(\0132\034.g" +
+      "oogle.protobuf.StringValue\">\n\023Optional_P" +
+      "FSignKind\022\'\n\005value\030\001 \001(\0162\030.commonmodule." +
+      "PFSignKind\"D\n\016ENG_PFSignKind\0222\n\006setVal\030\001" +
+      " \001(\0162\030.commonmodule.PFSignKindB\010\210\265\030\001\220\265\030\001" +
+      "\"L\n\032Optional_BehaviourModeKind\022.\n\005value\030" +
+      "\001 \001(\0162\037.commonmodule.BehaviourModeKind\"\227" +
+      "\001\n\025ENS_BehaviourModeKind\022 \n\001q\030\001 \001(\0132\025.co" +
+      "mmonmodule.Quality\0228\n\005stVal\030\002 \001(\0162\037.comm" +
+      "onmodule.BehaviourModeKindB\010\210\265\030\001\220\265\030\001\022\"\n\001" +
+      "t\030\003 \001(\0132\027.commonmodule.Timestamp\"T\n\036Opti" +
+      "onal_DERGeneratorStateKind\0222\n\005value\030\001 \001(" +
+      "\0162#.commonmodule.DERGeneratorStateKind\"\237" +
+      "\001\n\031ENS_DERGeneratorStateKind\022 \n\001q\030\001 \001(\0132" +
+      "\025.commonmodule.Quality\022<\n\005stVal\030\002 \001(\0162#." +
+      "commonmodule.DERGeneratorStateKindB\010\210\265\030\001" +
+      "\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodule.Timestamp" +
+      "\"H\n\030Optional_DynamicTestKind\022,\n\005value\030\001 " +
+      "\001(\0162\035.commonmodule.DynamicTestKind\"\223\001\n\023E" +
+      "NS_DynamicTestKind\022 \n\001q\030\001 \001(\0132\025.commonmo" +
+      "dule.Quality\0226\n\005stVal\030\002 \001(\0162\035.commonmodu" +
+      "le.DynamicTestKindB\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132" +
+      "\027.commonmodule.Timestamp\"w\n\027ENS_GridConn" +
+      "ectModeKind\022:\n\005stVal\030\001 \001(\0162!.commonmodul" +
+      "e.GridConnectModeKindB\010\210\265\030\001\220\265\030\001\022 \n\016stVal" +
+      "Extension\030\002 \001(\tB\010\210\265\030\001\220\265\030\001\">\n\023Optional_He" +
+      "althKind\022\'\n\005value\030\001 \001(\0162\030.commonmodule.H" +
+      "ealthKind\"l\n\016ENS_HealthKind\022\'\n\001d\030\001 \001(\0132\034" +
+      ".google.protobuf.StringValue\0221\n\005stVal\030\002 " +
+      "\001(\0162\030.commonmodule.HealthKindB\010\210\265\030\001\220\265\030\001\"" +
+      "X\n Optional_SwitchingCapabilityKind\0224\n\005v" +
+      "alue\030\001 \001(\0162%.commonmodule.SwitchingCapab" +
+      "ilityKind\"\211\001\n\033ENS_SwitchingCapabilityKin" +
+      "d\022*\n\006blkEna\030\001 \001(\0132\032.google.protobuf.Bool" +
+      "Value\022>\n\005stVal\030\002 \001(\0162%.commonmodule.Swit" +
+      "chingCapabilityKindB\010\210\265\030\001\220\265\030\001\"\265\001\n\rOperat" +
+      "ionDCTE\0225\n\trndDlTmms\030\001 \001(\0132\030.commonmodul" +
+      "e.ControlINGB\010\210\265\030\001\220\265\030\001\0225\n\trtnDlTmms\030\002 \001(" +
+      "\0132\030.commonmodule.ControlINGB\010\210\265\030\001\220\265\030\001\0226\n" +
+      "\nrtnRmpTmms\030\003 \001(\0132\030.commonmodule.Control" +
+      "INGB\010\210\265\030\001\220\265\030\001\"\337\001\n\017EnterServiceAPC\022D\n\025ent" +
+      "erServiceParameter\030\001 \001(\0132\033.commonmodule." +
+      "OperationDCTEB\010\210\265\030\001\220\265\030\001\022\031\n\007hzHiLim\030\002 \001(\002" +
+      "B\010\210\265\030\001\220\265\030\001\022\031\n\007hzLoLim\030\003 \001(\002B\010\210\265\030\001\220\265\030\001\022\034\n" +
+      "\nrtnSrvAuto\030\004 \001(\010B\010\210\265\030\001\220\265\030\001\022\030\n\006vHiLim\030\005 " +
+      "\001(\002B\010\210\265\030\001\220\265\030\001\022\030\n\006vLoLim\030\006 \001(\002B\010\210\265\030\001\220\265\030\001\"" +
+      "K\n\003ESS\022D\n\023conductingEquipment\030\001 \001(\0132!.co" +
+      "mmonmodule.ConductingEquipmentB\004\200\265\030\001\"H\n\020" +
+      "EventMessageInfo\0224\n\013messageInfo\030\001 \001(\0132\031." +
+      "commonmodule.MessageInfoB\004\200\265\030\001\"x\n\nEventV" +
       "alue\022>\n\020identifiedObject\030\001 \001(\0132\036.commonm" +
-      "odule.IdentifiedObjectB\004\200\265\030\001\"j\n\tStatusIN" +
-      "S\022 \n\001q\030\001 \001(\0132\025.commonmodule.Quality\022\027\n\005s" +
-      "tVal\030\002 \001(\005B\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.common" +
-      "module.Timestamp\"\270\001\n\031IntegerEventAndStat" +
-      "usGGIO\0224\n\013logicalNode\030\001 \001(\0132\031.commonmodu" +
-      "le.LogicalNodeB\004\200\265\030\001\0220\n\005IntIn\030\002 \001(\0132\027.co" +
-      "mmonmodule.StatusINSB\010\210\265\030\001\220\265\030\001\0223\n\005Phase\030" +
-      "\003 \001(\0132$.commonmodule.Optional_PhaseCodeK" +
-      "ind\"\217\002\n\034LogicalNodeForEventAndStatus\0224\n\013" +
-      "logicalNode\030\001 \001(\0132\031.commonmodule.Logical" +
-      "NodeB\004\200\265\030\001\0220\n\003Beh\030\002 \001(\0132#.commonmodule.E" +
-      "NS_BehaviourModeKind\022.\n\010EEHealth\030\003 \001(\0132\034" +
-      ".commonmodule.ENS_HealthKind\022+\n\nHotLineT" +
-      "ag\030\004 \001(\0132\027.commonmodule.StatusSPS\022*\n\tRem" +
-      "oteBlk\030\005 \001(\0132\027.commonmodule.StatusSPS\"R\n" +
-      "\020MeasurementValue\022>\n\020identifiedObject\030\001 " +
-      "\001(\0132\036.commonmodule.IdentifiedObjectB\004\200\265\030" +
-      "\001\"M\n\005Meter\022D\n\023conductingEquipment\030\001 \001(\0132" +
-      "!.commonmodule.ConductingEquipmentB\004\200\265\030\001" +
-      "\"O\n\027OptimizationMessageInfo\0224\n\013messageIn" +
-      "fo\030\001 \001(\0132\031.commonmodule.MessageInfoB\004\200\265\030" +
-      "\001\"\252\001\n\010PhaseAPC\022&\n\004phs3\030\001 \001(\0132\030.commonmod" +
-      "ule.ControlAPC\022&\n\004phsA\030\002 \001(\0132\030.commonmod" +
-      "ule.ControlAPC\022&\n\004phsB\030\003 \001(\0132\030.commonmod" +
-      "ule.ControlAPC\022&\n\004phsC\030\004 \001(\0132\030.commonmod" +
-      "ule.ControlAPC\"<\n\022Optional_DbPosKind\022&\n\005" +
-      "value\030\001 \001(\0162\027.commonmodule.DbPosKind\"\203\001\n" +
-      "\tStatusDPS\022 \n\001q\030\001 \001(\0132\025.commonmodule.Qua" +
-      "lity\0220\n\005stVal\030\002 \001(\0162\027.commonmodule.DbPos" +
-      "KindB\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodule" +
-      ".Timestamp\"\246\001\n\010PhaseDPS\022%\n\004phs3\030\001 \001(\0132\027." +
-      "commonmodule.StatusDPS\022%\n\004phsA\030\002 \001(\0132\027.c" +
-      "ommonmodule.StatusDPS\022%\n\004phsB\030\003 \001(\0132\027.co" +
-      "mmonmodule.StatusDPS\022%\n\004phsC\030\004 \001(\0132\027.com" +
-      "monmodule.StatusDPS\"\246\001\n\010PhaseINS\022%\n\004phs3" +
-      "\030\001 \001(\0132\027.commonmodule.StatusINS\022%\n\004phsA\030" +
-      "\002 \001(\0132\027.commonmodule.StatusINS\022%\n\004phsB\030\003" +
-      " \001(\0132\027.commonmodule.StatusINS\022%\n\004phsC\030\004 " +
-      "\001(\0132\027.commonmodule.StatusINS\"\252\001\n\010PhaseIS" +
-      "C\022&\n\004phs3\030\001 \001(\0132\030.commonmodule.ControlIS" +
-      "C\022&\n\004phsA\030\002 \001(\0132\030.commonmodule.ControlIS" +
-      "C\022&\n\004phsB\030\003 \001(\0132\030.commonmodule.ControlIS" +
-      "C\022&\n\004phsC\030\004 \001(\0132\030.commonmodule.ControlIS" +
-      "C\"\376\002\n\013ReadingMMTN\0224\n\013logicalNode\030\001 \001(\0132\031" +
-      ".commonmodule.LogicalNodeB\004\200\265\030\001\022!\n\006DmdVA" +
-      "h\030\002 \001(\0132\021.commonmodule.BCR\022\"\n\007DmdVArh\030\003 " +
-      "\001(\0132\021.commonmodule.BCR\022 \n\005DmdWh\030\004 \001(\0132\021." +
-      "commonmodule.BCR\022!\n\006SupVAh\030\005 \001(\0132\021.commo" +
-      "nmodule.BCR\022\"\n\007SupVArh\030\006 \001(\0132\021.commonmod" +
-      "ule.BCR\022 \n\005SupWh\030\007 \001(\0132\021.commonmodule.BC" +
-      "R\022!\n\006TotVAh\030\010 \001(\0132\021.commonmodule.BCR\022\"\n\007" +
-      "TotVArh\030\t \001(\0132\021.commonmodule.BCR\022 \n\005TotW" +
-      "h\030\n \001(\0132\021.commonmodule.BCR\"\204\002\n\tPhaseMMTN" +
-      "\022\'\n\004phsA\030\001 \001(\0132\031.commonmodule.ReadingMMT" +
-      "N\022(\n\005phsAB\030\002 \001(\0132\031.commonmodule.ReadingM" +
-      "MTN\022\'\n\004phsB\030\003 \001(\0132\031.commonmodule.Reading" +
-      "MMTN\022(\n\005phsBC\030\004 \001(\0132\031.commonmodule.Readi" +
-      "ngMMTN\022\'\n\004phsC\030\005 \001(\0132\031.commonmodule.Read" +
-      "ingMMTN\022(\n\005phsCA\030\006 \001(\0132\031.commonmodule.Re" +
-      "adingMMTN\"L\n\032Optional_RecloseActionKind\022" +
-      ".\n\005value\030\001 \001(\0162\037.commonmodule.RecloseAct" +
-      "ionKind\"\364\001\n\022PhaseRecloseAction\0226\n\004phs3\030\001" +
-      " \001(\0132(.commonmodule.Optional_RecloseActi" +
-      "onKind\0226\n\004phsA\030\002 \001(\0132(.commonmodule.Opti" +
-      "onal_RecloseActionKind\0226\n\004phsB\030\003 \001(\0132(.c" +
-      "ommonmodule.Optional_RecloseActionKind\0226" +
-      "\n\004phsC\030\004 \001(\0132(.commonmodule.Optional_Rec" +
-      "loseActionKind\"\252\001\n\010PhaseSPC\022&\n\004phs3\030\001 \001(" +
-      "\0132\030.commonmodule.ControlSPC\022&\n\004phsA\030\002 \001(" +
-      "\0132\030.commonmodule.ControlSPC\022&\n\004phsB\030\003 \001(" +
-      "\0132\030.commonmodule.ControlSPC\022&\n\004phsC\030\004 \001(" +
-      "\0132\030.commonmodule.ControlSPC\"\246\001\n\010PhaseSPS" +
-      "\022%\n\004phs3\030\001 \001(\0132\027.commonmodule.StatusSPS\022" +
-      "%\n\004phsA\030\002 \001(\0132\027.commonmodule.StatusSPS\022%" +
-      "\n\004phsB\030\003 \001(\0132\027.commonmodule.StatusSPS\022%\n" +
-      "\004phsC\030\004 \001(\0132\027.commonmodule.StatusSPS\"\204\001\n" +
-      "\003PMG\022\035\n\003net\030\001 \001(\0132\020.commonmodule.MV\022\036\n\004p" +
-      "hsA\030\002 \001(\0132\020.commonmodule.MV\022\036\n\004phsB\030\003 \001(" +
-      "\0132\020.commonmodule.MV\022\036\n\004phsC\030\004 \001(\0132\020.comm" +
-      "onmodule.MV\"\226\002\n\010RampRate\022D\n\037negativeReac" +
-      "tivePowerKVArPerMin\030\001 \001(\0132\033.google.proto" +
-      "buf.FloatValue\022>\n\031negativeRealPowerKWPer" +
-      "Min\030\002 \001(\0132\033.google.protobuf.FloatValue\022D" +
-      "\n\037positiveReactivePowerKVArPerMin\030\003 \001(\0132" +
-      "\033.google.protobuf.FloatValue\022>\n\031positive" +
-      "RealPowerKWPerMin\030\004 \001(\0132\033.google.protobu" +
-      "f.FloatValue\"J\n\022ReadingMessageInfo\0224\n\013me" +
-      "ssageInfo\030\001 \001(\0132\031.commonmodule.MessageIn" +
-      "foB\004\200\265\030\001\"\376\002\n\013ReadingMMTR\0224\n\013logicalNode\030" +
+      "odule.IdentifiedObjectB\004\200\265\030\001\022*\n\006modBlk\030\002" +
+      " \001(\0132\032.google.protobuf.BoolValue\"U\n\023Fore" +
+      "castValueSource\022>\n\020identifiedObject\030\001 \001(" +
+      "\0132\036.commonmodule.IdentifiedObjectB\004\200\265\030\001\"" +
+      "\234\001\n\013ForecastIED\022D\n\023forecastValueSource\030\001" +
+      " \001(\0132!.commonmodule.ForecastValueSourceB" +
+      "\004\200\265\030\001\022%\n\023sourceApplicationID\030\002 \001(\tB\010\210\265\030\001" +
+      "\220\265\030\001\022 \n\016sourceDateTime\030\003 \001(\003B\010\210\265\030\001\220\265\030\001\"O" +
+      "\n\rForecastValue\022>\n\020identifiedObject\030\001 \001(" +
+      "\0132\036.commonmodule.IdentifiedObjectB\004\200\265\030\001\"" +
+      "c\n\rOperationDHFW\022\030\n\006modEna\030\001 \001(\010B\010\210\265\030\001\220\265" +
+      "\030\001\0228\n\nOplTmmsMax\030\002 \001(\0132\032.commonmodule.Cl" +
+      "earingTimeB\010\210\265\030\001\220\265\030\001\"c\n\rOperationDLFW\022\030\n" +
+      "\006modEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\0228\n\nOplTmmsMax\030\002 " +
+      "\001(\0132\032.commonmodule.ClearingTimeB\010\210\265\030\001\220\265\030" +
+      "\001\"G\n\010HzWPoint\022\037\n\rdeadbandHzVal\030\001 \001(\002B\010\210\265" +
+      "\030\001\220\265\030\001\022\032\n\010slopeVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"\366\001\n\006H" +
+      "zWAPC\0223\n\toverHzWPt\030\001 \001(\0132\026.commonmodule." +
+      "HzWPointB\010\210\265\030\001\220\265\030\001\022?\n\020overHzWParameter\030\002" +
+      " \001(\0132\033.commonmodule.OperationDHFWB\010\210\265\030\001\220" +
+      "\265\030\001\0224\n\nunderHzWPt\030\003 \001(\0132\026.commonmodule.H" +
+      "zWPointB\010\210\265\030\001\220\265\030\001\022@\n\021underHzWParameter\030\004" +
+      " \001(\0132\033.commonmodule.OperationDLFWB\010\210\265\030\001\220" +
+      "\265\030\001\"j\n\tStatusINS\022 \n\001q\030\001 \001(\0132\025.commonmodu" +
+      "le.Quality\022\027\n\005stVal\030\002 \001(\005B\010\210\265\030\001\220\265\030\001\022\"\n\001t" +
+      "\030\003 \001(\0132\027.commonmodule.Timestamp\"\270\001\n\031Inte" +
+      "gerEventAndStatusGGIO\0224\n\013logicalNode\030\001 \001" +
+      "(\0132\031.commonmodule.LogicalNodeB\004\200\265\030\001\0220\n\005I" +
+      "ntIn\030\002 \001(\0132\027.commonmodule.StatusINSB\010\210\265\030" +
+      "\001\220\265\030\001\0223\n\005Phase\030\003 \001(\0132$.commonmodule.Opti" +
+      "onal_PhaseCodeKind\")\n\rOperationDWMX\022\030\n\006m" +
+      "odEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\")\n\rOperationDWMN\022\030" +
+      "\n\006modEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\"\307\001\n\tLimitWAPC\022>" +
+      "\n\017maxLimParameter\030\001 \001(\0132\033.commonmodule.O" +
+      "perationDWMXB\010\210\265\030\001\220\265\030\001\022>\n\017minLimParamete" +
+      "r\030\002 \001(\0132\033.commonmodule.OperationDWMNB\010\210\265" +
+      "\030\001\220\265\030\001\022\034\n\nwMaxSptVal\030\003 \001(\002B\010\210\265\030\001\220\265\030\001\022\034\n\n" +
+      "wMinSptVal\030\004 \001(\002B\010\210\265\030\001\220\265\030\001\"\217\002\n\034LogicalNo" +
+      "deForEventAndStatus\0224\n\013logicalNode\030\001 \001(\013" +
+      "2\031.commonmodule.LogicalNodeB\004\200\265\030\001\0220\n\003Beh" +
+      "\030\002 \001(\0132#.commonmodule.ENS_BehaviourModeK" +
+      "ind\022.\n\010EEHealth\030\003 \001(\0132\034.commonmodule.ENS" +
+      "_HealthKind\022+\n\nHotLineTag\030\004 \001(\0132\027.common" +
+      "module.StatusSPS\022*\n\tRemoteBlk\030\005 \001(\0132\027.co" +
+      "mmonmodule.StatusSPS\"R\n\020MeasurementValue" +
+      "\022>\n\020identifiedObject\030\001 \001(\0132\036.commonmodul" +
+      "e.IdentifiedObjectB\004\200\265\030\001\"M\n\005Meter\022D\n\023con" +
+      "ductingEquipment\030\001 \001(\0132!.commonmodule.Co" +
+      "nductingEquipmentB\004\200\265\030\001\"\206\002\n\016NameplateVal" +
+      "ue\022>\n\020identifiedObject\030\001 \001(\0132\036.commonmod" +
+      "ule.IdentifiedObjectB\004\200\265\030\001\022+\n\005model\030\002 \001(" +
+      "\0132\034.google.protobuf.StringValue\022,\n\006sernu" +
+      "m\030\003 \001(\0132\034.google.protobuf.StringValue\022+\n" +
+      "\005swRev\030\004 \001(\0132\034.google.protobuf.StringVal" +
+      "ue\022,\n\006vendor\030\005 \001(\0132\034.google.protobuf.Str" +
+      "ingValue\"e\n\rOperationDFPF\022\030\n\006modEna\030\001 \001(" +
+      "\010B\010\210\265\030\001\220\265\030\001\022\032\n\010pFExtSet\030\002 \001(\010B\010\210\265\030\001\220\265\030\001\022" +
+      "\036\n\014pFGnTgtMxVal\030\003 \001(\002B\010\210\265\030\001\220\265\030\001\",\n\rOpera" +
+      "tionDVAR\022\033\n\tvarTgtSpt\030\001 \001(\002B\010\210\265\030\001\220\265\030\001\"\317\001" +
+      "\n\rOperationDVVR\022\030\n\006modEna\030\001 \001(\010B\010\210\265\030\001\220\265\030" +
+      "\001\0228\n\nOplTmmsMax\030\002 \001(\0132\032.commonmodule.Cle" +
+      "aringTimeB\010\210\265\030\001\220\265\030\001\022\026\n\004VRef\030\003 \001(\002B\010\210\265\030\001\220" +
+      "\265\030\001\022\034\n\nVRefAdjEna\030\004 \001(\010B\010\210\265\030\001\220\265\030\001\0224\n\010VRe" +
+      "fTmms\030\005 \001(\0132\030.commonmodule.ControlINGB\010\210" +
+      "\265\030\001\220\265\030\001\"c\n\rOperationDVWC\022\030\n\006modEna\030\001 \001(\010" +
+      "B\010\210\265\030\001\220\265\030\001\0228\n\nOplTmmsMax\030\002 \001(\0132\032.commonm" +
+      "odule.ClearingTimeB\010\210\265\030\001\220\265\030\001\"\'\n\rOperatio" +
+      "nDWGC\022\026\n\004wSpt\030\001 \001(\002B\010\210\265\030\001\220\265\030\001\")\n\rOperati" +
+      "onDWVR\022\030\n\006modEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\"O\n\027Opti" +
+      "mizationMessageInfo\0224\n\013messageInfo\030\001 \001(\013" +
+      "2\031.commonmodule.MessageInfoB\004\200\265\030\001\"]\n\005PFS" +
+      "PC\022\030\n\006ctlVal\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\022:\n\013pFParame" +
+      "ter\030\002 \001(\0132\033.commonmodule.OperationDFPFB\010" +
+      "\210\265\030\001\220\265\030\001\"\252\001\n\010PhaseAPC\022&\n\004phs3\030\001 \001(\0132\030.co" +
+      "mmonmodule.ControlAPC\022&\n\004phsA\030\002 \001(\0132\030.co" +
+      "mmonmodule.ControlAPC\022&\n\004phsB\030\003 \001(\0132\030.co" +
+      "mmonmodule.ControlAPC\022&\n\004phsC\030\004 \001(\0132\030.co" +
+      "mmonmodule.ControlAPC\"<\n\022Optional_DbPosK" +
+      "ind\022&\n\005value\030\001 \001(\0162\027.commonmodule.DbPosK" +
+      "ind\"\203\001\n\tStatusDPS\022 \n\001q\030\001 \001(\0132\025.commonmod" +
+      "ule.Quality\0220\n\005stVal\030\002 \001(\0162\027.commonmodul" +
+      "e.DbPosKindB\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.commo" +
+      "nmodule.Timestamp\"\246\001\n\010PhaseDPS\022%\n\004phs3\030\001" +
+      " \001(\0132\027.commonmodule.StatusDPS\022%\n\004phsA\030\002 " +
+      "\001(\0132\027.commonmodule.StatusDPS\022%\n\004phsB\030\003 \001" +
+      "(\0132\027.commonmodule.StatusDPS\022%\n\004phsC\030\004 \001(" +
+      "\0132\027.commonmodule.StatusDPS\"\246\001\n\010PhaseINS\022" +
+      "%\n\004phs3\030\001 \001(\0132\027.commonmodule.StatusINS\022%" +
+      "\n\004phsA\030\002 \001(\0132\027.commonmodule.StatusINS\022%\n" +
+      "\004phsB\030\003 \001(\0132\027.commonmodule.StatusINS\022%\n\004" +
+      "phsC\030\004 \001(\0132\027.commonmodule.StatusINS\"\252\001\n\010" +
+      "PhaseISC\022&\n\004phs3\030\001 \001(\0132\030.commonmodule.Co" +
+      "ntrolISC\022&\n\004phsA\030\002 \001(\0132\030.commonmodule.Co" +
+      "ntrolISC\022&\n\004phsB\030\003 \001(\0132\030.commonmodule.Co" +
+      "ntrolISC\022&\n\004phsC\030\004 \001(\0132\030.commonmodule.Co" +
+      "ntrolISC\"\376\002\n\013ReadingMMTN\0224\n\013logicalNode\030" +
       "\001 \001(\0132\031.commonmodule.LogicalNodeB\004\200\265\030\001\022!" +
       "\n\006DmdVAh\030\002 \001(\0132\021.commonmodule.BCR\022\"\n\007Dmd" +
       "VArh\030\003 \001(\0132\021.commonmodule.BCR\022 \n\005DmdWh\030\004" +
@@ -931,269 +1140,427 @@ public final class Commonmodule {
       "mmonmodule.BCR\022 \n\005SupWh\030\007 \001(\0132\021.commonmo" +
       "dule.BCR\022!\n\006TotVAh\030\010 \001(\0132\021.commonmodule." +
       "BCR\022\"\n\007TotVArh\030\t \001(\0132\021.commonmodule.BCR\022" +
-      " \n\005TotWh\030\n \001(\0132\021.commonmodule.BCR\"\251\001\n\003WY" +
-      "E\022\036\n\003net\030\001 \001(\0132\021.commonmodule.CMV\022\037\n\004neu" +
-      "t\030\002 \001(\0132\021.commonmodule.CMV\022\037\n\004phsA\030\003 \001(\013" +
-      "2\021.commonmodule.CMV\022\037\n\004phsB\030\004 \001(\0132\021.comm" +
-      "onmodule.CMV\022\037\n\004phsC\030\005 \001(\0132\021.commonmodul" +
-      "e.CMV\"\233\003\n\013ReadingMMXU\0224\n\013logicalNode\030\001 \001" +
-      "(\0132\031.commonmodule.LogicalNodeB\004\200\265\030\001\022\034\n\001A" +
-      "\030\002 \001(\0132\021.commonmodule.WYE\0220\n\006ClcMth\030\003 \001(" +
-      "\0132 .commonmodule.ENG_CalcMethodKind\022\034\n\002H" +
-      "z\030\004 \001(\0132\020.commonmodule.MV\022\035\n\002PF\030\005 \001(\0132\021." +
-      "commonmodule.WYE\022,\n\006PFSign\030\006 \001(\0132\034.commo" +
-      "nmodule.ENG_PFSignKind\022\036\n\003PhV\030\007 \001(\0132\021.co" +
-      "mmonmodule.WYE\022\036\n\003PPV\030\010 \001(\0132\021.commonmodu" +
-      "le.DEL\022\035\n\002VA\030\t \001(\0132\021.commonmodule.WYE\022\036\n" +
-      "\003VAr\030\n \001(\0132\021.commonmodule.WYE\022\034\n\001W\030\013 \001(\013" +
-      "2\021.commonmodule.WYE\"\222\003\n\022StatusAndEventXC" +
-      "BR\022V\n\034logicalNodeForEventAndStatus\030\001 \001(\013" +
-      "2*.commonmodule.LogicalNodeForEventAndSt" +
-      "atusB\004\200\265\030\001\0226\n\013DynamicTest\030\002 \001(\0132!.common" +
-      "module.ENS_DynamicTestKind\022#\n\003Pos\030\003 \001(\0132" +
-      "\026.commonmodule.PhaseDPS\022+\n\020ProtectionPic" +
-      "kup\030\004 \001(\0132\021.commonmodule.ACD\022/\n\016Protecti" +
-      "onMode\030\005 \001(\0132\027.commonmodule.StatusINS\022.\n" +
-      "\016RecloseEnabled\030\006 \001(\0132\026.commonmodule.Pha" +
-      "seSPS\0229\n\017ReclosingAction\030\007 \001(\0132 .commonm" +
-      "odule.PhaseRecloseAction\"j\n\tStatusINC\022 \n" +
-      "\001q\030\001 \001(\0132\025.commonmodule.Quality\022\027\n\005stVal" +
-      "\030\002 \001(\005B\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodu" +
-      "le.Timestamp\"j\n\tStatusISC\022 \n\001q\030\001 \001(\0132\025.c" +
-      "ommonmodule.Quality\022\027\n\005stVal\030\002 \001(\005B\010\210\265\030\001" +
-      "\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodule.Timestamp" +
-      "\"I\n\021StatusMessageInfo\0224\n\013messageInfo\030\001 \001" +
-      "(\0132\031.commonmodule.MessageInfoB\004\200\265\030\001\"y\n\013S" +
-      "tatusValue\022>\n\020identifiedObject\030\001 \001(\0132\036.c" +
-      "ommonmodule.IdentifiedObjectB\004\200\265\030\001\022*\n\006mo" +
-      "dBlk\030\002 \001(\0132\032.google.protobuf.BoolValue\"d" +
-      "\n\003VSS\022 \n\001q\030\001 \001(\0132\025.commonmodule.Quality\022" +
-      "\027\n\005stVal\030\002 \001(\tB\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.co" +
-      "mmonmodule.Timestamp\"\261\001\n\030StringEventAndS" +
-      "tatusGGIO\0224\n\013logicalNode\030\001 \001(\0132\031.commonm" +
-      "odule.LogicalNodeB\004\200\265\030\001\0223\n\005Phase\030\002 \001(\0132$" +
-      ".commonmodule.Optional_PhaseCodeKind\022*\n\005" +
-      "StrIn\030\003 \001(\0132\021.commonmodule.VSSB\010\210\265\030\001\220\265\030\001" +
-      "\"{\n\013SwitchPoint\022/\n\003Pos\030\001 \001(\0132\030.commonmod" +
-      "ule.ControlDPCB\010\210\265\030\001\220\265\030\001\022;\n\tstartTime\030\002 " +
-      "\001(\0132\036.commonmodule.ControlTimestampB\010\210\265\030" +
-      "\001\220\265\030\001\"@\n\tSwitchCSG\0223\n\006crvPts\030\001 \003(\0132\031.com" +
-      "monmodule.SwitchPointB\010\210\265\030\001\220\265\030\001\"\037\n\003VSC\022\030" +
-      "\n\006ctlVal\030\001 \001(\tB\010\210\265\030\001\220\265\030\001\"H\n\030Optional_Con" +
-      "trolModeKind\022,\n\005value\030\001 \001(\0162\035.commonmodu" +
-      "le.ControlModeKind\"L\n\032Optional_Direction" +
-      "ModeKind\022.\n\005value\030\001 \001(\0162\037.commonmodule.D" +
-      "irectionModeKind\"Z\n!Optional_ReactivePow" +
-      "erControlKind\0225\n\005value\030\001 \001(\0162&.commonmod" +
-      "ule.ReactivePowerControlKind\"R\n\035Optional" +
-      "_RealPowerControlKind\0221\n\005value\030\001 \001(\0162\".c" +
-      "ommonmodule.RealPowerControlKind\"<\n\022Opti" +
-      "onal_StateKind\022&\n\005value\030\001 \001(\0162\027.commonmo" +
-      "dule.StateKind\"L\n\032Optional_VoltLimitMode" +
-      "Kind\022.\n\005value\030\001 \001(\0162\037.commonmodule.VoltL" +
-      "imitModeKind*\264\001\n\022FaultDirectionKind\022 \n\034F" +
-      "aultDirectionKind_UNDEFINED\020\000\022\036\n\032FaultDi" +
-      "rectionKind_unknown\020\001\022\036\n\032FaultDirectionK" +
-      "ind_forward\020\002\022\037\n\033FaultDirectionKind_back" +
-      "ward\020\003\022\033\n\027FaultDirectionKind_both\020\004*\260\001\n\027" +
-      "PhaseFaultDirectionKind\022%\n!PhaseFaultDir" +
-      "ectionKind_UNDEFINED\020\000\022#\n\037PhaseFaultDire" +
-      "ctionKind_unknown\020\001\022#\n\037PhaseFaultDirecti" +
-      "onKind_forward\020\002\022$\n PhaseFaultDirectionK" +
-      "ind_backward\020\003*\365\006\n\016UnitSymbolKind\022\027\n\023Uni" +
-      "tSymbolKind_none\020\000\022\030\n\024UnitSymbolKind_met" +
-      "er\020\002\022\027\n\023UnitSymbolKind_gram\020\003\022\026\n\022UnitSym" +
-      "bolKind_Amp\020\005\022\026\n\022UnitSymbolKind_deg\020\t\022\026\n" +
-      "\022UnitSymbolKind_rad\020\n\022\027\n\023UnitSymbolKind_" +
-      "degC\020\027\022\030\n\024UnitSymbolKind_Farad\020\031\022\026\n\022Unit" +
-      "SymbolKind_sec\020\033\022\030\n\024UnitSymbolKind_Henry" +
-      "\020\034\022\024\n\020UnitSymbolKind_V\020\035\022\026\n\022UnitSymbolKi",
-      "nd_ohm\020\036\022\030\n\024UnitSymbolKind_Joule\020\037\022\031\n\025Un" +
-      "itSymbolKind_Newton\020 \022\025\n\021UnitSymbolKind_" +
-      "Hz\020!\022\024\n\020UnitSymbolKind_W\020&\022\025\n\021UnitSymbol" +
-      "Kind_Pa\020\'\022\025\n\021UnitSymbolKind_m2\020)\022\032\n\026Unit" +
-      "SymbolKind_Siemens\0205\022\025\n\021UnitSymbolKind_V" +
-      "A\020=\022\026\n\022UnitSymbolKind_VAr\020?\022\031\n\025UnitSymbo" +
-      "lKind_wPerVA\020A\022\026\n\022UnitSymbolKind_VAh\020G\022\025" +
-      "\n\021UnitSymbolKind_Wh\020H\022\027\n\023UnitSymbolKind_" +
-      "VArh\020I\022\031\n\025UnitSymbolKind_hzPerS\020K\022\030\n\024Uni" +
-      "tSymbolKind_wPerS\020Q\022\030\n\024UnitSymbolKind_ot" +
-      "her\020d\022\025\n\021UnitSymbolKind_Ah\020j\022\027\n\022UnitSymb" +
-      "olKind_min\020\237\001\022\030\n\023UnitSymbolKind_hour\020\240\001\022" +
-      "\026\n\021UnitSymbolKind_m3\020\246\001\022\032\n\025UnitSymbolKin" +
-      "d_wPerM2\020\263\001\022\030\n\023UnitSymbolKind_degF\020\227\002\022\027\n" +
-      "\022UnitSymbolKind_mph\020\364\003*\226\003\n\022UnitMultiplie" +
-      "rKind\022 \n\034UnitMultiplierKind_UNDEFINED\020\000\022" +
-      "\033\n\027UnitMultiplierKind_none\020\001\022\034\n\030UnitMult" +
-      "iplierKind_other\020\002\022\034\n\030UnitMultiplierKind" +
-      "_centi\020\003\022\033\n\027UnitMultiplierKind_deci\020\004\022\033\n" +
-      "\027UnitMultiplierKind_Giga\020\005\022\033\n\027UnitMultip" +
-      "lierKind_kilo\020\006\022\033\n\027UnitMultiplierKind_Me" +
-      "ga\020\007\022\034\n\030UnitMultiplierKind_micro\020\010\022\034\n\030Un" +
-      "itMultiplierKind_milli\020\t\022\033\n\027UnitMultipli" +
-      "erKind_nano\020\n\022\033\n\027UnitMultiplierKind_pico" +
-      "\020\013\022\033\n\027UnitMultiplierKind_Tera\020\014*\241\004\n\rPhas" +
-      "eCodeKind\022\026\n\022PhaseCodeKind_none\020\000\022\027\n\023Pha" +
-      "seCodeKind_other\020\001\022\023\n\017PhaseCodeKind_N\020\020\022" +
-      "\023\n\017PhaseCodeKind_C\020 \022\024\n\020PhaseCodeKind_CN" +
-      "\020!\022\024\n\020PhaseCodeKind_AC\020(\022\025\n\021PhaseCodeKin" +
-      "d_ACN\020)\022\023\n\017PhaseCodeKind_B\020@\022\024\n\020PhaseCod" +
-      "eKind_BN\020A\022\024\n\020PhaseCodeKind_BC\020B\022\025\n\021Phas" +
-      "eCodeKind_BCN\020a\022\024\n\017PhaseCodeKind_A\020\200\001\022\025\n" +
-      "\020PhaseCodeKind_AN\020\201\001\022\025\n\020PhaseCodeKind_AB" +
-      "\020\204\001\022\026\n\021PhaseCodeKind_ABN\020\301\001\022\026\n\021PhaseCode" +
-      "Kind_ABC\020\340\001\022\027\n\022PhaseCodeKind_ABCN\020\341\001\022\025\n\020" +
-      "PhaseCodeKind_s2\020\200\002\022\026\n\021PhaseCodeKind_s2N" +
-      "\020\201\002\022\025\n\020PhaseCodeKind_s1\020\200\004\022\026\n\021PhaseCodeK" +
-      "ind_s1N\020\201\004\022\026\n\021PhaseCodeKind_s12\020\200\006\022\027\n\022Ph" +
-      "aseCodeKind_s12N\020\201\006*\225\001\n\014ValidityKind\022\032\n\026" +
-      "ValidityKind_UNDEFINED\020\000\022\025\n\021ValidityKind" +
-      "_good\020\001\022\030\n\024ValidityKind_invalid\020\002\022\031\n\025Val" +
-      "idityKind_reserved\020\003\022\035\n\031ValidityKind_que" +
-      "stionable\020\004*Z\n\nSourceKind\022\030\n\024SourceKind_" +
-      "UNDEFINED\020\000\022\026\n\022SourceKind_process\020\001\022\032\n\026S" +
-      "ourceKind_substituted\020\002*\352\001\n\020TimeAccuracy" +
-      "Kind\022\036\n\032TimeAccuracyKind_UNDEFINED\020\000\022\027\n\023" +
-      "TimeAccuracyKind_T0\020\007\022\027\n\023TimeAccuracyKin" +
-      "d_T1\020\n\022\027\n\023TimeAccuracyKind_T2\020\016\022\027\n\023TimeA" +
-      "ccuracyKind_T3\020\020\022\027\n\023TimeAccuracyKind_T4\020" +
-      "\022\022\027\n\023TimeAccuracyKind_T5\020\024\022 \n\034TimeAccura" +
-      "cyKind_unspecified\020\037*\350\r\n\025ScheduleParamet" +
-      "erKind\022#\n\037ScheduleParameterKind_UNDEFINE" +
-      "D\020\000\022\036\n\032ScheduleParameterKind_none\020\001\022\037\n\033S" +
-      "cheduleParameterKind_other\020\002\022#\n\037Schedule" +
-      "ParameterKind_A_net_mag\020\003\022$\n SchedulePar" +
-      "ameterKind_A_neut_mag\020\004\022$\n ScheduleParam" +
-      "eterKind_A_phsA_mag\020\005\022$\n ScheduleParamet" +
-      "erKind_A_phsB_mag\020\006\022$\n ScheduleParameter" +
-      "Kind_A_phsC_mag\020\007\022 \n\034ScheduleParameterKi" +
-      "nd_Hz_mag\020\010\022$\n ScheduleParameterKind_PF_" +
-      "net_mag\020\t\022%\n!ScheduleParameterKind_PF_ne" +
-      "ut_mag\020\n\022%\n!ScheduleParameterKind_PF_phs" +
-      "A_mag\020\013\022%\n!ScheduleParameterKind_PF_phsB" +
-      "_mag\020\014\022%\n!ScheduleParameterKind_PF_phsC_" +
-      "mag\020\r\022%\n!ScheduleParameterKind_PhV_net_a" +
-      "ng\020\016\022%\n!ScheduleParameterKind_PhV_net_ma" +
-      "g\020\017\022&\n\"ScheduleParameterKind_PhV_neut_an" +
-      "g\020\020\022&\n\"ScheduleParameterKind_PhV_neut_ma" +
-      "g\020\021\022&\n\"ScheduleParameterKind_PhV_phsA_an" +
-      "g\020\022\022&\n\"ScheduleParameterKind_PhV_phsA_ma" +
-      "g\020\023\022&\n\"ScheduleParameterKind_PhV_phsB_an" +
-      "g\020\024\022&\n\"ScheduleParameterKind_PhV_phsB_ma" +
-      "g\020\025\022&\n\"ScheduleParameterKind_PhV_phsC_an" +
-      "g\020\026\022&\n\"ScheduleParameterKind_PhV_phsC_ma" +
-      "g\020\027\022\'\n#ScheduleParameterKind_PPV_phsAB_a" +
-      "ng\020\030\022\'\n#ScheduleParameterKind_PPV_phsAB_" +
-      "mag\020\031\022\'\n#ScheduleParameterKind_PPV_phsBC" +
-      "_ang\020\032\022\'\n#ScheduleParameterKind_PPV_phsB" +
-      "C_mag\020\033\022\'\n#ScheduleParameterKind_PPV_phs" +
-      "CA_ang\020\034\022\'\n#ScheduleParameterKind_PPV_ph" +
-      "sCA_mag\020\035\022$\n ScheduleParameterKind_VA_ne" +
-      "t_mag\020\036\022%\n!ScheduleParameterKind_VA_neut" +
-      "_mag\020\037\022%\n!ScheduleParameterKind_VA_phsA_" +
-      "mag\020 \022%\n!ScheduleParameterKind_VA_phsB_m" +
-      "ag\020!\022%\n!ScheduleParameterKind_VA_phsC_ma" +
-      "g\020\"\022%\n!ScheduleParameterKind_VAr_net_mag" +
-      "\020#\022&\n\"ScheduleParameterKind_VAr_neut_mag" +
-      "\020$\022&\n\"ScheduleParameterKind_VAr_phsA_mag" +
-      "\020%\022&\n\"ScheduleParameterKind_VAr_phsB_mag" +
-      "\020&\022&\n\"ScheduleParameterKind_VAr_phsC_mag" +
-      "\020\'\022#\n\037ScheduleParameterKind_W_net_mag\020(\022" +
-      "$\n ScheduleParameterKind_W_neut_mag\020)\022$\n" +
-      " ScheduleParameterKind_W_phsA_mag\020*\022$\n S" +
-      "cheduleParameterKind_W_phsB_mag\020+\022$\n Sch" +
-      "eduleParameterKind_W_phsC_mag\020,*\177\n\016CalcM" +
-      "ethodKind\022\034\n\030CalcMethodKind_UNDEFINED\020\000\022" +
-      "\032\n\026CalcMethodKind_P_CLASS\020\013\022\032\n\026CalcMetho" +
-      "dKind_M_CLASS\020\014\022\027\n\023CalcMethodKind_DIFF\020\r" +
-      "*\266\002\n\023GridConnectModeKind\022!\n\035GridConnectM" +
-      "odeKind_UNDEFINED\020\000\022\033\n\027GridConnectModeKi" +
-      "nd_CSI\020\001\022\036\n\032GridConnectModeKind_VC_VSI\020\002" +
-      "\022\036\n\032GridConnectModeKind_CC_VSI\020\003\022\034\n\030Grid" +
-      "ConnectModeKind_none\020b\022\035\n\031GridConnectMod" +
-      "eKind_other\020c\022\037\n\032GridConnectModeKind_VSI" +
-      "_PQ\020\320\017\022\037\n\032GridConnectModeKind_VSI_VF\020\321\017\022" +
-      " \n\033GridConnectModeKind_VSI_ISO\020\322\017*N\n\nPFS" +
-      "ignKind\022\030\n\024PFSignKind_UNDEFINED\020\000\022\022\n\016PFS" +
-      "ignKind_IEC\020\001\022\022\n\016PFSignKind_EEI\020\002*\310\001\n\021Be" +
-      "haviourModeKind\022\037\n\033BehaviourModeKind_UND" +
-      "EFINED\020\000\022\030\n\024BehaviourModeKind_on\020\001\022\035\n\031Be" +
-      "haviourModeKind_blocked\020\002\022\032\n\026BehaviourMo" +
-      "deKind_test\020\003\022\"\n\036BehaviourModeKind_test_" +
-      "blocked\020\004\022\031\n\025BehaviourModeKind_off\020\005*\340\003\n" +
-      "\025DERGeneratorStateKind\022#\n\037DERGeneratorSt" +
-      "ateKind_UNDEFINED\020\000\022\'\n#DERGeneratorState" +
-      "Kind_Not_operating\020\001\022#\n\037DERGeneratorStat" +
-      "eKind_Operating\020\002\022%\n!DERGeneratorStateKi" +
-      "nd_Starting_up\020\003\022\'\n#DERGeneratorStateKin" +
-      "d_Shutting_down\020\004\022-\n)DERGeneratorStateKi" +
-      "nd_At_disconnect_level\020\005\022*\n&DERGenerator" +
-      "StateKind_Ramping_in_power\020\006\0223\n/DERGener" +
-      "atorStateKind_Ramping_in_reactive_power\020" +
-      "\007\022!\n\035DERGeneratorStateKind_Standby\020\010\0220\n," +
-      "DERGeneratorStateKind_Not_applicable_Unk" +
-      "nown\020b\022\037\n\033DERGeneratorStateKind_Other\020c*" +
-      "\242\001\n\017DynamicTestKind\022\035\n\031DynamicTestKind_U" +
-      "NDEFINED\020\000\022\030\n\024DynamicTestKind_none\020\001\022\033\n\027" +
-      "DynamicTestKind_testing\020\002\022\035\n\031DynamicTest" +
-      "Kind_operating\020\003\022\032\n\026DynamicTestKind_fail" +
-      "ed\020\004*|\n\nHealthKind\022\030\n\024HealthKind_UNDEFIN" +
-      "ED\020\000\022\023\n\017HealthKind_none\020\001\022\021\n\rHealthKind_" +
-      "OK\020\002\022\026\n\022HealthKind_Warning\020\003\022\024\n\020HealthKi" +
-      "nd_Alarm\020\004*\323\001\n\027SwitchingCapabilityKind\022%" +
-      "\n!SwitchingCapabilityKind_UNDEFINED\020\000\022 \n" +
-      "\034SwitchingCapabilityKind_none\020\001\022 \n\034Switc" +
-      "hingCapabilityKind_open\020\002\022!\n\035SwitchingCa" +
-      "pabilityKind_close\020\003\022*\n&SwitchingCapabil" +
-      "ityKind_open_and_close\020\004*~\n\tDbPosKind\022\027\n" +
-      "\023DbPosKind_UNDEFINED\020\000\022\027\n\023DbPosKind_tran" +
-      "sient\020\001\022\024\n\020DbPosKind_closed\020\002\022\022\n\016DbPosKi" +
-      "nd_open\020\003\022\025\n\021DbPosKind_invalid\020\004*\216\001\n\021Rec" +
-      "loseActionKind\022\037\n\033RecloseActionKind_UNDE" +
-      "FINED\020\000\022\032\n\026RecloseActionKind_idle\020\001\022\035\n\031R" +
-      "ecloseActionKind_cycling\020\002\022\035\n\031RecloseAct" +
-      "ionKind_lockout\020\003*\240\001\n\017ControlModeKind\022\035\n" +
-      "\031ControlModeKind_UNDEFINED\020\000\022\030\n\024ControlM" +
-      "odeKind_auto\020\001\022\032\n\026ControlModeKind_manual" +
-      "\020\002\022\034\n\030ControlModeKind_override\020\003\022\032\n\026Cont" +
-      "rolModeKind_remote\020\004*\276\003\n\021DirectionModeKi" +
-      "nd\022\037\n\033DirectionModeKind_UNDEFINED\020\000\022$\n D" +
-      "irectionModeKind_locked_forward\020\001\022$\n Dir" +
-      "ectionModeKind_locked_reverse\020\002\022\"\n\036Direc" +
-      "tionModeKind_reverse_idle\020\003\022#\n\037Direction" +
-      "ModeKind_bidirectional\020\004\022\"\n\036DirectionMod" +
-      "eKind_neutral_idle\020\005\022\"\n\036DirectionModeKin" +
-      "d_cogeneration\020\006\022,\n(DirectionModeKind_re" +
-      "active_bidirectional\020\007\022(\n$DirectionModeK" +
-      "ind_bias_bidirectional\020\010\022\'\n#DirectionMod" +
-      "eKind_bias_cogeneration\020\t\022*\n&DirectionMo" +
-      "deKind_reverse_cogeneration\020\n*\211\002\n\030Reacti" +
-      "vePowerControlKind\022&\n\"ReactivePowerContr" +
-      "olKind_UNDEFINED\020\000\022%\n!ReactivePowerContr" +
-      "olKind_advanced\020\001\022\"\n\036ReactivePowerContro" +
-      "lKind_droop\020\002\022$\n ReactivePowerControlKin" +
-      "d_voltage\020\003\022*\n&ReactivePowerControlKind_" +
-      "reactivePower\020\004\022(\n$ReactivePowerControlK" +
-      "ind_powerFactor\020\005*\307\001\n\024RealPowerControlKi" +
-      "nd\022\"\n\036RealPowerControlKind_UNDEFINED\020\000\022!" +
-      "\n\035RealPowerControlKind_advanced\020\001\022\036\n\032Rea" +
-      "lPowerControlKind_droop\020\002\022$\n RealPowerCo" +
-      "ntrolKind_isochronous\020\003\022\"\n\036RealPowerCont" +
-      "rolKind_realPower\020\004*`\n\tStateKind\022\027\n\023Stat" +
-      "eKind_UNDEFINED\020\000\022\021\n\rStateKind_off\020\001\022\020\n\014" +
-      "StateKind_on\020\002\022\025\n\021StateKind_standby\020\003*\306\002" +
-      "\n\021VoltLimitModeKind\022\037\n\033VoltLimitModeKind" +
-      "_UNDEFINED\020\000\022\031\n\025VoltLimitModeKind_off\020\001\022" +
-      "%\n!VoltLimitModeKind_high_limit_only\020\002\022$" +
-      "\n VoltLimitModeKind_low_limit_only\020\003\022%\n!" +
-      "VoltLimitModeKind_high_low_limits\020\004\022*\n&V" +
-      "oltLimitModeKind_ivvc_high_limit_only\020\005\022" +
-      ")\n%VoltLimitModeKind_ivvc_low_limit_only" +
-      "\020\006\022*\n&VoltLimitModeKind_ivvc_high_low_li" +
-      "mits\020\007B\204\001\n\024openfmb.commonmoduleP\001ZSgitla" +
-      "b.com/openfmb/psm/ops/protobuf/go-openfm" +
-      "b-ops-protobuf/v2/openfmb/commonmodule\252\002" +
-      "\024openfmb.commonmoduleb\006proto3"
+      " \n\005TotWh\030\n \001(\0132\021.commonmodule.BCR\"\204\002\n\tPh" +
+      "aseMMTN\022\'\n\004phsA\030\001 \001(\0132\031.commonmodule.Rea" +
+      "dingMMTN\022(\n\005phsAB\030\002 \001(\0132\031.commonmodule.R" +
+      "eadingMMTN\022\'\n\004phsB\030\003 \001(\0132\031.commonmodule." +
+      "ReadingMMTN\022(\n\005phsBC\030\004 \001(\0132\031.commonmodul" +
+      "e.ReadingMMTN\022\'\n\004phsC\030\005 \001(\0132\031.commonmodu" +
+      "le.ReadingMMTN\022(\n\005phsCA\030\006 \001(\0132\031.commonmo" +
+      "dule.ReadingMMTN\"L\n\032Optional_RecloseActi" +
+      "onKind\022.\n\005value\030\001 \001(\0162\037.commonmodule.Rec" +
+      "loseActionKind\"\364\001\n\022PhaseRecloseAction\0226\n" +
+      "\004phs3\030\001 \001(\0132(.commonmodule.Optional_Recl" +
+      "oseActionKind\0226\n\004phsA\030\002 \001(\0132(.commonmodu" +
+      "le.Optional_RecloseActionKind\0226\n\004phsB\030\003 " +
+      "\001(\0132(.commonmodule.Optional_RecloseActio" +
+      "nKind\0226\n\004phsC\030\004 \001(\0132(.commonmodule.Optio" +
+      "nal_RecloseActionKind\"\252\001\n\010PhaseSPC\022&\n\004ph" +
+      "s3\030\001 \001(\0132\030.commonmodule.ControlSPC\022&\n\004ph" +
+      "sA\030\002 \001(\0132\030.commonmodule.ControlSPC\022&\n\004ph" +
+      "sB\030\003 \001(\0132\030.commonmodule.ControlSPC\022&\n\004ph" +
+      "sC\030\004 \001(\0132\030.commonmodule.ControlSPC\"\246\001\n\010P" +
+      "haseSPS\022%\n\004phs3\030\001 \001(\0132\027.commonmodule.Sta" +
+      "tusSPS\022%\n\004phsA\030\002 \001(\0132\027.commonmodule.Stat" +
+      "usSPS\022%\n\004phsB\030\003 \001(\0132\027.commonmodule.Statu" +
+      "sSPS\022%\n\004phsC\030\004 \001(\0132\027.commonmodule.Status" +
+      "SPS\"\204\001\n\003PMG\022\035\n\003net\030\001 \001(\0132\020.commonmodule." +
+      "MV\022\036\n\004phsA\030\002 \001(\0132\020.commonmodule.MV\022\036\n\004ph" +
+      "sB\030\003 \001(\0132\020.commonmodule.MV\022\036\n\004phsC\030\004 \001(\013" +
+      "2\020.commonmodule.MV\"\226\002\n\010RampRate\022D\n\037negat" +
+      "iveReactivePowerKVArPerMin\030\001 \001(\0132\033.googl" +
+      "e.protobuf.FloatValue\022>\n\031negativeRealPow" +
+      "erKWPerMin\030\002 \001(\0132\033.google.protobuf.Float" +
+      "Value\022D\n\037positiveReactivePowerKVArPerMin" +
+      "\030\003 \001(\0132\033.google.protobuf.FloatValue\022>\n\031p" +
+      "ositiveRealPowerKWPerMin\030\004 \001(\0132\033.google." +
+      "protobuf.FloatValue\"J\n\022ReadingMessageInf" +
+      "o\0224\n\013messageInfo\030\001 \001(\0132\031.commonmodule.Me" +
+      "ssageInfoB\004\200\265\030\001\"\376\002\n\013ReadingMMTR\0224\n\013logic" +
+      "alNode\030\001 \001(\0132\031.commonmodule.LogicalNodeB" +
+      "\004\200\265\030\001\022!\n\006DmdVAh\030\002 \001(\0132\021.commonmodule.BCR" +
+      "\022\"\n\007DmdVArh\030\003 \001(\0132\021.commonmodule.BCR\022 \n\005" +
+      "DmdWh\030\004 \001(\0132\021.commonmodule.BCR\022!\n\006SupVAh" +
+      "\030\005 \001(\0132\021.commonmodule.BCR\022\"\n\007SupVArh\030\006 \001" +
+      "(\0132\021.commonmodule.BCR\022 \n\005SupWh\030\007 \001(\0132\021.c" +
+      "ommonmodule.BCR\022!\n\006TotVAh\030\010 \001(\0132\021.common" +
+      "module.BCR\022\"\n\007TotVArh\030\t \001(\0132\021.commonmodu" +
+      "le.BCR\022 \n\005TotWh\030\n \001(\0132\021.commonmodule.BCR" +
+      "\"\311\001\n\003WYE\022\036\n\003net\030\001 \001(\0132\021.commonmodule.CMV" +
+      "\022\037\n\004neut\030\002 \001(\0132\021.commonmodule.CMV\022\037\n\004phs" +
+      "A\030\003 \001(\0132\021.commonmodule.CMV\022\037\n\004phsB\030\004 \001(\013" +
+      "2\021.commonmodule.CMV\022\037\n\004phsC\030\005 \001(\0132\021.comm" +
+      "onmodule.CMV\022\036\n\003res\030\006 \001(\0132\021.commonmodule" +
+      ".CMV\"\233\003\n\013ReadingMMXU\0224\n\013logicalNode\030\001 \001(" +
+      "\0132\031.commonmodule.LogicalNodeB\004\200\265\030\001\022\034\n\001A\030" +
+      "\002 \001(\0132\021.commonmodule.WYE\0220\n\006ClcMth\030\003 \001(\013" +
+      "2 .commonmodule.ENG_CalcMethodKind\022\034\n\002Hz" +
+      "\030\004 \001(\0132\020.commonmodule.MV\022\035\n\002PF\030\005 \001(\0132\021.c" +
+      "ommonmodule.WYE\022,\n\006PFSign\030\006 \001(\0132\034.common" +
+      "module.ENG_PFSignKind\022\036\n\003PhV\030\007 \001(\0132\021.com" +
+      "monmodule.WYE\022\036\n\003PPV\030\010 \001(\0132\021.commonmodul" +
+      "e.DEL\022\035\n\002VA\030\t \001(\0132\021.commonmodule.WYE\022\036\n\003" +
+      "VAr\030\n \001(\0132\021.commonmodule.WYE\022\034\n\001W\030\013 \001(\0132" +
+      "\021.commonmodule.WYE\"\374\003\n\035SourceCapabilityC" +
+      "onfiguration\0224\n\013logicalNode\030\001 \001(\0132\031.comm",
+      "onmodule.LogicalNodeB\004\200\265\030\001\022\037\n\004AMax\030\002 \001(\013" +
+      "2\021.commonmodule.ASG\022 \n\005VAMax\030\003 \001(\0132\021.com" +
+      "monmodule.ASG\022$\n\tVarMaxAbs\030\004 \001(\0132\021.commo" +
+      "nmodule.ASG\022$\n\tVarMaxInj\030\005 \001(\0132\021.commonm" +
+      "odule.ASG\022\037\n\004VMax\030\006 \001(\0132\021.commonmodule.A" +
+      "SG\022\037\n\004VMin\030\007 \001(\0132\021.commonmodule.ASG\022\037\n\004V" +
+      "Nom\030\010 \001(\0132\021.commonmodule.ASG\022\037\n\004WMax\030\t \001" +
+      "(\0132\021.commonmodule.ASG\022\"\n\007WOvrExt\030\n \001(\0132\021" +
+      ".commonmodule.ASG\022$\n\tWOvrExtPF\030\013 \001(\0132\021.c" +
+      "ommonmodule.ASG\022\"\n\007WUndExt\030\014 \001(\0132\021.commo" +
+      "nmodule.ASG\022$\n\tWUndExtPF\030\r \001(\0132\021.commonm" +
+      "odule.ASG\"B\n\025Optional_NorOpCatKind\022)\n\005va" +
+      "lue\030\001 \001(\0162\032.commonmodule.NorOpCatKind\"B\n" +
+      "\025Optional_AbnOpCatKind\022)\n\005value\030\001 \001(\0162\032." +
+      "commonmodule.AbnOpCatKind\"\345\006\n\027SourceCapa" +
+      "bilityRatings\0224\n\013logicalNode\030\001 \001(\0132\031.com" +
+      "monmodule.LogicalNodeB\004\200\265\030\001\0229\n\013AbnOpCatR" +
+      "tg\030\002 \001(\0162\032.commonmodule.AbnOpCatKindB\010\210\265" +
+      "\030\001\220\265\030\001\022\"\n\007AMaxRtg\030\003 \001(\0132\021.commonmodule.A" +
+      "SG\022/\n\nFreqNomRtg\030\004 \001(\0132\021.commonmodule.AS" +
+      "GB\010\210\265\030\001\220\265\030\001\0229\n\013NorOpCatRtg\030\005 \001(\0162\032.commo" +
+      "nmodule.NorOpCatKindB\010\210\265\030\001\220\265\030\001\0224\n\017ReactS" +
+      "usceptRtg\030\006 \001(\0132\021.commonmodule.ASGB\010\210\265\030\001" +
+      "\220\265\030\001\022-\n\010VAMaxRtg\030\007 \001(\0132\021.commonmodule.AS" +
+      "GB\010\210\265\030\001\220\265\030\001\0221\n\014VarMaxAbsRtg\030\010 \001(\0132\021.comm" +
+      "onmodule.ASGB\010\210\265\030\001\220\265\030\001\0221\n\014VarMaxInjRtg\030\t" +
+      " \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\022,\n\007VMa" +
+      "xRtg\030\n \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\022" +
+      ",\n\007VMinRtg\030\013 \001(\0132\021.commonmodule.ASGB\010\210\265\030" +
+      "\001\220\265\030\001\022,\n\007VNomRtg\030\014 \001(\0132\021.commonmodule.AS" +
+      "GB\010\210\265\030\001\220\265\030\001\022,\n\007WMaxRtg\030\r \001(\0132\021.commonmod" +
+      "ule.ASGB\010\210\265\030\001\220\265\030\001\022/\n\nWOvrExtRtg\030\016 \001(\0132\021." +
+      "commonmodule.ASGB\010\210\265\030\001\220\265\030\001\0221\n\014WOvrExtRtg" +
+      "PF\030\017 \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\022/\n" +
+      "\nWUndExtRtg\030\020 \001(\0132\021.commonmodule.ASGB\010\210\265" +
+      "\030\001\220\265\030\001\0221\n\014WUndExtRtgPF\030\021 \001(\0132\021.commonmod" +
+      "ule.ASGB\010\210\265\030\001\220\265\030\001\"\222\003\n\022StatusAndEventXCBR" +
+      "\022V\n\034logicalNodeForEventAndStatus\030\001 \001(\0132*" +
+      ".commonmodule.LogicalNodeForEventAndStat" +
+      "usB\004\200\265\030\001\0226\n\013DynamicTest\030\002 \001(\0132!.commonmo" +
+      "dule.ENS_DynamicTestKind\022#\n\003Pos\030\003 \001(\0132\026." +
+      "commonmodule.PhaseDPS\022+\n\020ProtectionPicku" +
+      "p\030\004 \001(\0132\021.commonmodule.ACD\022/\n\016Protection" +
+      "Mode\030\005 \001(\0132\027.commonmodule.StatusINS\022.\n\016R" +
+      "ecloseEnabled\030\006 \001(\0132\026.commonmodule.Phase" +
+      "SPS\0229\n\017ReclosingAction\030\007 \001(\0132 .commonmod" +
+      "ule.PhaseRecloseAction\"j\n\tStatusINC\022 \n\001q" +
+      "\030\001 \001(\0132\025.commonmodule.Quality\022\027\n\005stVal\030\002" +
+      " \001(\005B\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodule" +
+      ".Timestamp\"j\n\tStatusISC\022 \n\001q\030\001 \001(\0132\025.com" +
+      "monmodule.Quality\022\027\n\005stVal\030\002 \001(\005B\010\210\265\030\001\220\265" +
+      "\030\001\022\"\n\001t\030\003 \001(\0132\027.commonmodule.Timestamp\"I" +
+      "\n\021StatusMessageInfo\0224\n\013messageInfo\030\001 \001(\013" +
+      "2\031.commonmodule.MessageInfoB\004\200\265\030\001\"y\n\013Sta" +
+      "tusValue\022>\n\020identifiedObject\030\001 \001(\0132\036.com" +
+      "monmodule.IdentifiedObjectB\004\200\265\030\001\022*\n\006modB" +
+      "lk\030\002 \001(\0132\032.google.protobuf.BoolValue\"d\n\003" +
+      "VSS\022 \n\001q\030\001 \001(\0132\025.commonmodule.Quality\022\027\n" +
+      "\005stVal\030\002 \001(\tB\010\210\265\030\001\220\265\030\001\022\"\n\001t\030\003 \001(\0132\027.comm" +
+      "onmodule.Timestamp\"\261\001\n\030StringEventAndSta" +
+      "tusGGIO\0224\n\013logicalNode\030\001 \001(\0132\031.commonmod" +
+      "ule.LogicalNodeB\004\200\265\030\001\0223\n\005Phase\030\002 \001(\0132$.c" +
+      "ommonmodule.Optional_PhaseCodeKind\022*\n\005St" +
+      "rIn\030\003 \001(\0132\021.commonmodule.VSSB\010\210\265\030\001\220\265\030\001\"{" +
+      "\n\013SwitchPoint\022/\n\003Pos\030\001 \001(\0132\030.commonmodul" +
+      "e.ControlDPCB\010\210\265\030\001\220\265\030\001\022;\n\tstartTime\030\002 \001(" +
+      "\0132\036.commonmodule.ControlTimestampB\010\210\265\030\001\220" +
+      "\265\030\001\"@\n\tSwitchCSG\0223\n\006crvPts\030\001 \003(\0132\031.commo" +
+      "nmodule.SwitchPointB\010\210\265\030\001\220\265\030\001\"Y\n\tTmHzPoi" +
+      "nt\022\027\n\005hzVal\030\001 \001(\002B\010\210\265\030\001\220\265\030\001\0223\n\005tmVal\030\002 \001" +
+      "(\0132\032.commonmodule.ClearingTimeB\010\210\265\030\001\220\265\030\001" +
+      "\"x\n\007TmHzCSG\0225\n\noverCrvPts\030\001 \003(\0132\027.common" +
+      "module.TmHzPointB\010\210\265\030\001\220\265\030\001\0226\n\013underCrvPt" +
+      "s\030\002 \003(\0132\027.commonmodule.TmHzPointB\010\210\265\030\001\220\265" +
+      "\030\001\"]\n\013TmVoltPoint\0223\n\005tmVal\030\001 \001(\0132\032.commo" +
+      "nmodule.ClearingTimeB\010\210\265\030\001\220\265\030\001\022\031\n\007voltVa" +
+      "l\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"~\n\tTmVoltCSG\0227\n\noverCr" +
+      "vPts\030\001 \003(\0132\031.commonmodule.TmVoltPointB\010\210" +
+      "\265\030\001\220\265\030\001\0228\n\013underCrvPts\030\002 \003(\0132\031.commonmod" +
+      "ule.TmVoltPointB\010\210\265\030\001\220\265\030\001\"_\n\006VarSPC\022\030\n\006m" +
+      "odEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\022;\n\014varParameter\030\002 " +
+      "\001(\0132\033.commonmodule.OperationDVARB\010\210\265\030\001\220\265" +
+      "\030\001\"C\n\014VoltVarPoint\022\030\n\006varVal\030\001 \001(\002B\010\210\265\030\001" +
+      "\220\265\030\001\022\031\n\007voltVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"\200\001\n\nVolt" +
+      "VarCSG\0224\n\006crvPts\030\001 \003(\0132\032.commonmodule.Vo" +
+      "ltVarPointB\010\210\265\030\001\220\265\030\001\022<\n\rvVarParameter\030\002 " +
+      "\001(\0132\033.commonmodule.OperationDVVRB\010\210\265\030\001\220\265" +
+      "\030\001\"?\n\nVoltWPoint\022\031\n\007voltVal\030\001 \001(\002B\010\210\265\030\001\220" +
+      "\265\030\001\022\026\n\004wVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"}\n\010VoltWCSG\022" +
+      "2\n\006crvPts\030\001 \003(\0132\030.commonmodule.VoltWPoin" +
+      "tB\010\210\265\030\001\220\265\030\001\022=\n\016voltWParameter\030\002 \001(\0132\033.co" +
+      "mmonmodule.OperationDVWCB\010\210\265\030\001\220\265\030\001\"\037\n\003VS" +
+      "C\022\030\n\006ctlVal\030\001 \001(\tB\010\210\265\030\001\220\265\030\001\"[\n\004WSPC\022\030\n\006m" +
+      "odEna\030\001 \001(\010B\010\210\265\030\001\220\265\030\001\0229\n\nwParameter\030\002 \001(" +
+      "\0132\033.commonmodule.OperationDWGCB\010\210\265\030\001\220\265\030\001" +
+      "\"=\n\tWVarPoint\022\030\n\006varVal\030\001 \001(\002B\010\210\265\030\001\220\265\030\001\022" +
+      "\026\n\004wVal\030\002 \001(\002B\010\210\265\030\001\220\265\030\001\"z\n\007WVarCSG\0221\n\006cr" +
+      "vPts\030\001 \003(\0132\027.commonmodule.WVarPointB\010\210\265\030" +
+      "\001\220\265\030\001\022<\n\rwVarParameter\030\002 \001(\0132\033.commonmod" +
+      "ule.OperationDWVRB\010\210\265\030\001\220\265\030\001\":\n\021Optional_" +
+      "AlrmKind\022%\n\005value\030\001 \001(\0162\026.commonmodule.A" +
+      "lrmKind\"H\n\030Optional_ControlModeKind\022,\n\005v" +
+      "alue\030\001 \001(\0162\035.commonmodule.ControlModeKin" +
+      "d\"L\n\032Optional_DirectionModeKind\022.\n\005value" +
+      "\030\001 \001(\0162\037.commonmodule.DirectionModeKind\"" +
+      "X\n Optional_GridConnectionStateKind\0224\n\005v" +
+      "alue\030\001 \001(\0162%.commonmodule.GridConnection" +
+      "StateKind\"N\n\033Optional_OperatingStateKind" +
+      "\022/\n\005value\030\001 \001(\0162 .commonmodule.Operating" +
+      "StateKind\"Z\n!Optional_ReactivePowerContr" +
+      "olKind\0225\n\005value\030\001 \001(\0162&.commonmodule.Rea" +
+      "ctivePowerControlKind\"R\n\035Optional_RealPo" +
+      "werControlKind\0221\n\005value\030\001 \001(\0162\".commonmo" +
+      "dule.RealPowerControlKind\"<\n\022Optional_St" +
+      "ateKind\022&\n\005value\030\001 \001(\0162\027.commonmodule.St" +
+      "ateKind\"L\n\032Optional_VoltLimitModeKind\022.\n" +
+      "\005value\030\001 \001(\0162\037.commonmodule.VoltLimitMod" +
+      "eKind*\264\001\n\022FaultDirectionKind\022 \n\034FaultDir" +
+      "ectionKind_UNDEFINED\020\000\022\036\n\032FaultDirection" +
+      "Kind_unknown\020\001\022\036\n\032FaultDirectionKind_for" +
+      "ward\020\002\022\037\n\033FaultDirectionKind_backward\020\003\022" +
+      "\033\n\027FaultDirectionKind_both\020\004*\260\001\n\027PhaseFa" +
+      "ultDirectionKind\022%\n!PhaseFaultDirectionK" +
+      "ind_UNDEFINED\020\000\022#\n\037PhaseFaultDirectionKi" +
+      "nd_unknown\020\001\022#\n\037PhaseFaultDirectionKind_" +
+      "forward\020\002\022$\n PhaseFaultDirectionKind_bac" +
+      "kward\020\003*\365\006\n\016UnitSymbolKind\022\027\n\023UnitSymbol" +
+      "Kind_none\020\000\022\030\n\024UnitSymbolKind_meter\020\002\022\027\n" +
+      "\023UnitSymbolKind_gram\020\003\022\026\n\022UnitSymbolKind" +
+      "_Amp\020\005\022\026\n\022UnitSymbolKind_deg\020\t\022\026\n\022UnitSy" +
+      "mbolKind_rad\020\n\022\027\n\023UnitSymbolKind_degC\020\027\022" +
+      "\030\n\024UnitSymbolKind_Farad\020\031\022\026\n\022UnitSymbolK" +
+      "ind_sec\020\033\022\030\n\024UnitSymbolKind_Henry\020\034\022\024\n\020U" +
+      "nitSymbolKind_V\020\035\022\026\n\022UnitSymbolKind_ohm\020" +
+      "\036\022\030\n\024UnitSymbolKind_Joule\020\037\022\031\n\025UnitSymbo" +
+      "lKind_Newton\020 \022\025\n\021UnitSymbolKind_Hz\020!\022\024\n" +
+      "\020UnitSymbolKind_W\020&\022\025\n\021UnitSymbolKind_Pa" +
+      "\020\'\022\025\n\021UnitSymbolKind_m2\020)\022\032\n\026UnitSymbolK" +
+      "ind_Siemens\0205\022\025\n\021UnitSymbolKind_VA\020=\022\026\n\022" +
+      "UnitSymbolKind_VAr\020?\022\031\n\025UnitSymbolKind_w" +
+      "PerVA\020A\022\026\n\022UnitSymbolKind_VAh\020G\022\025\n\021UnitS" +
+      "ymbolKind_Wh\020H\022\027\n\023UnitSymbolKind_VArh\020I\022" +
+      "\031\n\025UnitSymbolKind_hzPerS\020K\022\030\n\024UnitSymbol" +
+      "Kind_wPerS\020Q\022\030\n\024UnitSymbolKind_other\020d\022\025" +
+      "\n\021UnitSymbolKind_Ah\020j\022\027\n\022UnitSymbolKind_" +
+      "min\020\237\001\022\030\n\023UnitSymbolKind_hour\020\240\001\022\026\n\021Unit" +
+      "SymbolKind_m3\020\246\001\022\032\n\025UnitSymbolKind_wPerM" +
+      "2\020\263\001\022\030\n\023UnitSymbolKind_degF\020\227\002\022\027\n\022UnitSy" +
+      "mbolKind_mph\020\364\003*\226\003\n\022UnitMultiplierKind\022 " +
+      "\n\034UnitMultiplierKind_UNDEFINED\020\000\022\033\n\027Unit" +
+      "MultiplierKind_none\020\001\022\034\n\030UnitMultiplierK" +
+      "ind_other\020\002\022\034\n\030UnitMultiplierKind_centi\020" +
+      "\003\022\033\n\027UnitMultiplierKind_deci\020\004\022\033\n\027UnitMu" +
+      "ltiplierKind_Giga\020\005\022\033\n\027UnitMultiplierKin" +
+      "d_kilo\020\006\022\033\n\027UnitMultiplierKind_Mega\020\007\022\034\n" +
+      "\030UnitMultiplierKind_micro\020\010\022\034\n\030UnitMulti" +
+      "plierKind_milli\020\t\022\033\n\027UnitMultiplierKind_" +
+      "nano\020\n\022\033\n\027UnitMultiplierKind_pico\020\013\022\033\n\027U" +
+      "nitMultiplierKind_Tera\020\014*\241\004\n\rPhaseCodeKi" +
+      "nd\022\026\n\022PhaseCodeKind_none\020\000\022\027\n\023PhaseCodeK" +
+      "ind_other\020\001\022\023\n\017PhaseCodeKind_N\020\020\022\023\n\017Phas" +
+      "eCodeKind_C\020 \022\024\n\020PhaseCodeKind_CN\020!\022\024\n\020P" +
+      "haseCodeKind_AC\020(\022\025\n\021PhaseCodeKind_ACN\020)" +
+      "\022\023\n\017PhaseCodeKind_B\020@\022\024\n\020PhaseCodeKind_B" +
+      "N\020A\022\024\n\020PhaseCodeKind_BC\020B\022\025\n\021PhaseCodeKi" +
+      "nd_BCN\020a\022\024\n\017PhaseCodeKind_A\020\200\001\022\025\n\020PhaseC" +
+      "odeKind_AN\020\201\001\022\025\n\020PhaseCodeKind_AB\020\204\001\022\026\n\021" +
+      "PhaseCodeKind_ABN\020\301\001\022\026\n\021PhaseCodeKind_AB" +
+      "C\020\340\001\022\027\n\022PhaseCodeKind_ABCN\020\341\001\022\025\n\020PhaseCo" +
+      "deKind_s2\020\200\002\022\026\n\021PhaseCodeKind_s2N\020\201\002\022\025\n\020" +
+      "PhaseCodeKind_s1\020\200\004\022\026\n\021PhaseCodeKind_s1N" +
+      "\020\201\004\022\026\n\021PhaseCodeKind_s12\020\200\006\022\027\n\022PhaseCode" +
+      "Kind_s12N\020\201\006*\225\001\n\014ValidityKind\022\032\n\026Validit" +
+      "yKind_UNDEFINED\020\000\022\025\n\021ValidityKind_good\020\001" +
+      "\022\030\n\024ValidityKind_invalid\020\002\022\031\n\025ValidityKi" +
+      "nd_reserved\020\003\022\035\n\031ValidityKind_questionab" +
+      "le\020\004*Z\n\nSourceKind\022\030\n\024SourceKind_UNDEFIN" +
+      "ED\020\000\022\026\n\022SourceKind_process\020\001\022\032\n\026SourceKi" +
+      "nd_substituted\020\002*\352\001\n\020TimeAccuracyKind\022\036\n" +
+      "\032TimeAccuracyKind_UNDEFINED\020\000\022\027\n\023TimeAcc" +
+      "uracyKind_T0\020\007\022\027\n\023TimeAccuracyKind_T1\020\n\022" +
+      "\027\n\023TimeAccuracyKind_T2\020\016\022\027\n\023TimeAccuracy" +
+      "Kind_T3\020\020\022\027\n\023TimeAccuracyKind_T4\020\022\022\027\n\023Ti" +
+      "meAccuracyKind_T5\020\024\022 \n\034TimeAccuracyKind_" +
+      "unspecified\020\037*\350\r\n\025ScheduleParameterKind\022" +
+      "#\n\037ScheduleParameterKind_UNDEFINED\020\000\022\036\n\032" +
+      "ScheduleParameterKind_none\020\001\022\037\n\033Schedule" +
+      "ParameterKind_other\020\002\022#\n\037ScheduleParamet" +
+      "erKind_A_net_mag\020\003\022$\n ScheduleParameterK" +
+      "ind_A_neut_mag\020\004\022$\n ScheduleParameterKin" +
+      "d_A_phsA_mag\020\005\022$\n ScheduleParameterKind_" +
+      "A_phsB_mag\020\006\022$\n ScheduleParameterKind_A_" +
+      "phsC_mag\020\007\022 \n\034ScheduleParameterKind_Hz_m" +
+      "ag\020\010\022$\n ScheduleParameterKind_PF_net_mag" +
+      "\020\t\022%\n!ScheduleParameterKind_PF_neut_mag\020" +
+      "\n\022%\n!ScheduleParameterKind_PF_phsA_mag\020\013" +
+      "\022%\n!ScheduleParameterKind_PF_phsB_mag\020\014\022" +
+      "%\n!ScheduleParameterKind_PF_phsC_mag\020\r\022%" +
+      "\n!ScheduleParameterKind_PhV_net_ang\020\016\022%\n" +
+      "!ScheduleParameterKind_PhV_net_mag\020\017\022&\n\"" +
+      "ScheduleParameterKind_PhV_neut_ang\020\020\022&\n\"" +
+      "ScheduleParameterKind_PhV_neut_mag\020\021\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsA_ang\020\022\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsA_mag\020\023\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsB_ang\020\024\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsB_mag\020\025\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsC_ang\020\026\022&\n\"" +
+      "ScheduleParameterKind_PhV_phsC_mag\020\027\022\'\n#" +
+      "ScheduleParameterKind_PPV_phsAB_ang\020\030\022\'\n" +
+      "#ScheduleParameterKind_PPV_phsAB_mag\020\031\022\'" +
+      "\n#ScheduleParameterKind_PPV_phsBC_ang\020\032\022" +
+      "\'\n#ScheduleParameterKind_PPV_phsBC_mag\020\033" +
+      "\022\'\n#ScheduleParameterKind_PPV_phsCA_ang\020" +
+      "\034\022\'\n#ScheduleParameterKind_PPV_phsCA_mag" +
+      "\020\035\022$\n ScheduleParameterKind_VA_net_mag\020\036" +
+      "\022%\n!ScheduleParameterKind_VA_neut_mag\020\037\022" +
+      "%\n!ScheduleParameterKind_VA_phsA_mag\020 \022%" +
+      "\n!ScheduleParameterKind_VA_phsB_mag\020!\022%\n" +
+      "!ScheduleParameterKind_VA_phsC_mag\020\"\022%\n!" +
+      "ScheduleParameterKind_VAr_net_mag\020#\022&\n\"S" +
+      "cheduleParameterKind_VAr_neut_mag\020$\022&\n\"S" +
+      "cheduleParameterKind_VAr_phsA_mag\020%\022&\n\"S" +
+      "cheduleParameterKind_VAr_phsB_mag\020&\022&\n\"S" +
+      "cheduleParameterKind_VAr_phsC_mag\020\'\022#\n\037S" +
+      "cheduleParameterKind_W_net_mag\020(\022$\n Sche" +
+      "duleParameterKind_W_neut_mag\020)\022$\n Schedu" +
+      "leParameterKind_W_phsA_mag\020*\022$\n Schedule" +
+      "ParameterKind_W_phsB_mag\020+\022$\n SchedulePa" +
+      "rameterKind_W_phsC_mag\020,*\177\n\016CalcMethodKi" +
+      "nd\022\034\n\030CalcMethodKind_UNDEFINED\020\000\022\032\n\026Calc" +
+      "MethodKind_P_CLASS\020\013\022\032\n\026CalcMethodKind_M" +
+      "_CLASS\020\014\022\027\n\023CalcMethodKind_DIFF\020\r*\266\002\n\023Gr" +
+      "idConnectModeKind\022!\n\035GridConnectModeKind" +
+      "_UNDEFINED\020\000\022\033\n\027GridConnectModeKind_CSI\020" +
+      "\001\022\036\n\032GridConnectModeKind_VC_VSI\020\002\022\036\n\032Gri" +
+      "dConnectModeKind_CC_VSI\020\003\022\034\n\030GridConnect" +
+      "ModeKind_none\020b\022\035\n\031GridConnectModeKind_o" +
+      "ther\020c\022\037\n\032GridConnectModeKind_VSI_PQ\020\320\017\022" +
+      "\037\n\032GridConnectModeKind_VSI_VF\020\321\017\022 \n\033Grid" +
+      "ConnectModeKind_VSI_ISO\020\322\017*N\n\nPFSignKind" +
+      "\022\030\n\024PFSignKind_UNDEFINED\020\000\022\022\n\016PFSignKind" +
+      "_IEC\020\001\022\022\n\016PFSignKind_EEI\020\002*\310\001\n\021Behaviour" +
+      "ModeKind\022\037\n\033BehaviourModeKind_UNDEFINED\020" +
+      "\000\022\030\n\024BehaviourModeKind_on\020\001\022\035\n\031Behaviour" +
+      "ModeKind_blocked\020\002\022\032\n\026BehaviourModeKind_" +
+      "test\020\003\022\"\n\036BehaviourModeKind_test_blocked" +
+      "\020\004\022\031\n\025BehaviourModeKind_off\020\005*\340\003\n\025DERGen" +
+      "eratorStateKind\022#\n\037DERGeneratorStateKind" +
+      "_UNDEFINED\020\000\022\'\n#DERGeneratorStateKind_No" +
+      "t_operating\020\001\022#\n\037DERGeneratorStateKind_O" +
+      "perating\020\002\022%\n!DERGeneratorStateKind_Star" +
+      "ting_up\020\003\022\'\n#DERGeneratorStateKind_Shutt" +
+      "ing_down\020\004\022-\n)DERGeneratorStateKind_At_d" +
+      "isconnect_level\020\005\022*\n&DERGeneratorStateKi" +
+      "nd_Ramping_in_power\020\006\0223\n/DERGeneratorSta" +
+      "teKind_Ramping_in_reactive_power\020\007\022!\n\035DE" +
+      "RGeneratorStateKind_Standby\020\010\0220\n,DERGene" +
+      "ratorStateKind_Not_applicable_Unknown\020b\022" +
+      "\037\n\033DERGeneratorStateKind_Other\020c*\242\001\n\017Dyn" +
+      "amicTestKind\022\035\n\031DynamicTestKind_UNDEFINE" +
+      "D\020\000\022\030\n\024DynamicTestKind_none\020\001\022\033\n\027Dynamic" +
+      "TestKind_testing\020\002\022\035\n\031DynamicTestKind_op" +
+      "erating\020\003\022\032\n\026DynamicTestKind_failed\020\004*|\n" +
+      "\nHealthKind\022\030\n\024HealthKind_UNDEFINED\020\000\022\023\n" +
+      "\017HealthKind_none\020\001\022\021\n\rHealthKind_OK\020\002\022\026\n" +
+      "\022HealthKind_Warning\020\003\022\024\n\020HealthKind_Alar" +
+      "m\020\004*\323\001\n\027SwitchingCapabilityKind\022%\n!Switc" +
+      "hingCapabilityKind_UNDEFINED\020\000\022 \n\034Switch" +
+      "ingCapabilityKind_none\020\001\022 \n\034SwitchingCap" +
+      "abilityKind_open\020\002\022!\n\035SwitchingCapabilit" +
+      "yKind_close\020\003\022*\n&SwitchingCapabilityKind" +
+      "_open_and_close\020\004*~\n\tDbPosKind\022\027\n\023DbPosK" +
+      "ind_UNDEFINED\020\000\022\027\n\023DbPosKind_transient\020\001" +
+      "\022\024\n\020DbPosKind_closed\020\002\022\022\n\016DbPosKind_open" +
+      "\020\003\022\025\n\021DbPosKind_invalid\020\004*\216\001\n\021RecloseAct" +
+      "ionKind\022\037\n\033RecloseActionKind_UNDEFINED\020\000" +
+      "\022\032\n\026RecloseActionKind_idle\020\001\022\035\n\031RecloseA" +
+      "ctionKind_cycling\020\002\022\035\n\031RecloseActionKind" +
+      "_lockout\020\003*R\n\014NorOpCatKind\022\032\n\026NorOpCatKi" +
+      "nd_UNDEFINED\020\000\022\022\n\016NorOpCatKind_A\020\001\022\022\n\016No" +
+      "rOpCatKind_B\020\002*i\n\014AbnOpCatKind\022\032\n\026AbnOpC" +
+      "atKind_UNDEFINED\020\000\022\022\n\016AbnOpCatKind_I\020\001\022\023" +
+      "\n\017AbnOpCatKind_II\020\002\022\024\n\020AbnOpCatKind_III\020" +
+      "\003*\317\004\n\010AlrmKind\022\031\n\025AlrmKind_ground_fault\020" +
+      "\000\022\034\n\030AlrmKind_dc_over_voltage\020\001\022\037\n\033AlrmK" +
+      "ind_ac_disconnect_open\020\002\022\037\n\033AlrmKind_dc_" +
+      "disconnect_open\020\003\022\034\n\030AlrmKind_grid_disco" +
+      "nnect\020\004\022\031\n\025AlrmKind_cabinet_open\020\005\022\034\n\030Al" +
+      "rmKind_manual_shutdown\020\006\022\035\n\031AlrmKind_ove" +
+      "r_temperature\020\007\022\"\n\036AlrmKind_frequency_ab" +
+      "ove_limit\020\010\022\"\n\036AlrmKind_frequency_under_" +
+      "limit\020\t\022#\n\037AlrmKind_ac_voltage_above_lim" +
+      "it\020\n\022#\n\037AlrmKind_ac_voltage_under_limit\020" +
+      "\013\022\'\n#AlrmKind_blown_string_fuse_on_input" +
+      "\020\014\022\036\n\032AlrmKind_under_temperature\020\r\0222\n.Al" +
+      "rmKind_generic_memory_or_communication_e" +
+      "rror\020\016\022\"\n\036AlrmKind_hardware_test_failure" +
+      "\020\017\022\037\n\033AlrmKind_manufacturer_alarm\020\020*\240\001\n\017" +
+      "ControlModeKind\022\035\n\031ControlModeKind_UNDEF" +
+      "INED\020\000\022\030\n\024ControlModeKind_auto\020\001\022\032\n\026Cont" +
+      "rolModeKind_manual\020\002\022\034\n\030ControlModeKind_" +
+      "override\020\003\022\032\n\026ControlModeKind_remote\020\004*\276" +
+      "\003\n\021DirectionModeKind\022\037\n\033DirectionModeKin" +
+      "d_UNDEFINED\020\000\022$\n DirectionModeKind_locke" +
+      "d_forward\020\001\022$\n DirectionModeKind_locked_" +
+      "reverse\020\002\022\"\n\036DirectionModeKind_reverse_i" +
+      "dle\020\003\022#\n\037DirectionModeKind_bidirectional" +
+      "\020\004\022\"\n\036DirectionModeKind_neutral_idle\020\005\022\"" +
+      "\n\036DirectionModeKind_cogeneration\020\006\022,\n(Di" +
+      "rectionModeKind_reactive_bidirectional\020\007" +
+      "\022(\n$DirectionModeKind_bias_bidirectional" +
+      "\020\010\022\'\n#DirectionModeKind_bias_cogeneratio" +
+      "n\020\t\022*\n&DirectionModeKind_reverse_cogener" +
+      "ation\020\n*j\n\027GridConnectionStateKind\022(\n$Gr" +
+      "idConnectionStateKind_disconnected\020\000\022%\n!" +
+      "GridConnectionStateKind_connected\020\001*\375\004\n\022" +
+      "OperatingStateKind\022 \n\034OperatingStateKind" +
+      "_UNDEFINED\020\000\022\032\n\026OperatingStateKind_off\020\001" +
+      "\022/\n+OperatingStateKind_disconnected_and_" +
+      "standby\020\002\0221\n-OperatingStateKind_disconne" +
+      "cted_and_available\020\003\0222\n.OperatingStateKi" +
+      "nd_disconnected_and_authorized\020\004\0221\n-Oper" +
+      "atingStateKind_starting_and_synchronizin" +
+      "g\020\005\022)\n%OperatingStateKind_connected_and_" +
+      "idle\020\006\022/\n+OperatingStateKind_connected_a" +
+      "nd_generating\020\007\022.\n*OperatingStateKind_co" +
+      "nnected_and_consuming\020\010\022\037\n\033OperatingStat" +
+      "eKind_stopping\020\t\022/\n+OperatingStateKind_d" +
+      "isconnected_and_blocked\020\n\0226\n2OperatingSt" +
+      "ateKind_disconnected_and_in_maintenance\020" +
+      "\013\022)\n%OperatingStateKind_ceased_to_energi" +
+      "ze\020\014\022\035\n\031OperatingStateKind_failed\020\r*\211\002\n\030" +
+      "ReactivePowerControlKind\022&\n\"ReactivePowe" +
+      "rControlKind_UNDEFINED\020\000\022%\n!ReactivePowe" +
+      "rControlKind_advanced\020\001\022\"\n\036ReactivePower" +
+      "ControlKind_droop\020\002\022$\n ReactivePowerCont" +
+      "rolKind_voltage\020\003\022*\n&ReactivePowerContro" +
+      "lKind_reactivePower\020\004\022(\n$ReactivePowerCo" +
+      "ntrolKind_powerFactor\020\005*\307\001\n\024RealPowerCon" +
+      "trolKind\022\"\n\036RealPowerControlKind_UNDEFIN" +
+      "ED\020\000\022!\n\035RealPowerControlKind_advanced\020\001\022" +
+      "\036\n\032RealPowerControlKind_droop\020\002\022$\n RealP" +
+      "owerControlKind_isochronous\020\003\022\"\n\036RealPow" +
+      "erControlKind_realPower\020\004*`\n\tStateKind\022\027" +
+      "\n\023StateKind_UNDEFINED\020\000\022\021\n\rStateKind_off" +
+      "\020\001\022\020\n\014StateKind_on\020\002\022\025\n\021StateKind_standb" +
+      "y\020\003*\306\002\n\021VoltLimitModeKind\022\037\n\033VoltLimitMo" +
+      "deKind_UNDEFINED\020\000\022\031\n\025VoltLimitModeKind_" +
+      "off\020\001\022%\n!VoltLimitModeKind_high_limit_on" +
+      "ly\020\002\022$\n VoltLimitModeKind_low_limit_only" +
+      "\020\003\022%\n!VoltLimitModeKind_high_low_limits\020" +
+      "\004\022*\n&VoltLimitModeKind_ivvc_high_limit_o" +
+      "nly\020\005\022)\n%VoltLimitModeKind_ivvc_low_limi" +
+      "t_only\020\006\022*\n&VoltLimitModeKind_ivvc_high_" +
+      "low_limits\020\007B\204\001\n\024openfmb.commonmoduleP\001Z" +
+      "Sgitlab.com/openfmb/psm/ops/protobuf/go-" +
+      "openfmb-ops-protobuf/v2/openfmb/commonmo" +
+      "dule\252\002\024openfmb.commonmoduleb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1357,548 +1724,782 @@ public final class Commonmodule {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_BooleanEventAndStatusGGIO_descriptor,
         new java.lang.String[] { "LogicalNode", "Ind", "Phase", });
-    internal_static_commonmodule_CheckConditions_descriptor =
+    internal_static_commonmodule_MessageInfo_descriptor =
       getDescriptor().getMessageTypes().get(26);
+    internal_static_commonmodule_MessageInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_MessageInfo_descriptor,
+        new java.lang.String[] { "IdentifiedObject", "MessageTimeStamp", });
+    internal_static_commonmodule_CapabilityMessageInfo_descriptor =
+      getDescriptor().getMessageTypes().get(27);
+    internal_static_commonmodule_CapabilityMessageInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_CapabilityMessageInfo_descriptor,
+        new java.lang.String[] { "MessageInfo", });
+    internal_static_commonmodule_CheckConditions_descriptor =
+      getDescriptor().getMessageTypes().get(28);
     internal_static_commonmodule_CheckConditions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_CheckConditions_descriptor,
         new java.lang.String[] { "InterlockCheck", "SynchroCheck", });
+    internal_static_commonmodule_ClearingTime_descriptor =
+      getDescriptor().getMessageTypes().get(29);
+    internal_static_commonmodule_ClearingTime_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_ClearingTime_descriptor,
+        new java.lang.String[] { "Seconds", "Nanoseconds", });
     internal_static_commonmodule_Vector_descriptor =
-      getDescriptor().getMessageTypes().get(27);
+      getDescriptor().getMessageTypes().get(30);
     internal_static_commonmodule_Vector_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Vector_descriptor,
         new java.lang.String[] { "Ang", "Mag", });
     internal_static_commonmodule_CMV_descriptor =
-      getDescriptor().getMessageTypes().get(28);
+      getDescriptor().getMessageTypes().get(31);
     internal_static_commonmodule_CMV_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_CMV_descriptor,
         new java.lang.String[] { "CVal", "Q", "T", });
     internal_static_commonmodule_ConductingEquipment_descriptor =
-      getDescriptor().getMessageTypes().get(29);
+      getDescriptor().getMessageTypes().get(32);
     internal_static_commonmodule_ConductingEquipment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ConductingEquipment_descriptor,
         new java.lang.String[] { "NamedObject", "MRID", });
     internal_static_commonmodule_Terminal_descriptor =
-      getDescriptor().getMessageTypes().get(30);
+      getDescriptor().getMessageTypes().get(33);
     internal_static_commonmodule_Terminal_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Terminal_descriptor,
         new java.lang.String[] { "ACDCTerminal", "Phases", });
     internal_static_commonmodule_ConductingEquipmentTerminalReading_descriptor =
-      getDescriptor().getMessageTypes().get(31);
+      getDescriptor().getMessageTypes().get(34);
     internal_static_commonmodule_ConductingEquipmentTerminalReading_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ConductingEquipmentTerminalReading_descriptor,
         new java.lang.String[] { "Terminal", });
     internal_static_commonmodule_ControlAPC_descriptor =
-      getDescriptor().getMessageTypes().get(32);
+      getDescriptor().getMessageTypes().get(35);
     internal_static_commonmodule_ControlAPC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlAPC_descriptor,
         new java.lang.String[] { "CtlVal", });
     internal_static_commonmodule_ControlDPC_descriptor =
-      getDescriptor().getMessageTypes().get(33);
+      getDescriptor().getMessageTypes().get(36);
     internal_static_commonmodule_ControlDPC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlDPC_descriptor,
         new java.lang.String[] { "CtlVal", });
     internal_static_commonmodule_ControlTimestamp_descriptor =
-      getDescriptor().getMessageTypes().get(34);
+      getDescriptor().getMessageTypes().get(37);
     internal_static_commonmodule_ControlTimestamp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlTimestamp_descriptor,
         new java.lang.String[] { "Seconds", "Nanoseconds", });
     internal_static_commonmodule_Optional_ScheduleParameterKind_descriptor =
-      getDescriptor().getMessageTypes().get(35);
+      getDescriptor().getMessageTypes().get(38);
     internal_static_commonmodule_Optional_ScheduleParameterKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_ScheduleParameterKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_ENG_ScheduleParameter_descriptor =
-      getDescriptor().getMessageTypes().get(36);
+      getDescriptor().getMessageTypes().get(39);
     internal_static_commonmodule_ENG_ScheduleParameter_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENG_ScheduleParameter_descriptor,
         new java.lang.String[] { "ScheduleParameterType", "Value", });
     internal_static_commonmodule_SchedulePoint_descriptor =
-      getDescriptor().getMessageTypes().get(37);
+      getDescriptor().getMessageTypes().get(40);
     internal_static_commonmodule_SchedulePoint_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_SchedulePoint_descriptor,
         new java.lang.String[] { "ScheduleParameter", "StartTime", });
     internal_static_commonmodule_ScheduleCSG_descriptor =
-      getDescriptor().getMessageTypes().get(38);
+      getDescriptor().getMessageTypes().get(41);
     internal_static_commonmodule_ScheduleCSG_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ScheduleCSG_descriptor,
         new java.lang.String[] { "SchPts", });
     internal_static_commonmodule_ControlScheduleFSCH_descriptor =
-      getDescriptor().getMessageTypes().get(39);
+      getDescriptor().getMessageTypes().get(42);
     internal_static_commonmodule_ControlScheduleFSCH_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlScheduleFSCH_descriptor,
         new java.lang.String[] { "ValACSG", });
     internal_static_commonmodule_LogicalNodeForControl_descriptor =
-      getDescriptor().getMessageTypes().get(40);
+      getDescriptor().getMessageTypes().get(43);
     internal_static_commonmodule_LogicalNodeForControl_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_LogicalNodeForControl_descriptor,
         new java.lang.String[] { "LogicalNode", });
     internal_static_commonmodule_ControlFSCC_descriptor =
-      getDescriptor().getMessageTypes().get(41);
+      getDescriptor().getMessageTypes().get(44);
     internal_static_commonmodule_ControlFSCC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlFSCC_descriptor,
         new java.lang.String[] { "LogicalNodeForControl", "ControlScheduleFSCH", "IslandControlScheduleFSCH", });
     internal_static_commonmodule_ControlINC_descriptor =
-      getDescriptor().getMessageTypes().get(42);
+      getDescriptor().getMessageTypes().get(45);
     internal_static_commonmodule_ControlINC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlINC_descriptor,
         new java.lang.String[] { "CtlVal", });
     internal_static_commonmodule_ControlING_descriptor =
-      getDescriptor().getMessageTypes().get(43);
+      getDescriptor().getMessageTypes().get(46);
     internal_static_commonmodule_ControlING_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlING_descriptor,
         new java.lang.String[] { "SetVal", "Units", });
     internal_static_commonmodule_ControlISC_descriptor =
-      getDescriptor().getMessageTypes().get(44);
+      getDescriptor().getMessageTypes().get(47);
     internal_static_commonmodule_ControlISC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlISC_descriptor,
         new java.lang.String[] { "CtlVal", });
-    internal_static_commonmodule_MessageInfo_descriptor =
-      getDescriptor().getMessageTypes().get(45);
-    internal_static_commonmodule_MessageInfo_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_commonmodule_MessageInfo_descriptor,
-        new java.lang.String[] { "IdentifiedObject", "MessageTimeStamp", });
     internal_static_commonmodule_ControlMessageInfo_descriptor =
-      getDescriptor().getMessageTypes().get(46);
+      getDescriptor().getMessageTypes().get(48);
     internal_static_commonmodule_ControlMessageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlMessageInfo_descriptor,
         new java.lang.String[] { "MessageInfo", });
     internal_static_commonmodule_ControlSPC_descriptor =
-      getDescriptor().getMessageTypes().get(47);
+      getDescriptor().getMessageTypes().get(49);
     internal_static_commonmodule_ControlSPC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlSPC_descriptor,
         new java.lang.String[] { "CtlVal", });
     internal_static_commonmodule_ControlValue_descriptor =
-      getDescriptor().getMessageTypes().get(48);
+      getDescriptor().getMessageTypes().get(50);
     internal_static_commonmodule_ControlValue_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ControlValue_descriptor,
         new java.lang.String[] { "IdentifiedObject", "ModBlk", "Reset", });
+    internal_static_commonmodule_CumulativeTime_descriptor =
+      getDescriptor().getMessageTypes().get(51);
+    internal_static_commonmodule_CumulativeTime_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_CumulativeTime_descriptor,
+        new java.lang.String[] { "Seconds", "Nanoseconds", });
     internal_static_commonmodule_DateTimeInterval_descriptor =
-      getDescriptor().getMessageTypes().get(49);
+      getDescriptor().getMessageTypes().get(52);
     internal_static_commonmodule_DateTimeInterval_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_DateTimeInterval_descriptor,
         new java.lang.String[] { "End", "Start", });
     internal_static_commonmodule_DEL_descriptor =
-      getDescriptor().getMessageTypes().get(50);
+      getDescriptor().getMessageTypes().get(53);
     internal_static_commonmodule_DEL_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_DEL_descriptor,
         new java.lang.String[] { "PhsAB", "PhsBC", "PhsCA", });
     internal_static_commonmodule_PhaseDPC_descriptor =
-      getDescriptor().getMessageTypes().get(51);
+      getDescriptor().getMessageTypes().get(54);
     internal_static_commonmodule_PhaseDPC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PhaseDPC_descriptor,
         new java.lang.String[] { "Phs3", "PhsA", "PhsB", "PhsC", });
     internal_static_commonmodule_DiscreteControlXCBR_descriptor =
-      getDescriptor().getMessageTypes().get(52);
+      getDescriptor().getMessageTypes().get(55);
     internal_static_commonmodule_DiscreteControlXCBR_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_DiscreteControlXCBR_descriptor,
         new java.lang.String[] { "LogicalNodeForControl", "Pos", "ProtectionMode", "RecloseEnabled", "ResetProtectionPickup", });
     internal_static_commonmodule_EnergyConsumer_descriptor =
-      getDescriptor().getMessageTypes().get(53);
+      getDescriptor().getMessageTypes().get(56);
     internal_static_commonmodule_EnergyConsumer_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_EnergyConsumer_descriptor,
         new java.lang.String[] { "ConductingEquipment", "OperatingLimit", });
     internal_static_commonmodule_Optional_CalcMethodKind_descriptor =
-      getDescriptor().getMessageTypes().get(54);
+      getDescriptor().getMessageTypes().get(57);
     internal_static_commonmodule_Optional_CalcMethodKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_CalcMethodKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_ENG_CalcMethodKind_descriptor =
-      getDescriptor().getMessageTypes().get(55);
+      getDescriptor().getMessageTypes().get(58);
     internal_static_commonmodule_ENG_CalcMethodKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENG_CalcMethodKind_descriptor,
         new java.lang.String[] { "SetVal", });
     internal_static_commonmodule_Optional_GridConnectModeKind_descriptor =
-      getDescriptor().getMessageTypes().get(56);
+      getDescriptor().getMessageTypes().get(59);
     internal_static_commonmodule_Optional_GridConnectModeKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_GridConnectModeKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_ENG_GridConnectModeKind_descriptor =
-      getDescriptor().getMessageTypes().get(57);
+      getDescriptor().getMessageTypes().get(60);
     internal_static_commonmodule_ENG_GridConnectModeKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENG_GridConnectModeKind_descriptor,
         new java.lang.String[] { "SetVal", "SetValExtension", });
     internal_static_commonmodule_Optional_PFSignKind_descriptor =
-      getDescriptor().getMessageTypes().get(58);
+      getDescriptor().getMessageTypes().get(61);
     internal_static_commonmodule_Optional_PFSignKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_PFSignKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_ENG_PFSignKind_descriptor =
-      getDescriptor().getMessageTypes().get(59);
+      getDescriptor().getMessageTypes().get(62);
     internal_static_commonmodule_ENG_PFSignKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENG_PFSignKind_descriptor,
         new java.lang.String[] { "SetVal", });
     internal_static_commonmodule_Optional_BehaviourModeKind_descriptor =
-      getDescriptor().getMessageTypes().get(60);
+      getDescriptor().getMessageTypes().get(63);
     internal_static_commonmodule_Optional_BehaviourModeKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_BehaviourModeKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_ENS_BehaviourModeKind_descriptor =
-      getDescriptor().getMessageTypes().get(61);
+      getDescriptor().getMessageTypes().get(64);
     internal_static_commonmodule_ENS_BehaviourModeKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENS_BehaviourModeKind_descriptor,
         new java.lang.String[] { "Q", "StVal", "T", });
     internal_static_commonmodule_Optional_DERGeneratorStateKind_descriptor =
-      getDescriptor().getMessageTypes().get(62);
+      getDescriptor().getMessageTypes().get(65);
     internal_static_commonmodule_Optional_DERGeneratorStateKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_DERGeneratorStateKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_ENS_DERGeneratorStateKind_descriptor =
-      getDescriptor().getMessageTypes().get(63);
+      getDescriptor().getMessageTypes().get(66);
     internal_static_commonmodule_ENS_DERGeneratorStateKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENS_DERGeneratorStateKind_descriptor,
         new java.lang.String[] { "Q", "StVal", "T", });
     internal_static_commonmodule_Optional_DynamicTestKind_descriptor =
-      getDescriptor().getMessageTypes().get(64);
+      getDescriptor().getMessageTypes().get(67);
     internal_static_commonmodule_Optional_DynamicTestKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_DynamicTestKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_ENS_DynamicTestKind_descriptor =
-      getDescriptor().getMessageTypes().get(65);
+      getDescriptor().getMessageTypes().get(68);
     internal_static_commonmodule_ENS_DynamicTestKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENS_DynamicTestKind_descriptor,
         new java.lang.String[] { "Q", "StVal", "T", });
     internal_static_commonmodule_ENS_GridConnectModeKind_descriptor =
-      getDescriptor().getMessageTypes().get(66);
+      getDescriptor().getMessageTypes().get(69);
     internal_static_commonmodule_ENS_GridConnectModeKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENS_GridConnectModeKind_descriptor,
         new java.lang.String[] { "StVal", "StValExtension", });
     internal_static_commonmodule_Optional_HealthKind_descriptor =
-      getDescriptor().getMessageTypes().get(67);
+      getDescriptor().getMessageTypes().get(70);
     internal_static_commonmodule_Optional_HealthKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_HealthKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_ENS_HealthKind_descriptor =
-      getDescriptor().getMessageTypes().get(68);
+      getDescriptor().getMessageTypes().get(71);
     internal_static_commonmodule_ENS_HealthKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENS_HealthKind_descriptor,
         new java.lang.String[] { "D", "StVal", });
     internal_static_commonmodule_Optional_SwitchingCapabilityKind_descriptor =
-      getDescriptor().getMessageTypes().get(69);
+      getDescriptor().getMessageTypes().get(72);
     internal_static_commonmodule_Optional_SwitchingCapabilityKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_SwitchingCapabilityKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_ENS_SwitchingCapabilityKind_descriptor =
-      getDescriptor().getMessageTypes().get(70);
+      getDescriptor().getMessageTypes().get(73);
     internal_static_commonmodule_ENS_SwitchingCapabilityKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ENS_SwitchingCapabilityKind_descriptor,
         new java.lang.String[] { "BlkEna", "StVal", });
+    internal_static_commonmodule_OperationDCTE_descriptor =
+      getDescriptor().getMessageTypes().get(74);
+    internal_static_commonmodule_OperationDCTE_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDCTE_descriptor,
+        new java.lang.String[] { "RndDlTmms", "RtnDlTmms", "RtnRmpTmms", });
+    internal_static_commonmodule_EnterServiceAPC_descriptor =
+      getDescriptor().getMessageTypes().get(75);
+    internal_static_commonmodule_EnterServiceAPC_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_EnterServiceAPC_descriptor,
+        new java.lang.String[] { "EnterServiceParameter", "HzHiLim", "HzLoLim", "RtnSrvAuto", "VHiLim", "VLoLim", });
     internal_static_commonmodule_ESS_descriptor =
-      getDescriptor().getMessageTypes().get(71);
+      getDescriptor().getMessageTypes().get(76);
     internal_static_commonmodule_ESS_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ESS_descriptor,
         new java.lang.String[] { "ConductingEquipment", });
     internal_static_commonmodule_EventMessageInfo_descriptor =
-      getDescriptor().getMessageTypes().get(72);
+      getDescriptor().getMessageTypes().get(77);
     internal_static_commonmodule_EventMessageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_EventMessageInfo_descriptor,
         new java.lang.String[] { "MessageInfo", });
     internal_static_commonmodule_EventValue_descriptor =
-      getDescriptor().getMessageTypes().get(73);
+      getDescriptor().getMessageTypes().get(78);
     internal_static_commonmodule_EventValue_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_EventValue_descriptor,
         new java.lang.String[] { "IdentifiedObject", "ModBlk", });
     internal_static_commonmodule_ForecastValueSource_descriptor =
-      getDescriptor().getMessageTypes().get(74);
+      getDescriptor().getMessageTypes().get(79);
     internal_static_commonmodule_ForecastValueSource_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ForecastValueSource_descriptor,
         new java.lang.String[] { "IdentifiedObject", });
     internal_static_commonmodule_ForecastIED_descriptor =
-      getDescriptor().getMessageTypes().get(75);
+      getDescriptor().getMessageTypes().get(80);
     internal_static_commonmodule_ForecastIED_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ForecastIED_descriptor,
         new java.lang.String[] { "ForecastValueSource", "SourceApplicationID", "SourceDateTime", });
     internal_static_commonmodule_ForecastValue_descriptor =
-      getDescriptor().getMessageTypes().get(76);
+      getDescriptor().getMessageTypes().get(81);
     internal_static_commonmodule_ForecastValue_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ForecastValue_descriptor,
         new java.lang.String[] { "IdentifiedObject", });
+    internal_static_commonmodule_OperationDHFW_descriptor =
+      getDescriptor().getMessageTypes().get(82);
+    internal_static_commonmodule_OperationDHFW_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDHFW_descriptor,
+        new java.lang.String[] { "ModEna", "OplTmmsMax", });
+    internal_static_commonmodule_OperationDLFW_descriptor =
+      getDescriptor().getMessageTypes().get(83);
+    internal_static_commonmodule_OperationDLFW_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDLFW_descriptor,
+        new java.lang.String[] { "ModEna", "OplTmmsMax", });
+    internal_static_commonmodule_HzWPoint_descriptor =
+      getDescriptor().getMessageTypes().get(84);
+    internal_static_commonmodule_HzWPoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_HzWPoint_descriptor,
+        new java.lang.String[] { "DeadbandHzVal", "SlopeVal", });
+    internal_static_commonmodule_HzWAPC_descriptor =
+      getDescriptor().getMessageTypes().get(85);
+    internal_static_commonmodule_HzWAPC_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_HzWAPC_descriptor,
+        new java.lang.String[] { "OverHzWPt", "OverHzWParameter", "UnderHzWPt", "UnderHzWParameter", });
     internal_static_commonmodule_StatusINS_descriptor =
-      getDescriptor().getMessageTypes().get(77);
+      getDescriptor().getMessageTypes().get(86);
     internal_static_commonmodule_StatusINS_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_StatusINS_descriptor,
         new java.lang.String[] { "Q", "StVal", "T", });
     internal_static_commonmodule_IntegerEventAndStatusGGIO_descriptor =
-      getDescriptor().getMessageTypes().get(78);
+      getDescriptor().getMessageTypes().get(87);
     internal_static_commonmodule_IntegerEventAndStatusGGIO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_IntegerEventAndStatusGGIO_descriptor,
         new java.lang.String[] { "LogicalNode", "IntIn", "Phase", });
+    internal_static_commonmodule_OperationDWMX_descriptor =
+      getDescriptor().getMessageTypes().get(88);
+    internal_static_commonmodule_OperationDWMX_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDWMX_descriptor,
+        new java.lang.String[] { "ModEna", });
+    internal_static_commonmodule_OperationDWMN_descriptor =
+      getDescriptor().getMessageTypes().get(89);
+    internal_static_commonmodule_OperationDWMN_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDWMN_descriptor,
+        new java.lang.String[] { "ModEna", });
+    internal_static_commonmodule_LimitWAPC_descriptor =
+      getDescriptor().getMessageTypes().get(90);
+    internal_static_commonmodule_LimitWAPC_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_LimitWAPC_descriptor,
+        new java.lang.String[] { "MaxLimParameter", "MinLimParameter", "WMaxSptVal", "WMinSptVal", });
     internal_static_commonmodule_LogicalNodeForEventAndStatus_descriptor =
-      getDescriptor().getMessageTypes().get(79);
+      getDescriptor().getMessageTypes().get(91);
     internal_static_commonmodule_LogicalNodeForEventAndStatus_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_LogicalNodeForEventAndStatus_descriptor,
         new java.lang.String[] { "LogicalNode", "Beh", "EEHealth", "HotLineTag", "RemoteBlk", });
     internal_static_commonmodule_MeasurementValue_descriptor =
-      getDescriptor().getMessageTypes().get(80);
+      getDescriptor().getMessageTypes().get(92);
     internal_static_commonmodule_MeasurementValue_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_MeasurementValue_descriptor,
         new java.lang.String[] { "IdentifiedObject", });
     internal_static_commonmodule_Meter_descriptor =
-      getDescriptor().getMessageTypes().get(81);
+      getDescriptor().getMessageTypes().get(93);
     internal_static_commonmodule_Meter_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Meter_descriptor,
         new java.lang.String[] { "ConductingEquipment", });
+    internal_static_commonmodule_NameplateValue_descriptor =
+      getDescriptor().getMessageTypes().get(94);
+    internal_static_commonmodule_NameplateValue_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_NameplateValue_descriptor,
+        new java.lang.String[] { "IdentifiedObject", "Model", "Sernum", "SwRev", "Vendor", });
+    internal_static_commonmodule_OperationDFPF_descriptor =
+      getDescriptor().getMessageTypes().get(95);
+    internal_static_commonmodule_OperationDFPF_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDFPF_descriptor,
+        new java.lang.String[] { "ModEna", "PFExtSet", "PFGnTgtMxVal", });
+    internal_static_commonmodule_OperationDVAR_descriptor =
+      getDescriptor().getMessageTypes().get(96);
+    internal_static_commonmodule_OperationDVAR_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDVAR_descriptor,
+        new java.lang.String[] { "VarTgtSpt", });
+    internal_static_commonmodule_OperationDVVR_descriptor =
+      getDescriptor().getMessageTypes().get(97);
+    internal_static_commonmodule_OperationDVVR_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDVVR_descriptor,
+        new java.lang.String[] { "ModEna", "OplTmmsMax", "VRef", "VRefAdjEna", "VRefTmms", });
+    internal_static_commonmodule_OperationDVWC_descriptor =
+      getDescriptor().getMessageTypes().get(98);
+    internal_static_commonmodule_OperationDVWC_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDVWC_descriptor,
+        new java.lang.String[] { "ModEna", "OplTmmsMax", });
+    internal_static_commonmodule_OperationDWGC_descriptor =
+      getDescriptor().getMessageTypes().get(99);
+    internal_static_commonmodule_OperationDWGC_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDWGC_descriptor,
+        new java.lang.String[] { "WSpt", });
+    internal_static_commonmodule_OperationDWVR_descriptor =
+      getDescriptor().getMessageTypes().get(100);
+    internal_static_commonmodule_OperationDWVR_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_OperationDWVR_descriptor,
+        new java.lang.String[] { "ModEna", });
     internal_static_commonmodule_OptimizationMessageInfo_descriptor =
-      getDescriptor().getMessageTypes().get(82);
+      getDescriptor().getMessageTypes().get(101);
     internal_static_commonmodule_OptimizationMessageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_OptimizationMessageInfo_descriptor,
         new java.lang.String[] { "MessageInfo", });
+    internal_static_commonmodule_PFSPC_descriptor =
+      getDescriptor().getMessageTypes().get(102);
+    internal_static_commonmodule_PFSPC_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_PFSPC_descriptor,
+        new java.lang.String[] { "CtlVal", "PFParameter", });
     internal_static_commonmodule_PhaseAPC_descriptor =
-      getDescriptor().getMessageTypes().get(83);
+      getDescriptor().getMessageTypes().get(103);
     internal_static_commonmodule_PhaseAPC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PhaseAPC_descriptor,
         new java.lang.String[] { "Phs3", "PhsA", "PhsB", "PhsC", });
     internal_static_commonmodule_Optional_DbPosKind_descriptor =
-      getDescriptor().getMessageTypes().get(84);
+      getDescriptor().getMessageTypes().get(104);
     internal_static_commonmodule_Optional_DbPosKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_DbPosKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_StatusDPS_descriptor =
-      getDescriptor().getMessageTypes().get(85);
+      getDescriptor().getMessageTypes().get(105);
     internal_static_commonmodule_StatusDPS_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_StatusDPS_descriptor,
         new java.lang.String[] { "Q", "StVal", "T", });
     internal_static_commonmodule_PhaseDPS_descriptor =
-      getDescriptor().getMessageTypes().get(86);
+      getDescriptor().getMessageTypes().get(106);
     internal_static_commonmodule_PhaseDPS_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PhaseDPS_descriptor,
         new java.lang.String[] { "Phs3", "PhsA", "PhsB", "PhsC", });
     internal_static_commonmodule_PhaseINS_descriptor =
-      getDescriptor().getMessageTypes().get(87);
+      getDescriptor().getMessageTypes().get(107);
     internal_static_commonmodule_PhaseINS_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PhaseINS_descriptor,
         new java.lang.String[] { "Phs3", "PhsA", "PhsB", "PhsC", });
     internal_static_commonmodule_PhaseISC_descriptor =
-      getDescriptor().getMessageTypes().get(88);
+      getDescriptor().getMessageTypes().get(108);
     internal_static_commonmodule_PhaseISC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PhaseISC_descriptor,
         new java.lang.String[] { "Phs3", "PhsA", "PhsB", "PhsC", });
     internal_static_commonmodule_ReadingMMTN_descriptor =
-      getDescriptor().getMessageTypes().get(89);
+      getDescriptor().getMessageTypes().get(109);
     internal_static_commonmodule_ReadingMMTN_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ReadingMMTN_descriptor,
         new java.lang.String[] { "LogicalNode", "DmdVAh", "DmdVArh", "DmdWh", "SupVAh", "SupVArh", "SupWh", "TotVAh", "TotVArh", "TotWh", });
     internal_static_commonmodule_PhaseMMTN_descriptor =
-      getDescriptor().getMessageTypes().get(90);
+      getDescriptor().getMessageTypes().get(110);
     internal_static_commonmodule_PhaseMMTN_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PhaseMMTN_descriptor,
         new java.lang.String[] { "PhsA", "PhsAB", "PhsB", "PhsBC", "PhsC", "PhsCA", });
     internal_static_commonmodule_Optional_RecloseActionKind_descriptor =
-      getDescriptor().getMessageTypes().get(91);
+      getDescriptor().getMessageTypes().get(111);
     internal_static_commonmodule_Optional_RecloseActionKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_RecloseActionKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_PhaseRecloseAction_descriptor =
-      getDescriptor().getMessageTypes().get(92);
+      getDescriptor().getMessageTypes().get(112);
     internal_static_commonmodule_PhaseRecloseAction_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PhaseRecloseAction_descriptor,
         new java.lang.String[] { "Phs3", "PhsA", "PhsB", "PhsC", });
     internal_static_commonmodule_PhaseSPC_descriptor =
-      getDescriptor().getMessageTypes().get(93);
+      getDescriptor().getMessageTypes().get(113);
     internal_static_commonmodule_PhaseSPC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PhaseSPC_descriptor,
         new java.lang.String[] { "Phs3", "PhsA", "PhsB", "PhsC", });
     internal_static_commonmodule_PhaseSPS_descriptor =
-      getDescriptor().getMessageTypes().get(94);
+      getDescriptor().getMessageTypes().get(114);
     internal_static_commonmodule_PhaseSPS_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PhaseSPS_descriptor,
         new java.lang.String[] { "Phs3", "PhsA", "PhsB", "PhsC", });
     internal_static_commonmodule_PMG_descriptor =
-      getDescriptor().getMessageTypes().get(95);
+      getDescriptor().getMessageTypes().get(115);
     internal_static_commonmodule_PMG_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_PMG_descriptor,
         new java.lang.String[] { "Net", "PhsA", "PhsB", "PhsC", });
     internal_static_commonmodule_RampRate_descriptor =
-      getDescriptor().getMessageTypes().get(96);
+      getDescriptor().getMessageTypes().get(116);
     internal_static_commonmodule_RampRate_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_RampRate_descriptor,
         new java.lang.String[] { "NegativeReactivePowerKVArPerMin", "NegativeRealPowerKWPerMin", "PositiveReactivePowerKVArPerMin", "PositiveRealPowerKWPerMin", });
     internal_static_commonmodule_ReadingMessageInfo_descriptor =
-      getDescriptor().getMessageTypes().get(97);
+      getDescriptor().getMessageTypes().get(117);
     internal_static_commonmodule_ReadingMessageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ReadingMessageInfo_descriptor,
         new java.lang.String[] { "MessageInfo", });
     internal_static_commonmodule_ReadingMMTR_descriptor =
-      getDescriptor().getMessageTypes().get(98);
+      getDescriptor().getMessageTypes().get(118);
     internal_static_commonmodule_ReadingMMTR_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ReadingMMTR_descriptor,
         new java.lang.String[] { "LogicalNode", "DmdVAh", "DmdVArh", "DmdWh", "SupVAh", "SupVArh", "SupWh", "TotVAh", "TotVArh", "TotWh", });
     internal_static_commonmodule_WYE_descriptor =
-      getDescriptor().getMessageTypes().get(99);
+      getDescriptor().getMessageTypes().get(119);
     internal_static_commonmodule_WYE_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_WYE_descriptor,
-        new java.lang.String[] { "Net", "Neut", "PhsA", "PhsB", "PhsC", });
+        new java.lang.String[] { "Net", "Neut", "PhsA", "PhsB", "PhsC", "Res", });
     internal_static_commonmodule_ReadingMMXU_descriptor =
-      getDescriptor().getMessageTypes().get(100);
+      getDescriptor().getMessageTypes().get(120);
     internal_static_commonmodule_ReadingMMXU_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_ReadingMMXU_descriptor,
         new java.lang.String[] { "LogicalNode", "A", "ClcMth", "Hz", "PF", "PFSign", "PhV", "PPV", "VA", "VAr", "W", });
+    internal_static_commonmodule_SourceCapabilityConfiguration_descriptor =
+      getDescriptor().getMessageTypes().get(121);
+    internal_static_commonmodule_SourceCapabilityConfiguration_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_SourceCapabilityConfiguration_descriptor,
+        new java.lang.String[] { "LogicalNode", "AMax", "VAMax", "VarMaxAbs", "VarMaxInj", "VMax", "VMin", "VNom", "WMax", "WOvrExt", "WOvrExtPF", "WUndExt", "WUndExtPF", });
+    internal_static_commonmodule_Optional_NorOpCatKind_descriptor =
+      getDescriptor().getMessageTypes().get(122);
+    internal_static_commonmodule_Optional_NorOpCatKind_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_Optional_NorOpCatKind_descriptor,
+        new java.lang.String[] { "Value", });
+    internal_static_commonmodule_Optional_AbnOpCatKind_descriptor =
+      getDescriptor().getMessageTypes().get(123);
+    internal_static_commonmodule_Optional_AbnOpCatKind_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_Optional_AbnOpCatKind_descriptor,
+        new java.lang.String[] { "Value", });
+    internal_static_commonmodule_SourceCapabilityRatings_descriptor =
+      getDescriptor().getMessageTypes().get(124);
+    internal_static_commonmodule_SourceCapabilityRatings_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_SourceCapabilityRatings_descriptor,
+        new java.lang.String[] { "LogicalNode", "AbnOpCatRtg", "AMaxRtg", "FreqNomRtg", "NorOpCatRtg", "ReactSusceptRtg", "VAMaxRtg", "VarMaxAbsRtg", "VarMaxInjRtg", "VMaxRtg", "VMinRtg", "VNomRtg", "WMaxRtg", "WOvrExtRtg", "WOvrExtRtgPF", "WUndExtRtg", "WUndExtRtgPF", });
     internal_static_commonmodule_StatusAndEventXCBR_descriptor =
-      getDescriptor().getMessageTypes().get(101);
+      getDescriptor().getMessageTypes().get(125);
     internal_static_commonmodule_StatusAndEventXCBR_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_StatusAndEventXCBR_descriptor,
         new java.lang.String[] { "LogicalNodeForEventAndStatus", "DynamicTest", "Pos", "ProtectionPickup", "ProtectionMode", "RecloseEnabled", "ReclosingAction", });
     internal_static_commonmodule_StatusINC_descriptor =
-      getDescriptor().getMessageTypes().get(102);
+      getDescriptor().getMessageTypes().get(126);
     internal_static_commonmodule_StatusINC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_StatusINC_descriptor,
         new java.lang.String[] { "Q", "StVal", "T", });
     internal_static_commonmodule_StatusISC_descriptor =
-      getDescriptor().getMessageTypes().get(103);
+      getDescriptor().getMessageTypes().get(127);
     internal_static_commonmodule_StatusISC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_StatusISC_descriptor,
         new java.lang.String[] { "Q", "StVal", "T", });
     internal_static_commonmodule_StatusMessageInfo_descriptor =
-      getDescriptor().getMessageTypes().get(104);
+      getDescriptor().getMessageTypes().get(128);
     internal_static_commonmodule_StatusMessageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_StatusMessageInfo_descriptor,
         new java.lang.String[] { "MessageInfo", });
     internal_static_commonmodule_StatusValue_descriptor =
-      getDescriptor().getMessageTypes().get(105);
+      getDescriptor().getMessageTypes().get(129);
     internal_static_commonmodule_StatusValue_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_StatusValue_descriptor,
         new java.lang.String[] { "IdentifiedObject", "ModBlk", });
     internal_static_commonmodule_VSS_descriptor =
-      getDescriptor().getMessageTypes().get(106);
+      getDescriptor().getMessageTypes().get(130);
     internal_static_commonmodule_VSS_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_VSS_descriptor,
         new java.lang.String[] { "Q", "StVal", "T", });
     internal_static_commonmodule_StringEventAndStatusGGIO_descriptor =
-      getDescriptor().getMessageTypes().get(107);
+      getDescriptor().getMessageTypes().get(131);
     internal_static_commonmodule_StringEventAndStatusGGIO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_StringEventAndStatusGGIO_descriptor,
         new java.lang.String[] { "LogicalNode", "Phase", "StrIn", });
     internal_static_commonmodule_SwitchPoint_descriptor =
-      getDescriptor().getMessageTypes().get(108);
+      getDescriptor().getMessageTypes().get(132);
     internal_static_commonmodule_SwitchPoint_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_SwitchPoint_descriptor,
         new java.lang.String[] { "Pos", "StartTime", });
     internal_static_commonmodule_SwitchCSG_descriptor =
-      getDescriptor().getMessageTypes().get(109);
+      getDescriptor().getMessageTypes().get(133);
     internal_static_commonmodule_SwitchCSG_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_SwitchCSG_descriptor,
         new java.lang.String[] { "CrvPts", });
+    internal_static_commonmodule_TmHzPoint_descriptor =
+      getDescriptor().getMessageTypes().get(134);
+    internal_static_commonmodule_TmHzPoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_TmHzPoint_descriptor,
+        new java.lang.String[] { "HzVal", "TmVal", });
+    internal_static_commonmodule_TmHzCSG_descriptor =
+      getDescriptor().getMessageTypes().get(135);
+    internal_static_commonmodule_TmHzCSG_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_TmHzCSG_descriptor,
+        new java.lang.String[] { "OverCrvPts", "UnderCrvPts", });
+    internal_static_commonmodule_TmVoltPoint_descriptor =
+      getDescriptor().getMessageTypes().get(136);
+    internal_static_commonmodule_TmVoltPoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_TmVoltPoint_descriptor,
+        new java.lang.String[] { "TmVal", "VoltVal", });
+    internal_static_commonmodule_TmVoltCSG_descriptor =
+      getDescriptor().getMessageTypes().get(137);
+    internal_static_commonmodule_TmVoltCSG_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_TmVoltCSG_descriptor,
+        new java.lang.String[] { "OverCrvPts", "UnderCrvPts", });
+    internal_static_commonmodule_VarSPC_descriptor =
+      getDescriptor().getMessageTypes().get(138);
+    internal_static_commonmodule_VarSPC_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_VarSPC_descriptor,
+        new java.lang.String[] { "ModEna", "VarParameter", });
+    internal_static_commonmodule_VoltVarPoint_descriptor =
+      getDescriptor().getMessageTypes().get(139);
+    internal_static_commonmodule_VoltVarPoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_VoltVarPoint_descriptor,
+        new java.lang.String[] { "VarVal", "VoltVal", });
+    internal_static_commonmodule_VoltVarCSG_descriptor =
+      getDescriptor().getMessageTypes().get(140);
+    internal_static_commonmodule_VoltVarCSG_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_VoltVarCSG_descriptor,
+        new java.lang.String[] { "CrvPts", "VVarParameter", });
+    internal_static_commonmodule_VoltWPoint_descriptor =
+      getDescriptor().getMessageTypes().get(141);
+    internal_static_commonmodule_VoltWPoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_VoltWPoint_descriptor,
+        new java.lang.String[] { "VoltVal", "WVal", });
+    internal_static_commonmodule_VoltWCSG_descriptor =
+      getDescriptor().getMessageTypes().get(142);
+    internal_static_commonmodule_VoltWCSG_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_VoltWCSG_descriptor,
+        new java.lang.String[] { "CrvPts", "VoltWParameter", });
     internal_static_commonmodule_VSC_descriptor =
-      getDescriptor().getMessageTypes().get(110);
+      getDescriptor().getMessageTypes().get(143);
     internal_static_commonmodule_VSC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_VSC_descriptor,
         new java.lang.String[] { "CtlVal", });
+    internal_static_commonmodule_WSPC_descriptor =
+      getDescriptor().getMessageTypes().get(144);
+    internal_static_commonmodule_WSPC_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_WSPC_descriptor,
+        new java.lang.String[] { "ModEna", "WParameter", });
+    internal_static_commonmodule_WVarPoint_descriptor =
+      getDescriptor().getMessageTypes().get(145);
+    internal_static_commonmodule_WVarPoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_WVarPoint_descriptor,
+        new java.lang.String[] { "VarVal", "WVal", });
+    internal_static_commonmodule_WVarCSG_descriptor =
+      getDescriptor().getMessageTypes().get(146);
+    internal_static_commonmodule_WVarCSG_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_WVarCSG_descriptor,
+        new java.lang.String[] { "CrvPts", "WVarParameter", });
+    internal_static_commonmodule_Optional_AlrmKind_descriptor =
+      getDescriptor().getMessageTypes().get(147);
+    internal_static_commonmodule_Optional_AlrmKind_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_Optional_AlrmKind_descriptor,
+        new java.lang.String[] { "Value", });
     internal_static_commonmodule_Optional_ControlModeKind_descriptor =
-      getDescriptor().getMessageTypes().get(111);
+      getDescriptor().getMessageTypes().get(148);
     internal_static_commonmodule_Optional_ControlModeKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_ControlModeKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_Optional_DirectionModeKind_descriptor =
-      getDescriptor().getMessageTypes().get(112);
+      getDescriptor().getMessageTypes().get(149);
     internal_static_commonmodule_Optional_DirectionModeKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_DirectionModeKind_descriptor,
         new java.lang.String[] { "Value", });
+    internal_static_commonmodule_Optional_GridConnectionStateKind_descriptor =
+      getDescriptor().getMessageTypes().get(150);
+    internal_static_commonmodule_Optional_GridConnectionStateKind_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_Optional_GridConnectionStateKind_descriptor,
+        new java.lang.String[] { "Value", });
+    internal_static_commonmodule_Optional_OperatingStateKind_descriptor =
+      getDescriptor().getMessageTypes().get(151);
+    internal_static_commonmodule_Optional_OperatingStateKind_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_commonmodule_Optional_OperatingStateKind_descriptor,
+        new java.lang.String[] { "Value", });
     internal_static_commonmodule_Optional_ReactivePowerControlKind_descriptor =
-      getDescriptor().getMessageTypes().get(113);
+      getDescriptor().getMessageTypes().get(152);
     internal_static_commonmodule_Optional_ReactivePowerControlKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_ReactivePowerControlKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_Optional_RealPowerControlKind_descriptor =
-      getDescriptor().getMessageTypes().get(114);
+      getDescriptor().getMessageTypes().get(153);
     internal_static_commonmodule_Optional_RealPowerControlKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_RealPowerControlKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_Optional_StateKind_descriptor =
-      getDescriptor().getMessageTypes().get(115);
+      getDescriptor().getMessageTypes().get(154);
     internal_static_commonmodule_Optional_StateKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_StateKind_descriptor,
         new java.lang.String[] { "Value", });
     internal_static_commonmodule_Optional_VoltLimitModeKind_descriptor =
-      getDescriptor().getMessageTypes().get(116);
+      getDescriptor().getMessageTypes().get(155);
     internal_static_commonmodule_Optional_VoltLimitModeKind_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_commonmodule_Optional_VoltLimitModeKind_descriptor,

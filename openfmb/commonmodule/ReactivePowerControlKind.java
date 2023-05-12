@@ -173,7 +173,7 @@ public enum ReactivePowerControlKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(21);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(26);
   }
 
   private static final ReactivePowerControlKind[] VALUES = values();

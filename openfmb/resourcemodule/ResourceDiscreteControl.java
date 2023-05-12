@@ -33,123 +33,6 @@ private static final long serialVersionUID = 0L;
     return new ResourceDiscreteControl();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private ResourceDiscreteControl(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    int mutable_bitField0_ = 0;
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.IdentifiedObject.Builder subBuilder = null;
-            if (identifiedObject_ != null) {
-              subBuilder = identifiedObject_.toBuilder();
-            }
-            identifiedObject_ = input.readMessage(openfmb.commonmodule.IdentifiedObject.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(identifiedObject_);
-              identifiedObject_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.CheckConditions.Builder subBuilder = null;
-            if (check_ != null) {
-              subBuilder = check_.toBuilder();
-            }
-            check_ = input.readMessage(openfmb.commonmodule.CheckConditions.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(check_);
-              check_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            if (!((mutable_bitField0_ & 0x00000001) != 0)) {
-              analogControlGGIO_ = new java.util.ArrayList<openfmb.resourcemodule.AnalogControlGGIO>();
-              mutable_bitField0_ |= 0x00000001;
-            }
-            analogControlGGIO_.add(
-                input.readMessage(openfmb.resourcemodule.AnalogControlGGIO.parser(), extensionRegistry));
-            break;
-          }
-          case 34: {
-            if (!((mutable_bitField0_ & 0x00000002) != 0)) {
-              booleanControlGGIO_ = new java.util.ArrayList<openfmb.resourcemodule.BooleanControlGGIO>();
-              mutable_bitField0_ |= 0x00000002;
-            }
-            booleanControlGGIO_.add(
-                input.readMessage(openfmb.resourcemodule.BooleanControlGGIO.parser(), extensionRegistry));
-            break;
-          }
-          case 42: {
-            if (!((mutable_bitField0_ & 0x00000004) != 0)) {
-              integerControlGGIO_ = new java.util.ArrayList<openfmb.resourcemodule.IntegerControlGGIO>();
-              mutable_bitField0_ |= 0x00000004;
-            }
-            integerControlGGIO_.add(
-                input.readMessage(openfmb.resourcemodule.IntegerControlGGIO.parser(), extensionRegistry));
-            break;
-          }
-          case 50: {
-            if (!((mutable_bitField0_ & 0x00000008) != 0)) {
-              stringControlGGIO_ = new java.util.ArrayList<openfmb.resourcemodule.StringControlGGIO>();
-              mutable_bitField0_ |= 0x00000008;
-            }
-            stringControlGGIO_.add(
-                input.readMessage(openfmb.resourcemodule.StringControlGGIO.parser(), extensionRegistry));
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      if (((mutable_bitField0_ & 0x00000001) != 0)) {
-        analogControlGGIO_ = java.util.Collections.unmodifiableList(analogControlGGIO_);
-      }
-      if (((mutable_bitField0_ & 0x00000002) != 0)) {
-        booleanControlGGIO_ = java.util.Collections.unmodifiableList(booleanControlGGIO_);
-      }
-      if (((mutable_bitField0_ & 0x00000004) != 0)) {
-        integerControlGGIO_ = java.util.Collections.unmodifiableList(integerControlGGIO_);
-      }
-      if (((mutable_bitField0_ & 0x00000008) != 0)) {
-        stringControlGGIO_ = java.util.Collections.unmodifiableList(stringControlGGIO_);
-      }
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.resourcemodule.Resourcemodule.internal_static_resourcemodule_ResourceDiscreteControl_descriptor;
@@ -198,7 +81,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.IdentifiedObjectOrBuilder getIdentifiedObjectOrBuilder() {
-    return getIdentifiedObject();
+    return identifiedObject_ == null ? openfmb.commonmodule.IdentifiedObject.getDefaultInstance() : identifiedObject_;
   }
 
   public static final int CHECK_FIELD_NUMBER = 2;
@@ -236,10 +119,11 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.CheckConditionsOrBuilder getCheckOrBuilder() {
-    return getCheck();
+    return check_ == null ? openfmb.commonmodule.CheckConditions.getDefaultInstance() : check_;
   }
 
   public static final int ANALOGCONTROLGGIO_FIELD_NUMBER = 3;
+  @SuppressWarnings("serial")
   private java.util.List<openfmb.resourcemodule.AnalogControlGGIO> analogControlGGIO_;
   /**
    * <pre>
@@ -300,6 +184,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int BOOLEANCONTROLGGIO_FIELD_NUMBER = 4;
+  @SuppressWarnings("serial")
   private java.util.List<openfmb.resourcemodule.BooleanControlGGIO> booleanControlGGIO_;
   /**
    * <pre>
@@ -360,6 +245,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int INTEGERCONTROLGGIO_FIELD_NUMBER = 5;
+  @SuppressWarnings("serial")
   private java.util.List<openfmb.resourcemodule.IntegerControlGGIO> integerControlGGIO_;
   /**
    * <pre>
@@ -420,6 +306,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int STRINGCONTROLGGIO_FIELD_NUMBER = 6;
+  @SuppressWarnings("serial")
   private java.util.List<openfmb.resourcemodule.StringControlGGIO> stringControlGGIO_;
   /**
    * <pre>
@@ -511,7 +398,7 @@ private static final long serialVersionUID = 0L;
     for (int i = 0; i < stringControlGGIO_.size(); i++) {
       output.writeMessage(6, stringControlGGIO_.get(i));
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -544,7 +431,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(6, stringControlGGIO_.get(i));
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -577,7 +464,7 @@ private static final long serialVersionUID = 0L;
         .equals(other.getIntegerControlGGIOList())) return false;
     if (!getStringControlGGIOList()
         .equals(other.getStringControlGGIOList())) return false;
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -612,7 +499,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + STRINGCONTROLGGIO_FIELD_NUMBER;
       hash = (53 * hash) + getStringControlGGIOList().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -733,62 +620,56 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.resourcemodule.ResourceDiscreteControl.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-        getAnalogControlGGIOFieldBuilder();
-        getBooleanControlGGIOFieldBuilder();
-        getIntegerControlGGIOFieldBuilder();
-        getStringControlGGIOFieldBuilder();
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (identifiedObjectBuilder_ == null) {
-        identifiedObject_ = null;
-      } else {
-        identifiedObject_ = null;
+      bitField0_ = 0;
+      identifiedObject_ = null;
+      if (identifiedObjectBuilder_ != null) {
+        identifiedObjectBuilder_.dispose();
         identifiedObjectBuilder_ = null;
       }
-      if (checkBuilder_ == null) {
-        check_ = null;
-      } else {
-        check_ = null;
+      check_ = null;
+      if (checkBuilder_ != null) {
+        checkBuilder_.dispose();
         checkBuilder_ = null;
       }
       if (analogControlGGIOBuilder_ == null) {
         analogControlGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);
       } else {
+        analogControlGGIO_ = null;
         analogControlGGIOBuilder_.clear();
       }
+      bitField0_ = (bitField0_ & ~0x00000004);
       if (booleanControlGGIOBuilder_ == null) {
         booleanControlGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);
       } else {
+        booleanControlGGIO_ = null;
         booleanControlGGIOBuilder_.clear();
       }
+      bitField0_ = (bitField0_ & ~0x00000008);
       if (integerControlGGIOBuilder_ == null) {
         integerControlGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);
       } else {
+        integerControlGGIO_ = null;
         integerControlGGIOBuilder_.clear();
       }
+      bitField0_ = (bitField0_ & ~0x00000010);
       if (stringControlGGIOBuilder_ == null) {
         stringControlGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);
       } else {
+        stringControlGGIO_ = null;
         stringControlGGIOBuilder_.clear();
       }
+      bitField0_ = (bitField0_ & ~0x00000020);
       return this;
     }
 
@@ -815,89 +696,65 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.resourcemodule.ResourceDiscreteControl buildPartial() {
       openfmb.resourcemodule.ResourceDiscreteControl result = new openfmb.resourcemodule.ResourceDiscreteControl(this);
-      int from_bitField0_ = bitField0_;
-      if (identifiedObjectBuilder_ == null) {
-        result.identifiedObject_ = identifiedObject_;
-      } else {
-        result.identifiedObject_ = identifiedObjectBuilder_.build();
-      }
-      if (checkBuilder_ == null) {
-        result.check_ = check_;
-      } else {
-        result.check_ = checkBuilder_.build();
-      }
+      buildPartialRepeatedFields(result);
+      if (bitField0_ != 0) { buildPartial0(result); }
+      onBuilt();
+      return result;
+    }
+
+    private void buildPartialRepeatedFields(openfmb.resourcemodule.ResourceDiscreteControl result) {
       if (analogControlGGIOBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0)) {
+        if (((bitField0_ & 0x00000004) != 0)) {
           analogControlGGIO_ = java.util.Collections.unmodifiableList(analogControlGGIO_);
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000004);
         }
         result.analogControlGGIO_ = analogControlGGIO_;
       } else {
         result.analogControlGGIO_ = analogControlGGIOBuilder_.build();
       }
       if (booleanControlGGIOBuilder_ == null) {
-        if (((bitField0_ & 0x00000002) != 0)) {
+        if (((bitField0_ & 0x00000008) != 0)) {
           booleanControlGGIO_ = java.util.Collections.unmodifiableList(booleanControlGGIO_);
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000008);
         }
         result.booleanControlGGIO_ = booleanControlGGIO_;
       } else {
         result.booleanControlGGIO_ = booleanControlGGIOBuilder_.build();
       }
       if (integerControlGGIOBuilder_ == null) {
-        if (((bitField0_ & 0x00000004) != 0)) {
+        if (((bitField0_ & 0x00000010) != 0)) {
           integerControlGGIO_ = java.util.Collections.unmodifiableList(integerControlGGIO_);
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000010);
         }
         result.integerControlGGIO_ = integerControlGGIO_;
       } else {
         result.integerControlGGIO_ = integerControlGGIOBuilder_.build();
       }
       if (stringControlGGIOBuilder_ == null) {
-        if (((bitField0_ & 0x00000008) != 0)) {
+        if (((bitField0_ & 0x00000020) != 0)) {
           stringControlGGIO_ = java.util.Collections.unmodifiableList(stringControlGGIO_);
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000020);
         }
         result.stringControlGGIO_ = stringControlGGIO_;
       } else {
         result.stringControlGGIO_ = stringControlGGIOBuilder_.build();
       }
-      onBuilt();
-      return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.resourcemodule.ResourceDiscreteControl result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.identifiedObject_ = identifiedObjectBuilder_ == null
+            ? identifiedObject_
+            : identifiedObjectBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.check_ = checkBuilder_ == null
+            ? check_
+            : checkBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.resourcemodule.ResourceDiscreteControl) {
@@ -920,7 +777,7 @@ private static final long serialVersionUID = 0L;
         if (!other.analogControlGGIO_.isEmpty()) {
           if (analogControlGGIO_.isEmpty()) {
             analogControlGGIO_ = other.analogControlGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           } else {
             ensureAnalogControlGGIOIsMutable();
             analogControlGGIO_.addAll(other.analogControlGGIO_);
@@ -933,7 +790,7 @@ private static final long serialVersionUID = 0L;
             analogControlGGIOBuilder_.dispose();
             analogControlGGIOBuilder_ = null;
             analogControlGGIO_ = other.analogControlGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
             analogControlGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getAnalogControlGGIOFieldBuilder() : null;
@@ -946,7 +803,7 @@ private static final long serialVersionUID = 0L;
         if (!other.booleanControlGGIO_.isEmpty()) {
           if (booleanControlGGIO_.isEmpty()) {
             booleanControlGGIO_ = other.booleanControlGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000008);
           } else {
             ensureBooleanControlGGIOIsMutable();
             booleanControlGGIO_.addAll(other.booleanControlGGIO_);
@@ -959,7 +816,7 @@ private static final long serialVersionUID = 0L;
             booleanControlGGIOBuilder_.dispose();
             booleanControlGGIOBuilder_ = null;
             booleanControlGGIO_ = other.booleanControlGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000008);
             booleanControlGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getBooleanControlGGIOFieldBuilder() : null;
@@ -972,7 +829,7 @@ private static final long serialVersionUID = 0L;
         if (!other.integerControlGGIO_.isEmpty()) {
           if (integerControlGGIO_.isEmpty()) {
             integerControlGGIO_ = other.integerControlGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000010);
           } else {
             ensureIntegerControlGGIOIsMutable();
             integerControlGGIO_.addAll(other.integerControlGGIO_);
@@ -985,7 +842,7 @@ private static final long serialVersionUID = 0L;
             integerControlGGIOBuilder_.dispose();
             integerControlGGIOBuilder_ = null;
             integerControlGGIO_ = other.integerControlGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000010);
             integerControlGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getIntegerControlGGIOFieldBuilder() : null;
@@ -998,7 +855,7 @@ private static final long serialVersionUID = 0L;
         if (!other.stringControlGGIO_.isEmpty()) {
           if (stringControlGGIO_.isEmpty()) {
             stringControlGGIO_ = other.stringControlGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000020);
           } else {
             ensureStringControlGGIOIsMutable();
             stringControlGGIO_.addAll(other.stringControlGGIO_);
@@ -1011,7 +868,7 @@ private static final long serialVersionUID = 0L;
             stringControlGGIOBuilder_.dispose();
             stringControlGGIOBuilder_ = null;
             stringControlGGIO_ = other.stringControlGGIO_;
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000020);
             stringControlGGIOBuilder_ = 
               com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                  getStringControlGGIOFieldBuilder() : null;
@@ -1020,7 +877,7 @@ private static final long serialVersionUID = 0L;
           }
         }
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -1035,17 +892,96 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.resourcemodule.ResourceDiscreteControl parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getIdentifiedObjectFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getCheckFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              openfmb.resourcemodule.AnalogControlGGIO m =
+                  input.readMessage(
+                      openfmb.resourcemodule.AnalogControlGGIO.parser(),
+                      extensionRegistry);
+              if (analogControlGGIOBuilder_ == null) {
+                ensureAnalogControlGGIOIsMutable();
+                analogControlGGIO_.add(m);
+              } else {
+                analogControlGGIOBuilder_.addMessage(m);
+              }
+              break;
+            } // case 26
+            case 34: {
+              openfmb.resourcemodule.BooleanControlGGIO m =
+                  input.readMessage(
+                      openfmb.resourcemodule.BooleanControlGGIO.parser(),
+                      extensionRegistry);
+              if (booleanControlGGIOBuilder_ == null) {
+                ensureBooleanControlGGIOIsMutable();
+                booleanControlGGIO_.add(m);
+              } else {
+                booleanControlGGIOBuilder_.addMessage(m);
+              }
+              break;
+            } // case 34
+            case 42: {
+              openfmb.resourcemodule.IntegerControlGGIO m =
+                  input.readMessage(
+                      openfmb.resourcemodule.IntegerControlGGIO.parser(),
+                      extensionRegistry);
+              if (integerControlGGIOBuilder_ == null) {
+                ensureIntegerControlGGIOIsMutable();
+                integerControlGGIO_.add(m);
+              } else {
+                integerControlGGIOBuilder_.addMessage(m);
+              }
+              break;
+            } // case 42
+            case 50: {
+              openfmb.resourcemodule.StringControlGGIO m =
+                  input.readMessage(
+                      openfmb.resourcemodule.StringControlGGIO.parser(),
+                      extensionRegistry);
+              if (stringControlGGIOBuilder_ == null) {
+                ensureStringControlGGIOIsMutable();
+                stringControlGGIO_.add(m);
+              } else {
+                stringControlGGIOBuilder_.addMessage(m);
+              }
+              break;
+            } // case 50
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.resourcemodule.ResourceDiscreteControl) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
     private int bitField0_;
@@ -1062,7 +998,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the identifiedObject field is set.
      */
     public boolean hasIdentifiedObject() {
-      return identifiedObjectBuilder_ != null || identifiedObject_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -1092,11 +1028,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         identifiedObject_ = value;
-        onChanged();
       } else {
         identifiedObjectBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1110,11 +1046,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.IdentifiedObject.Builder builderForValue) {
       if (identifiedObjectBuilder_ == null) {
         identifiedObject_ = builderForValue.build();
-        onChanged();
       } else {
         identifiedObjectBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1126,17 +1062,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeIdentifiedObject(openfmb.commonmodule.IdentifiedObject value) {
       if (identifiedObjectBuilder_ == null) {
-        if (identifiedObject_ != null) {
-          identifiedObject_ =
-            openfmb.commonmodule.IdentifiedObject.newBuilder(identifiedObject_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          identifiedObject_ != null &&
+          identifiedObject_ != openfmb.commonmodule.IdentifiedObject.getDefaultInstance()) {
+          getIdentifiedObjectBuilder().mergeFrom(value);
         } else {
           identifiedObject_ = value;
         }
-        onChanged();
       } else {
         identifiedObjectBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1147,14 +1084,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearIdentifiedObject() {
-      if (identifiedObjectBuilder_ == null) {
-        identifiedObject_ = null;
-        onChanged();
-      } else {
-        identifiedObject_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      identifiedObject_ = null;
+      if (identifiedObjectBuilder_ != null) {
+        identifiedObjectBuilder_.dispose();
         identifiedObjectBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1165,7 +1101,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.IdentifiedObject identifiedObject = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.IdentifiedObject.Builder getIdentifiedObjectBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getIdentifiedObjectFieldBuilder().getBuilder();
     }
@@ -1217,7 +1153,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the check field is set.
      */
     public boolean hasCheck() {
-      return checkBuilder_ != null || check_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -1247,11 +1183,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         check_ = value;
-        onChanged();
       } else {
         checkBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1265,11 +1201,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.CheckConditions.Builder builderForValue) {
       if (checkBuilder_ == null) {
         check_ = builderForValue.build();
-        onChanged();
       } else {
         checkBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1281,17 +1217,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeCheck(openfmb.commonmodule.CheckConditions value) {
       if (checkBuilder_ == null) {
-        if (check_ != null) {
-          check_ =
-            openfmb.commonmodule.CheckConditions.newBuilder(check_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          check_ != null &&
+          check_ != openfmb.commonmodule.CheckConditions.getDefaultInstance()) {
+          getCheckBuilder().mergeFrom(value);
         } else {
           check_ = value;
         }
-        onChanged();
       } else {
         checkBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1302,14 +1239,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.CheckConditions check = 2;</code>
      */
     public Builder clearCheck() {
-      if (checkBuilder_ == null) {
-        check_ = null;
-        onChanged();
-      } else {
-        check_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      check_ = null;
+      if (checkBuilder_ != null) {
+        checkBuilder_.dispose();
         checkBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1320,7 +1256,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.CheckConditions check = 2;</code>
      */
     public openfmb.commonmodule.CheckConditions.Builder getCheckBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getCheckFieldBuilder().getBuilder();
     }
@@ -1363,9 +1299,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.resourcemodule.AnalogControlGGIO> analogControlGGIO_ =
       java.util.Collections.emptyList();
     private void ensureAnalogControlGGIOIsMutable() {
-      if (!((bitField0_ & 0x00000001) != 0)) {
+      if (!((bitField0_ & 0x00000004) != 0)) {
         analogControlGGIO_ = new java.util.ArrayList<openfmb.resourcemodule.AnalogControlGGIO>(analogControlGGIO_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
        }
     }
 
@@ -1559,7 +1495,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearAnalogControlGGIO() {
       if (analogControlGGIOBuilder_ == null) {
         analogControlGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
       } else {
         analogControlGGIOBuilder_.clear();
@@ -1664,7 +1600,7 @@ private static final long serialVersionUID = 0L;
         analogControlGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.resourcemodule.AnalogControlGGIO, openfmb.resourcemodule.AnalogControlGGIO.Builder, openfmb.resourcemodule.AnalogControlGGIOOrBuilder>(
                 analogControlGGIO_,
-                ((bitField0_ & 0x00000001) != 0),
+                ((bitField0_ & 0x00000004) != 0),
                 getParentForChildren(),
                 isClean());
         analogControlGGIO_ = null;
@@ -1675,9 +1611,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.resourcemodule.BooleanControlGGIO> booleanControlGGIO_ =
       java.util.Collections.emptyList();
     private void ensureBooleanControlGGIOIsMutable() {
-      if (!((bitField0_ & 0x00000002) != 0)) {
+      if (!((bitField0_ & 0x00000008) != 0)) {
         booleanControlGGIO_ = new java.util.ArrayList<openfmb.resourcemodule.BooleanControlGGIO>(booleanControlGGIO_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
        }
     }
 
@@ -1871,7 +1807,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearBooleanControlGGIO() {
       if (booleanControlGGIOBuilder_ == null) {
         booleanControlGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
       } else {
         booleanControlGGIOBuilder_.clear();
@@ -1976,7 +1912,7 @@ private static final long serialVersionUID = 0L;
         booleanControlGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.resourcemodule.BooleanControlGGIO, openfmb.resourcemodule.BooleanControlGGIO.Builder, openfmb.resourcemodule.BooleanControlGGIOOrBuilder>(
                 booleanControlGGIO_,
-                ((bitField0_ & 0x00000002) != 0),
+                ((bitField0_ & 0x00000008) != 0),
                 getParentForChildren(),
                 isClean());
         booleanControlGGIO_ = null;
@@ -1987,9 +1923,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.resourcemodule.IntegerControlGGIO> integerControlGGIO_ =
       java.util.Collections.emptyList();
     private void ensureIntegerControlGGIOIsMutable() {
-      if (!((bitField0_ & 0x00000004) != 0)) {
+      if (!((bitField0_ & 0x00000010) != 0)) {
         integerControlGGIO_ = new java.util.ArrayList<openfmb.resourcemodule.IntegerControlGGIO>(integerControlGGIO_);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
        }
     }
 
@@ -2183,7 +2119,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearIntegerControlGGIO() {
       if (integerControlGGIOBuilder_ == null) {
         integerControlGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
       } else {
         integerControlGGIOBuilder_.clear();
@@ -2288,7 +2224,7 @@ private static final long serialVersionUID = 0L;
         integerControlGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.resourcemodule.IntegerControlGGIO, openfmb.resourcemodule.IntegerControlGGIO.Builder, openfmb.resourcemodule.IntegerControlGGIOOrBuilder>(
                 integerControlGGIO_,
-                ((bitField0_ & 0x00000004) != 0),
+                ((bitField0_ & 0x00000010) != 0),
                 getParentForChildren(),
                 isClean());
         integerControlGGIO_ = null;
@@ -2299,9 +2235,9 @@ private static final long serialVersionUID = 0L;
     private java.util.List<openfmb.resourcemodule.StringControlGGIO> stringControlGGIO_ =
       java.util.Collections.emptyList();
     private void ensureStringControlGGIOIsMutable() {
-      if (!((bitField0_ & 0x00000008) != 0)) {
+      if (!((bitField0_ & 0x00000020) != 0)) {
         stringControlGGIO_ = new java.util.ArrayList<openfmb.resourcemodule.StringControlGGIO>(stringControlGGIO_);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000020;
        }
     }
 
@@ -2495,7 +2431,7 @@ private static final long serialVersionUID = 0L;
     public Builder clearStringControlGGIO() {
       if (stringControlGGIOBuilder_ == null) {
         stringControlGGIO_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
       } else {
         stringControlGGIOBuilder_.clear();
@@ -2600,7 +2536,7 @@ private static final long serialVersionUID = 0L;
         stringControlGGIOBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
             openfmb.resourcemodule.StringControlGGIO, openfmb.resourcemodule.StringControlGGIO.Builder, openfmb.resourcemodule.StringControlGGIOOrBuilder>(
                 stringControlGGIO_,
-                ((bitField0_ & 0x00000008) != 0),
+                ((bitField0_ & 0x00000020) != 0),
                 getParentForChildren(),
                 isClean());
         stringControlGGIO_ = null;
@@ -2640,7 +2576,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new ResourceDiscreteControl(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

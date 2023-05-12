@@ -29,74 +29,6 @@ private static final long serialVersionUID = 0L;
     return new EssControlFSCC();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private EssControlFSCC(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ControlFSCC.Builder subBuilder = null;
-            if (controlFSCC_ != null) {
-              subBuilder = controlFSCC_.toBuilder();
-            }
-            controlFSCC_ = input.readMessage(openfmb.commonmodule.ControlFSCC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(controlFSCC_);
-              controlFSCC_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.essmodule.ESSControlScheduleFSCH.Builder subBuilder = null;
-            if (essControlScheduleFSCH_ != null) {
-              subBuilder = essControlScheduleFSCH_.toBuilder();
-            }
-            essControlScheduleFSCH_ = input.readMessage(openfmb.essmodule.ESSControlScheduleFSCH.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(essControlScheduleFSCH_);
-              essControlScheduleFSCH_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_EssControlFSCC_descriptor;
@@ -145,7 +77,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlFSCCOrBuilder getControlFSCCOrBuilder() {
-    return getControlFSCC();
+    return controlFSCC_ == null ? openfmb.commonmodule.ControlFSCC.getDefaultInstance() : controlFSCC_;
   }
 
   public static final int ESSCONTROLSCHEDULEFSCH_FIELD_NUMBER = 2;
@@ -183,7 +115,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.essmodule.ESSControlScheduleFSCHOrBuilder getEssControlScheduleFSCHOrBuilder() {
-    return getEssControlScheduleFSCH();
+    return essControlScheduleFSCH_ == null ? openfmb.essmodule.ESSControlScheduleFSCH.getDefaultInstance() : essControlScheduleFSCH_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -206,7 +138,7 @@ private static final long serialVersionUID = 0L;
     if (essControlScheduleFSCH_ != null) {
       output.writeMessage(2, getEssControlScheduleFSCH());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -223,7 +155,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getEssControlScheduleFSCH());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -248,7 +180,7 @@ private static final long serialVersionUID = 0L;
       if (!getEssControlScheduleFSCH()
           .equals(other.getEssControlScheduleFSCH())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -267,7 +199,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + ESSCONTROLSCHEDULEFSCH_FIELD_NUMBER;
       hash = (53 * hash) + getEssControlScheduleFSCH().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -388,32 +320,26 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.EssControlFSCC.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (controlFSCCBuilder_ == null) {
-        controlFSCC_ = null;
-      } else {
-        controlFSCC_ = null;
+      bitField0_ = 0;
+      controlFSCC_ = null;
+      if (controlFSCCBuilder_ != null) {
+        controlFSCCBuilder_.dispose();
         controlFSCCBuilder_ = null;
       }
-      if (essControlScheduleFSCHBuilder_ == null) {
-        essControlScheduleFSCH_ = null;
-      } else {
-        essControlScheduleFSCH_ = null;
+      essControlScheduleFSCH_ = null;
+      if (essControlScheduleFSCHBuilder_ != null) {
+        essControlScheduleFSCHBuilder_.dispose();
         essControlScheduleFSCHBuilder_ = null;
       }
       return this;
@@ -442,52 +368,25 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.EssControlFSCC buildPartial() {
       openfmb.essmodule.EssControlFSCC result = new openfmb.essmodule.EssControlFSCC(this);
-      if (controlFSCCBuilder_ == null) {
-        result.controlFSCC_ = controlFSCC_;
-      } else {
-        result.controlFSCC_ = controlFSCCBuilder_.build();
-      }
-      if (essControlScheduleFSCHBuilder_ == null) {
-        result.essControlScheduleFSCH_ = essControlScheduleFSCH_;
-      } else {
-        result.essControlScheduleFSCH_ = essControlScheduleFSCHBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.essmodule.EssControlFSCC result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.controlFSCC_ = controlFSCCBuilder_ == null
+            ? controlFSCC_
+            : controlFSCCBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.essControlScheduleFSCH_ = essControlScheduleFSCHBuilder_ == null
+            ? essControlScheduleFSCH_
+            : essControlScheduleFSCHBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.essmodule.EssControlFSCC) {
@@ -506,7 +405,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasEssControlScheduleFSCH()) {
         mergeEssControlScheduleFSCH(other.getEssControlScheduleFSCH());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -521,19 +420,47 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.EssControlFSCC parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getControlFSCCFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getEssControlScheduleFSCHFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.EssControlFSCC) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ControlFSCC controlFSCC_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -547,7 +474,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the controlFSCC field is set.
      */
     public boolean hasControlFSCC() {
-      return controlFSCCBuilder_ != null || controlFSCC_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -577,11 +504,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         controlFSCC_ = value;
-        onChanged();
       } else {
         controlFSCCBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -595,11 +522,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlFSCC.Builder builderForValue) {
       if (controlFSCCBuilder_ == null) {
         controlFSCC_ = builderForValue.build();
-        onChanged();
       } else {
         controlFSCCBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -611,17 +538,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeControlFSCC(openfmb.commonmodule.ControlFSCC value) {
       if (controlFSCCBuilder_ == null) {
-        if (controlFSCC_ != null) {
-          controlFSCC_ =
-            openfmb.commonmodule.ControlFSCC.newBuilder(controlFSCC_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          controlFSCC_ != null &&
+          controlFSCC_ != openfmb.commonmodule.ControlFSCC.getDefaultInstance()) {
+          getControlFSCCBuilder().mergeFrom(value);
         } else {
           controlFSCC_ = value;
         }
-        onChanged();
       } else {
         controlFSCCBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -632,14 +560,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearControlFSCC() {
-      if (controlFSCCBuilder_ == null) {
-        controlFSCC_ = null;
-        onChanged();
-      } else {
-        controlFSCC_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      controlFSCC_ = null;
+      if (controlFSCCBuilder_ != null) {
+        controlFSCCBuilder_.dispose();
         controlFSCCBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -650,7 +577,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlFSCC controlFSCC = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.ControlFSCC.Builder getControlFSCCBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getControlFSCCFieldBuilder().getBuilder();
     }
@@ -702,7 +629,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the essControlScheduleFSCH field is set.
      */
     public boolean hasEssControlScheduleFSCH() {
-      return essControlScheduleFSCHBuilder_ != null || essControlScheduleFSCH_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -732,11 +659,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         essControlScheduleFSCH_ = value;
-        onChanged();
       } else {
         essControlScheduleFSCHBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -750,11 +677,11 @@ private static final long serialVersionUID = 0L;
         openfmb.essmodule.ESSControlScheduleFSCH.Builder builderForValue) {
       if (essControlScheduleFSCHBuilder_ == null) {
         essControlScheduleFSCH_ = builderForValue.build();
-        onChanged();
       } else {
         essControlScheduleFSCHBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -766,17 +693,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeEssControlScheduleFSCH(openfmb.essmodule.ESSControlScheduleFSCH value) {
       if (essControlScheduleFSCHBuilder_ == null) {
-        if (essControlScheduleFSCH_ != null) {
-          essControlScheduleFSCH_ =
-            openfmb.essmodule.ESSControlScheduleFSCH.newBuilder(essControlScheduleFSCH_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          essControlScheduleFSCH_ != null &&
+          essControlScheduleFSCH_ != openfmb.essmodule.ESSControlScheduleFSCH.getDefaultInstance()) {
+          getEssControlScheduleFSCHBuilder().mergeFrom(value);
         } else {
           essControlScheduleFSCH_ = value;
         }
-        onChanged();
       } else {
         essControlScheduleFSCHBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -787,14 +715,13 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.ESSControlScheduleFSCH essControlScheduleFSCH = 2;</code>
      */
     public Builder clearEssControlScheduleFSCH() {
-      if (essControlScheduleFSCHBuilder_ == null) {
-        essControlScheduleFSCH_ = null;
-        onChanged();
-      } else {
-        essControlScheduleFSCH_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      essControlScheduleFSCH_ = null;
+      if (essControlScheduleFSCHBuilder_ != null) {
+        essControlScheduleFSCHBuilder_.dispose();
         essControlScheduleFSCHBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -805,7 +732,7 @@ private static final long serialVersionUID = 0L;
      * <code>.essmodule.ESSControlScheduleFSCH essControlScheduleFSCH = 2;</code>
      */
     public openfmb.essmodule.ESSControlScheduleFSCH.Builder getEssControlScheduleFSCHBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getEssControlScheduleFSCHFieldBuilder().getBuilder();
     }
@@ -877,7 +804,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new EssControlFSCC(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

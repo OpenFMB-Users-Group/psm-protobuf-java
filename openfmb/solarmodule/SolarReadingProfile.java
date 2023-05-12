@@ -29,87 +29,6 @@ private static final long serialVersionUID = 0L;
     return new SolarReadingProfile();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private SolarReadingProfile(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ReadingMessageInfo.Builder subBuilder = null;
-            if (readingMessageInfo_ != null) {
-              subBuilder = readingMessageInfo_.toBuilder();
-            }
-            readingMessageInfo_ = input.readMessage(openfmb.commonmodule.ReadingMessageInfo.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(readingMessageInfo_);
-              readingMessageInfo_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.solarmodule.SolarInverter.Builder subBuilder = null;
-            if (solarInverter_ != null) {
-              subBuilder = solarInverter_.toBuilder();
-            }
-            solarInverter_ = input.readMessage(openfmb.solarmodule.SolarInverter.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(solarInverter_);
-              solarInverter_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.solarmodule.SolarReading.Builder subBuilder = null;
-            if (solarReading_ != null) {
-              subBuilder = solarReading_.toBuilder();
-            }
-            solarReading_ = input.readMessage(openfmb.solarmodule.SolarReading.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(solarReading_);
-              solarReading_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.solarmodule.Solarmodule.internal_static_solarmodule_SolarReadingProfile_descriptor;
@@ -158,7 +77,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ReadingMessageInfoOrBuilder getReadingMessageInfoOrBuilder() {
-    return getReadingMessageInfo();
+    return readingMessageInfo_ == null ? openfmb.commonmodule.ReadingMessageInfo.getDefaultInstance() : readingMessageInfo_;
   }
 
   public static final int SOLARINVERTER_FIELD_NUMBER = 2;
@@ -196,7 +115,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.solarmodule.SolarInverterOrBuilder getSolarInverterOrBuilder() {
-    return getSolarInverter();
+    return solarInverter_ == null ? openfmb.solarmodule.SolarInverter.getDefaultInstance() : solarInverter_;
   }
 
   public static final int SOLARREADING_FIELD_NUMBER = 3;
@@ -234,7 +153,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.solarmodule.SolarReadingOrBuilder getSolarReadingOrBuilder() {
-    return getSolarReading();
+    return solarReading_ == null ? openfmb.solarmodule.SolarReading.getDefaultInstance() : solarReading_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -260,7 +179,7 @@ private static final long serialVersionUID = 0L;
     if (solarReading_ != null) {
       output.writeMessage(3, getSolarReading());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -281,7 +200,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getSolarReading());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -311,7 +230,7 @@ private static final long serialVersionUID = 0L;
       if (!getSolarReading()
           .equals(other.getSolarReading())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -334,7 +253,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + SOLARREADING_FIELD_NUMBER;
       hash = (53 * hash) + getSolarReading().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -455,38 +374,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.solarmodule.SolarReadingProfile.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (readingMessageInfoBuilder_ == null) {
-        readingMessageInfo_ = null;
-      } else {
-        readingMessageInfo_ = null;
+      bitField0_ = 0;
+      readingMessageInfo_ = null;
+      if (readingMessageInfoBuilder_ != null) {
+        readingMessageInfoBuilder_.dispose();
         readingMessageInfoBuilder_ = null;
       }
-      if (solarInverterBuilder_ == null) {
-        solarInverter_ = null;
-      } else {
-        solarInverter_ = null;
+      solarInverter_ = null;
+      if (solarInverterBuilder_ != null) {
+        solarInverterBuilder_.dispose();
         solarInverterBuilder_ = null;
       }
-      if (solarReadingBuilder_ == null) {
-        solarReading_ = null;
-      } else {
-        solarReading_ = null;
+      solarReading_ = null;
+      if (solarReadingBuilder_ != null) {
+        solarReadingBuilder_.dispose();
         solarReadingBuilder_ = null;
       }
       return this;
@@ -515,57 +427,30 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.solarmodule.SolarReadingProfile buildPartial() {
       openfmb.solarmodule.SolarReadingProfile result = new openfmb.solarmodule.SolarReadingProfile(this);
-      if (readingMessageInfoBuilder_ == null) {
-        result.readingMessageInfo_ = readingMessageInfo_;
-      } else {
-        result.readingMessageInfo_ = readingMessageInfoBuilder_.build();
-      }
-      if (solarInverterBuilder_ == null) {
-        result.solarInverter_ = solarInverter_;
-      } else {
-        result.solarInverter_ = solarInverterBuilder_.build();
-      }
-      if (solarReadingBuilder_ == null) {
-        result.solarReading_ = solarReading_;
-      } else {
-        result.solarReading_ = solarReadingBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.solarmodule.SolarReadingProfile result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.readingMessageInfo_ = readingMessageInfoBuilder_ == null
+            ? readingMessageInfo_
+            : readingMessageInfoBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.solarInverter_ = solarInverterBuilder_ == null
+            ? solarInverter_
+            : solarInverterBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.solarReading_ = solarReadingBuilder_ == null
+            ? solarReading_
+            : solarReadingBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.solarmodule.SolarReadingProfile) {
@@ -587,7 +472,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasSolarReading()) {
         mergeSolarReading(other.getSolarReading());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -602,19 +487,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.solarmodule.SolarReadingProfile parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getReadingMessageInfoFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getSolarInverterFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getSolarReadingFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.solarmodule.SolarReadingProfile) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ReadingMessageInfo readingMessageInfo_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -628,7 +548,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the readingMessageInfo field is set.
      */
     public boolean hasReadingMessageInfo() {
-      return readingMessageInfoBuilder_ != null || readingMessageInfo_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -658,11 +578,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         readingMessageInfo_ = value;
-        onChanged();
       } else {
         readingMessageInfoBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -676,11 +596,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ReadingMessageInfo.Builder builderForValue) {
       if (readingMessageInfoBuilder_ == null) {
         readingMessageInfo_ = builderForValue.build();
-        onChanged();
       } else {
         readingMessageInfoBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -692,17 +612,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeReadingMessageInfo(openfmb.commonmodule.ReadingMessageInfo value) {
       if (readingMessageInfoBuilder_ == null) {
-        if (readingMessageInfo_ != null) {
-          readingMessageInfo_ =
-            openfmb.commonmodule.ReadingMessageInfo.newBuilder(readingMessageInfo_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          readingMessageInfo_ != null &&
+          readingMessageInfo_ != openfmb.commonmodule.ReadingMessageInfo.getDefaultInstance()) {
+          getReadingMessageInfoBuilder().mergeFrom(value);
         } else {
           readingMessageInfo_ = value;
         }
-        onChanged();
       } else {
         readingMessageInfoBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -713,14 +634,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearReadingMessageInfo() {
-      if (readingMessageInfoBuilder_ == null) {
-        readingMessageInfo_ = null;
-        onChanged();
-      } else {
-        readingMessageInfo_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      readingMessageInfo_ = null;
+      if (readingMessageInfoBuilder_ != null) {
+        readingMessageInfoBuilder_.dispose();
         readingMessageInfoBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -731,7 +651,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ReadingMessageInfo readingMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.ReadingMessageInfo.Builder getReadingMessageInfoBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getReadingMessageInfoFieldBuilder().getBuilder();
     }
@@ -783,7 +703,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the solarInverter field is set.
      */
     public boolean hasSolarInverter() {
-      return solarInverterBuilder_ != null || solarInverter_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -813,11 +733,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         solarInverter_ = value;
-        onChanged();
       } else {
         solarInverterBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -831,11 +751,11 @@ private static final long serialVersionUID = 0L;
         openfmb.solarmodule.SolarInverter.Builder builderForValue) {
       if (solarInverterBuilder_ == null) {
         solarInverter_ = builderForValue.build();
-        onChanged();
       } else {
         solarInverterBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -847,17 +767,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSolarInverter(openfmb.solarmodule.SolarInverter value) {
       if (solarInverterBuilder_ == null) {
-        if (solarInverter_ != null) {
-          solarInverter_ =
-            openfmb.solarmodule.SolarInverter.newBuilder(solarInverter_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          solarInverter_ != null &&
+          solarInverter_ != openfmb.solarmodule.SolarInverter.getDefaultInstance()) {
+          getSolarInverterBuilder().mergeFrom(value);
         } else {
           solarInverter_ = value;
         }
-        onChanged();
       } else {
         solarInverterBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -868,14 +789,13 @@ private static final long serialVersionUID = 0L;
      * <code>.solarmodule.SolarInverter solarInverter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearSolarInverter() {
-      if (solarInverterBuilder_ == null) {
-        solarInverter_ = null;
-        onChanged();
-      } else {
-        solarInverter_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      solarInverter_ = null;
+      if (solarInverterBuilder_ != null) {
+        solarInverterBuilder_.dispose();
         solarInverterBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -886,7 +806,7 @@ private static final long serialVersionUID = 0L;
      * <code>.solarmodule.SolarInverter solarInverter = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.solarmodule.SolarInverter.Builder getSolarInverterBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getSolarInverterFieldBuilder().getBuilder();
     }
@@ -938,7 +858,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the solarReading field is set.
      */
     public boolean hasSolarReading() {
-      return solarReadingBuilder_ != null || solarReading_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -968,11 +888,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         solarReading_ = value;
-        onChanged();
       } else {
         solarReadingBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -986,11 +906,11 @@ private static final long serialVersionUID = 0L;
         openfmb.solarmodule.SolarReading.Builder builderForValue) {
       if (solarReadingBuilder_ == null) {
         solarReading_ = builderForValue.build();
-        onChanged();
       } else {
         solarReadingBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1002,17 +922,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSolarReading(openfmb.solarmodule.SolarReading value) {
       if (solarReadingBuilder_ == null) {
-        if (solarReading_ != null) {
-          solarReading_ =
-            openfmb.solarmodule.SolarReading.newBuilder(solarReading_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          solarReading_ != null &&
+          solarReading_ != openfmb.solarmodule.SolarReading.getDefaultInstance()) {
+          getSolarReadingBuilder().mergeFrom(value);
         } else {
           solarReading_ = value;
         }
-        onChanged();
       } else {
         solarReadingBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1023,14 +944,13 @@ private static final long serialVersionUID = 0L;
      * <code>.solarmodule.SolarReading solarReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearSolarReading() {
-      if (solarReadingBuilder_ == null) {
-        solarReading_ = null;
-        onChanged();
-      } else {
-        solarReading_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      solarReading_ = null;
+      if (solarReadingBuilder_ != null) {
+        solarReadingBuilder_.dispose();
         solarReadingBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1041,7 +961,7 @@ private static final long serialVersionUID = 0L;
      * <code>.solarmodule.SolarReading solarReading = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.solarmodule.SolarReading.Builder getSolarReadingBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getSolarReadingFieldBuilder().getBuilder();
     }
@@ -1113,7 +1033,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new SolarReadingProfile(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

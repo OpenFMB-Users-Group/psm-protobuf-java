@@ -29,178 +29,6 @@ private static final long serialVersionUID = 0L;
     return new InterconnectionPoint();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private InterconnectionPoint(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
-            if (blackStartEnabled_ != null) {
-              subBuilder = blackStartEnabled_.toBuilder();
-            }
-            blackStartEnabled_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(blackStartEnabled_);
-              blackStartEnabled_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
-            if (frequencySetPointEnabled_ != null) {
-              subBuilder = frequencySetPointEnabled_.toBuilder();
-            }
-            frequencySetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(frequencySetPointEnabled_);
-              frequencySetPointEnabled_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
-            if (island_ != null) {
-              subBuilder = island_.toBuilder();
-            }
-            island_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(island_);
-              island_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (pctHzDroop_ != null) {
-              subBuilder = pctHzDroop_.toBuilder();
-            }
-            pctHzDroop_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(pctHzDroop_);
-              pctHzDroop_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (pctVDroop_ != null) {
-              subBuilder = pctVDroop_.toBuilder();
-            }
-            pctVDroop_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(pctVDroop_);
-              pctVDroop_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 50: {
-            openfmb.commonmodule.RampRate.Builder subBuilder = null;
-            if (rampRates_ != null) {
-              subBuilder = rampRates_.toBuilder();
-            }
-            rampRates_ = input.readMessage(openfmb.commonmodule.RampRate.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(rampRates_);
-              rampRates_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 58: {
-            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
-            if (reactivePwrSetPointEnabled_ != null) {
-              subBuilder = reactivePwrSetPointEnabled_.toBuilder();
-            }
-            reactivePwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(reactivePwrSetPointEnabled_);
-              reactivePwrSetPointEnabled_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 66: {
-            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
-            if (realPwrSetPointEnabled_ != null) {
-              subBuilder = realPwrSetPointEnabled_.toBuilder();
-            }
-            realPwrSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(realPwrSetPointEnabled_);
-              realPwrSetPointEnabled_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 74: {
-            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
-            if (voltageSetPointEnabled_ != null) {
-              subBuilder = voltageSetPointEnabled_.toBuilder();
-            }
-            voltageSetPointEnabled_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(voltageSetPointEnabled_);
-              voltageSetPointEnabled_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 82: {
-            openfmb.commonmodule.Timestamp.Builder subBuilder = null;
-            if (startTime_ != null) {
-              subBuilder = startTime_.toBuilder();
-            }
-            startTime_ = input.readMessage(openfmb.commonmodule.Timestamp.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(startTime_);
-              startTime_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.interconnectionmodule.Interconnectionmodule.internal_static_interconnectionmodule_InterconnectionPoint_descriptor;
@@ -249,7 +77,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlSPCOrBuilder getBlackStartEnabledOrBuilder() {
-    return getBlackStartEnabled();
+    return blackStartEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : blackStartEnabled_;
   }
 
   public static final int FREQUENCYSETPOINTENABLED_FIELD_NUMBER = 2;
@@ -287,7 +115,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlSPCOrBuilder getFrequencySetPointEnabledOrBuilder() {
-    return getFrequencySetPointEnabled();
+    return frequencySetPointEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : frequencySetPointEnabled_;
   }
 
   public static final int ISLAND_FIELD_NUMBER = 3;
@@ -325,7 +153,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlSPCOrBuilder getIslandOrBuilder() {
-    return getIsland();
+    return island_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : island_;
   }
 
   public static final int PCTHZDROOP_FIELD_NUMBER = 4;
@@ -363,7 +191,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPctHzDroopOrBuilder() {
-    return getPctHzDroop();
+    return pctHzDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : pctHzDroop_;
   }
 
   public static final int PCTVDROOP_FIELD_NUMBER = 5;
@@ -401,7 +229,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPctVDroopOrBuilder() {
-    return getPctVDroop();
+    return pctVDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : pctVDroop_;
   }
 
   public static final int RAMPRATES_FIELD_NUMBER = 6;
@@ -439,7 +267,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.RampRateOrBuilder getRampRatesOrBuilder() {
-    return getRampRates();
+    return rampRates_ == null ? openfmb.commonmodule.RampRate.getDefaultInstance() : rampRates_;
   }
 
   public static final int REACTIVEPWRSETPOINTENABLED_FIELD_NUMBER = 7;
@@ -477,7 +305,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlSPCOrBuilder getReactivePwrSetPointEnabledOrBuilder() {
-    return getReactivePwrSetPointEnabled();
+    return reactivePwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : reactivePwrSetPointEnabled_;
   }
 
   public static final int REALPWRSETPOINTENABLED_FIELD_NUMBER = 8;
@@ -515,7 +343,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlSPCOrBuilder getRealPwrSetPointEnabledOrBuilder() {
-    return getRealPwrSetPointEnabled();
+    return realPwrSetPointEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : realPwrSetPointEnabled_;
   }
 
   public static final int VOLTAGESETPOINTENABLED_FIELD_NUMBER = 9;
@@ -553,7 +381,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlSPCOrBuilder getVoltageSetPointEnabledOrBuilder() {
-    return getVoltageSetPointEnabled();
+    return voltageSetPointEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : voltageSetPointEnabled_;
   }
 
   public static final int STARTTIME_FIELD_NUMBER = 10;
@@ -591,7 +419,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.TimestampOrBuilder getStartTimeOrBuilder() {
-    return getStartTime();
+    return startTime_ == null ? openfmb.commonmodule.Timestamp.getDefaultInstance() : startTime_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -638,7 +466,7 @@ private static final long serialVersionUID = 0L;
     if (startTime_ != null) {
       output.writeMessage(10, getStartTime());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -687,7 +515,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(10, getStartTime());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -752,7 +580,7 @@ private static final long serialVersionUID = 0L;
       if (!getStartTime()
           .equals(other.getStartTime())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -803,7 +631,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
       hash = (53 * hash) + getStartTime().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -924,80 +752,66 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.interconnectionmodule.InterconnectionPoint.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (blackStartEnabledBuilder_ == null) {
-        blackStartEnabled_ = null;
-      } else {
-        blackStartEnabled_ = null;
+      bitField0_ = 0;
+      blackStartEnabled_ = null;
+      if (blackStartEnabledBuilder_ != null) {
+        blackStartEnabledBuilder_.dispose();
         blackStartEnabledBuilder_ = null;
       }
-      if (frequencySetPointEnabledBuilder_ == null) {
-        frequencySetPointEnabled_ = null;
-      } else {
-        frequencySetPointEnabled_ = null;
+      frequencySetPointEnabled_ = null;
+      if (frequencySetPointEnabledBuilder_ != null) {
+        frequencySetPointEnabledBuilder_.dispose();
         frequencySetPointEnabledBuilder_ = null;
       }
-      if (islandBuilder_ == null) {
-        island_ = null;
-      } else {
-        island_ = null;
+      island_ = null;
+      if (islandBuilder_ != null) {
+        islandBuilder_.dispose();
         islandBuilder_ = null;
       }
-      if (pctHzDroopBuilder_ == null) {
-        pctHzDroop_ = null;
-      } else {
-        pctHzDroop_ = null;
+      pctHzDroop_ = null;
+      if (pctHzDroopBuilder_ != null) {
+        pctHzDroopBuilder_.dispose();
         pctHzDroopBuilder_ = null;
       }
-      if (pctVDroopBuilder_ == null) {
-        pctVDroop_ = null;
-      } else {
-        pctVDroop_ = null;
+      pctVDroop_ = null;
+      if (pctVDroopBuilder_ != null) {
+        pctVDroopBuilder_.dispose();
         pctVDroopBuilder_ = null;
       }
-      if (rampRatesBuilder_ == null) {
-        rampRates_ = null;
-      } else {
-        rampRates_ = null;
+      rampRates_ = null;
+      if (rampRatesBuilder_ != null) {
+        rampRatesBuilder_.dispose();
         rampRatesBuilder_ = null;
       }
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        reactivePwrSetPointEnabled_ = null;
-      } else {
-        reactivePwrSetPointEnabled_ = null;
+      reactivePwrSetPointEnabled_ = null;
+      if (reactivePwrSetPointEnabledBuilder_ != null) {
+        reactivePwrSetPointEnabledBuilder_.dispose();
         reactivePwrSetPointEnabledBuilder_ = null;
       }
-      if (realPwrSetPointEnabledBuilder_ == null) {
-        realPwrSetPointEnabled_ = null;
-      } else {
-        realPwrSetPointEnabled_ = null;
+      realPwrSetPointEnabled_ = null;
+      if (realPwrSetPointEnabledBuilder_ != null) {
+        realPwrSetPointEnabledBuilder_.dispose();
         realPwrSetPointEnabledBuilder_ = null;
       }
-      if (voltageSetPointEnabledBuilder_ == null) {
-        voltageSetPointEnabled_ = null;
-      } else {
-        voltageSetPointEnabled_ = null;
+      voltageSetPointEnabled_ = null;
+      if (voltageSetPointEnabledBuilder_ != null) {
+        voltageSetPointEnabledBuilder_.dispose();
         voltageSetPointEnabledBuilder_ = null;
       }
-      if (startTimeBuilder_ == null) {
-        startTime_ = null;
-      } else {
-        startTime_ = null;
+      startTime_ = null;
+      if (startTimeBuilder_ != null) {
+        startTimeBuilder_.dispose();
         startTimeBuilder_ = null;
       }
       return this;
@@ -1026,92 +840,65 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.interconnectionmodule.InterconnectionPoint buildPartial() {
       openfmb.interconnectionmodule.InterconnectionPoint result = new openfmb.interconnectionmodule.InterconnectionPoint(this);
-      if (blackStartEnabledBuilder_ == null) {
-        result.blackStartEnabled_ = blackStartEnabled_;
-      } else {
-        result.blackStartEnabled_ = blackStartEnabledBuilder_.build();
-      }
-      if (frequencySetPointEnabledBuilder_ == null) {
-        result.frequencySetPointEnabled_ = frequencySetPointEnabled_;
-      } else {
-        result.frequencySetPointEnabled_ = frequencySetPointEnabledBuilder_.build();
-      }
-      if (islandBuilder_ == null) {
-        result.island_ = island_;
-      } else {
-        result.island_ = islandBuilder_.build();
-      }
-      if (pctHzDroopBuilder_ == null) {
-        result.pctHzDroop_ = pctHzDroop_;
-      } else {
-        result.pctHzDroop_ = pctHzDroopBuilder_.build();
-      }
-      if (pctVDroopBuilder_ == null) {
-        result.pctVDroop_ = pctVDroop_;
-      } else {
-        result.pctVDroop_ = pctVDroopBuilder_.build();
-      }
-      if (rampRatesBuilder_ == null) {
-        result.rampRates_ = rampRates_;
-      } else {
-        result.rampRates_ = rampRatesBuilder_.build();
-      }
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        result.reactivePwrSetPointEnabled_ = reactivePwrSetPointEnabled_;
-      } else {
-        result.reactivePwrSetPointEnabled_ = reactivePwrSetPointEnabledBuilder_.build();
-      }
-      if (realPwrSetPointEnabledBuilder_ == null) {
-        result.realPwrSetPointEnabled_ = realPwrSetPointEnabled_;
-      } else {
-        result.realPwrSetPointEnabled_ = realPwrSetPointEnabledBuilder_.build();
-      }
-      if (voltageSetPointEnabledBuilder_ == null) {
-        result.voltageSetPointEnabled_ = voltageSetPointEnabled_;
-      } else {
-        result.voltageSetPointEnabled_ = voltageSetPointEnabledBuilder_.build();
-      }
-      if (startTimeBuilder_ == null) {
-        result.startTime_ = startTime_;
-      } else {
-        result.startTime_ = startTimeBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.interconnectionmodule.InterconnectionPoint result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.blackStartEnabled_ = blackStartEnabledBuilder_ == null
+            ? blackStartEnabled_
+            : blackStartEnabledBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.frequencySetPointEnabled_ = frequencySetPointEnabledBuilder_ == null
+            ? frequencySetPointEnabled_
+            : frequencySetPointEnabledBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.island_ = islandBuilder_ == null
+            ? island_
+            : islandBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.pctHzDroop_ = pctHzDroopBuilder_ == null
+            ? pctHzDroop_
+            : pctHzDroopBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.pctVDroop_ = pctVDroopBuilder_ == null
+            ? pctVDroop_
+            : pctVDroopBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000020) != 0)) {
+        result.rampRates_ = rampRatesBuilder_ == null
+            ? rampRates_
+            : rampRatesBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000040) != 0)) {
+        result.reactivePwrSetPointEnabled_ = reactivePwrSetPointEnabledBuilder_ == null
+            ? reactivePwrSetPointEnabled_
+            : reactivePwrSetPointEnabledBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000080) != 0)) {
+        result.realPwrSetPointEnabled_ = realPwrSetPointEnabledBuilder_ == null
+            ? realPwrSetPointEnabled_
+            : realPwrSetPointEnabledBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000100) != 0)) {
+        result.voltageSetPointEnabled_ = voltageSetPointEnabledBuilder_ == null
+            ? voltageSetPointEnabled_
+            : voltageSetPointEnabledBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000200) != 0)) {
+        result.startTime_ = startTimeBuilder_ == null
+            ? startTime_
+            : startTimeBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.interconnectionmodule.InterconnectionPoint) {
@@ -1154,7 +941,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasStartTime()) {
         mergeStartTime(other.getStartTime());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -1169,19 +956,103 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.interconnectionmodule.InterconnectionPoint parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getBlackStartEnabledFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getFrequencySetPointEnabledFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getIslandFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getPctHzDroopFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              input.readMessage(
+                  getPctVDroopFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            case 50: {
+              input.readMessage(
+                  getRampRatesFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 50
+            case 58: {
+              input.readMessage(
+                  getReactivePwrSetPointEnabledFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000040;
+              break;
+            } // case 58
+            case 66: {
+              input.readMessage(
+                  getRealPwrSetPointEnabledFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000080;
+              break;
+            } // case 66
+            case 74: {
+              input.readMessage(
+                  getVoltageSetPointEnabledFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000100;
+              break;
+            } // case 74
+            case 82: {
+              input.readMessage(
+                  getStartTimeFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000200;
+              break;
+            } // case 82
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.interconnectionmodule.InterconnectionPoint) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ControlSPC blackStartEnabled_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -1195,7 +1066,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the blackStartEnabled field is set.
      */
     public boolean hasBlackStartEnabled() {
-      return blackStartEnabledBuilder_ != null || blackStartEnabled_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -1225,11 +1096,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         blackStartEnabled_ = value;
-        onChanged();
       } else {
         blackStartEnabledBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1243,11 +1114,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (blackStartEnabledBuilder_ == null) {
         blackStartEnabled_ = builderForValue.build();
-        onChanged();
       } else {
         blackStartEnabledBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1259,17 +1130,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeBlackStartEnabled(openfmb.commonmodule.ControlSPC value) {
       if (blackStartEnabledBuilder_ == null) {
-        if (blackStartEnabled_ != null) {
-          blackStartEnabled_ =
-            openfmb.commonmodule.ControlSPC.newBuilder(blackStartEnabled_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          blackStartEnabled_ != null &&
+          blackStartEnabled_ != openfmb.commonmodule.ControlSPC.getDefaultInstance()) {
+          getBlackStartEnabledBuilder().mergeFrom(value);
         } else {
           blackStartEnabled_ = value;
         }
-        onChanged();
       } else {
         blackStartEnabledBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1280,14 +1152,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC blackStartEnabled = 1;</code>
      */
     public Builder clearBlackStartEnabled() {
-      if (blackStartEnabledBuilder_ == null) {
-        blackStartEnabled_ = null;
-        onChanged();
-      } else {
-        blackStartEnabled_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      blackStartEnabled_ = null;
+      if (blackStartEnabledBuilder_ != null) {
+        blackStartEnabledBuilder_.dispose();
         blackStartEnabledBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1298,7 +1169,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC blackStartEnabled = 1;</code>
      */
     public openfmb.commonmodule.ControlSPC.Builder getBlackStartEnabledBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getBlackStartEnabledFieldBuilder().getBuilder();
     }
@@ -1350,7 +1221,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the frequencySetPointEnabled field is set.
      */
     public boolean hasFrequencySetPointEnabled() {
-      return frequencySetPointEnabledBuilder_ != null || frequencySetPointEnabled_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -1380,11 +1251,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         frequencySetPointEnabled_ = value;
-        onChanged();
       } else {
         frequencySetPointEnabledBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1398,11 +1269,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (frequencySetPointEnabledBuilder_ == null) {
         frequencySetPointEnabled_ = builderForValue.build();
-        onChanged();
       } else {
         frequencySetPointEnabledBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1414,17 +1285,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeFrequencySetPointEnabled(openfmb.commonmodule.ControlSPC value) {
       if (frequencySetPointEnabledBuilder_ == null) {
-        if (frequencySetPointEnabled_ != null) {
-          frequencySetPointEnabled_ =
-            openfmb.commonmodule.ControlSPC.newBuilder(frequencySetPointEnabled_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          frequencySetPointEnabled_ != null &&
+          frequencySetPointEnabled_ != openfmb.commonmodule.ControlSPC.getDefaultInstance()) {
+          getFrequencySetPointEnabledBuilder().mergeFrom(value);
         } else {
           frequencySetPointEnabled_ = value;
         }
-        onChanged();
       } else {
         frequencySetPointEnabledBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1435,14 +1307,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
      */
     public Builder clearFrequencySetPointEnabled() {
-      if (frequencySetPointEnabledBuilder_ == null) {
-        frequencySetPointEnabled_ = null;
-        onChanged();
-      } else {
-        frequencySetPointEnabled_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      frequencySetPointEnabled_ = null;
+      if (frequencySetPointEnabledBuilder_ != null) {
+        frequencySetPointEnabledBuilder_.dispose();
         frequencySetPointEnabledBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1453,7 +1324,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 2;</code>
      */
     public openfmb.commonmodule.ControlSPC.Builder getFrequencySetPointEnabledBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getFrequencySetPointEnabledFieldBuilder().getBuilder();
     }
@@ -1505,7 +1376,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the island field is set.
      */
     public boolean hasIsland() {
-      return islandBuilder_ != null || island_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1535,11 +1406,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         island_ = value;
-        onChanged();
       } else {
         islandBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1553,11 +1424,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (islandBuilder_ == null) {
         island_ = builderForValue.build();
-        onChanged();
       } else {
         islandBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1569,17 +1440,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeIsland(openfmb.commonmodule.ControlSPC value) {
       if (islandBuilder_ == null) {
-        if (island_ != null) {
-          island_ =
-            openfmb.commonmodule.ControlSPC.newBuilder(island_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          island_ != null &&
+          island_ != openfmb.commonmodule.ControlSPC.getDefaultInstance()) {
+          getIslandBuilder().mergeFrom(value);
         } else {
           island_ = value;
         }
-        onChanged();
       } else {
         islandBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1590,14 +1462,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC island = 3;</code>
      */
     public Builder clearIsland() {
-      if (islandBuilder_ == null) {
-        island_ = null;
-        onChanged();
-      } else {
-        island_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      island_ = null;
+      if (islandBuilder_ != null) {
+        islandBuilder_.dispose();
         islandBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1608,7 +1479,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC island = 3;</code>
      */
     public openfmb.commonmodule.ControlSPC.Builder getIslandBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getIslandFieldBuilder().getBuilder();
     }
@@ -1660,7 +1531,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the pctHzDroop field is set.
      */
     public boolean hasPctHzDroop() {
-      return pctHzDroopBuilder_ != null || pctHzDroop_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1690,11 +1561,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         pctHzDroop_ = value;
-        onChanged();
       } else {
         pctHzDroopBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1708,11 +1579,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (pctHzDroopBuilder_ == null) {
         pctHzDroop_ = builderForValue.build();
-        onChanged();
       } else {
         pctHzDroopBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1724,17 +1595,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePctHzDroop(com.google.protobuf.FloatValue value) {
       if (pctHzDroopBuilder_ == null) {
-        if (pctHzDroop_ != null) {
-          pctHzDroop_ =
-            com.google.protobuf.FloatValue.newBuilder(pctHzDroop_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          pctHzDroop_ != null &&
+          pctHzDroop_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getPctHzDroopBuilder().mergeFrom(value);
         } else {
           pctHzDroop_ = value;
         }
-        onChanged();
       } else {
         pctHzDroopBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1745,14 +1617,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue pctHzDroop = 4;</code>
      */
     public Builder clearPctHzDroop() {
-      if (pctHzDroopBuilder_ == null) {
-        pctHzDroop_ = null;
-        onChanged();
-      } else {
-        pctHzDroop_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      pctHzDroop_ = null;
+      if (pctHzDroopBuilder_ != null) {
+        pctHzDroopBuilder_.dispose();
         pctHzDroopBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1763,7 +1634,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue pctHzDroop = 4;</code>
      */
     public com.google.protobuf.FloatValue.Builder getPctHzDroopBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getPctHzDroopFieldBuilder().getBuilder();
     }
@@ -1815,7 +1686,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the pctVDroop field is set.
      */
     public boolean hasPctVDroop() {
-      return pctVDroopBuilder_ != null || pctVDroop_ != null;
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -1845,11 +1716,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         pctVDroop_ = value;
-        onChanged();
       } else {
         pctVDroopBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1863,11 +1734,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (pctVDroopBuilder_ == null) {
         pctVDroop_ = builderForValue.build();
-        onChanged();
       } else {
         pctVDroopBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1879,17 +1750,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePctVDroop(com.google.protobuf.FloatValue value) {
       if (pctVDroopBuilder_ == null) {
-        if (pctVDroop_ != null) {
-          pctVDroop_ =
-            com.google.protobuf.FloatValue.newBuilder(pctVDroop_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000010) != 0) &&
+          pctVDroop_ != null &&
+          pctVDroop_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getPctVDroopBuilder().mergeFrom(value);
         } else {
           pctVDroop_ = value;
         }
-        onChanged();
       } else {
         pctVDroopBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1900,14 +1772,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue pctVDroop = 5;</code>
      */
     public Builder clearPctVDroop() {
-      if (pctVDroopBuilder_ == null) {
-        pctVDroop_ = null;
-        onChanged();
-      } else {
-        pctVDroop_ = null;
+      bitField0_ = (bitField0_ & ~0x00000010);
+      pctVDroop_ = null;
+      if (pctVDroopBuilder_ != null) {
+        pctVDroopBuilder_.dispose();
         pctVDroopBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1918,7 +1789,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue pctVDroop = 5;</code>
      */
     public com.google.protobuf.FloatValue.Builder getPctVDroopBuilder() {
-      
+      bitField0_ |= 0x00000010;
       onChanged();
       return getPctVDroopFieldBuilder().getBuilder();
     }
@@ -1970,7 +1841,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the rampRates field is set.
      */
     public boolean hasRampRates() {
-      return rampRatesBuilder_ != null || rampRates_ != null;
+      return ((bitField0_ & 0x00000020) != 0);
     }
     /**
      * <pre>
@@ -2000,11 +1871,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         rampRates_ = value;
-        onChanged();
       } else {
         rampRatesBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -2018,11 +1889,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.RampRate.Builder builderForValue) {
       if (rampRatesBuilder_ == null) {
         rampRates_ = builderForValue.build();
-        onChanged();
       } else {
         rampRatesBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -2034,17 +1905,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRampRates(openfmb.commonmodule.RampRate value) {
       if (rampRatesBuilder_ == null) {
-        if (rampRates_ != null) {
-          rampRates_ =
-            openfmb.commonmodule.RampRate.newBuilder(rampRates_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000020) != 0) &&
+          rampRates_ != null &&
+          rampRates_ != openfmb.commonmodule.RampRate.getDefaultInstance()) {
+          getRampRatesBuilder().mergeFrom(value);
         } else {
           rampRates_ = value;
         }
-        onChanged();
       } else {
         rampRatesBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -2055,14 +1927,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.RampRate rampRates = 6;</code>
      */
     public Builder clearRampRates() {
-      if (rampRatesBuilder_ == null) {
-        rampRates_ = null;
-        onChanged();
-      } else {
-        rampRates_ = null;
+      bitField0_ = (bitField0_ & ~0x00000020);
+      rampRates_ = null;
+      if (rampRatesBuilder_ != null) {
+        rampRatesBuilder_.dispose();
         rampRatesBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2073,7 +1944,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.RampRate rampRates = 6;</code>
      */
     public openfmb.commonmodule.RampRate.Builder getRampRatesBuilder() {
-      
+      bitField0_ |= 0x00000020;
       onChanged();
       return getRampRatesFieldBuilder().getBuilder();
     }
@@ -2125,7 +1996,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the reactivePwrSetPointEnabled field is set.
      */
     public boolean hasReactivePwrSetPointEnabled() {
-      return reactivePwrSetPointEnabledBuilder_ != null || reactivePwrSetPointEnabled_ != null;
+      return ((bitField0_ & 0x00000040) != 0);
     }
     /**
      * <pre>
@@ -2155,11 +2026,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         reactivePwrSetPointEnabled_ = value;
-        onChanged();
       } else {
         reactivePwrSetPointEnabledBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -2173,11 +2044,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
         reactivePwrSetPointEnabled_ = builderForValue.build();
-        onChanged();
       } else {
         reactivePwrSetPointEnabledBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -2189,17 +2060,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeReactivePwrSetPointEnabled(openfmb.commonmodule.ControlSPC value) {
       if (reactivePwrSetPointEnabledBuilder_ == null) {
-        if (reactivePwrSetPointEnabled_ != null) {
-          reactivePwrSetPointEnabled_ =
-            openfmb.commonmodule.ControlSPC.newBuilder(reactivePwrSetPointEnabled_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000040) != 0) &&
+          reactivePwrSetPointEnabled_ != null &&
+          reactivePwrSetPointEnabled_ != openfmb.commonmodule.ControlSPC.getDefaultInstance()) {
+          getReactivePwrSetPointEnabledBuilder().mergeFrom(value);
         } else {
           reactivePwrSetPointEnabled_ = value;
         }
-        onChanged();
       } else {
         reactivePwrSetPointEnabledBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -2210,14 +2082,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 7;</code>
      */
     public Builder clearReactivePwrSetPointEnabled() {
-      if (reactivePwrSetPointEnabledBuilder_ == null) {
-        reactivePwrSetPointEnabled_ = null;
-        onChanged();
-      } else {
-        reactivePwrSetPointEnabled_ = null;
+      bitField0_ = (bitField0_ & ~0x00000040);
+      reactivePwrSetPointEnabled_ = null;
+      if (reactivePwrSetPointEnabledBuilder_ != null) {
+        reactivePwrSetPointEnabledBuilder_.dispose();
         reactivePwrSetPointEnabledBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2228,7 +2099,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 7;</code>
      */
     public openfmb.commonmodule.ControlSPC.Builder getReactivePwrSetPointEnabledBuilder() {
-      
+      bitField0_ |= 0x00000040;
       onChanged();
       return getReactivePwrSetPointEnabledFieldBuilder().getBuilder();
     }
@@ -2280,7 +2151,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the realPwrSetPointEnabled field is set.
      */
     public boolean hasRealPwrSetPointEnabled() {
-      return realPwrSetPointEnabledBuilder_ != null || realPwrSetPointEnabled_ != null;
+      return ((bitField0_ & 0x00000080) != 0);
     }
     /**
      * <pre>
@@ -2310,11 +2181,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         realPwrSetPointEnabled_ = value;
-        onChanged();
       } else {
         realPwrSetPointEnabledBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000080;
+      onChanged();
       return this;
     }
     /**
@@ -2328,11 +2199,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (realPwrSetPointEnabledBuilder_ == null) {
         realPwrSetPointEnabled_ = builderForValue.build();
-        onChanged();
       } else {
         realPwrSetPointEnabledBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000080;
+      onChanged();
       return this;
     }
     /**
@@ -2344,17 +2215,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRealPwrSetPointEnabled(openfmb.commonmodule.ControlSPC value) {
       if (realPwrSetPointEnabledBuilder_ == null) {
-        if (realPwrSetPointEnabled_ != null) {
-          realPwrSetPointEnabled_ =
-            openfmb.commonmodule.ControlSPC.newBuilder(realPwrSetPointEnabled_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000080) != 0) &&
+          realPwrSetPointEnabled_ != null &&
+          realPwrSetPointEnabled_ != openfmb.commonmodule.ControlSPC.getDefaultInstance()) {
+          getRealPwrSetPointEnabledBuilder().mergeFrom(value);
         } else {
           realPwrSetPointEnabled_ = value;
         }
-        onChanged();
       } else {
         realPwrSetPointEnabledBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000080;
+      onChanged();
       return this;
     }
     /**
@@ -2365,14 +2237,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 8;</code>
      */
     public Builder clearRealPwrSetPointEnabled() {
-      if (realPwrSetPointEnabledBuilder_ == null) {
-        realPwrSetPointEnabled_ = null;
-        onChanged();
-      } else {
-        realPwrSetPointEnabled_ = null;
+      bitField0_ = (bitField0_ & ~0x00000080);
+      realPwrSetPointEnabled_ = null;
+      if (realPwrSetPointEnabledBuilder_ != null) {
+        realPwrSetPointEnabledBuilder_.dispose();
         realPwrSetPointEnabledBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2383,7 +2254,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 8;</code>
      */
     public openfmb.commonmodule.ControlSPC.Builder getRealPwrSetPointEnabledBuilder() {
-      
+      bitField0_ |= 0x00000080;
       onChanged();
       return getRealPwrSetPointEnabledFieldBuilder().getBuilder();
     }
@@ -2435,7 +2306,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the voltageSetPointEnabled field is set.
      */
     public boolean hasVoltageSetPointEnabled() {
-      return voltageSetPointEnabledBuilder_ != null || voltageSetPointEnabled_ != null;
+      return ((bitField0_ & 0x00000100) != 0);
     }
     /**
      * <pre>
@@ -2465,11 +2336,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         voltageSetPointEnabled_ = value;
-        onChanged();
       } else {
         voltageSetPointEnabledBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000100;
+      onChanged();
       return this;
     }
     /**
@@ -2483,11 +2354,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (voltageSetPointEnabledBuilder_ == null) {
         voltageSetPointEnabled_ = builderForValue.build();
-        onChanged();
       } else {
         voltageSetPointEnabledBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000100;
+      onChanged();
       return this;
     }
     /**
@@ -2499,17 +2370,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeVoltageSetPointEnabled(openfmb.commonmodule.ControlSPC value) {
       if (voltageSetPointEnabledBuilder_ == null) {
-        if (voltageSetPointEnabled_ != null) {
-          voltageSetPointEnabled_ =
-            openfmb.commonmodule.ControlSPC.newBuilder(voltageSetPointEnabled_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000100) != 0) &&
+          voltageSetPointEnabled_ != null &&
+          voltageSetPointEnabled_ != openfmb.commonmodule.ControlSPC.getDefaultInstance()) {
+          getVoltageSetPointEnabledBuilder().mergeFrom(value);
         } else {
           voltageSetPointEnabled_ = value;
         }
-        onChanged();
       } else {
         voltageSetPointEnabledBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000100;
+      onChanged();
       return this;
     }
     /**
@@ -2520,14 +2392,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 9;</code>
      */
     public Builder clearVoltageSetPointEnabled() {
-      if (voltageSetPointEnabledBuilder_ == null) {
-        voltageSetPointEnabled_ = null;
-        onChanged();
-      } else {
-        voltageSetPointEnabled_ = null;
+      bitField0_ = (bitField0_ & ~0x00000100);
+      voltageSetPointEnabled_ = null;
+      if (voltageSetPointEnabledBuilder_ != null) {
+        voltageSetPointEnabledBuilder_.dispose();
         voltageSetPointEnabledBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2538,7 +2409,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 9;</code>
      */
     public openfmb.commonmodule.ControlSPC.Builder getVoltageSetPointEnabledBuilder() {
-      
+      bitField0_ |= 0x00000100;
       onChanged();
       return getVoltageSetPointEnabledFieldBuilder().getBuilder();
     }
@@ -2590,7 +2461,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the startTime field is set.
      */
     public boolean hasStartTime() {
-      return startTimeBuilder_ != null || startTime_ != null;
+      return ((bitField0_ & 0x00000200) != 0);
     }
     /**
      * <pre>
@@ -2620,11 +2491,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         startTime_ = value;
-        onChanged();
       } else {
         startTimeBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000200;
+      onChanged();
       return this;
     }
     /**
@@ -2638,11 +2509,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.Timestamp.Builder builderForValue) {
       if (startTimeBuilder_ == null) {
         startTime_ = builderForValue.build();
-        onChanged();
       } else {
         startTimeBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000200;
+      onChanged();
       return this;
     }
     /**
@@ -2654,17 +2525,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeStartTime(openfmb.commonmodule.Timestamp value) {
       if (startTimeBuilder_ == null) {
-        if (startTime_ != null) {
-          startTime_ =
-            openfmb.commonmodule.Timestamp.newBuilder(startTime_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000200) != 0) &&
+          startTime_ != null &&
+          startTime_ != openfmb.commonmodule.Timestamp.getDefaultInstance()) {
+          getStartTimeBuilder().mergeFrom(value);
         } else {
           startTime_ = value;
         }
-        onChanged();
       } else {
         startTimeBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000200;
+      onChanged();
       return this;
     }
     /**
@@ -2675,14 +2547,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.Timestamp startTime = 10 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearStartTime() {
-      if (startTimeBuilder_ == null) {
-        startTime_ = null;
-        onChanged();
-      } else {
-        startTime_ = null;
+      bitField0_ = (bitField0_ & ~0x00000200);
+      startTime_ = null;
+      if (startTimeBuilder_ != null) {
+        startTimeBuilder_.dispose();
         startTimeBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2693,7 +2564,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.Timestamp startTime = 10 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.commonmodule.Timestamp.Builder getStartTimeBuilder() {
-      
+      bitField0_ |= 0x00000200;
       onChanged();
       return getStartTimeFieldBuilder().getBuilder();
     }
@@ -2765,7 +2636,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new InterconnectionPoint(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

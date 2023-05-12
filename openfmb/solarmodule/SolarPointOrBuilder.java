@@ -9,33 +9,6 @@ public interface SolarPointOrBuilder extends
 
   /**
    * <pre>
-   * Enable frequency set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 1;</code>
-   * @return Whether the frequencySetPointEnabled field is set.
-   */
-  boolean hasFrequencySetPointEnabled();
-  /**
-   * <pre>
-   * Enable frequency set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 1;</code>
-   * @return The frequencySetPointEnabled.
-   */
-  openfmb.commonmodule.ControlSPC getFrequencySetPointEnabled();
-  /**
-   * <pre>
-   * Enable frequency set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC frequencySetPointEnabled = 1;</code>
-   */
-  openfmb.commonmodule.ControlSPCOrBuilder getFrequencySetPointEnabledOrBuilder();
-
-  /**
-   * <pre>
    * Grid connect mode
    * </pre>
    *
@@ -60,60 +33,6 @@ public interface SolarPointOrBuilder extends
    * <code>.commonmodule.ENG_GridConnectModeKind mode = 2;</code>
    */
   openfmb.commonmodule.ENG_GridConnectModeKindOrBuilder getModeOrBuilder();
-
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
-   * @return Whether the pctHzDroop field is set.
-   */
-  boolean hasPctHzDroop();
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
-   * @return The pctHzDroop.
-   */
-  com.google.protobuf.FloatValue getPctHzDroop();
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctHzDroop = 3;</code>
-   */
-  com.google.protobuf.FloatValueOrBuilder getPctHzDroopOrBuilder();
-
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
-   * @return Whether the pctVDroop field is set.
-   */
-  boolean hasPctVDroop();
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
-   * @return The pctVDroop.
-   */
-  com.google.protobuf.FloatValue getPctVDroop();
-  /**
-   * <pre>
-   * Black start enable
-   * </pre>
-   *
-   * <code>.google.protobuf.FloatValue pctVDroop = 4;</code>
-   */
-  com.google.protobuf.FloatValueOrBuilder getPctVDroopOrBuilder();
 
   /**
    * <pre>
@@ -144,60 +63,6 @@ public interface SolarPointOrBuilder extends
 
   /**
    * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 6;</code>
-   * @return Whether the reactivePwrSetPointEnabled field is set.
-   */
-  boolean hasReactivePwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 6;</code>
-   * @return The reactivePwrSetPointEnabled.
-   */
-  openfmb.commonmodule.ControlSPC getReactivePwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable reactive power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC reactivePwrSetPointEnabled = 6;</code>
-   */
-  openfmb.commonmodule.ControlSPCOrBuilder getReactivePwrSetPointEnabledOrBuilder();
-
-  /**
-   * <pre>
-   * Enable real power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 7;</code>
-   * @return Whether the realPwrSetPointEnabled field is set.
-   */
-  boolean hasRealPwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable real power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 7;</code>
-   * @return The realPwrSetPointEnabled.
-   */
-  openfmb.commonmodule.ControlSPC getRealPwrSetPointEnabled();
-  /**
-   * <pre>
-   * Enable real power set point
-   * </pre>
-   *
-   * <code>.commonmodule.ControlSPC realPwrSetPointEnabled = 7;</code>
-   */
-  openfmb.commonmodule.ControlSPCOrBuilder getRealPwrSetPointEnabledOrBuilder();
-
-  /**
-   * <pre>
    * Reset device
    * </pre>
    *
@@ -225,7 +90,7 @@ public interface SolarPointOrBuilder extends
 
   /**
    * <pre>
-   * ESS state
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 9;</code>
@@ -234,7 +99,7 @@ public interface SolarPointOrBuilder extends
   boolean hasState();
   /**
    * <pre>
-   * ESS state
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 9;</code>
@@ -243,7 +108,7 @@ public interface SolarPointOrBuilder extends
   openfmb.commonmodule.Optional_StateKind getState();
   /**
    * <pre>
-   * ESS state
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.commonmodule.Optional_StateKind state = 9;</code>
@@ -252,55 +117,325 @@ public interface SolarPointOrBuilder extends
 
   /**
    * <pre>
-   * Enable voltage set point
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 10;</code>
-   * @return Whether the voltageSetPointEnabled field is set.
+   * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 12;</code>
+   * @return Whether the enterServiceOperation field is set.
    */
-  boolean hasVoltageSetPointEnabled();
+  boolean hasEnterServiceOperation();
   /**
    * <pre>
-   * Enable voltage set point
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 10;</code>
-   * @return The voltageSetPointEnabled.
+   * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 12;</code>
+   * @return The enterServiceOperation.
    */
-  openfmb.commonmodule.ControlSPC getVoltageSetPointEnabled();
+  openfmb.commonmodule.EnterServiceAPC getEnterServiceOperation();
   /**
    * <pre>
-   * Enable voltage set point
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlSPC voltageSetPointEnabled = 10;</code>
+   * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 12;</code>
    */
-  openfmb.commonmodule.ControlSPCOrBuilder getVoltageSetPointEnabledOrBuilder();
+  openfmb.commonmodule.EnterServiceAPCOrBuilder getEnterServiceOperationOrBuilder();
 
   /**
    * <pre>
-   * X-axis value (Unix time).
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlTimestamp startTime = 11 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   * @return Whether the startTime field is set.
+   * <code>.commonmodule.HzWAPC hzWOperation = 13;</code>
+   * @return Whether the hzWOperation field is set.
    */
-  boolean hasStartTime();
+  boolean hasHzWOperation();
   /**
    * <pre>
-   * X-axis value (Unix time).
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlTimestamp startTime = 11 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
-   * @return The startTime.
+   * <code>.commonmodule.HzWAPC hzWOperation = 13;</code>
+   * @return The hzWOperation.
    */
-  openfmb.commonmodule.ControlTimestamp getStartTime();
+  openfmb.commonmodule.HzWAPC getHzWOperation();
   /**
    * <pre>
-   * X-axis value (Unix time).
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
-   * <code>.commonmodule.ControlTimestamp startTime = 11 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>.commonmodule.HzWAPC hzWOperation = 13;</code>
    */
-  openfmb.commonmodule.ControlTimestampOrBuilder getStartTimeOrBuilder();
+  openfmb.commonmodule.HzWAPCOrBuilder getHzWOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.LimitWAPC limitWOperation = 14;</code>
+   * @return Whether the limitWOperation field is set.
+   */
+  boolean hasLimitWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.LimitWAPC limitWOperation = 14;</code>
+   * @return The limitWOperation.
+   */
+  openfmb.commonmodule.LimitWAPC getLimitWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.LimitWAPC limitWOperation = 14;</code>
+   */
+  openfmb.commonmodule.LimitWAPCOrBuilder getLimitWOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.PFSPC pFOperation = 15;</code>
+   * @return Whether the pFOperation field is set.
+   */
+  boolean hasPFOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.PFSPC pFOperation = 15;</code>
+   * @return The pFOperation.
+   */
+  openfmb.commonmodule.PFSPC getPFOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.PFSPC pFOperation = 15;</code>
+   */
+  openfmb.commonmodule.PFSPCOrBuilder getPFOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+   * @return Whether the tmHzTripOperation field is set.
+   */
+  boolean hasTmHzTripOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+   * @return The tmHzTripOperation.
+   */
+  openfmb.commonmodule.TmHzCSG getTmHzTripOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmHzCSG tmHzTripOperation = 16;</code>
+   */
+  openfmb.commonmodule.TmHzCSGOrBuilder getTmHzTripOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+   * @return Whether the tmVoltTripOperation field is set.
+   */
+  boolean hasTmVoltTripOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+   * @return The tmVoltTripOperation.
+   */
+  openfmb.commonmodule.TmVoltCSG getTmVoltTripOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 17;</code>
+   */
+  openfmb.commonmodule.TmVoltCSGOrBuilder getTmVoltTripOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+   * @return Whether the vArOperation field is set.
+   */
+  boolean hasVArOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+   * @return The vArOperation.
+   */
+  openfmb.commonmodule.VarSPC getVArOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VarSPC vArOperation = 18;</code>
+   */
+  openfmb.commonmodule.VarSPCOrBuilder getVArOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+   * @return Whether the voltVarOperation field is set.
+   */
+  boolean hasVoltVarOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+   * @return The voltVarOperation.
+   */
+  openfmb.commonmodule.VoltVarCSG getVoltVarOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltVarCSG voltVarOperation = 19;</code>
+   */
+  openfmb.commonmodule.VoltVarCSGOrBuilder getVoltVarOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+   * @return Whether the voltWOperation field is set.
+   */
+  boolean hasVoltWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+   * @return The voltWOperation.
+   */
+  openfmb.commonmodule.VoltWCSG getVoltWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltWCSG voltWOperation = 20;</code>
+   */
+  openfmb.commonmodule.VoltWCSGOrBuilder getVoltWOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+   * @return Whether the wVarOperation field is set.
+   */
+  boolean hasWVarOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+   * @return The wVarOperation.
+   */
+  openfmb.commonmodule.WVarCSG getWVarOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WVarCSG wVarOperation = 21;</code>
+   */
+  openfmb.commonmodule.WVarCSGOrBuilder getWVarOperationOrBuilder();
+
+  /**
+   * <pre>
+   * Black start enable
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 22;</code>
+   * @return Whether the blackStartEnabled field is set.
+   */
+  boolean hasBlackStartEnabled();
+  /**
+   * <pre>
+   * Black start enable
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 22;</code>
+   * @return The blackStartEnabled.
+   */
+  openfmb.commonmodule.ControlSPC getBlackStartEnabled();
+  /**
+   * <pre>
+   * Black start enable
+   * </pre>
+   *
+   * <code>.commonmodule.ControlSPC blackStartEnabled = 22;</code>
+   */
+  openfmb.commonmodule.ControlSPCOrBuilder getBlackStartEnabledOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WSPC wOperation = 24;</code>
+   * @return Whether the wOperation field is set.
+   */
+  boolean hasWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WSPC wOperation = 24;</code>
+   * @return The wOperation.
+   */
+  openfmb.commonmodule.WSPC getWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WSPC wOperation = 24;</code>
+   */
+  openfmb.commonmodule.WSPCOrBuilder getWOperationOrBuilder();
 }

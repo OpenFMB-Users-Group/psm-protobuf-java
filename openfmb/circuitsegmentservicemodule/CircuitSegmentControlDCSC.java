@@ -30,87 +30,6 @@ private static final long serialVersionUID = 0L;
     return new CircuitSegmentControlDCSC();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private CircuitSegmentControlDCSC(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.LogicalNodeForControl.Builder subBuilder = null;
-            if (logicalNodeForControl_ != null) {
-              subBuilder = logicalNodeForControl_.toBuilder();
-            }
-            logicalNodeForControl_ = input.readMessage(openfmb.commonmodule.LogicalNodeForControl.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(logicalNodeForControl_);
-              logicalNodeForControl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind.Builder subBuilder = null;
-            if (circuitSegmentServiceMode_ != null) {
-              subBuilder = circuitSegmentServiceMode_.toBuilder();
-            }
-            circuitSegmentServiceMode_ = input.readMessage(openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(circuitSegmentServiceMode_);
-              circuitSegmentServiceMode_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.ControlDPC.Builder subBuilder = null;
-            if (island_ != null) {
-              subBuilder = island_.toBuilder();
-            }
-            island_ = input.readMessage(openfmb.commonmodule.ControlDPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(island_);
-              island_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.circuitsegmentservicemodule.Circuitsegmentservicemodule.internal_static_circuitsegmentservicemodule_CircuitSegmentControlDCSC_descriptor;
@@ -159,7 +78,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder() {
-    return getLogicalNodeForControl();
+    return logicalNodeForControl_ == null ? openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
   }
 
   public static final int CIRCUITSEGMENTSERVICEMODE_FIELD_NUMBER = 2;
@@ -197,7 +116,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKindOrBuilder getCircuitSegmentServiceModeOrBuilder() {
-    return getCircuitSegmentServiceMode();
+    return circuitSegmentServiceMode_ == null ? openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind.getDefaultInstance() : circuitSegmentServiceMode_;
   }
 
   public static final int ISLAND_FIELD_NUMBER = 3;
@@ -235,7 +154,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlDPCOrBuilder getIslandOrBuilder() {
-    return getIsland();
+    return island_ == null ? openfmb.commonmodule.ControlDPC.getDefaultInstance() : island_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -261,7 +180,7 @@ private static final long serialVersionUID = 0L;
     if (island_ != null) {
       output.writeMessage(3, getIsland());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -282,7 +201,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getIsland());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -312,7 +231,7 @@ private static final long serialVersionUID = 0L;
       if (!getIsland()
           .equals(other.getIsland())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -335,7 +254,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + ISLAND_FIELD_NUMBER;
       hash = (53 * hash) + getIsland().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -457,38 +376,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.circuitsegmentservicemodule.CircuitSegmentControlDCSC.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (logicalNodeForControlBuilder_ == null) {
-        logicalNodeForControl_ = null;
-      } else {
-        logicalNodeForControl_ = null;
+      bitField0_ = 0;
+      logicalNodeForControl_ = null;
+      if (logicalNodeForControlBuilder_ != null) {
+        logicalNodeForControlBuilder_.dispose();
         logicalNodeForControlBuilder_ = null;
       }
-      if (circuitSegmentServiceModeBuilder_ == null) {
-        circuitSegmentServiceMode_ = null;
-      } else {
-        circuitSegmentServiceMode_ = null;
+      circuitSegmentServiceMode_ = null;
+      if (circuitSegmentServiceModeBuilder_ != null) {
+        circuitSegmentServiceModeBuilder_.dispose();
         circuitSegmentServiceModeBuilder_ = null;
       }
-      if (islandBuilder_ == null) {
-        island_ = null;
-      } else {
-        island_ = null;
+      island_ = null;
+      if (islandBuilder_ != null) {
+        islandBuilder_.dispose();
         islandBuilder_ = null;
       }
       return this;
@@ -517,57 +429,30 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.circuitsegmentservicemodule.CircuitSegmentControlDCSC buildPartial() {
       openfmb.circuitsegmentservicemodule.CircuitSegmentControlDCSC result = new openfmb.circuitsegmentservicemodule.CircuitSegmentControlDCSC(this);
-      if (logicalNodeForControlBuilder_ == null) {
-        result.logicalNodeForControl_ = logicalNodeForControl_;
-      } else {
-        result.logicalNodeForControl_ = logicalNodeForControlBuilder_.build();
-      }
-      if (circuitSegmentServiceModeBuilder_ == null) {
-        result.circuitSegmentServiceMode_ = circuitSegmentServiceMode_;
-      } else {
-        result.circuitSegmentServiceMode_ = circuitSegmentServiceModeBuilder_.build();
-      }
-      if (islandBuilder_ == null) {
-        result.island_ = island_;
-      } else {
-        result.island_ = islandBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.circuitsegmentservicemodule.CircuitSegmentControlDCSC result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.logicalNodeForControl_ = logicalNodeForControlBuilder_ == null
+            ? logicalNodeForControl_
+            : logicalNodeForControlBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.circuitSegmentServiceMode_ = circuitSegmentServiceModeBuilder_ == null
+            ? circuitSegmentServiceMode_
+            : circuitSegmentServiceModeBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.island_ = islandBuilder_ == null
+            ? island_
+            : islandBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.circuitsegmentservicemodule.CircuitSegmentControlDCSC) {
@@ -589,7 +474,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasIsland()) {
         mergeIsland(other.getIsland());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -604,19 +489,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.circuitsegmentservicemodule.CircuitSegmentControlDCSC parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getLogicalNodeForControlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getCircuitSegmentServiceModeFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getIslandFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.circuitsegmentservicemodule.CircuitSegmentControlDCSC) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.LogicalNodeForControl logicalNodeForControl_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -630,7 +550,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the logicalNodeForControl field is set.
      */
     public boolean hasLogicalNodeForControl() {
-      return logicalNodeForControlBuilder_ != null || logicalNodeForControl_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -660,11 +580,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         logicalNodeForControl_ = value;
-        onChanged();
       } else {
         logicalNodeForControlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -678,11 +598,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.LogicalNodeForControl.Builder builderForValue) {
       if (logicalNodeForControlBuilder_ == null) {
         logicalNodeForControl_ = builderForValue.build();
-        onChanged();
       } else {
         logicalNodeForControlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -694,17 +614,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLogicalNodeForControl(openfmb.commonmodule.LogicalNodeForControl value) {
       if (logicalNodeForControlBuilder_ == null) {
-        if (logicalNodeForControl_ != null) {
-          logicalNodeForControl_ =
-            openfmb.commonmodule.LogicalNodeForControl.newBuilder(logicalNodeForControl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          logicalNodeForControl_ != null &&
+          logicalNodeForControl_ != openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance()) {
+          getLogicalNodeForControlBuilder().mergeFrom(value);
         } else {
           logicalNodeForControl_ = value;
         }
-        onChanged();
       } else {
         logicalNodeForControlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -715,14 +636,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearLogicalNodeForControl() {
-      if (logicalNodeForControlBuilder_ == null) {
-        logicalNodeForControl_ = null;
-        onChanged();
-      } else {
-        logicalNodeForControl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      logicalNodeForControl_ = null;
+      if (logicalNodeForControlBuilder_ != null) {
+        logicalNodeForControlBuilder_.dispose();
         logicalNodeForControlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -733,7 +653,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.LogicalNodeForControl.Builder getLogicalNodeForControlBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getLogicalNodeForControlFieldBuilder().getBuilder();
     }
@@ -785,7 +705,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the circuitSegmentServiceMode field is set.
      */
     public boolean hasCircuitSegmentServiceMode() {
-      return circuitSegmentServiceModeBuilder_ != null || circuitSegmentServiceMode_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -815,11 +735,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         circuitSegmentServiceMode_ = value;
-        onChanged();
       } else {
         circuitSegmentServiceModeBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -833,11 +753,11 @@ private static final long serialVersionUID = 0L;
         openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind.Builder builderForValue) {
       if (circuitSegmentServiceModeBuilder_ == null) {
         circuitSegmentServiceMode_ = builderForValue.build();
-        onChanged();
       } else {
         circuitSegmentServiceModeBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -849,17 +769,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeCircuitSegmentServiceMode(openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind value) {
       if (circuitSegmentServiceModeBuilder_ == null) {
-        if (circuitSegmentServiceMode_ != null) {
-          circuitSegmentServiceMode_ =
-            openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind.newBuilder(circuitSegmentServiceMode_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          circuitSegmentServiceMode_ != null &&
+          circuitSegmentServiceMode_ != openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind.getDefaultInstance()) {
+          getCircuitSegmentServiceModeBuilder().mergeFrom(value);
         } else {
           circuitSegmentServiceMode_ = value;
         }
-        onChanged();
       } else {
         circuitSegmentServiceModeBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -870,14 +791,13 @@ private static final long serialVersionUID = 0L;
      * <code>.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind CircuitSegmentServiceMode = 2;</code>
      */
     public Builder clearCircuitSegmentServiceMode() {
-      if (circuitSegmentServiceModeBuilder_ == null) {
-        circuitSegmentServiceMode_ = null;
-        onChanged();
-      } else {
-        circuitSegmentServiceMode_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      circuitSegmentServiceMode_ = null;
+      if (circuitSegmentServiceModeBuilder_ != null) {
+        circuitSegmentServiceModeBuilder_.dispose();
         circuitSegmentServiceModeBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -888,7 +808,7 @@ private static final long serialVersionUID = 0L;
      * <code>.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind CircuitSegmentServiceMode = 2;</code>
      */
     public openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind.Builder getCircuitSegmentServiceModeBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getCircuitSegmentServiceModeFieldBuilder().getBuilder();
     }
@@ -940,7 +860,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the island field is set.
      */
     public boolean hasIsland() {
-      return islandBuilder_ != null || island_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -970,11 +890,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         island_ = value;
-        onChanged();
       } else {
         islandBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -988,11 +908,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlDPC.Builder builderForValue) {
       if (islandBuilder_ == null) {
         island_ = builderForValue.build();
-        onChanged();
       } else {
         islandBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1004,17 +924,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeIsland(openfmb.commonmodule.ControlDPC value) {
       if (islandBuilder_ == null) {
-        if (island_ != null) {
-          island_ =
-            openfmb.commonmodule.ControlDPC.newBuilder(island_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          island_ != null &&
+          island_ != openfmb.commonmodule.ControlDPC.getDefaultInstance()) {
+          getIslandBuilder().mergeFrom(value);
         } else {
           island_ = value;
         }
-        onChanged();
       } else {
         islandBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1025,14 +946,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlDPC Island = 3;</code>
      */
     public Builder clearIsland() {
-      if (islandBuilder_ == null) {
-        island_ = null;
-        onChanged();
-      } else {
-        island_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      island_ = null;
+      if (islandBuilder_ != null) {
+        islandBuilder_.dispose();
         islandBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1043,7 +963,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlDPC Island = 3;</code>
      */
     public openfmb.commonmodule.ControlDPC.Builder getIslandBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getIslandFieldBuilder().getBuilder();
     }
@@ -1115,7 +1035,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new CircuitSegmentControlDCSC(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

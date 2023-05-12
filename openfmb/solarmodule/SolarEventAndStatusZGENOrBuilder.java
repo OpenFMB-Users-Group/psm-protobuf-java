@@ -141,4 +141,139 @@ public interface SolarEventAndStatusZGENOrBuilder extends
    * <code>.solarmodule.SolarPointStatus PointStatus = 5;</code>
    */
   openfmb.solarmodule.SolarPointStatusOrBuilder getPointStatusOrBuilder();
+
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+   * @return Whether the alrm field is set.
+   */
+  boolean hasAlrm();
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+   * @return The alrm.
+   */
+  openfmb.commonmodule.Optional_AlrmKind getAlrm();
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_AlrmKind Alrm = 6;</code>
+   */
+  openfmb.commonmodule.Optional_AlrmKindOrBuilder getAlrmOrBuilder();
+
+  /**
+   * <pre>
+   * Emergency stop
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+   * @return Whether the gnSynSt field is set.
+   */
+  boolean hasGnSynSt();
+  /**
+   * <pre>
+   * Emergency stop
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+   * @return The gnSynSt.
+   */
+  openfmb.commonmodule.StatusSPS getGnSynSt();
+  /**
+   * <pre>
+   * Emergency stop
+   * </pre>
+   *
+   * <code>.commonmodule.StatusSPS GnSynSt = 7;</code>
+   */
+  openfmb.commonmodule.StatusSPSOrBuilder getGnSynStOrBuilder();
+
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+   * @return Whether the gridConnectionState field is set.
+   */
+  boolean hasGridConnectionState();
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+   * @return The gridConnectionState.
+   */
+  openfmb.commonmodule.Optional_GridConnectionStateKind getGridConnectionState();
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+   */
+  openfmb.commonmodule.Optional_GridConnectionStateKindOrBuilder getGridConnectionStateOrBuilder();
+
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+   * @return Whether the manAlrmInfo field is set.
+   */
+  boolean hasManAlrmInfo();
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+   * @return The manAlrmInfo.
+   */
+  com.google.protobuf.StringValue getManAlrmInfo();
+  /**
+   * <pre>
+   * DC Power On/Off Status; True = DC power on
+   * </pre>
+   *
+   * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+   */
+  com.google.protobuf.StringValueOrBuilder getManAlrmInfoOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+   * @return Whether the operatingState field is set.
+   */
+  boolean hasOperatingState();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+   * @return The operatingState.
+   */
+  openfmb.commonmodule.Optional_OperatingStateKind getOperatingState();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+   */
+  openfmb.commonmodule.Optional_OperatingStateKindOrBuilder getOperatingStateOrBuilder();
 }

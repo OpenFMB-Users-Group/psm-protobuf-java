@@ -29,87 +29,6 @@ private static final long serialVersionUID = 0L;
     return new SwitchStatusProfile();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private SwitchStatusProfile(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.StatusMessageInfo.Builder subBuilder = null;
-            if (statusMessageInfo_ != null) {
-              subBuilder = statusMessageInfo_.toBuilder();
-            }
-            statusMessageInfo_ = input.readMessage(openfmb.commonmodule.StatusMessageInfo.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(statusMessageInfo_);
-              statusMessageInfo_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.switchmodule.ProtectedSwitch.Builder subBuilder = null;
-            if (protectedSwitch_ != null) {
-              subBuilder = protectedSwitch_.toBuilder();
-            }
-            protectedSwitch_ = input.readMessage(openfmb.switchmodule.ProtectedSwitch.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(protectedSwitch_);
-              protectedSwitch_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.switchmodule.SwitchStatus.Builder subBuilder = null;
-            if (switchStatus_ != null) {
-              subBuilder = switchStatus_.toBuilder();
-            }
-            switchStatus_ = input.readMessage(openfmb.switchmodule.SwitchStatus.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(switchStatus_);
-              switchStatus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.switchmodule.Switchmodule.internal_static_switchmodule_SwitchStatusProfile_descriptor;
@@ -158,7 +77,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.StatusMessageInfoOrBuilder getStatusMessageInfoOrBuilder() {
-    return getStatusMessageInfo();
+    return statusMessageInfo_ == null ? openfmb.commonmodule.StatusMessageInfo.getDefaultInstance() : statusMessageInfo_;
   }
 
   public static final int PROTECTEDSWITCH_FIELD_NUMBER = 2;
@@ -196,7 +115,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.switchmodule.ProtectedSwitchOrBuilder getProtectedSwitchOrBuilder() {
-    return getProtectedSwitch();
+    return protectedSwitch_ == null ? openfmb.switchmodule.ProtectedSwitch.getDefaultInstance() : protectedSwitch_;
   }
 
   public static final int SWITCHSTATUS_FIELD_NUMBER = 3;
@@ -234,7 +153,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.switchmodule.SwitchStatusOrBuilder getSwitchStatusOrBuilder() {
-    return getSwitchStatus();
+    return switchStatus_ == null ? openfmb.switchmodule.SwitchStatus.getDefaultInstance() : switchStatus_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -260,7 +179,7 @@ private static final long serialVersionUID = 0L;
     if (switchStatus_ != null) {
       output.writeMessage(3, getSwitchStatus());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -281,7 +200,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(3, getSwitchStatus());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -311,7 +230,7 @@ private static final long serialVersionUID = 0L;
       if (!getSwitchStatus()
           .equals(other.getSwitchStatus())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -334,7 +253,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + SWITCHSTATUS_FIELD_NUMBER;
       hash = (53 * hash) + getSwitchStatus().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -455,38 +374,31 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.switchmodule.SwitchStatusProfile.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (statusMessageInfoBuilder_ == null) {
-        statusMessageInfo_ = null;
-      } else {
-        statusMessageInfo_ = null;
+      bitField0_ = 0;
+      statusMessageInfo_ = null;
+      if (statusMessageInfoBuilder_ != null) {
+        statusMessageInfoBuilder_.dispose();
         statusMessageInfoBuilder_ = null;
       }
-      if (protectedSwitchBuilder_ == null) {
-        protectedSwitch_ = null;
-      } else {
-        protectedSwitch_ = null;
+      protectedSwitch_ = null;
+      if (protectedSwitchBuilder_ != null) {
+        protectedSwitchBuilder_.dispose();
         protectedSwitchBuilder_ = null;
       }
-      if (switchStatusBuilder_ == null) {
-        switchStatus_ = null;
-      } else {
-        switchStatus_ = null;
+      switchStatus_ = null;
+      if (switchStatusBuilder_ != null) {
+        switchStatusBuilder_.dispose();
         switchStatusBuilder_ = null;
       }
       return this;
@@ -515,57 +427,30 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.switchmodule.SwitchStatusProfile buildPartial() {
       openfmb.switchmodule.SwitchStatusProfile result = new openfmb.switchmodule.SwitchStatusProfile(this);
-      if (statusMessageInfoBuilder_ == null) {
-        result.statusMessageInfo_ = statusMessageInfo_;
-      } else {
-        result.statusMessageInfo_ = statusMessageInfoBuilder_.build();
-      }
-      if (protectedSwitchBuilder_ == null) {
-        result.protectedSwitch_ = protectedSwitch_;
-      } else {
-        result.protectedSwitch_ = protectedSwitchBuilder_.build();
-      }
-      if (switchStatusBuilder_ == null) {
-        result.switchStatus_ = switchStatus_;
-      } else {
-        result.switchStatus_ = switchStatusBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.switchmodule.SwitchStatusProfile result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.statusMessageInfo_ = statusMessageInfoBuilder_ == null
+            ? statusMessageInfo_
+            : statusMessageInfoBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.protectedSwitch_ = protectedSwitchBuilder_ == null
+            ? protectedSwitch_
+            : protectedSwitchBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.switchStatus_ = switchStatusBuilder_ == null
+            ? switchStatus_
+            : switchStatusBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.switchmodule.SwitchStatusProfile) {
@@ -587,7 +472,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasSwitchStatus()) {
         mergeSwitchStatus(other.getSwitchStatus());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -602,19 +487,54 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.switchmodule.SwitchStatusProfile parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getStatusMessageInfoFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getProtectedSwitchFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getSwitchStatusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.switchmodule.SwitchStatusProfile) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.StatusMessageInfo statusMessageInfo_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -628,7 +548,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the statusMessageInfo field is set.
      */
     public boolean hasStatusMessageInfo() {
-      return statusMessageInfoBuilder_ != null || statusMessageInfo_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -658,11 +578,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         statusMessageInfo_ = value;
-        onChanged();
       } else {
         statusMessageInfoBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -676,11 +596,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.StatusMessageInfo.Builder builderForValue) {
       if (statusMessageInfoBuilder_ == null) {
         statusMessageInfo_ = builderForValue.build();
-        onChanged();
       } else {
         statusMessageInfoBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -692,17 +612,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeStatusMessageInfo(openfmb.commonmodule.StatusMessageInfo value) {
       if (statusMessageInfoBuilder_ == null) {
-        if (statusMessageInfo_ != null) {
-          statusMessageInfo_ =
-            openfmb.commonmodule.StatusMessageInfo.newBuilder(statusMessageInfo_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          statusMessageInfo_ != null &&
+          statusMessageInfo_ != openfmb.commonmodule.StatusMessageInfo.getDefaultInstance()) {
+          getStatusMessageInfoBuilder().mergeFrom(value);
         } else {
           statusMessageInfo_ = value;
         }
-        onChanged();
       } else {
         statusMessageInfoBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -713,14 +634,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearStatusMessageInfo() {
-      if (statusMessageInfoBuilder_ == null) {
-        statusMessageInfo_ = null;
-        onChanged();
-      } else {
-        statusMessageInfo_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      statusMessageInfo_ = null;
+      if (statusMessageInfoBuilder_ != null) {
+        statusMessageInfoBuilder_.dispose();
         statusMessageInfoBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -731,7 +651,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.StatusMessageInfo.Builder getStatusMessageInfoBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getStatusMessageInfoFieldBuilder().getBuilder();
     }
@@ -783,7 +703,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the protectedSwitch field is set.
      */
     public boolean hasProtectedSwitch() {
-      return protectedSwitchBuilder_ != null || protectedSwitch_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -813,11 +733,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         protectedSwitch_ = value;
-        onChanged();
       } else {
         protectedSwitchBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -831,11 +751,11 @@ private static final long serialVersionUID = 0L;
         openfmb.switchmodule.ProtectedSwitch.Builder builderForValue) {
       if (protectedSwitchBuilder_ == null) {
         protectedSwitch_ = builderForValue.build();
-        onChanged();
       } else {
         protectedSwitchBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -847,17 +767,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeProtectedSwitch(openfmb.switchmodule.ProtectedSwitch value) {
       if (protectedSwitchBuilder_ == null) {
-        if (protectedSwitch_ != null) {
-          protectedSwitch_ =
-            openfmb.switchmodule.ProtectedSwitch.newBuilder(protectedSwitch_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          protectedSwitch_ != null &&
+          protectedSwitch_ != openfmb.switchmodule.ProtectedSwitch.getDefaultInstance()) {
+          getProtectedSwitchBuilder().mergeFrom(value);
         } else {
           protectedSwitch_ = value;
         }
-        onChanged();
       } else {
         protectedSwitchBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -868,14 +789,13 @@ private static final long serialVersionUID = 0L;
      * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearProtectedSwitch() {
-      if (protectedSwitchBuilder_ == null) {
-        protectedSwitch_ = null;
-        onChanged();
-      } else {
-        protectedSwitch_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      protectedSwitch_ = null;
+      if (protectedSwitchBuilder_ != null) {
+        protectedSwitchBuilder_.dispose();
         protectedSwitchBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -886,7 +806,7 @@ private static final long serialVersionUID = 0L;
      * <code>.switchmodule.ProtectedSwitch protectedSwitch = 2 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.switchmodule.ProtectedSwitch.Builder getProtectedSwitchBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getProtectedSwitchFieldBuilder().getBuilder();
     }
@@ -938,7 +858,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the switchStatus field is set.
      */
     public boolean hasSwitchStatus() {
-      return switchStatusBuilder_ != null || switchStatus_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -968,11 +888,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         switchStatus_ = value;
-        onChanged();
       } else {
         switchStatusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -986,11 +906,11 @@ private static final long serialVersionUID = 0L;
         openfmb.switchmodule.SwitchStatus.Builder builderForValue) {
       if (switchStatusBuilder_ == null) {
         switchStatus_ = builderForValue.build();
-        onChanged();
       } else {
         switchStatusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1002,17 +922,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSwitchStatus(openfmb.switchmodule.SwitchStatus value) {
       if (switchStatusBuilder_ == null) {
-        if (switchStatus_ != null) {
-          switchStatus_ =
-            openfmb.switchmodule.SwitchStatus.newBuilder(switchStatus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          switchStatus_ != null &&
+          switchStatus_ != openfmb.switchmodule.SwitchStatus.getDefaultInstance()) {
+          getSwitchStatusBuilder().mergeFrom(value);
         } else {
           switchStatus_ = value;
         }
-        onChanged();
       } else {
         switchStatusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1023,14 +944,13 @@ private static final long serialVersionUID = 0L;
      * <code>.switchmodule.SwitchStatus switchStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public Builder clearSwitchStatus() {
-      if (switchStatusBuilder_ == null) {
-        switchStatus_ = null;
-        onChanged();
-      } else {
-        switchStatus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      switchStatus_ = null;
+      if (switchStatusBuilder_ != null) {
+        switchStatusBuilder_.dispose();
         switchStatusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1041,7 +961,7 @@ private static final long serialVersionUID = 0L;
      * <code>.switchmodule.SwitchStatus switchStatus = 3 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
      */
     public openfmb.switchmodule.SwitchStatus.Builder getSwitchStatusBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getSwitchStatusFieldBuilder().getBuilder();
     }
@@ -1113,7 +1033,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new SwitchStatusProfile(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

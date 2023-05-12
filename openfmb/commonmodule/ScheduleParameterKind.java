@@ -5,7 +5,7 @@ package openfmb.commonmodule;
 
 /**
  * <pre>
- * ESS function kind
+ * Schedule parameter kind
  * </pre>
  *
  * Protobuf enum {@code commonmodule.ScheduleParameterKind}

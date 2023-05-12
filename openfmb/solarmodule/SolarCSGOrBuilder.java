@@ -12,24 +12,24 @@ public interface SolarCSGOrBuilder extends
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  java.util.List<openfmb.solarmodule.SolarPoint> 
+  java.util.List<openfmb.solarmodule.SolarCurvePoint> 
       getCrvPtsList();
   /**
    * <pre>
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  openfmb.solarmodule.SolarPoint getCrvPts(int index);
+  openfmb.solarmodule.SolarCurvePoint getCrvPts(int index);
   /**
    * <pre>
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   int getCrvPtsCount();
   /**
@@ -37,17 +37,17 @@ public interface SolarCSGOrBuilder extends
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  java.util.List<? extends openfmb.solarmodule.SolarPointOrBuilder> 
+  java.util.List<? extends openfmb.solarmodule.SolarCurvePointOrBuilder> 
       getCrvPtsOrBuilderList();
   /**
    * <pre>
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .solarmodule.SolarPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .solarmodule.SolarCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  openfmb.solarmodule.SolarPointOrBuilder getCrvPtsOrBuilder(
+  openfmb.solarmodule.SolarCurvePointOrBuilder getCrvPtsOrBuilder(
       int index);
 }

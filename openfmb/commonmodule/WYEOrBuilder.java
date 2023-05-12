@@ -156,4 +156,37 @@ public interface WYEOrBuilder extends
    * <code>.commonmodule.CMV phsC = 5;</code>
    */
   openfmb.commonmodule.CMVOrBuilder getPhsCOrBuilder();
+
+  /**
+   * <pre>
+   * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+   * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+   * instCVal'+'phsC.instCVal').
+   * </pre>
+   *
+   * <code>.commonmodule.CMV res = 6;</code>
+   * @return Whether the res field is set.
+   */
+  boolean hasRes();
+  /**
+   * <pre>
+   * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+   * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+   * instCVal'+'phsC.instCVal').
+   * </pre>
+   *
+   * <code>.commonmodule.CMV res = 6;</code>
+   * @return The res.
+   */
+  openfmb.commonmodule.CMV getRes();
+  /**
+   * <pre>
+   * Residual current, as the algebraic sum of the instantaneous values of currents flowing through
+   * all live conductors of a circuit at one point of the electrical installation ('phsA.instCVal'+'phsB
+   * instCVal'+'phsC.instCVal').
+   * </pre>
+   *
+   * <code>.commonmodule.CMV res = 6;</code>
+   */
+  openfmb.commonmodule.CMVOrBuilder getResOrBuilder();
 }

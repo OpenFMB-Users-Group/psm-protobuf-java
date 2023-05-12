@@ -12,24 +12,24 @@ public interface ESSCSGOrBuilder extends
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  java.util.List<openfmb.essmodule.ESSPoint> 
+  java.util.List<openfmb.essmodule.ESSCurvePoint> 
       getCrvPtsList();
   /**
    * <pre>
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  openfmb.essmodule.ESSPoint getCrvPts(int index);
+  openfmb.essmodule.ESSCurvePoint getCrvPts(int index);
   /**
    * <pre>
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
   int getCrvPtsCount();
   /**
@@ -37,17 +37,17 @@ public interface ESSCSGOrBuilder extends
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  java.util.List<? extends openfmb.essmodule.ESSPointOrBuilder> 
+  java.util.List<? extends openfmb.essmodule.ESSCurvePointOrBuilder> 
       getCrvPtsOrBuilderList();
   /**
    * <pre>
    * The array with the points specifying a curve shape.
    * </pre>
    *
-   * <code>repeated .essmodule.ESSPoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
+   * <code>repeated .essmodule.ESSCurvePoint crvPts = 1 [(.uml.option_required_field) = true, (.uml.option_multiplicity_min) = 1];</code>
    */
-  openfmb.essmodule.ESSPointOrBuilder getCrvPtsOrBuilder(
+  openfmb.essmodule.ESSCurvePointOrBuilder getCrvPtsOrBuilder(
       int index);
 }

@@ -139,7 +139,7 @@ public enum StateKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(23);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(28);
   }
 
   private static final StateKind[] VALUES = values();

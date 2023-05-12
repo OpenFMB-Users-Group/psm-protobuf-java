@@ -29,113 +29,6 @@ private static final long serialVersionUID = 0L;
     return new SocLimit();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private SocLimit(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socHighLimit_ != null) {
-              subBuilder = socHighLimit_.toBuilder();
-            }
-            socHighLimit_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socHighLimit_);
-              socHighLimit_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socHighLimitHysteresis_ != null) {
-              subBuilder = socHighLimitHysteresis_.toBuilder();
-            }
-            socHighLimitHysteresis_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socHighLimitHysteresis_);
-              socHighLimitHysteresis_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            com.google.protobuf.BoolValue.Builder subBuilder = null;
-            if (socLimitCtl_ != null) {
-              subBuilder = socLimitCtl_.toBuilder();
-            }
-            socLimitCtl_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socLimitCtl_);
-              socLimitCtl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socLowLimit_ != null) {
-              subBuilder = socLowLimit_.toBuilder();
-            }
-            socLowLimit_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socLowLimit_);
-              socLowLimit_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (socLowLimitHysteresis_ != null) {
-              subBuilder = socLowLimitHysteresis_.toBuilder();
-            }
-            socLowLimitHysteresis_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(socLowLimitHysteresis_);
-              socLowLimitHysteresis_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_SocLimit_descriptor;
@@ -193,7 +86,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocHighLimitOrBuilder() {
-    return getSocHighLimit();
+    return socHighLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socHighLimit_;
   }
 
   public static final int SOCHIGHLIMITHYSTERESIS_FIELD_NUMBER = 2;
@@ -240,7 +133,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocHighLimitHysteresisOrBuilder() {
-    return getSocHighLimitHysteresis();
+    return socHighLimitHysteresis_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socHighLimitHysteresis_;
   }
 
   public static final int SOCLIMITCTL_FIELD_NUMBER = 3;
@@ -278,7 +171,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getSocLimitCtlOrBuilder() {
-    return getSocLimitCtl();
+    return socLimitCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : socLimitCtl_;
   }
 
   public static final int SOCLOWLIMIT_FIELD_NUMBER = 4;
@@ -325,7 +218,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocLowLimitOrBuilder() {
-    return getSocLowLimit();
+    return socLowLimit_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socLowLimit_;
   }
 
   public static final int SOCLOWLIMITHYSTERESIS_FIELD_NUMBER = 5;
@@ -372,7 +265,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getSocLowLimitHysteresisOrBuilder() {
-    return getSocLowLimitHysteresis();
+    return socLowLimitHysteresis_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : socLowLimitHysteresis_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -404,7 +297,7 @@ private static final long serialVersionUID = 0L;
     if (socLowLimitHysteresis_ != null) {
       output.writeMessage(5, getSocLowLimitHysteresis());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -433,7 +326,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(5, getSocLowLimitHysteresis());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -473,7 +366,7 @@ private static final long serialVersionUID = 0L;
       if (!getSocLowLimitHysteresis()
           .equals(other.getSocLowLimitHysteresis())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -504,7 +397,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + SOCLOWLIMITHYSTERESIS_FIELD_NUMBER;
       hash = (53 * hash) + getSocLowLimitHysteresis().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -625,50 +518,41 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.SocLimit.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (socHighLimitBuilder_ == null) {
-        socHighLimit_ = null;
-      } else {
-        socHighLimit_ = null;
+      bitField0_ = 0;
+      socHighLimit_ = null;
+      if (socHighLimitBuilder_ != null) {
+        socHighLimitBuilder_.dispose();
         socHighLimitBuilder_ = null;
       }
-      if (socHighLimitHysteresisBuilder_ == null) {
-        socHighLimitHysteresis_ = null;
-      } else {
-        socHighLimitHysteresis_ = null;
+      socHighLimitHysteresis_ = null;
+      if (socHighLimitHysteresisBuilder_ != null) {
+        socHighLimitHysteresisBuilder_.dispose();
         socHighLimitHysteresisBuilder_ = null;
       }
-      if (socLimitCtlBuilder_ == null) {
-        socLimitCtl_ = null;
-      } else {
-        socLimitCtl_ = null;
+      socLimitCtl_ = null;
+      if (socLimitCtlBuilder_ != null) {
+        socLimitCtlBuilder_.dispose();
         socLimitCtlBuilder_ = null;
       }
-      if (socLowLimitBuilder_ == null) {
-        socLowLimit_ = null;
-      } else {
-        socLowLimit_ = null;
+      socLowLimit_ = null;
+      if (socLowLimitBuilder_ != null) {
+        socLowLimitBuilder_.dispose();
         socLowLimitBuilder_ = null;
       }
-      if (socLowLimitHysteresisBuilder_ == null) {
-        socLowLimitHysteresis_ = null;
-      } else {
-        socLowLimitHysteresis_ = null;
+      socLowLimitHysteresis_ = null;
+      if (socLowLimitHysteresisBuilder_ != null) {
+        socLowLimitHysteresisBuilder_.dispose();
         socLowLimitHysteresisBuilder_ = null;
       }
       return this;
@@ -697,67 +581,40 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.SocLimit buildPartial() {
       openfmb.essmodule.SocLimit result = new openfmb.essmodule.SocLimit(this);
-      if (socHighLimitBuilder_ == null) {
-        result.socHighLimit_ = socHighLimit_;
-      } else {
-        result.socHighLimit_ = socHighLimitBuilder_.build();
-      }
-      if (socHighLimitHysteresisBuilder_ == null) {
-        result.socHighLimitHysteresis_ = socHighLimitHysteresis_;
-      } else {
-        result.socHighLimitHysteresis_ = socHighLimitHysteresisBuilder_.build();
-      }
-      if (socLimitCtlBuilder_ == null) {
-        result.socLimitCtl_ = socLimitCtl_;
-      } else {
-        result.socLimitCtl_ = socLimitCtlBuilder_.build();
-      }
-      if (socLowLimitBuilder_ == null) {
-        result.socLowLimit_ = socLowLimit_;
-      } else {
-        result.socLowLimit_ = socLowLimitBuilder_.build();
-      }
-      if (socLowLimitHysteresisBuilder_ == null) {
-        result.socLowLimitHysteresis_ = socLowLimitHysteresis_;
-      } else {
-        result.socLowLimitHysteresis_ = socLowLimitHysteresisBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.essmodule.SocLimit result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.socHighLimit_ = socHighLimitBuilder_ == null
+            ? socHighLimit_
+            : socHighLimitBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.socHighLimitHysteresis_ = socHighLimitHysteresisBuilder_ == null
+            ? socHighLimitHysteresis_
+            : socHighLimitHysteresisBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.socLimitCtl_ = socLimitCtlBuilder_ == null
+            ? socLimitCtl_
+            : socLimitCtlBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.socLowLimit_ = socLowLimitBuilder_ == null
+            ? socLowLimit_
+            : socLowLimitBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.socLowLimitHysteresis_ = socLowLimitHysteresisBuilder_ == null
+            ? socLowLimitHysteresis_
+            : socLowLimitHysteresisBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.essmodule.SocLimit) {
@@ -785,7 +642,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasSocLowLimitHysteresis()) {
         mergeSocLowLimitHysteresis(other.getSocLowLimitHysteresis());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -800,19 +657,68 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.SocLimit parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getSocHighLimitFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getSocHighLimitHysteresisFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getSocLimitCtlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getSocLowLimitFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              input.readMessage(
+                  getSocLowLimitHysteresisFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.SocLimit) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private com.google.protobuf.FloatValue socHighLimit_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -829,7 +735,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socHighLimit field is set.
      */
     public boolean hasSocHighLimit() {
-      return socHighLimitBuilder_ != null || socHighLimit_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -865,11 +771,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socHighLimit_ = value;
-        onChanged();
       } else {
         socHighLimitBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -886,11 +792,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socHighLimitBuilder_ == null) {
         socHighLimit_ = builderForValue.build();
-        onChanged();
       } else {
         socHighLimitBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -905,17 +811,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocHighLimit(com.google.protobuf.FloatValue value) {
       if (socHighLimitBuilder_ == null) {
-        if (socHighLimit_ != null) {
-          socHighLimit_ =
-            com.google.protobuf.FloatValue.newBuilder(socHighLimit_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          socHighLimit_ != null &&
+          socHighLimit_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocHighLimitBuilder().mergeFrom(value);
         } else {
           socHighLimit_ = value;
         }
-        onChanged();
       } else {
         socHighLimitBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -929,14 +836,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socHighLimit = 1;</code>
      */
     public Builder clearSocHighLimit() {
-      if (socHighLimitBuilder_ == null) {
-        socHighLimit_ = null;
-        onChanged();
-      } else {
-        socHighLimit_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      socHighLimit_ = null;
+      if (socHighLimitBuilder_ != null) {
+        socHighLimitBuilder_.dispose();
         socHighLimitBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -950,7 +856,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socHighLimit = 1;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocHighLimitBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getSocHighLimitFieldBuilder().getBuilder();
     }
@@ -1011,7 +917,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socHighLimitHysteresis field is set.
      */
     public boolean hasSocHighLimitHysteresis() {
-      return socHighLimitHysteresisBuilder_ != null || socHighLimitHysteresis_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -1047,11 +953,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socHighLimitHysteresis_ = value;
-        onChanged();
       } else {
         socHighLimitHysteresisBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1068,11 +974,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socHighLimitHysteresisBuilder_ == null) {
         socHighLimitHysteresis_ = builderForValue.build();
-        onChanged();
       } else {
         socHighLimitHysteresisBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1087,17 +993,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocHighLimitHysteresis(com.google.protobuf.FloatValue value) {
       if (socHighLimitHysteresisBuilder_ == null) {
-        if (socHighLimitHysteresis_ != null) {
-          socHighLimitHysteresis_ =
-            com.google.protobuf.FloatValue.newBuilder(socHighLimitHysteresis_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          socHighLimitHysteresis_ != null &&
+          socHighLimitHysteresis_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocHighLimitHysteresisBuilder().mergeFrom(value);
         } else {
           socHighLimitHysteresis_ = value;
         }
-        onChanged();
       } else {
         socHighLimitHysteresisBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1111,14 +1018,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socHighLimitHysteresis = 2;</code>
      */
     public Builder clearSocHighLimitHysteresis() {
-      if (socHighLimitHysteresisBuilder_ == null) {
-        socHighLimitHysteresis_ = null;
-        onChanged();
-      } else {
-        socHighLimitHysteresis_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      socHighLimitHysteresis_ = null;
+      if (socHighLimitHysteresisBuilder_ != null) {
+        socHighLimitHysteresisBuilder_.dispose();
         socHighLimitHysteresisBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1132,7 +1038,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socHighLimitHysteresis = 2;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocHighLimitHysteresisBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getSocHighLimitHysteresisFieldBuilder().getBuilder();
     }
@@ -1190,7 +1096,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socLimitCtl field is set.
      */
     public boolean hasSocLimitCtl() {
-      return socLimitCtlBuilder_ != null || socLimitCtl_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1220,11 +1126,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socLimitCtl_ = value;
-        onChanged();
       } else {
         socLimitCtlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1238,11 +1144,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.BoolValue.Builder builderForValue) {
       if (socLimitCtlBuilder_ == null) {
         socLimitCtl_ = builderForValue.build();
-        onChanged();
       } else {
         socLimitCtlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1254,17 +1160,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocLimitCtl(com.google.protobuf.BoolValue value) {
       if (socLimitCtlBuilder_ == null) {
-        if (socLimitCtl_ != null) {
-          socLimitCtl_ =
-            com.google.protobuf.BoolValue.newBuilder(socLimitCtl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          socLimitCtl_ != null &&
+          socLimitCtl_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
+          getSocLimitCtlBuilder().mergeFrom(value);
         } else {
           socLimitCtl_ = value;
         }
-        onChanged();
       } else {
         socLimitCtlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1275,14 +1182,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue socLimitCtl = 3;</code>
      */
     public Builder clearSocLimitCtl() {
-      if (socLimitCtlBuilder_ == null) {
-        socLimitCtl_ = null;
-        onChanged();
-      } else {
-        socLimitCtl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      socLimitCtl_ = null;
+      if (socLimitCtlBuilder_ != null) {
+        socLimitCtlBuilder_.dispose();
         socLimitCtlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1293,7 +1199,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue socLimitCtl = 3;</code>
      */
     public com.google.protobuf.BoolValue.Builder getSocLimitCtlBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getSocLimitCtlFieldBuilder().getBuilder();
     }
@@ -1348,7 +1254,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socLowLimit field is set.
      */
     public boolean hasSocLowLimit() {
-      return socLowLimitBuilder_ != null || socLowLimit_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1384,11 +1290,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socLowLimit_ = value;
-        onChanged();
       } else {
         socLowLimitBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1405,11 +1311,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socLowLimitBuilder_ == null) {
         socLowLimit_ = builderForValue.build();
-        onChanged();
       } else {
         socLowLimitBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1424,17 +1330,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocLowLimit(com.google.protobuf.FloatValue value) {
       if (socLowLimitBuilder_ == null) {
-        if (socLowLimit_ != null) {
-          socLowLimit_ =
-            com.google.protobuf.FloatValue.newBuilder(socLowLimit_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          socLowLimit_ != null &&
+          socLowLimit_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocLowLimitBuilder().mergeFrom(value);
         } else {
           socLowLimit_ = value;
         }
-        onChanged();
       } else {
         socLowLimitBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1448,14 +1355,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socLowLimit = 4;</code>
      */
     public Builder clearSocLowLimit() {
-      if (socLowLimitBuilder_ == null) {
-        socLowLimit_ = null;
-        onChanged();
-      } else {
-        socLowLimit_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      socLowLimit_ = null;
+      if (socLowLimitBuilder_ != null) {
+        socLowLimitBuilder_.dispose();
         socLowLimitBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1469,7 +1375,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socLowLimit = 4;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocLowLimitBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getSocLowLimitFieldBuilder().getBuilder();
     }
@@ -1530,7 +1436,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the socLowLimitHysteresis field is set.
      */
     public boolean hasSocLowLimitHysteresis() {
-      return socLowLimitHysteresisBuilder_ != null || socLowLimitHysteresis_ != null;
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -1566,11 +1472,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         socLowLimitHysteresis_ = value;
-        onChanged();
       } else {
         socLowLimitHysteresisBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1587,11 +1493,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (socLowLimitHysteresisBuilder_ == null) {
         socLowLimitHysteresis_ = builderForValue.build();
-        onChanged();
       } else {
         socLowLimitHysteresisBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1606,17 +1512,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSocLowLimitHysteresis(com.google.protobuf.FloatValue value) {
       if (socLowLimitHysteresisBuilder_ == null) {
-        if (socLowLimitHysteresis_ != null) {
-          socLowLimitHysteresis_ =
-            com.google.protobuf.FloatValue.newBuilder(socLowLimitHysteresis_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000010) != 0) &&
+          socLowLimitHysteresis_ != null &&
+          socLowLimitHysteresis_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getSocLowLimitHysteresisBuilder().mergeFrom(value);
         } else {
           socLowLimitHysteresis_ = value;
         }
-        onChanged();
       } else {
         socLowLimitHysteresisBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1630,14 +1537,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socLowLimitHysteresis = 5;</code>
      */
     public Builder clearSocLowLimitHysteresis() {
-      if (socLowLimitHysteresisBuilder_ == null) {
-        socLowLimitHysteresis_ = null;
-        onChanged();
-      } else {
-        socLowLimitHysteresis_ = null;
+      bitField0_ = (bitField0_ & ~0x00000010);
+      socLowLimitHysteresis_ = null;
+      if (socLowLimitHysteresisBuilder_ != null) {
+        socLowLimitHysteresisBuilder_.dispose();
         socLowLimitHysteresisBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1651,7 +1557,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue socLowLimitHysteresis = 5;</code>
      */
     public com.google.protobuf.FloatValue.Builder getSocLowLimitHysteresisBuilder() {
-      
+      bitField0_ |= 0x00000010;
       onChanged();
       return getSocLowLimitHysteresisFieldBuilder().getBuilder();
     }
@@ -1729,7 +1635,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new SocLimit(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 
