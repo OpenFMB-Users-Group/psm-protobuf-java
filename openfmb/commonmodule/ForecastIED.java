@@ -37,72 +37,6 @@ private static final long serialVersionUID = 0L;
     return new ForecastIED();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private ForecastIED(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.ForecastValueSource.Builder subBuilder = null;
-            if (forecastValueSource_ != null) {
-              subBuilder = forecastValueSource_.toBuilder();
-            }
-            forecastValueSource_ = input.readMessage(openfmb.commonmodule.ForecastValueSource.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(forecastValueSource_);
-              forecastValueSource_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            java.lang.String s = input.readStringRequireUtf8();
-
-            sourceApplicationID_ = s;
-            break;
-          }
-          case 24: {
-
-            sourceDateTime_ = input.readInt64();
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_ForecastIED_descriptor;
@@ -151,11 +85,12 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ForecastValueSourceOrBuilder getForecastValueSourceOrBuilder() {
-    return getForecastValueSource();
+    return forecastValueSource_ == null ? openfmb.commonmodule.ForecastValueSource.getDefaultInstance() : forecastValueSource_;
   }
 
   public static final int SOURCEAPPLICATIONID_FIELD_NUMBER = 2;
-  private volatile java.lang.Object sourceApplicationID_;
+  @SuppressWarnings("serial")
+  private volatile java.lang.Object sourceApplicationID_ = "";
   /**
    * <pre>
    * For control, this is an application ID, unique within communication system, and if the message
@@ -203,7 +138,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int SOURCEDATETIME_FIELD_NUMBER = 3;
-  private long sourceDateTime_;
+  private long sourceDateTime_ = 0L;
   /**
    * <pre>
    * Message publication date time
@@ -234,13 +169,13 @@ private static final long serialVersionUID = 0L;
     if (forecastValueSource_ != null) {
       output.writeMessage(1, getForecastValueSource());
     }
-    if (!getSourceApplicationIDBytes().isEmpty()) {
+    if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sourceApplicationID_)) {
       com.google.protobuf.GeneratedMessageV3.writeString(output, 2, sourceApplicationID_);
     }
     if (sourceDateTime_ != 0L) {
       output.writeInt64(3, sourceDateTime_);
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -253,14 +188,14 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(1, getForecastValueSource());
     }
-    if (!getSourceApplicationIDBytes().isEmpty()) {
+    if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sourceApplicationID_)) {
       size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, sourceApplicationID_);
     }
     if (sourceDateTime_ != 0L) {
       size += com.google.protobuf.CodedOutputStream
         .computeInt64Size(3, sourceDateTime_);
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -284,7 +219,7 @@ private static final long serialVersionUID = 0L;
         .equals(other.getSourceApplicationID())) return false;
     if (getSourceDateTime()
         != other.getSourceDateTime()) return false;
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -304,7 +239,7 @@ private static final long serialVersionUID = 0L;
     hash = (37 * hash) + SOURCEDATETIME_FIELD_NUMBER;
     hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
         getSourceDateTime());
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -432,32 +367,25 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.ForecastIED.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (forecastValueSourceBuilder_ == null) {
-        forecastValueSource_ = null;
-      } else {
-        forecastValueSource_ = null;
+      bitField0_ = 0;
+      forecastValueSource_ = null;
+      if (forecastValueSourceBuilder_ != null) {
+        forecastValueSourceBuilder_.dispose();
         forecastValueSourceBuilder_ = null;
       }
       sourceApplicationID_ = "";
-
       sourceDateTime_ = 0L;
-
       return this;
     }
 
@@ -484,49 +412,26 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.ForecastIED buildPartial() {
       openfmb.commonmodule.ForecastIED result = new openfmb.commonmodule.ForecastIED(this);
-      if (forecastValueSourceBuilder_ == null) {
-        result.forecastValueSource_ = forecastValueSource_;
-      } else {
-        result.forecastValueSource_ = forecastValueSourceBuilder_.build();
-      }
-      result.sourceApplicationID_ = sourceApplicationID_;
-      result.sourceDateTime_ = sourceDateTime_;
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.commonmodule.ForecastIED result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.forecastValueSource_ = forecastValueSourceBuilder_ == null
+            ? forecastValueSource_
+            : forecastValueSourceBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.sourceApplicationID_ = sourceApplicationID_;
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.sourceDateTime_ = sourceDateTime_;
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.commonmodule.ForecastIED) {
@@ -544,12 +449,13 @@ private static final long serialVersionUID = 0L;
       }
       if (!other.getSourceApplicationID().isEmpty()) {
         sourceApplicationID_ = other.sourceApplicationID_;
+        bitField0_ |= 0x00000002;
         onChanged();
       }
       if (other.getSourceDateTime() != 0L) {
         setSourceDateTime(other.getSourceDateTime());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -564,19 +470,50 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.ForecastIED parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getForecastValueSourceFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              sourceApplicationID_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 24: {
+              sourceDateTime_ = input.readInt64();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 24
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.ForecastIED) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.ForecastValueSource forecastValueSource_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -590,7 +527,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the forecastValueSource field is set.
      */
     public boolean hasForecastValueSource() {
-      return forecastValueSourceBuilder_ != null || forecastValueSource_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -620,11 +557,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         forecastValueSource_ = value;
-        onChanged();
       } else {
         forecastValueSourceBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -638,11 +575,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ForecastValueSource.Builder builderForValue) {
       if (forecastValueSourceBuilder_ == null) {
         forecastValueSource_ = builderForValue.build();
-        onChanged();
       } else {
         forecastValueSourceBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -654,17 +591,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeForecastValueSource(openfmb.commonmodule.ForecastValueSource value) {
       if (forecastValueSourceBuilder_ == null) {
-        if (forecastValueSource_ != null) {
-          forecastValueSource_ =
-            openfmb.commonmodule.ForecastValueSource.newBuilder(forecastValueSource_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          forecastValueSource_ != null &&
+          forecastValueSource_ != openfmb.commonmodule.ForecastValueSource.getDefaultInstance()) {
+          getForecastValueSourceBuilder().mergeFrom(value);
         } else {
           forecastValueSource_ = value;
         }
-        onChanged();
       } else {
         forecastValueSourceBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -675,14 +613,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ForecastValueSource forecastValueSource = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearForecastValueSource() {
-      if (forecastValueSourceBuilder_ == null) {
-        forecastValueSource_ = null;
-        onChanged();
-      } else {
-        forecastValueSource_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      forecastValueSource_ = null;
+      if (forecastValueSourceBuilder_ != null) {
+        forecastValueSourceBuilder_.dispose();
         forecastValueSourceBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -693,7 +630,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ForecastValueSource forecastValueSource = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.ForecastValueSource.Builder getForecastValueSourceBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getForecastValueSourceFieldBuilder().getBuilder();
     }
@@ -789,11 +726,9 @@ private static final long serialVersionUID = 0L;
      */
     public Builder setSourceApplicationID(
         java.lang.String value) {
-      if (value == null) {
-    throw new NullPointerException();
-  }
-  
+      if (value == null) { throw new NullPointerException(); }
       sourceApplicationID_ = value;
+      bitField0_ |= 0x00000002;
       onChanged();
       return this;
     }
@@ -807,8 +742,8 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearSourceApplicationID() {
-      
       sourceApplicationID_ = getDefaultInstance().getSourceApplicationID();
+      bitField0_ = (bitField0_ & ~0x00000002);
       onChanged();
       return this;
     }
@@ -824,12 +759,10 @@ private static final long serialVersionUID = 0L;
      */
     public Builder setSourceApplicationIDBytes(
         com.google.protobuf.ByteString value) {
-      if (value == null) {
-    throw new NullPointerException();
-  }
-  checkByteStringIsUtf8(value);
-      
+      if (value == null) { throw new NullPointerException(); }
+      checkByteStringIsUtf8(value);
       sourceApplicationID_ = value;
+      bitField0_ |= 0x00000002;
       onChanged();
       return this;
     }
@@ -857,8 +790,9 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setSourceDateTime(long value) {
-      
+
       sourceDateTime_ = value;
+      bitField0_ |= 0x00000004;
       onChanged();
       return this;
     }
@@ -871,7 +805,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearSourceDateTime() {
-      
+      bitField0_ = (bitField0_ & ~0x00000004);
       sourceDateTime_ = 0L;
       onChanged();
       return this;
@@ -909,7 +843,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new ForecastIED(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

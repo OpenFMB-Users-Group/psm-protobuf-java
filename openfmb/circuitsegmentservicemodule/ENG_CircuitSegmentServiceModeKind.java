@@ -30,67 +30,6 @@ private static final long serialVersionUID = 0L;
     return new ENG_CircuitSegmentServiceModeKind();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private ENG_CircuitSegmentServiceModeKind(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 8: {
-            int rawValue = input.readEnum();
-
-            setVal_ = rawValue;
-            break;
-          }
-          case 18: {
-            com.google.protobuf.StringValue.Builder subBuilder = null;
-            if (setValExtension_ != null) {
-              subBuilder = setValExtension_.toBuilder();
-            }
-            setValExtension_ = input.readMessage(com.google.protobuf.StringValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(setValExtension_);
-              setValExtension_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.circuitsegmentservicemodule.Circuitsegmentservicemodule.internal_static_circuitsegmentservicemodule_ENG_CircuitSegmentServiceModeKind_descriptor;
@@ -105,7 +44,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int SETVAL_FIELD_NUMBER = 1;
-  private int setVal_;
+  private int setVal_ = 0;
   /**
    * <pre>
    * The value of the coordination service mode.
@@ -126,8 +65,7 @@ private static final long serialVersionUID = 0L;
    * @return The setVal.
    */
   @java.lang.Override public openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind getSetVal() {
-    @SuppressWarnings("deprecation")
-    openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind result = openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind.valueOf(setVal_);
+    openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind result = openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind.forNumber(setVal_);
     return result == null ? openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind.UNRECOGNIZED : result;
   }
 
@@ -166,7 +104,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.StringValueOrBuilder getSetValExtensionOrBuilder() {
-    return getSetValExtension();
+    return setValExtension_ == null ? com.google.protobuf.StringValue.getDefaultInstance() : setValExtension_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -189,7 +127,7 @@ private static final long serialVersionUID = 0L;
     if (setValExtension_ != null) {
       output.writeMessage(2, getSetValExtension());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -206,7 +144,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getSetValExtension());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -227,7 +165,7 @@ private static final long serialVersionUID = 0L;
       if (!getSetValExtension()
           .equals(other.getSetValExtension())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -244,7 +182,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + SETVALEXTENSION_FIELD_NUMBER;
       hash = (53 * hash) + getSetValExtension().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -365,28 +303,22 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
+      bitField0_ = 0;
       setVal_ = 0;
-
-      if (setValExtensionBuilder_ == null) {
-        setValExtension_ = null;
-      } else {
-        setValExtension_ = null;
+      setValExtension_ = null;
+      if (setValExtensionBuilder_ != null) {
+        setValExtensionBuilder_.dispose();
         setValExtensionBuilder_ = null;
       }
       return this;
@@ -415,48 +347,23 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind buildPartial() {
       openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind result = new openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind(this);
-      result.setVal_ = setVal_;
-      if (setValExtensionBuilder_ == null) {
-        result.setValExtension_ = setValExtension_;
-      } else {
-        result.setValExtension_ = setValExtensionBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.setVal_ = setVal_;
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.setValExtension_ = setValExtensionBuilder_ == null
+            ? setValExtension_
+            : setValExtensionBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind) {
@@ -475,7 +382,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasSetValExtension()) {
         mergeSetValExtension(other.getSetValExtension());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -490,19 +397,45 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              setVal_ = input.readEnum();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 18: {
+              input.readMessage(
+                  getSetValExtensionFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.circuitsegmentservicemodule.ENG_CircuitSegmentServiceModeKind) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private int setVal_ = 0;
     /**
@@ -526,8 +459,8 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setSetValValue(int value) {
-      
       setVal_ = value;
+      bitField0_ |= 0x00000001;
       onChanged();
       return this;
     }
@@ -541,8 +474,7 @@ private static final long serialVersionUID = 0L;
      */
     @java.lang.Override
     public openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind getSetVal() {
-      @SuppressWarnings("deprecation")
-      openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind result = openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind.valueOf(setVal_);
+      openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind result = openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind.forNumber(setVal_);
       return result == null ? openfmb.circuitsegmentservicemodule.CircuitSegmentServiceModeKind.UNRECOGNIZED : result;
     }
     /**
@@ -558,7 +490,7 @@ private static final long serialVersionUID = 0L;
       if (value == null) {
         throw new NullPointerException();
       }
-      
+      bitField0_ |= 0x00000001;
       setVal_ = value.getNumber();
       onChanged();
       return this;
@@ -572,7 +504,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearSetVal() {
-      
+      bitField0_ = (bitField0_ & ~0x00000001);
       setVal_ = 0;
       onChanged();
       return this;
@@ -590,7 +522,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the setValExtension field is set.
      */
     public boolean hasSetValExtension() {
-      return setValExtensionBuilder_ != null || setValExtension_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -620,11 +552,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         setValExtension_ = value;
-        onChanged();
       } else {
         setValExtensionBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -638,11 +570,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.StringValue.Builder builderForValue) {
       if (setValExtensionBuilder_ == null) {
         setValExtension_ = builderForValue.build();
-        onChanged();
       } else {
         setValExtensionBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -654,17 +586,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSetValExtension(com.google.protobuf.StringValue value) {
       if (setValExtensionBuilder_ == null) {
-        if (setValExtension_ != null) {
-          setValExtension_ =
-            com.google.protobuf.StringValue.newBuilder(setValExtension_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          setValExtension_ != null &&
+          setValExtension_ != com.google.protobuf.StringValue.getDefaultInstance()) {
+          getSetValExtensionBuilder().mergeFrom(value);
         } else {
           setValExtension_ = value;
         }
-        onChanged();
       } else {
         setValExtensionBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -675,14 +608,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.StringValue setValExtension = 2;</code>
      */
     public Builder clearSetValExtension() {
-      if (setValExtensionBuilder_ == null) {
-        setValExtension_ = null;
-        onChanged();
-      } else {
-        setValExtension_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      setValExtension_ = null;
+      if (setValExtensionBuilder_ != null) {
+        setValExtensionBuilder_.dispose();
         setValExtensionBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -693,7 +625,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.StringValue setValExtension = 2;</code>
      */
     public com.google.protobuf.StringValue.Builder getSetValExtensionBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getSetValExtensionFieldBuilder().getBuilder();
     }
@@ -765,7 +697,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new ENG_CircuitSegmentServiceModeKind(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

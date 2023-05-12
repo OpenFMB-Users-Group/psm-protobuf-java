@@ -29,152 +29,6 @@ private static final long serialVersionUID = 0L;
     return new FrequencyRegulation();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private FrequencyRegulation(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (frequencyDeadBandMinus_ != null) {
-              subBuilder = frequencyDeadBandMinus_.toBuilder();
-            }
-            frequencyDeadBandMinus_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(frequencyDeadBandMinus_);
-              frequencyDeadBandMinus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (frequencyDeadBandPlus_ != null) {
-              subBuilder = frequencyDeadBandPlus_.toBuilder();
-            }
-            frequencyDeadBandPlus_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(frequencyDeadBandPlus_);
-              frequencyDeadBandPlus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            com.google.protobuf.BoolValue.Builder subBuilder = null;
-            if (frequencyRegulationCtl_ != null) {
-              subBuilder = frequencyRegulationCtl_.toBuilder();
-            }
-            frequencyRegulationCtl_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(frequencyRegulationCtl_);
-              frequencyRegulationCtl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (frequencySetPoint_ != null) {
-              subBuilder = frequencySetPoint_.toBuilder();
-            }
-            frequencySetPoint_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(frequencySetPoint_);
-              frequencySetPoint_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (gridFrequencyStableBandMinus_ != null) {
-              subBuilder = gridFrequencyStableBandMinus_.toBuilder();
-            }
-            gridFrequencyStableBandMinus_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(gridFrequencyStableBandMinus_);
-              gridFrequencyStableBandMinus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 50: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (gridFrequencyStableBandPlus_ != null) {
-              subBuilder = gridFrequencyStableBandPlus_.toBuilder();
-            }
-            gridFrequencyStableBandPlus_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(gridFrequencyStableBandPlus_);
-              gridFrequencyStableBandPlus_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 58: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (overFrequencyDroop_ != null) {
-              subBuilder = overFrequencyDroop_.toBuilder();
-            }
-            overFrequencyDroop_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(overFrequencyDroop_);
-              overFrequencyDroop_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 66: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (underFrequencyDroop_ != null) {
-              subBuilder = underFrequencyDroop_.toBuilder();
-            }
-            underFrequencyDroop_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(underFrequencyDroop_);
-              underFrequencyDroop_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.essmodule.Essmodule.internal_static_essmodule_FrequencyRegulation_descriptor;
@@ -229,7 +83,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getFrequencyDeadBandMinusOrBuilder() {
-    return getFrequencyDeadBandMinus();
+    return frequencyDeadBandMinus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : frequencyDeadBandMinus_;
   }
 
   public static final int FREQUENCYDEADBANDPLUS_FIELD_NUMBER = 2;
@@ -273,7 +127,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getFrequencyDeadBandPlusOrBuilder() {
-    return getFrequencyDeadBandPlus();
+    return frequencyDeadBandPlus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : frequencyDeadBandPlus_;
   }
 
   public static final int FREQUENCYREGULATIONCTL_FIELD_NUMBER = 3;
@@ -311,7 +165,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getFrequencyRegulationCtlOrBuilder() {
-    return getFrequencyRegulationCtl();
+    return frequencyRegulationCtl_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : frequencyRegulationCtl_;
   }
 
   public static final int FREQUENCYSETPOINT_FIELD_NUMBER = 4;
@@ -349,7 +203,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getFrequencySetPointOrBuilder() {
-    return getFrequencySetPoint();
+    return frequencySetPoint_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : frequencySetPoint_;
   }
 
   public static final int GRIDFREQUENCYSTABLEBANDMINUS_FIELD_NUMBER = 5;
@@ -393,7 +247,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getGridFrequencyStableBandMinusOrBuilder() {
-    return getGridFrequencyStableBandMinus();
+    return gridFrequencyStableBandMinus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : gridFrequencyStableBandMinus_;
   }
 
   public static final int GRIDFREQUENCYSTABLEBANDPLUS_FIELD_NUMBER = 6;
@@ -437,7 +291,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getGridFrequencyStableBandPlusOrBuilder() {
-    return getGridFrequencyStableBandPlus();
+    return gridFrequencyStableBandPlus_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : gridFrequencyStableBandPlus_;
   }
 
   public static final int OVERFREQUENCYDROOP_FIELD_NUMBER = 7;
@@ -481,7 +335,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getOverFrequencyDroopOrBuilder() {
-    return getOverFrequencyDroop();
+    return overFrequencyDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : overFrequencyDroop_;
   }
 
   public static final int UNDERFREQUENCYDROOP_FIELD_NUMBER = 8;
@@ -525,7 +379,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getUnderFrequencyDroopOrBuilder() {
-    return getUnderFrequencyDroop();
+    return underFrequencyDroop_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : underFrequencyDroop_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -566,7 +420,7 @@ private static final long serialVersionUID = 0L;
     if (underFrequencyDroop_ != null) {
       output.writeMessage(8, getUnderFrequencyDroop());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -607,7 +461,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(8, getUnderFrequencyDroop());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -662,7 +516,7 @@ private static final long serialVersionUID = 0L;
       if (!getUnderFrequencyDroop()
           .equals(other.getUnderFrequencyDroop())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -705,7 +559,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + UNDERFREQUENCYDROOP_FIELD_NUMBER;
       hash = (53 * hash) + getUnderFrequencyDroop().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -826,68 +680,56 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.essmodule.FrequencyRegulation.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (frequencyDeadBandMinusBuilder_ == null) {
-        frequencyDeadBandMinus_ = null;
-      } else {
-        frequencyDeadBandMinus_ = null;
+      bitField0_ = 0;
+      frequencyDeadBandMinus_ = null;
+      if (frequencyDeadBandMinusBuilder_ != null) {
+        frequencyDeadBandMinusBuilder_.dispose();
         frequencyDeadBandMinusBuilder_ = null;
       }
-      if (frequencyDeadBandPlusBuilder_ == null) {
-        frequencyDeadBandPlus_ = null;
-      } else {
-        frequencyDeadBandPlus_ = null;
+      frequencyDeadBandPlus_ = null;
+      if (frequencyDeadBandPlusBuilder_ != null) {
+        frequencyDeadBandPlusBuilder_.dispose();
         frequencyDeadBandPlusBuilder_ = null;
       }
-      if (frequencyRegulationCtlBuilder_ == null) {
-        frequencyRegulationCtl_ = null;
-      } else {
-        frequencyRegulationCtl_ = null;
+      frequencyRegulationCtl_ = null;
+      if (frequencyRegulationCtlBuilder_ != null) {
+        frequencyRegulationCtlBuilder_.dispose();
         frequencyRegulationCtlBuilder_ = null;
       }
-      if (frequencySetPointBuilder_ == null) {
-        frequencySetPoint_ = null;
-      } else {
-        frequencySetPoint_ = null;
+      frequencySetPoint_ = null;
+      if (frequencySetPointBuilder_ != null) {
+        frequencySetPointBuilder_.dispose();
         frequencySetPointBuilder_ = null;
       }
-      if (gridFrequencyStableBandMinusBuilder_ == null) {
-        gridFrequencyStableBandMinus_ = null;
-      } else {
-        gridFrequencyStableBandMinus_ = null;
+      gridFrequencyStableBandMinus_ = null;
+      if (gridFrequencyStableBandMinusBuilder_ != null) {
+        gridFrequencyStableBandMinusBuilder_.dispose();
         gridFrequencyStableBandMinusBuilder_ = null;
       }
-      if (gridFrequencyStableBandPlusBuilder_ == null) {
-        gridFrequencyStableBandPlus_ = null;
-      } else {
-        gridFrequencyStableBandPlus_ = null;
+      gridFrequencyStableBandPlus_ = null;
+      if (gridFrequencyStableBandPlusBuilder_ != null) {
+        gridFrequencyStableBandPlusBuilder_.dispose();
         gridFrequencyStableBandPlusBuilder_ = null;
       }
-      if (overFrequencyDroopBuilder_ == null) {
-        overFrequencyDroop_ = null;
-      } else {
-        overFrequencyDroop_ = null;
+      overFrequencyDroop_ = null;
+      if (overFrequencyDroopBuilder_ != null) {
+        overFrequencyDroopBuilder_.dispose();
         overFrequencyDroopBuilder_ = null;
       }
-      if (underFrequencyDroopBuilder_ == null) {
-        underFrequencyDroop_ = null;
-      } else {
-        underFrequencyDroop_ = null;
+      underFrequencyDroop_ = null;
+      if (underFrequencyDroopBuilder_ != null) {
+        underFrequencyDroopBuilder_.dispose();
         underFrequencyDroopBuilder_ = null;
       }
       return this;
@@ -916,82 +758,55 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.essmodule.FrequencyRegulation buildPartial() {
       openfmb.essmodule.FrequencyRegulation result = new openfmb.essmodule.FrequencyRegulation(this);
-      if (frequencyDeadBandMinusBuilder_ == null) {
-        result.frequencyDeadBandMinus_ = frequencyDeadBandMinus_;
-      } else {
-        result.frequencyDeadBandMinus_ = frequencyDeadBandMinusBuilder_.build();
-      }
-      if (frequencyDeadBandPlusBuilder_ == null) {
-        result.frequencyDeadBandPlus_ = frequencyDeadBandPlus_;
-      } else {
-        result.frequencyDeadBandPlus_ = frequencyDeadBandPlusBuilder_.build();
-      }
-      if (frequencyRegulationCtlBuilder_ == null) {
-        result.frequencyRegulationCtl_ = frequencyRegulationCtl_;
-      } else {
-        result.frequencyRegulationCtl_ = frequencyRegulationCtlBuilder_.build();
-      }
-      if (frequencySetPointBuilder_ == null) {
-        result.frequencySetPoint_ = frequencySetPoint_;
-      } else {
-        result.frequencySetPoint_ = frequencySetPointBuilder_.build();
-      }
-      if (gridFrequencyStableBandMinusBuilder_ == null) {
-        result.gridFrequencyStableBandMinus_ = gridFrequencyStableBandMinus_;
-      } else {
-        result.gridFrequencyStableBandMinus_ = gridFrequencyStableBandMinusBuilder_.build();
-      }
-      if (gridFrequencyStableBandPlusBuilder_ == null) {
-        result.gridFrequencyStableBandPlus_ = gridFrequencyStableBandPlus_;
-      } else {
-        result.gridFrequencyStableBandPlus_ = gridFrequencyStableBandPlusBuilder_.build();
-      }
-      if (overFrequencyDroopBuilder_ == null) {
-        result.overFrequencyDroop_ = overFrequencyDroop_;
-      } else {
-        result.overFrequencyDroop_ = overFrequencyDroopBuilder_.build();
-      }
-      if (underFrequencyDroopBuilder_ == null) {
-        result.underFrequencyDroop_ = underFrequencyDroop_;
-      } else {
-        result.underFrequencyDroop_ = underFrequencyDroopBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.essmodule.FrequencyRegulation result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.frequencyDeadBandMinus_ = frequencyDeadBandMinusBuilder_ == null
+            ? frequencyDeadBandMinus_
+            : frequencyDeadBandMinusBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.frequencyDeadBandPlus_ = frequencyDeadBandPlusBuilder_ == null
+            ? frequencyDeadBandPlus_
+            : frequencyDeadBandPlusBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.frequencyRegulationCtl_ = frequencyRegulationCtlBuilder_ == null
+            ? frequencyRegulationCtl_
+            : frequencyRegulationCtlBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.frequencySetPoint_ = frequencySetPointBuilder_ == null
+            ? frequencySetPoint_
+            : frequencySetPointBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.gridFrequencyStableBandMinus_ = gridFrequencyStableBandMinusBuilder_ == null
+            ? gridFrequencyStableBandMinus_
+            : gridFrequencyStableBandMinusBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000020) != 0)) {
+        result.gridFrequencyStableBandPlus_ = gridFrequencyStableBandPlusBuilder_ == null
+            ? gridFrequencyStableBandPlus_
+            : gridFrequencyStableBandPlusBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000040) != 0)) {
+        result.overFrequencyDroop_ = overFrequencyDroopBuilder_ == null
+            ? overFrequencyDroop_
+            : overFrequencyDroopBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000080) != 0)) {
+        result.underFrequencyDroop_ = underFrequencyDroopBuilder_ == null
+            ? underFrequencyDroop_
+            : underFrequencyDroopBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.essmodule.FrequencyRegulation) {
@@ -1028,7 +843,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasUnderFrequencyDroop()) {
         mergeUnderFrequencyDroop(other.getUnderFrequencyDroop());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -1043,19 +858,89 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.essmodule.FrequencyRegulation parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getFrequencyDeadBandMinusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getFrequencyDeadBandPlusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getFrequencyRegulationCtlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getFrequencySetPointFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              input.readMessage(
+                  getGridFrequencyStableBandMinusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            case 50: {
+              input.readMessage(
+                  getGridFrequencyStableBandPlusFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 50
+            case 58: {
+              input.readMessage(
+                  getOverFrequencyDroopFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000040;
+              break;
+            } // case 58
+            case 66: {
+              input.readMessage(
+                  getUnderFrequencyDroopFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000080;
+              break;
+            } // case 66
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.essmodule.FrequencyRegulation) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private com.google.protobuf.FloatValue frequencyDeadBandMinus_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -1071,7 +956,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the frequencyDeadBandMinus field is set.
      */
     public boolean hasFrequencyDeadBandMinus() {
-      return frequencyDeadBandMinusBuilder_ != null || frequencyDeadBandMinus_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -1105,11 +990,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         frequencyDeadBandMinus_ = value;
-        onChanged();
       } else {
         frequencyDeadBandMinusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1125,11 +1010,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (frequencyDeadBandMinusBuilder_ == null) {
         frequencyDeadBandMinus_ = builderForValue.build();
-        onChanged();
       } else {
         frequencyDeadBandMinusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1143,17 +1028,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeFrequencyDeadBandMinus(com.google.protobuf.FloatValue value) {
       if (frequencyDeadBandMinusBuilder_ == null) {
-        if (frequencyDeadBandMinus_ != null) {
-          frequencyDeadBandMinus_ =
-            com.google.protobuf.FloatValue.newBuilder(frequencyDeadBandMinus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          frequencyDeadBandMinus_ != null &&
+          frequencyDeadBandMinus_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getFrequencyDeadBandMinusBuilder().mergeFrom(value);
         } else {
           frequencyDeadBandMinus_ = value;
         }
-        onChanged();
       } else {
         frequencyDeadBandMinusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -1166,14 +1052,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue frequencyDeadBandMinus = 1;</code>
      */
     public Builder clearFrequencyDeadBandMinus() {
-      if (frequencyDeadBandMinusBuilder_ == null) {
-        frequencyDeadBandMinus_ = null;
-        onChanged();
-      } else {
-        frequencyDeadBandMinus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      frequencyDeadBandMinus_ = null;
+      if (frequencyDeadBandMinusBuilder_ != null) {
+        frequencyDeadBandMinusBuilder_.dispose();
         frequencyDeadBandMinusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1186,7 +1071,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue frequencyDeadBandMinus = 1;</code>
      */
     public com.google.protobuf.FloatValue.Builder getFrequencyDeadBandMinusBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getFrequencyDeadBandMinusFieldBuilder().getBuilder();
     }
@@ -1244,7 +1129,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the frequencyDeadBandPlus field is set.
      */
     public boolean hasFrequencyDeadBandPlus() {
-      return frequencyDeadBandPlusBuilder_ != null || frequencyDeadBandPlus_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -1278,11 +1163,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         frequencyDeadBandPlus_ = value;
-        onChanged();
       } else {
         frequencyDeadBandPlusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1298,11 +1183,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (frequencyDeadBandPlusBuilder_ == null) {
         frequencyDeadBandPlus_ = builderForValue.build();
-        onChanged();
       } else {
         frequencyDeadBandPlusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1316,17 +1201,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeFrequencyDeadBandPlus(com.google.protobuf.FloatValue value) {
       if (frequencyDeadBandPlusBuilder_ == null) {
-        if (frequencyDeadBandPlus_ != null) {
-          frequencyDeadBandPlus_ =
-            com.google.protobuf.FloatValue.newBuilder(frequencyDeadBandPlus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          frequencyDeadBandPlus_ != null &&
+          frequencyDeadBandPlus_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getFrequencyDeadBandPlusBuilder().mergeFrom(value);
         } else {
           frequencyDeadBandPlus_ = value;
         }
-        onChanged();
       } else {
         frequencyDeadBandPlusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1339,14 +1225,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue frequencyDeadBandPlus = 2;</code>
      */
     public Builder clearFrequencyDeadBandPlus() {
-      if (frequencyDeadBandPlusBuilder_ == null) {
-        frequencyDeadBandPlus_ = null;
-        onChanged();
-      } else {
-        frequencyDeadBandPlus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      frequencyDeadBandPlus_ = null;
+      if (frequencyDeadBandPlusBuilder_ != null) {
+        frequencyDeadBandPlusBuilder_.dispose();
         frequencyDeadBandPlusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1359,7 +1244,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue frequencyDeadBandPlus = 2;</code>
      */
     public com.google.protobuf.FloatValue.Builder getFrequencyDeadBandPlusBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getFrequencyDeadBandPlusFieldBuilder().getBuilder();
     }
@@ -1415,7 +1300,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the frequencyRegulationCtl field is set.
      */
     public boolean hasFrequencyRegulationCtl() {
-      return frequencyRegulationCtlBuilder_ != null || frequencyRegulationCtl_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1445,11 +1330,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         frequencyRegulationCtl_ = value;
-        onChanged();
       } else {
         frequencyRegulationCtlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1463,11 +1348,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.BoolValue.Builder builderForValue) {
       if (frequencyRegulationCtlBuilder_ == null) {
         frequencyRegulationCtl_ = builderForValue.build();
-        onChanged();
       } else {
         frequencyRegulationCtlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1479,17 +1364,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeFrequencyRegulationCtl(com.google.protobuf.BoolValue value) {
       if (frequencyRegulationCtlBuilder_ == null) {
-        if (frequencyRegulationCtl_ != null) {
-          frequencyRegulationCtl_ =
-            com.google.protobuf.BoolValue.newBuilder(frequencyRegulationCtl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          frequencyRegulationCtl_ != null &&
+          frequencyRegulationCtl_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
+          getFrequencyRegulationCtlBuilder().mergeFrom(value);
         } else {
           frequencyRegulationCtl_ = value;
         }
-        onChanged();
       } else {
         frequencyRegulationCtlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1500,14 +1386,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue frequencyRegulationCtl = 3;</code>
      */
     public Builder clearFrequencyRegulationCtl() {
-      if (frequencyRegulationCtlBuilder_ == null) {
-        frequencyRegulationCtl_ = null;
-        onChanged();
-      } else {
-        frequencyRegulationCtl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      frequencyRegulationCtl_ = null;
+      if (frequencyRegulationCtlBuilder_ != null) {
+        frequencyRegulationCtlBuilder_.dispose();
         frequencyRegulationCtlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1518,7 +1403,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue frequencyRegulationCtl = 3;</code>
      */
     public com.google.protobuf.BoolValue.Builder getFrequencyRegulationCtlBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getFrequencyRegulationCtlFieldBuilder().getBuilder();
     }
@@ -1570,7 +1455,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the frequencySetPoint field is set.
      */
     public boolean hasFrequencySetPoint() {
-      return frequencySetPointBuilder_ != null || frequencySetPoint_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1600,11 +1485,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         frequencySetPoint_ = value;
-        onChanged();
       } else {
         frequencySetPointBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1618,11 +1503,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (frequencySetPointBuilder_ == null) {
         frequencySetPoint_ = builderForValue.build();
-        onChanged();
       } else {
         frequencySetPointBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1634,17 +1519,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeFrequencySetPoint(com.google.protobuf.FloatValue value) {
       if (frequencySetPointBuilder_ == null) {
-        if (frequencySetPoint_ != null) {
-          frequencySetPoint_ =
-            com.google.protobuf.FloatValue.newBuilder(frequencySetPoint_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          frequencySetPoint_ != null &&
+          frequencySetPoint_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getFrequencySetPointBuilder().mergeFrom(value);
         } else {
           frequencySetPoint_ = value;
         }
-        onChanged();
       } else {
         frequencySetPointBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1655,14 +1541,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue frequencySetPoint = 4;</code>
      */
     public Builder clearFrequencySetPoint() {
-      if (frequencySetPointBuilder_ == null) {
-        frequencySetPoint_ = null;
-        onChanged();
-      } else {
-        frequencySetPoint_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      frequencySetPoint_ = null;
+      if (frequencySetPointBuilder_ != null) {
+        frequencySetPointBuilder_.dispose();
         frequencySetPointBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1673,7 +1558,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue frequencySetPoint = 4;</code>
      */
     public com.google.protobuf.FloatValue.Builder getFrequencySetPointBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getFrequencySetPointFieldBuilder().getBuilder();
     }
@@ -1727,7 +1612,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the gridFrequencyStableBandMinus field is set.
      */
     public boolean hasGridFrequencyStableBandMinus() {
-      return gridFrequencyStableBandMinusBuilder_ != null || gridFrequencyStableBandMinus_ != null;
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -1761,11 +1646,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         gridFrequencyStableBandMinus_ = value;
-        onChanged();
       } else {
         gridFrequencyStableBandMinusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1781,11 +1666,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (gridFrequencyStableBandMinusBuilder_ == null) {
         gridFrequencyStableBandMinus_ = builderForValue.build();
-        onChanged();
       } else {
         gridFrequencyStableBandMinusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1799,17 +1684,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeGridFrequencyStableBandMinus(com.google.protobuf.FloatValue value) {
       if (gridFrequencyStableBandMinusBuilder_ == null) {
-        if (gridFrequencyStableBandMinus_ != null) {
-          gridFrequencyStableBandMinus_ =
-            com.google.protobuf.FloatValue.newBuilder(gridFrequencyStableBandMinus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000010) != 0) &&
+          gridFrequencyStableBandMinus_ != null &&
+          gridFrequencyStableBandMinus_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getGridFrequencyStableBandMinusBuilder().mergeFrom(value);
         } else {
           gridFrequencyStableBandMinus_ = value;
         }
-        onChanged();
       } else {
         gridFrequencyStableBandMinusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1822,14 +1708,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue gridFrequencyStableBandMinus = 5;</code>
      */
     public Builder clearGridFrequencyStableBandMinus() {
-      if (gridFrequencyStableBandMinusBuilder_ == null) {
-        gridFrequencyStableBandMinus_ = null;
-        onChanged();
-      } else {
-        gridFrequencyStableBandMinus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000010);
+      gridFrequencyStableBandMinus_ = null;
+      if (gridFrequencyStableBandMinusBuilder_ != null) {
+        gridFrequencyStableBandMinusBuilder_.dispose();
         gridFrequencyStableBandMinusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1842,7 +1727,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue gridFrequencyStableBandMinus = 5;</code>
      */
     public com.google.protobuf.FloatValue.Builder getGridFrequencyStableBandMinusBuilder() {
-      
+      bitField0_ |= 0x00000010;
       onChanged();
       return getGridFrequencyStableBandMinusFieldBuilder().getBuilder();
     }
@@ -1900,7 +1785,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the gridFrequencyStableBandPlus field is set.
      */
     public boolean hasGridFrequencyStableBandPlus() {
-      return gridFrequencyStableBandPlusBuilder_ != null || gridFrequencyStableBandPlus_ != null;
+      return ((bitField0_ & 0x00000020) != 0);
     }
     /**
      * <pre>
@@ -1934,11 +1819,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         gridFrequencyStableBandPlus_ = value;
-        onChanged();
       } else {
         gridFrequencyStableBandPlusBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -1954,11 +1839,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (gridFrequencyStableBandPlusBuilder_ == null) {
         gridFrequencyStableBandPlus_ = builderForValue.build();
-        onChanged();
       } else {
         gridFrequencyStableBandPlusBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -1972,17 +1857,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeGridFrequencyStableBandPlus(com.google.protobuf.FloatValue value) {
       if (gridFrequencyStableBandPlusBuilder_ == null) {
-        if (gridFrequencyStableBandPlus_ != null) {
-          gridFrequencyStableBandPlus_ =
-            com.google.protobuf.FloatValue.newBuilder(gridFrequencyStableBandPlus_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000020) != 0) &&
+          gridFrequencyStableBandPlus_ != null &&
+          gridFrequencyStableBandPlus_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getGridFrequencyStableBandPlusBuilder().mergeFrom(value);
         } else {
           gridFrequencyStableBandPlus_ = value;
         }
-        onChanged();
       } else {
         gridFrequencyStableBandPlusBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000020;
+      onChanged();
       return this;
     }
     /**
@@ -1995,14 +1881,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue gridFrequencyStableBandPlus = 6;</code>
      */
     public Builder clearGridFrequencyStableBandPlus() {
-      if (gridFrequencyStableBandPlusBuilder_ == null) {
-        gridFrequencyStableBandPlus_ = null;
-        onChanged();
-      } else {
-        gridFrequencyStableBandPlus_ = null;
+      bitField0_ = (bitField0_ & ~0x00000020);
+      gridFrequencyStableBandPlus_ = null;
+      if (gridFrequencyStableBandPlusBuilder_ != null) {
+        gridFrequencyStableBandPlusBuilder_.dispose();
         gridFrequencyStableBandPlusBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2015,7 +1900,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue gridFrequencyStableBandPlus = 6;</code>
      */
     public com.google.protobuf.FloatValue.Builder getGridFrequencyStableBandPlusBuilder() {
-      
+      bitField0_ |= 0x00000020;
       onChanged();
       return getGridFrequencyStableBandPlusFieldBuilder().getBuilder();
     }
@@ -2073,7 +1958,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the overFrequencyDroop field is set.
      */
     public boolean hasOverFrequencyDroop() {
-      return overFrequencyDroopBuilder_ != null || overFrequencyDroop_ != null;
+      return ((bitField0_ & 0x00000040) != 0);
     }
     /**
      * <pre>
@@ -2107,11 +1992,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         overFrequencyDroop_ = value;
-        onChanged();
       } else {
         overFrequencyDroopBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -2127,11 +2012,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (overFrequencyDroopBuilder_ == null) {
         overFrequencyDroop_ = builderForValue.build();
-        onChanged();
       } else {
         overFrequencyDroopBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -2145,17 +2030,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeOverFrequencyDroop(com.google.protobuf.FloatValue value) {
       if (overFrequencyDroopBuilder_ == null) {
-        if (overFrequencyDroop_ != null) {
-          overFrequencyDroop_ =
-            com.google.protobuf.FloatValue.newBuilder(overFrequencyDroop_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000040) != 0) &&
+          overFrequencyDroop_ != null &&
+          overFrequencyDroop_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getOverFrequencyDroopBuilder().mergeFrom(value);
         } else {
           overFrequencyDroop_ = value;
         }
-        onChanged();
       } else {
         overFrequencyDroopBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000040;
+      onChanged();
       return this;
     }
     /**
@@ -2168,14 +2054,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue overFrequencyDroop = 7;</code>
      */
     public Builder clearOverFrequencyDroop() {
-      if (overFrequencyDroopBuilder_ == null) {
-        overFrequencyDroop_ = null;
-        onChanged();
-      } else {
-        overFrequencyDroop_ = null;
+      bitField0_ = (bitField0_ & ~0x00000040);
+      overFrequencyDroop_ = null;
+      if (overFrequencyDroopBuilder_ != null) {
+        overFrequencyDroopBuilder_.dispose();
         overFrequencyDroopBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2188,7 +2073,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue overFrequencyDroop = 7;</code>
      */
     public com.google.protobuf.FloatValue.Builder getOverFrequencyDroopBuilder() {
-      
+      bitField0_ |= 0x00000040;
       onChanged();
       return getOverFrequencyDroopFieldBuilder().getBuilder();
     }
@@ -2246,7 +2131,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the underFrequencyDroop field is set.
      */
     public boolean hasUnderFrequencyDroop() {
-      return underFrequencyDroopBuilder_ != null || underFrequencyDroop_ != null;
+      return ((bitField0_ & 0x00000080) != 0);
     }
     /**
      * <pre>
@@ -2280,11 +2165,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         underFrequencyDroop_ = value;
-        onChanged();
       } else {
         underFrequencyDroopBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000080;
+      onChanged();
       return this;
     }
     /**
@@ -2300,11 +2185,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (underFrequencyDroopBuilder_ == null) {
         underFrequencyDroop_ = builderForValue.build();
-        onChanged();
       } else {
         underFrequencyDroopBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000080;
+      onChanged();
       return this;
     }
     /**
@@ -2318,17 +2203,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeUnderFrequencyDroop(com.google.protobuf.FloatValue value) {
       if (underFrequencyDroopBuilder_ == null) {
-        if (underFrequencyDroop_ != null) {
-          underFrequencyDroop_ =
-            com.google.protobuf.FloatValue.newBuilder(underFrequencyDroop_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000080) != 0) &&
+          underFrequencyDroop_ != null &&
+          underFrequencyDroop_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getUnderFrequencyDroopBuilder().mergeFrom(value);
         } else {
           underFrequencyDroop_ = value;
         }
-        onChanged();
       } else {
         underFrequencyDroopBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000080;
+      onChanged();
       return this;
     }
     /**
@@ -2341,14 +2227,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue underFrequencyDroop = 8;</code>
      */
     public Builder clearUnderFrequencyDroop() {
-      if (underFrequencyDroopBuilder_ == null) {
-        underFrequencyDroop_ = null;
-        onChanged();
-      } else {
-        underFrequencyDroop_ = null;
+      bitField0_ = (bitField0_ & ~0x00000080);
+      underFrequencyDroop_ = null;
+      if (underFrequencyDroopBuilder_ != null) {
+        underFrequencyDroopBuilder_.dispose();
         underFrequencyDroopBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -2361,7 +2246,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue underFrequencyDroop = 8;</code>
      */
     public com.google.protobuf.FloatValue.Builder getUnderFrequencyDroopBuilder() {
-      
+      bitField0_ |= 0x00000080;
       onChanged();
       return getUnderFrequencyDroopFieldBuilder().getBuilder();
     }
@@ -2437,7 +2322,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new FrequencyRegulation(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

@@ -12,27 +12,27 @@ public interface CircuitSegmentStatusProfileOrBuilder extends
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
-   * @return Whether the eventMessageInfo field is set.
+   * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return Whether the statusMessageInfo field is set.
    */
-  boolean hasEventMessageInfo();
+  boolean hasStatusMessageInfo();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
-   * @return The eventMessageInfo.
+   * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * @return The statusMessageInfo.
    */
-  openfmb.commonmodule.EventMessageInfo getEventMessageInfo();
+  openfmb.commonmodule.StatusMessageInfo getStatusMessageInfo();
   /**
    * <pre>
    * UML inherited base object
    * </pre>
    *
-   * <code>.commonmodule.EventMessageInfo eventMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
+   * <code>.commonmodule.StatusMessageInfo statusMessageInfo = 1 [(.uml.option_parent_message) = true];</code>
    */
-  openfmb.commonmodule.EventMessageInfoOrBuilder getEventMessageInfoOrBuilder();
+  openfmb.commonmodule.StatusMessageInfoOrBuilder getStatusMessageInfoOrBuilder();
 
   /**
    * <pre>
