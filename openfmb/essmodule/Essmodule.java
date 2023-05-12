@@ -15,10 +15,35 @@ public final class Essmodule {
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
   static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_essmodule_EssEventZBAT_descriptor;
+    internal_static_essmodule_ESSCapabilityConfiguration_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_essmodule_EssEventZBAT_fieldAccessorTable;
+      internal_static_essmodule_ESSCapabilityConfiguration_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSCapabilityOverride_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSCapabilityOverride_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSCapabilityOverrideProfile_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSCapabilityOverrideProfile_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSCapabilityRatings_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSCapabilityRatings_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSCapability_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSCapability_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSCapabilityProfile_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSCapabilityProfile_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_essmodule_FrequencyRegulation_descriptor;
   static final 
@@ -64,6 +89,61 @@ public final class Essmodule {
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_essmodule_ESSFunction_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSPoint_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSPoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSCurvePoint_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSCurvePoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSCSG_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSCSG_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSControlScheduleFSCH_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSControlScheduleFSCH_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_EssControlFSCC_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_EssControlFSCC_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSControl_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSControl_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSControlProfile_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSControlProfile_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSDiscreteControlDBAT_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSDiscreteControlDBAT_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSDiscreteControl_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSDiscreteControl_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_ESSDiscreteControlProfile_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_ESSDiscreteControlProfile_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_essmodule_EssEventZBAT_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_essmodule_EssEventZBAT_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_essmodule_ESSPointStatus_descriptor;
   static final 
@@ -119,36 +199,6 @@ public final class Essmodule {
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_essmodule_ESSStatusProfile_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_essmodule_ESSPoint_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_essmodule_ESSPoint_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_essmodule_ESSCSG_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_essmodule_ESSCSG_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_essmodule_ESSControlScheduleFSCH_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_essmodule_ESSControlScheduleFSCH_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_essmodule_EssControlFSCC_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_essmodule_EssControlFSCC_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_essmodule_ESSControl_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_essmodule_ESSControl_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_essmodule_ESSControlProfile_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_essmodule_ESSControlProfile_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -160,182 +210,255 @@ public final class Essmodule {
     java.lang.String[] descriptorData = {
       "\n\031essmodule/essmodule.proto\022\tessmodule\032\t" +
       "uml.proto\032\036google/protobuf/wrappers.prot" +
-      "o\032\037commonmodule/commonmodule.proto\"\245\002\n\014E" +
-      "ssEventZBAT\022V\n\034logicalNodeForEventAndSta" +
-      "tus\030\001 \001(\0132*.commonmodule.LogicalNodeForE" +
-      "ventAndStatusB\004\200\265\030\001\022&\n\005BatHi\030\002 \001(\0132\027.com" +
-      "monmodule.StatusSPS\022&\n\005BatLo\030\003 \001(\0132\027.com" +
-      "monmodule.StatusSPS\022&\n\005BatSt\030\004 \001(\0132\027.com" +
-      "monmodule.StatusSPS\022\035\n\003Soc\030\005 \001(\0132\020.commo" +
-      "nmodule.MV\022&\n\005Stdby\030\006 \001(\0132\027.commonmodule" +
-      ".StatusSPS\"\372\003\n\023FrequencyRegulation\022;\n\026fr" +
-      "equencyDeadBandMinus\030\001 \001(\0132\033.google.prot" +
-      "obuf.FloatValue\022:\n\025frequencyDeadBandPlus" +
-      "\030\002 \001(\0132\033.google.protobuf.FloatValue\022:\n\026f" +
-      "requencyRegulationCtl\030\003 \001(\0132\032.google.pro" +
-      "tobuf.BoolValue\0226\n\021frequencySetPoint\030\004 \001" +
-      "(\0132\033.google.protobuf.FloatValue\022A\n\034gridF" +
-      "requencyStableBandMinus\030\005 \001(\0132\033.google.p" +
-      "rotobuf.FloatValue\022@\n\033gridFrequencyStabl" +
-      "eBandPlus\030\006 \001(\0132\033.google.protobuf.FloatV" +
-      "alue\0227\n\022overFrequencyDroop\030\007 \001(\0132\033.googl" +
-      "e.protobuf.FloatValue\0228\n\023underFrequencyD" +
-      "roop\030\010 \001(\0132\033.google.protobuf.FloatValue\"" +
-      "\266\002\n\013PeakShaving\0225\n\020baseShavingLimit\030\001 \001(" +
-      "\0132\033.google.protobuf.FloatValue\0222\n\016peakSh" +
-      "avingCtl\030\002 \001(\0132\032.google.protobuf.BoolVal" +
-      "ue\0225\n\020peakShavingLimit\030\003 \001(\0132\033.google.pr" +
-      "otobuf.FloatValue\022B\n\035socManagementAllowe" +
-      "dHighLimit\030\004 \001(\0132\033.google.protobuf.Float" +
-      "Value\022A\n\034socManagementAllowedLowLimit\030\005 " +
-      "\001(\0132\033.google.protobuf.FloatValue\"\231\002\n\010Soc" +
-      "Limit\0221\n\014socHighLimit\030\001 \001(\0132\033.google.pro" +
-      "tobuf.FloatValue\022;\n\026socHighLimitHysteres" +
-      "is\030\002 \001(\0132\033.google.protobuf.FloatValue\022/\n" +
-      "\013socLimitCtl\030\003 \001(\0132\032.google.protobuf.Boo" +
-      "lValue\0220\n\013socLowLimit\030\004 \001(\0132\033.google.pro" +
-      "tobuf.FloatValue\022:\n\025socLowLimitHysteresi" +
-      "s\030\005 \001(\0132\033.google.protobuf.FloatValue\"\233\002\n" +
-      "\rSOCManagement\0225\n\020socDeadBandMinus\030\001 \001(\013" +
-      "2\033.google.protobuf.FloatValue\0224\n\017socDead" +
-      "BandPlus\030\002 \001(\0132\033.google.protobuf.FloatVa" +
-      "lue\0224\n\020socManagementCtl\030\003 \001(\0132\032.google.p" +
-      "rotobuf.BoolValue\0225\n\020socPowerSetPoint\030\004 " +
-      "\001(\0132\033.google.protobuf.FloatValue\0220\n\013socS" +
-      "etPoint\030\005 \001(\0132\033.google.protobuf.FloatVal" +
-      "ue\"\255\002\n\021VoltageRegulation\0225\n\020overVoltageD" +
-      "roop\030\001 \001(\0132\033.google.protobuf.FloatValue\022" +
-      "6\n\021underVoltageDroop\030\002 \001(\0132\033.google.prot" +
-      "obuf.FloatValue\0229\n\024voltageDeadBandMinus\030" +
-      "\003 \001(\0132\033.google.protobuf.FloatValue\0228\n\023vo" +
-      "ltageDeadBandPlus\030\004 \001(\0132\033.google.protobu" +
-      "f.FloatValue\0224\n\017voltageSetPoint\030\005 \001(\0132\033." +
-      "google.protobuf.FloatValue\"|\n\014VoltageDro" +
-      "op\0223\n\017voltageDroopCtl\030\001 \001(\0132\032.google.pro" +
-      "tobuf.BoolValue\0227\n\021voltageRegulation\030\002 \001" +
-      "(\0132\034.essmodule.VoltageRegulation\"v\n\tVolt" +
-      "agePI\0220\n\014voltagePICtl\030\001 \001(\0132\032.google.pro" +
-      "tobuf.BoolValue\0227\n\021voltageRegulation\030\002 \001" +
-      "(\0132\034.essmodule.VoltageRegulation\"\275\001\n\017Cap" +
-      "acityFirming\0226\n\022capacityFirmingCtl\030\001 \001(\013" +
-      "2\032.google.protobuf.BoolValue\0228\n\023limitNeg" +
-      "ative_dp_dt\030\002 \001(\0132\033.google.protobuf.Floa" +
-      "tValue\0228\n\023limitPositive_dp_dt\030\003 \001(\0132\033.go" +
-      "ogle.protobuf.FloatValue\"\334\002\n\013ESSFunction" +
-      "\0223\n\017capacityFirming\030\001 \001(\0132\032.essmodule.Ca" +
-      "pacityFirming\022;\n\023frequencyRegulation\030\002 \001" +
-      "(\0132\036.essmodule.FrequencyRegulation\022+\n\013pe" +
-      "akShaving\030\003 \001(\0132\026.essmodule.PeakShaving\022" +
-      "%\n\010socLimit\030\004 \001(\0132\023.essmodule.SocLimit\022/" +
-      "\n\rsocManagement\030\005 \001(\0132\030.essmodule.SOCMan" +
-      "agement\022-\n\014voltageDroop\030\006 \001(\0132\027.essmodul" +
-      "e.VoltageDroop\022\'\n\tvoltagePI\030\007 \001(\0132\024.essm" +
-      "odule.VoltagePI\"\273\005\n\016ESSPointStatus\0222\n\021bl" +
-      "ackStartEnabled\030\001 \001(\0132\027.commonmodule.Sta" +
-      "tusSPS\0229\n\030frequencySetPointEnabled\030\002 \001(\013" +
-      "2\027.commonmodule.StatusSPS\022(\n\010function\030\003 " +
-      "\001(\0132\026.essmodule.ESSFunction\0223\n\004mode\030\004 \001(" +
-      "\0132%.commonmodule.ENG_GridConnectModeKind" +
-      "\022/\n\npctHzDroop\030\005 \001(\0132\033.google.protobuf.F" +
-      "loatValue\022.\n\tpctVDroop\030\006 \001(\0132\033.google.pr" +
-      "otobuf.FloatValue\022)\n\trampRates\030\007 \001(\0132\026.c" +
-      "ommonmodule.RampRate\022;\n\032reactivePwrSetPo" +
-      "intEnabled\030\010 \001(\0132\027.commonmodule.StatusSP" +
-      "S\0227\n\026realPwrSetPointEnabled\030\t \001(\0132\027.comm" +
-      "onmodule.StatusSPS\022/\n\005state\030\n \001(\0132 .comm" +
-      "onmodule.Optional_StateKind\022/\n\016syncBackT" +
-      "oGrid\030\013 \001(\0132\027.commonmodule.StatusSPS\022>\n\035" +
-      "transToIslndOnGridLossEnabled\030\014 \001(\0132\027.co" +
-      "mmonmodule.StatusSPS\0227\n\026voltageSetPointE" +
-      "nabled\030\r \001(\0132\027.commonmodule.StatusSPS\"\326\002" +
-      "\n\025ESSEventAndStatusZGEN\022V\n\034logicalNodeFo" +
-      "rEventAndStatus\030\001 \001(\0132*.commonmodule.Log" +
-      "icalNodeForEventAndStatusB\004\200\265\030\001\022)\n\010AuxPw" +
-      "rSt\030\002 \001(\0132\027.commonmodule.StatusSPS\0226\n\013Dy" +
-      "namicTest\030\003 \001(\0132!.commonmodule.ENS_Dynam" +
-      "icTestKind\022(\n\007EmgStop\030\004 \001(\0132\027.commonmodu" +
-      "le.StatusSPS\022(\n\007GnSynSt\030\005 \001(\0132\027.commonmo" +
-      "dule.StatusSPS\022.\n\013PointStatus\030\006 \001(\0132\031.es" +
-      "smodule.ESSPointStatus\"U\n\014ESSEventZGEN\022E" +
-      "\n\025eSSEventAndStatusZGEN\030\001 \001(\0132 .essmodul" +
-      "e.ESSEventAndStatusZGENB\004\200\265\030\001\"\234\001\n\010ESSEve" +
-      "nt\0222\n\neventValue\030\001 \001(\0132\030.commonmodule.Ev" +
-      "entValueB\004\200\265\030\001\022-\n\014essEventZBAT\030\002 \001(\0132\027.e" +
-      "ssmodule.EssEventZBAT\022-\n\014essEventZGEN\030\003 " +
-      "\001(\0132\027.essmodule.ESSEventZGEN\"\262\001\n\017ESSEven" +
-      "tProfile\022>\n\020eventMessageInfo\030\001 \001(\0132\036.com" +
-      "monmodule.EventMessageInfoB\004\200\265\030\001\022(\n\003ess\030" +
-      "\002 \001(\0132\021.commonmodule.ESSB\010\210\265\030\001\220\265\030\001\022/\n\010es" +
-      "sEvent\030\003 \001(\0132\023.essmodule.ESSEventB\010\210\265\030\001\220" +
-      "\265\030\001:\004\300\363\030\001\"\374\001\n\nESSReading\022b\n\"conductingEq" +
-      "uipmentTerminalReading\030\001 \001(\01320.commonmod" +
-      "ule.ConductingEquipmentTerminalReadingB\004" +
-      "\200\265\030\001\022*\n\tphaseMMTN\030\002 \001(\0132\027.commonmodule.P" +
-      "haseMMTN\022.\n\013readingMMTR\030\003 \001(\0132\031.commonmo" +
-      "dule.ReadingMMTR\022.\n\013readingMMXU\030\004 \001(\0132\031." +
-      "commonmodule.ReadingMMXU\"\274\001\n\021ESSReadingP" +
-      "rofile\022B\n\022readingMessageInfo\030\001 \001(\0132 .com" +
-      "monmodule.ReadingMessageInfoB\004\200\265\030\001\022(\n\003es" +
-      "s\030\002 \001(\0132\021.commonmodule.ESSB\010\210\265\030\001\220\265\030\001\0223\n\n" +
-      "essReading\030\003 \001(\0132\025.essmodule.ESSReadingB" +
-      "\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\215\002\n\rEssStatusZBAT\022V\n\034log" +
-      "icalNodeForEventAndStatus\030\001 \001(\0132*.common" +
-      "module.LogicalNodeForEventAndStatusB\004\200\265\030" +
-      "\001\022&\n\005BatSt\030\002 \001(\0132\027.commonmodule.StatusSP" +
-      "S\0225\n\006GriMod\030\003 \001(\0132%.commonmodule.ENG_Gri" +
-      "dConnectModeKind\022\035\n\003Soc\030\004 \001(\0132\020.commonmo" +
-      "dule.MV\022&\n\005Stdby\030\005 \001(\0132\027.commonmodule.St" +
-      "atusSPS\"V\n\rESSStatusZGEN\022E\n\025eSSEventAndS" +
-      "tatusZGEN\030\001 \001(\0132 .essmodule.ESSEventAndS" +
-      "tatusZGENB\004\200\265\030\001\"\243\001\n\tESSStatus\0224\n\013statusV" +
-      "alue\030\001 \001(\0132\031.commonmodule.StatusValueB\004\200" +
-      "\265\030\001\022/\n\ressStatusZBAT\030\002 \001(\0132\030.essmodule.E" +
-      "ssStatusZBAT\022/\n\ressStatusZGEN\030\003 \001(\0132\030.es" +
-      "smodule.ESSStatusZGEN\"\267\001\n\020ESSStatusProfi" +
-      "le\022@\n\021statusMessageInfo\030\001 \001(\0132\037.commonmo" +
-      "dule.StatusMessageInfoB\004\200\265\030\001\022(\n\003ess\030\002 \001(" +
-      "\0132\021.commonmodule.ESSB\010\210\265\030\001\220\265\030\001\0221\n\tessSta" +
-      "tus\030\003 \001(\0132\024.essmodule.ESSStatusB\010\210\265\030\001\220\265\030" +
-      "\001:\004\300\363\030\001\"\242\006\n\010ESSPoint\0223\n\021blackStartEnable" +
-      "d\030\001 \001(\0132\030.commonmodule.ControlSPC\022:\n\030fre" +
-      "quencySetPointEnabled\030\002 \001(\0132\030.commonmodu" +
-      "le.ControlSPC\022(\n\010function\030\003 \001(\0132\026.essmod" +
-      "ule.ESSFunction\0223\n\004mode\030\004 \001(\0132%.commonmo" +
-      "dule.ENG_GridConnectModeKind\022/\n\npctHzDro" +
-      "op\030\005 \001(\0132\033.google.protobuf.FloatValue\022.\n" +
-      "\tpctVDroop\030\006 \001(\0132\033.google.protobuf.Float" +
-      "Value\022)\n\trampRates\030\007 \001(\0132\026.commonmodule." +
-      "RampRate\022<\n\032reactivePwrSetPointEnabled\030\010" +
-      " \001(\0132\030.commonmodule.ControlSPC\0228\n\026realPw" +
-      "rSetPointEnabled\030\t \001(\0132\030.commonmodule.Co" +
-      "ntrolSPC\022\'\n\005reset\030\n \001(\0132\030.commonmodule.C" +
-      "ontrolSPC\022/\n\005state\030\013 \001(\0132 .commonmodule." +
-      "Optional_StateKind\0220\n\016syncBackToGrid\030\014 \001" +
-      "(\0132\030.commonmodule.ControlSPC\022?\n\035transToI" +
-      "slndOnGridLossEnabled\030\r \001(\0132\030.commonmodu" +
-      "le.ControlSPC\0228\n\026voltageSetPointEnabled\030" +
-      "\016 \001(\0132\030.commonmodule.ControlSPC\022;\n\tstart" +
-      "Time\030\017 \001(\0132\036.commonmodule.ControlTimesta" +
-      "mpB\010\210\265\030\001\220\265\030\001\"7\n\006ESSCSG\022-\n\006crvPts\030\001 \003(\0132\023" +
-      ".essmodule.ESSPointB\010\210\265\030\001\220\265\030\001\"F\n\026ESSCont" +
-      "rolScheduleFSCH\022,\n\007ValDCSG\030\001 \001(\0132\021.essmo" +
-      "dule.ESSCSGB\010\210\265\030\001\220\265\030\001\"\211\001\n\016EssControlFSCC" +
-      "\0224\n\013controlFSCC\030\001 \001(\0132\031.commonmodule.Con" +
-      "trolFSCCB\004\200\265\030\001\022A\n\026essControlScheduleFSCH" +
-      "\030\002 \001(\0132!.essmodule.ESSControlScheduleFSC" +
-      "H\"\245\001\n\nESSControl\0226\n\014controlValue\030\001 \001(\0132\032" +
-      ".commonmodule.ControlValueB\004\200\265\030\001\022,\n\005chec" +
-      "k\030\002 \001(\0132\035.commonmodule.CheckConditions\0221" +
-      "\n\016essControlFSCC\030\003 \001(\0132\031.essmodule.EssCo" +
-      "ntrolFSCC\"\274\001\n\021ESSControlProfile\022B\n\022contr" +
-      "olMessageInfo\030\001 \001(\0132 .commonmodule.Contr" +
-      "olMessageInfoB\004\200\265\030\001\022(\n\003ess\030\002 \001(\0132\021.commo" +
-      "nmodule.ESSB\010\210\265\030\001\220\265\030\001\0223\n\nessControl\030\003 \001(" +
-      "\0132\025.essmodule.ESSControlB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001" +
-      "B{\n\021openfmb.essmoduleP\001ZPgitlab.com/open" +
-      "fmb/psm/ops/protobuf/go-openfmb-ops-prot" +
-      "obuf/v2/openfmb/essmodule\252\002\021openfmb.essm" +
-      "oduleb\006proto3"
+      "o\032\037commonmodule/commonmodule.proto\"\232\002\n\032E" +
+      "SSCapabilityConfiguration\022X\n\035sourceCapab" +
+      "ilityConfiguration\030\001 \001(\0132+.commonmodule." +
+      "SourceCapabilityConfigurationB\004\200\265\030\001\022&\n\013V" +
+      "AChaRteMax\030\002 \001(\0132\021.commonmodule.ASG\022)\n\016V" +
+      "ADisChaRteMax\030\003 \001(\0132\021.commonmodule.ASG\022%" +
+      "\n\nWChaRteMax\030\004 \001(\0132\021.commonmodule.ASG\022(\n" +
+      "\rWDisChaRteMax\030\005 \001(\0132\021.commonmodule.ASG\"" +
+      "\250\001\n\025ESSCapabilityOverride\022:\n\016nameplateVa" +
+      "lue\030\001 \001(\0132\034.commonmodule.NameplateValueB" +
+      "\004\200\265\030\001\022S\n\032essCapabilityConfiguration\030\002 \001(" +
+      "\0132%.essmodule.ESSCapabilityConfiguration" +
+      "B\010\210\265\030\001\220\265\030\001\"\343\001\n\034ESSCapabilityOverrideProf" +
+      "ile\022H\n\025capabilityMessageInfo\030\001 \001(\0132#.com" +
+      "monmodule.CapabilityMessageInfoB\004\200\265\030\001\022(\n" +
+      "\003ess\030\002 \001(\0132\021.commonmodule.ESSB\010\210\265\030\001\220\265\030\001\022" +
+      "I\n\025essCapabilityOverride\030\003 \001(\0132 .essmodu" +
+      "le.ESSCapabilityOverrideB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001" +
+      "\"\350\002\n\024ESSCapabilityRatings\022L\n\027sourceCapab" +
+      "ilityRatings\030\001 \001(\0132%.commonmodule.Source" +
+      "CapabilityRatingsB\004\200\265\030\001\0223\n\016VAChaRteMaxRt" +
+      "g\030\002 \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\0226\n\021" +
+      "VADisChaRteMaxRtg\030\003 \001(\0132\021.commonmodule.A" +
+      "SGB\010\210\265\030\001\220\265\030\001\0222\n\rWChaRteMaxRtg\030\004 \001(\0132\021.co" +
+      "mmonmodule.ASGB\010\210\265\030\001\220\265\030\001\0225\n\020WDisChaRteMa" +
+      "xRtg\030\005 \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220\265\030\001\022" +
+      "*\n\005WHRtg\030\006 \001(\0132\021.commonmodule.ASGB\010\210\265\030\001\220" +
+      "\265\030\001\"\337\001\n\rESSCapability\022:\n\016nameplateValue\030" +
+      "\001 \001(\0132\034.commonmodule.NameplateValueB\004\200\265\030" +
+      "\001\022G\n\024essCapabilityRatings\030\002 \001(\0132\037.essmod" +
+      "ule.ESSCapabilityRatingsB\010\210\265\030\001\220\265\030\001\022I\n\032es" +
+      "sCapabilityConfiguration\030\003 \001(\0132%.essmodu" +
+      "le.ESSCapabilityConfiguration\"\313\001\n\024ESSCap" +
+      "abilityProfile\022H\n\025capabilityMessageInfo\030" +
+      "\001 \001(\0132#.commonmodule.CapabilityMessageIn" +
+      "foB\004\200\265\030\001\022(\n\003ess\030\002 \001(\0132\021.commonmodule.ESS" +
+      "B\010\210\265\030\001\220\265\030\001\0229\n\ressCapability\030\003 \001(\0132\030.essm" +
+      "odule.ESSCapabilityB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\372\003\n\023" +
+      "FrequencyRegulation\022;\n\026frequencyDeadBand" +
+      "Minus\030\001 \001(\0132\033.google.protobuf.FloatValue" +
+      "\022:\n\025frequencyDeadBandPlus\030\002 \001(\0132\033.google" +
+      ".protobuf.FloatValue\022:\n\026frequencyRegulat" +
+      "ionCtl\030\003 \001(\0132\032.google.protobuf.BoolValue" +
+      "\0226\n\021frequencySetPoint\030\004 \001(\0132\033.google.pro" +
+      "tobuf.FloatValue\022A\n\034gridFrequencyStableB" +
+      "andMinus\030\005 \001(\0132\033.google.protobuf.FloatVa" +
+      "lue\022@\n\033gridFrequencyStableBandPlus\030\006 \001(\013" +
+      "2\033.google.protobuf.FloatValue\0227\n\022overFre" +
+      "quencyDroop\030\007 \001(\0132\033.google.protobuf.Floa" +
+      "tValue\0228\n\023underFrequencyDroop\030\010 \001(\0132\033.go" +
+      "ogle.protobuf.FloatValue\"\266\002\n\013PeakShaving" +
+      "\0225\n\020baseShavingLimit\030\001 \001(\0132\033.google.prot" +
+      "obuf.FloatValue\0222\n\016peakShavingCtl\030\002 \001(\0132" +
+      "\032.google.protobuf.BoolValue\0225\n\020peakShavi" +
+      "ngLimit\030\003 \001(\0132\033.google.protobuf.FloatVal" +
+      "ue\022B\n\035socManagementAllowedHighLimit\030\004 \001(" +
+      "\0132\033.google.protobuf.FloatValue\022A\n\034socMan" +
+      "agementAllowedLowLimit\030\005 \001(\0132\033.google.pr" +
+      "otobuf.FloatValue\"\231\002\n\010SocLimit\0221\n\014socHig" +
+      "hLimit\030\001 \001(\0132\033.google.protobuf.FloatValu" +
+      "e\022;\n\026socHighLimitHysteresis\030\002 \001(\0132\033.goog" +
+      "le.protobuf.FloatValue\022/\n\013socLimitCtl\030\003 " +
+      "\001(\0132\032.google.protobuf.BoolValue\0220\n\013socLo" +
+      "wLimit\030\004 \001(\0132\033.google.protobuf.FloatValu" +
+      "e\022:\n\025socLowLimitHysteresis\030\005 \001(\0132\033.googl" +
+      "e.protobuf.FloatValue\"\233\002\n\rSOCManagement\022" +
+      "5\n\020socDeadBandMinus\030\001 \001(\0132\033.google.proto" +
+      "buf.FloatValue\0224\n\017socDeadBandPlus\030\002 \001(\0132" +
+      "\033.google.protobuf.FloatValue\0224\n\020socManag" +
+      "ementCtl\030\003 \001(\0132\032.google.protobuf.BoolVal" +
+      "ue\0225\n\020socPowerSetPoint\030\004 \001(\0132\033.google.pr" +
+      "otobuf.FloatValue\0220\n\013socSetPoint\030\005 \001(\0132\033" +
+      ".google.protobuf.FloatValue\"\255\002\n\021VoltageR" +
+      "egulation\0225\n\020overVoltageDroop\030\001 \001(\0132\033.go" +
+      "ogle.protobuf.FloatValue\0226\n\021underVoltage" +
+      "Droop\030\002 \001(\0132\033.google.protobuf.FloatValue" +
+      "\0229\n\024voltageDeadBandMinus\030\003 \001(\0132\033.google." +
+      "protobuf.FloatValue\0228\n\023voltageDeadBandPl" +
+      "us\030\004 \001(\0132\033.google.protobuf.FloatValue\0224\n" +
+      "\017voltageSetPoint\030\005 \001(\0132\033.google.protobuf" +
+      ".FloatValue\"|\n\014VoltageDroop\0223\n\017voltageDr" +
+      "oopCtl\030\001 \001(\0132\032.google.protobuf.BoolValue" +
+      "\0227\n\021voltageRegulation\030\002 \001(\0132\034.essmodule." +
+      "VoltageRegulation\"v\n\tVoltagePI\0220\n\014voltag" +
+      "ePICtl\030\001 \001(\0132\032.google.protobuf.BoolValue" +
+      "\0227\n\021voltageRegulation\030\002 \001(\0132\034.essmodule." +
+      "VoltageRegulation\"\275\001\n\017CapacityFirming\0226\n" +
+      "\022capacityFirmingCtl\030\001 \001(\0132\032.google.proto" +
+      "buf.BoolValue\0228\n\023limitNegative_dp_dt\030\002 \001" +
+      "(\0132\033.google.protobuf.FloatValue\0228\n\023limit" +
+      "Positive_dp_dt\030\003 \001(\0132\033.google.protobuf.F" +
+      "loatValue\"\334\002\n\013ESSFunction\0223\n\017capacityFir" +
+      "ming\030\001 \001(\0132\032.essmodule.CapacityFirming\022;" +
+      "\n\023frequencyRegulation\030\002 \001(\0132\036.essmodule." +
+      "FrequencyRegulation\022+\n\013peakShaving\030\003 \001(\013" +
+      "2\026.essmodule.PeakShaving\022%\n\010socLimit\030\004 \001" +
+      "(\0132\023.essmodule.SocLimit\022/\n\rsocManagement" +
+      "\030\005 \001(\0132\030.essmodule.SOCManagement\022-\n\014volt" +
+      "ageDroop\030\006 \001(\0132\027.essmodule.VoltageDroop\022" +
+      "\'\n\tvoltagePI\030\007 \001(\0132\024.essmodule.VoltagePI" +
+      "\"\250\007\n\010ESSPoint\0223\n\021blackStartEnabled\030\001 \001(\013" +
+      "2\030.commonmodule.ControlSPC\022(\n\010function\030\003" +
+      " \001(\0132\026.essmodule.ESSFunction\0223\n\004mode\030\004 \001" +
+      "(\0132%.commonmodule.ENG_GridConnectModeKin" +
+      "d\022)\n\trampRates\030\007 \001(\0132\026.commonmodule.Ramp" +
+      "Rate\022\'\n\005reset\030\n \001(\0132\030.commonmodule.Contr" +
+      "olSPC\022/\n\005state\030\013 \001(\0132 .commonmodule.Opti" +
+      "onal_StateKind\022?\n\035transToIslndOnGridLoss" +
+      "Enabled\030\r \001(\0132\030.commonmodule.ControlSPC\022" +
+      "<\n\025enterServiceOperation\030\020 \001(\0132\035.commonm" +
+      "odule.EnterServiceAPC\022*\n\014hzWOperation\030\021 " +
+      "\001(\0132\024.commonmodule.HzWAPC\0220\n\017limitWOpera" +
+      "tion\030\022 \001(\0132\027.commonmodule.LimitWAPC\022(\n\013p" +
+      "FOperation\030\023 \001(\0132\023.commonmodule.PFSPC\0220\n" +
+      "\021tmHzTripOperation\030\024 \001(\0132\025.commonmodule." +
+      "TmHzCSG\0224\n\023tmVoltTripOperation\030\025 \001(\0132\027.c" +
+      "ommonmodule.TmVoltCSG\022*\n\014vArOperation\030\026 " +
+      "\001(\0132\024.commonmodule.VarSPC\0222\n\020voltVarOper" +
+      "ation\030\027 \001(\0132\030.commonmodule.VoltVarCSG\022.\n" +
+      "\016voltWOperation\030\030 \001(\0132\026.commonmodule.Vol" +
+      "tWCSG\022,\n\rwVarOperation\030\031 \001(\0132\025.commonmod" +
+      "ule.WVarCSG\022&\n\nwOperation\030\032 \001(\0132\022.common" +
+      "module.WSPCJ\004\010\002\020\003J\004\010\005\020\006J\004\010\006\020\007J\004\010\010\020\tJ\004\010\t\020" +
+      "\nJ\004\010\014\020\rJ\004\010\016\020\017J\004\010\017\020\020\"|\n\rESSCurvePoint\022.\n\007" +
+      "control\030\001 \001(\0132\023.essmodule.ESSPointB\010\210\265\030\001" +
+      "\220\265\030\001\022;\n\tstartTime\030\002 \001(\0132\036.commonmodule.C" +
+      "ontrolTimestampB\010\210\265\030\001\220\265\030\001\"<\n\006ESSCSG\0222\n\006c" +
+      "rvPts\030\001 \003(\0132\030.essmodule.ESSCurvePointB\010\210" +
+      "\265\030\001\220\265\030\001\"F\n\026ESSControlScheduleFSCH\022,\n\007Val" +
+      "DCSG\030\001 \001(\0132\021.essmodule.ESSCSGB\010\210\265\030\001\220\265\030\001\"" +
+      "\211\001\n\016EssControlFSCC\0224\n\013controlFSCC\030\001 \001(\0132" +
+      "\031.commonmodule.ControlFSCCB\004\200\265\030\001\022A\n\026essC" +
+      "ontrolScheduleFSCH\030\002 \001(\0132!.essmodule.ESS" +
+      "ControlScheduleFSCH\"\245\001\n\nESSControl\0226\n\014co" +
+      "ntrolValue\030\001 \001(\0132\032.commonmodule.ControlV" +
+      "alueB\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.commonmodule" +
+      ".CheckConditions\0221\n\016essControlFSCC\030\003 \001(\013" +
+      "2\031.essmodule.EssControlFSCC\"\274\001\n\021ESSContr" +
+      "olProfile\022B\n\022controlMessageInfo\030\001 \001(\0132 ." +
+      "commonmodule.ControlMessageInfoB\004\200\265\030\001\022(\n" +
+      "\003ess\030\002 \001(\0132\021.commonmodule.ESSB\010\210\265\030\001\220\265\030\001\022" +
+      "3\n\nessControl\030\003 \001(\0132\025.essmodule.ESSContr" +
+      "olB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\210\001\n\026ESSDiscreteContro" +
+      "lDBAT\022H\n\025logicalNodeForControl\030\001 \001(\0132#.c" +
+      "ommonmodule.LogicalNodeForControlB\004\200\265\030\001\022" +
+      "$\n\007control\030\002 \001(\0132\023.essmodule.ESSPoint\"\275\001" +
+      "\n\022ESSDiscreteControl\0226\n\014controlValue\030\001 \001" +
+      "(\0132\032.commonmodule.ControlValueB\004\200\265\030\001\022,\n\005" +
+      "check\030\002 \001(\0132\035.commonmodule.CheckConditio" +
+      "ns\022A\n\026essDiscreteControlDBAT\030\003 \001(\0132!.ess" +
+      "module.ESSDiscreteControlDBAT\"\324\001\n\031ESSDis" +
+      "creteControlProfile\022B\n\022controlMessageInf" +
+      "o\030\001 \001(\0132 .commonmodule.ControlMessageInf" +
+      "oB\004\200\265\030\001\022(\n\003ess\030\002 \001(\0132\021.commonmodule.ESSB" +
+      "\010\210\265\030\001\220\265\030\001\022C\n\022essDiscreteControl\030\003 \001(\0132\035." +
+      "essmodule.ESSDiscreteControlB\010\210\265\030\001\220\265\030\001:\004" +
+      "\300\363\030\001\"\347\002\n\014EssEventZBAT\022V\n\034logicalNodeForE" +
+      "ventAndStatus\030\001 \001(\0132*.commonmodule.Logic" +
+      "alNodeForEventAndStatusB\004\200\265\030\001\022&\n\005BatHi\030\002" +
+      " \001(\0132\027.commonmodule.StatusSPS\022&\n\005BatLo\030\003" +
+      " \001(\0132\027.commonmodule.StatusSPS\022&\n\005BatSt\030\004" +
+      " \001(\0132\027.commonmodule.StatusSPS\022\035\n\003Soc\030\005 \001" +
+      "(\0132\020.commonmodule.MV\022&\n\005Stdby\030\006 \001(\0132\027.co" +
+      "mmonmodule.StatusSPS\022\035\n\003SoH\030\007 \001(\0132\020.comm" +
+      "onmodule.MV\022!\n\007WHAvail\030\010 \001(\0132\020.commonmod" +
+      "ule.MV\"\247\t\n\016ESSPointStatus\0222\n\021blackStartE" +
+      "nabled\030\001 \001(\0132\027.commonmodule.StatusSPS\0229\n" +
+      "\030frequencySetPointEnabled\030\002 \001(\0132\027.common" +
+      "module.StatusSPS\022(\n\010function\030\003 \001(\0132\026.ess" +
+      "module.ESSFunction\0223\n\004mode\030\004 \001(\0132%.commo" +
+      "nmodule.ENG_GridConnectModeKind\022/\n\npctHz" +
+      "Droop\030\005 \001(\0132\033.google.protobuf.FloatValue" +
+      "\022.\n\tpctVDroop\030\006 \001(\0132\033.google.protobuf.Fl" +
+      "oatValue\022)\n\trampRates\030\007 \001(\0132\026.commonmodu" +
+      "le.RampRate\022;\n\032reactivePwrSetPointEnable" +
+      "d\030\010 \001(\0132\027.commonmodule.StatusSPS\0227\n\026real" +
+      "PwrSetPointEnabled\030\t \001(\0132\027.commonmodule." +
+      "StatusSPS\022/\n\005state\030\n \001(\0132 .commonmodule." +
+      "Optional_StateKind\022/\n\016syncBackToGrid\030\013 \001" +
+      "(\0132\027.commonmodule.StatusSPS\022>\n\035transToIs" +
+      "lndOnGridLossEnabled\030\014 \001(\0132\027.commonmodul" +
+      "e.StatusSPS\0227\n\026voltageSetPointEnabled\030\r " +
+      "\001(\0132\027.commonmodule.StatusSPS\022<\n\025enterSer" +
+      "viceOperation\030\016 \001(\0132\035.commonmodule.Enter" +
+      "ServiceAPC\022*\n\014hzWOperation\030\017 \001(\0132\024.commo" +
+      "nmodule.HzWAPC\0220\n\017limitWOperation\030\020 \001(\0132" +
+      "\027.commonmodule.LimitWAPC\022(\n\013pFOperation\030" +
+      "\021 \001(\0132\023.commonmodule.PFSPC\0220\n\021tmHzTripOp" +
+      "eration\030\022 \001(\0132\025.commonmodule.TmHzCSG\0224\n\023" +
+      "tmVoltTripOperation\030\023 \001(\0132\027.commonmodule" +
+      ".TmVoltCSG\022*\n\014vArOperation\030\024 \001(\0132\024.commo" +
+      "nmodule.VarSPC\0222\n\020voltVarOperation\030\025 \001(\013" +
+      "2\030.commonmodule.VoltVarCSG\022.\n\016voltWOpera" +
+      "tion\030\026 \001(\0132\026.commonmodule.VoltWCSG\022,\n\rwV" +
+      "arOperation\030\027 \001(\0132\025.commonmodule.WVarCSG" +
+      "\"\326\002\n\025ESSEventAndStatusZGEN\022V\n\034logicalNod" +
+      "eForEventAndStatus\030\001 \001(\0132*.commonmodule." +
+      "LogicalNodeForEventAndStatusB\004\200\265\030\001\022)\n\010Au" +
+      "xPwrSt\030\002 \001(\0132\027.commonmodule.StatusSPS\0226\n" +
+      "\013DynamicTest\030\003 \001(\0132!.commonmodule.ENS_Dy" +
+      "namicTestKind\022(\n\007EmgStop\030\004 \001(\0132\027.commonm" +
+      "odule.StatusSPS\022(\n\007GnSynSt\030\005 \001(\0132\027.commo" +
+      "nmodule.StatusSPS\022.\n\013PointStatus\030\006 \001(\0132\031" +
+      ".essmodule.ESSPointStatus\"U\n\014ESSEventZGE" +
+      "N\022E\n\025eSSEventAndStatusZGEN\030\001 \001(\0132 .essmo" +
+      "dule.ESSEventAndStatusZGENB\004\200\265\030\001\"\234\001\n\010ESS" +
+      "Event\0222\n\neventValue\030\001 \001(\0132\030.commonmodule" +
+      ".EventValueB\004\200\265\030\001\022-\n\014essEventZBAT\030\002 \001(\0132" +
+      "\027.essmodule.EssEventZBAT\022-\n\014essEventZGEN" +
+      "\030\003 \001(\0132\027.essmodule.ESSEventZGEN\"\262\001\n\017ESSE" +
+      "ventProfile\022>\n\020eventMessageInfo\030\001 \001(\0132\036." +
+      "commonmodule.EventMessageInfoB\004\200\265\030\001\022(\n\003e" +
+      "ss\030\002 \001(\0132\021.commonmodule.ESSB\010\210\265\030\001\220\265\030\001\022/\n" +
+      "\010essEvent\030\003 \001(\0132\023.essmodule.ESSEventB\010\210\265" +
+      "\030\001\220\265\030\001:\004\300\363\030\001\"\374\001\n\nESSReading\022b\n\"conductin" +
+      "gEquipmentTerminalReading\030\001 \001(\01320.common" +
+      "module.ConductingEquipmentTerminalReadin" +
+      "gB\004\200\265\030\001\022*\n\tphaseMMTN\030\002 \001(\0132\027.commonmodul" +
+      "e.PhaseMMTN\022.\n\013readingMMTR\030\003 \001(\0132\031.commo" +
+      "nmodule.ReadingMMTR\022.\n\013readingMMXU\030\004 \001(\013" +
+      "2\031.commonmodule.ReadingMMXU\"\274\001\n\021ESSReadi" +
+      "ngProfile\022B\n\022readingMessageInfo\030\001 \001(\0132 ." +
+      "commonmodule.ReadingMessageInfoB\004\200\265\030\001\022(\n" +
+      "\003ess\030\002 \001(\0132\021.commonmodule.ESSB\010\210\265\030\001\220\265\030\001\022" +
+      "3\n\nessReading\030\003 \001(\0132\025.essmodule.ESSReadi" +
+      "ngB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\317\002\n\rEssStatusZBAT\022V\n\034" +
+      "logicalNodeForEventAndStatus\030\001 \001(\0132*.com" +
+      "monmodule.LogicalNodeForEventAndStatusB\004" +
+      "\200\265\030\001\022&\n\005BatSt\030\002 \001(\0132\027.commonmodule.Statu" +
+      "sSPS\0225\n\006GriMod\030\003 \001(\0132%.commonmodule.ENG_" +
+      "GridConnectModeKind\022\035\n\003Soc\030\004 \001(\0132\020.commo" +
+      "nmodule.MV\022&\n\005Stdby\030\005 \001(\0132\027.commonmodule" +
+      ".StatusSPS\022\035\n\003SoH\030\006 \001(\0132\020.commonmodule.M" +
+      "V\022!\n\007WHAvail\030\007 \001(\0132\020.commonmodule.MV\"V\n\r" +
+      "ESSStatusZGEN\022E\n\025eSSEventAndStatusZGEN\030\001" +
+      " \001(\0132 .essmodule.ESSEventAndStatusZGENB\004" +
+      "\200\265\030\001\"\243\001\n\tESSStatus\0224\n\013statusValue\030\001 \001(\0132" +
+      "\031.commonmodule.StatusValueB\004\200\265\030\001\022/\n\ressS" +
+      "tatusZBAT\030\002 \001(\0132\030.essmodule.EssStatusZBA" +
+      "T\022/\n\ressStatusZGEN\030\003 \001(\0132\030.essmodule.ESS" +
+      "StatusZGEN\"\267\001\n\020ESSStatusProfile\022@\n\021statu" +
+      "sMessageInfo\030\001 \001(\0132\037.commonmodule.Status" +
+      "MessageInfoB\004\200\265\030\001\022(\n\003ess\030\002 \001(\0132\021.commonm" +
+      "odule.ESSB\010\210\265\030\001\220\265\030\001\0221\n\tessStatus\030\003 \001(\0132\024" +
+      ".essmodule.ESSStatusB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B{\n\021" +
+      "openfmb.essmoduleP\001ZPgitlab.com/openfmb/" +
+      "psm/ops/protobuf/go-openfmb-ops-protobuf" +
+      "/v2/openfmb/essmodule\252\002\021openfmb.essmodul" +
+      "eb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -344,168 +467,228 @@ public final class Essmodule {
           com.google.protobuf.WrappersProto.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
         });
-    internal_static_essmodule_EssEventZBAT_descriptor =
+    internal_static_essmodule_ESSCapabilityConfiguration_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_essmodule_EssEventZBAT_fieldAccessorTable = new
+    internal_static_essmodule_ESSCapabilityConfiguration_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_EssEventZBAT_descriptor,
-        new java.lang.String[] { "LogicalNodeForEventAndStatus", "BatHi", "BatLo", "BatSt", "Soc", "Stdby", });
-    internal_static_essmodule_FrequencyRegulation_descriptor =
+        internal_static_essmodule_ESSCapabilityConfiguration_descriptor,
+        new java.lang.String[] { "SourceCapabilityConfiguration", "VAChaRteMax", "VADisChaRteMax", "WChaRteMax", "WDisChaRteMax", });
+    internal_static_essmodule_ESSCapabilityOverride_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_essmodule_ESSCapabilityOverride_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSCapabilityOverride_descriptor,
+        new java.lang.String[] { "NameplateValue", "EssCapabilityConfiguration", });
+    internal_static_essmodule_ESSCapabilityOverrideProfile_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_essmodule_ESSCapabilityOverrideProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSCapabilityOverrideProfile_descriptor,
+        new java.lang.String[] { "CapabilityMessageInfo", "Ess", "EssCapabilityOverride", });
+    internal_static_essmodule_ESSCapabilityRatings_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_essmodule_ESSCapabilityRatings_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSCapabilityRatings_descriptor,
+        new java.lang.String[] { "SourceCapabilityRatings", "VAChaRteMaxRtg", "VADisChaRteMaxRtg", "WChaRteMaxRtg", "WDisChaRteMaxRtg", "WHRtg", });
+    internal_static_essmodule_ESSCapability_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_essmodule_ESSCapability_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSCapability_descriptor,
+        new java.lang.String[] { "NameplateValue", "EssCapabilityRatings", "EssCapabilityConfiguration", });
+    internal_static_essmodule_ESSCapabilityProfile_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_essmodule_ESSCapabilityProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSCapabilityProfile_descriptor,
+        new java.lang.String[] { "CapabilityMessageInfo", "Ess", "EssCapability", });
+    internal_static_essmodule_FrequencyRegulation_descriptor =
+      getDescriptor().getMessageTypes().get(6);
     internal_static_essmodule_FrequencyRegulation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_FrequencyRegulation_descriptor,
         new java.lang.String[] { "FrequencyDeadBandMinus", "FrequencyDeadBandPlus", "FrequencyRegulationCtl", "FrequencySetPoint", "GridFrequencyStableBandMinus", "GridFrequencyStableBandPlus", "OverFrequencyDroop", "UnderFrequencyDroop", });
     internal_static_essmodule_PeakShaving_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_essmodule_PeakShaving_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_PeakShaving_descriptor,
         new java.lang.String[] { "BaseShavingLimit", "PeakShavingCtl", "PeakShavingLimit", "SocManagementAllowedHighLimit", "SocManagementAllowedLowLimit", });
     internal_static_essmodule_SocLimit_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_essmodule_SocLimit_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_SocLimit_descriptor,
         new java.lang.String[] { "SocHighLimit", "SocHighLimitHysteresis", "SocLimitCtl", "SocLowLimit", "SocLowLimitHysteresis", });
     internal_static_essmodule_SOCManagement_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_essmodule_SOCManagement_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_SOCManagement_descriptor,
         new java.lang.String[] { "SocDeadBandMinus", "SocDeadBandPlus", "SocManagementCtl", "SocPowerSetPoint", "SocSetPoint", });
     internal_static_essmodule_VoltageRegulation_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_essmodule_VoltageRegulation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_VoltageRegulation_descriptor,
         new java.lang.String[] { "OverVoltageDroop", "UnderVoltageDroop", "VoltageDeadBandMinus", "VoltageDeadBandPlus", "VoltageSetPoint", });
     internal_static_essmodule_VoltageDroop_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_essmodule_VoltageDroop_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_VoltageDroop_descriptor,
         new java.lang.String[] { "VoltageDroopCtl", "VoltageRegulation", });
     internal_static_essmodule_VoltagePI_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_essmodule_VoltagePI_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_VoltagePI_descriptor,
         new java.lang.String[] { "VoltagePICtl", "VoltageRegulation", });
     internal_static_essmodule_CapacityFirming_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_essmodule_CapacityFirming_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_CapacityFirming_descriptor,
         new java.lang.String[] { "CapacityFirmingCtl", "LimitNegativeDpDt", "LimitPositiveDpDt", });
     internal_static_essmodule_ESSFunction_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_essmodule_ESSFunction_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_ESSFunction_descriptor,
         new java.lang.String[] { "CapacityFirming", "FrequencyRegulation", "PeakShaving", "SocLimit", "SocManagement", "VoltageDroop", "VoltagePI", });
-    internal_static_essmodule_ESSPointStatus_descriptor =
-      getDescriptor().getMessageTypes().get(10);
-    internal_static_essmodule_ESSPointStatus_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSPointStatus_descriptor,
-        new java.lang.String[] { "BlackStartEnabled", "FrequencySetPointEnabled", "Function", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "State", "SyncBackToGrid", "TransToIslndOnGridLossEnabled", "VoltageSetPointEnabled", });
-    internal_static_essmodule_ESSEventAndStatusZGEN_descriptor =
-      getDescriptor().getMessageTypes().get(11);
-    internal_static_essmodule_ESSEventAndStatusZGEN_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSEventAndStatusZGEN_descriptor,
-        new java.lang.String[] { "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "GnSynSt", "PointStatus", });
-    internal_static_essmodule_ESSEventZGEN_descriptor =
-      getDescriptor().getMessageTypes().get(12);
-    internal_static_essmodule_ESSEventZGEN_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSEventZGEN_descriptor,
-        new java.lang.String[] { "ESSEventAndStatusZGEN", });
-    internal_static_essmodule_ESSEvent_descriptor =
-      getDescriptor().getMessageTypes().get(13);
-    internal_static_essmodule_ESSEvent_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSEvent_descriptor,
-        new java.lang.String[] { "EventValue", "EssEventZBAT", "EssEventZGEN", });
-    internal_static_essmodule_ESSEventProfile_descriptor =
-      getDescriptor().getMessageTypes().get(14);
-    internal_static_essmodule_ESSEventProfile_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSEventProfile_descriptor,
-        new java.lang.String[] { "EventMessageInfo", "Ess", "EssEvent", });
-    internal_static_essmodule_ESSReading_descriptor =
-      getDescriptor().getMessageTypes().get(15);
-    internal_static_essmodule_ESSReading_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSReading_descriptor,
-        new java.lang.String[] { "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", });
-    internal_static_essmodule_ESSReadingProfile_descriptor =
-      getDescriptor().getMessageTypes().get(16);
-    internal_static_essmodule_ESSReadingProfile_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSReadingProfile_descriptor,
-        new java.lang.String[] { "ReadingMessageInfo", "Ess", "EssReading", });
-    internal_static_essmodule_EssStatusZBAT_descriptor =
-      getDescriptor().getMessageTypes().get(17);
-    internal_static_essmodule_EssStatusZBAT_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_EssStatusZBAT_descriptor,
-        new java.lang.String[] { "LogicalNodeForEventAndStatus", "BatSt", "GriMod", "Soc", "Stdby", });
-    internal_static_essmodule_ESSStatusZGEN_descriptor =
-      getDescriptor().getMessageTypes().get(18);
-    internal_static_essmodule_ESSStatusZGEN_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSStatusZGEN_descriptor,
-        new java.lang.String[] { "ESSEventAndStatusZGEN", });
-    internal_static_essmodule_ESSStatus_descriptor =
-      getDescriptor().getMessageTypes().get(19);
-    internal_static_essmodule_ESSStatus_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSStatus_descriptor,
-        new java.lang.String[] { "StatusValue", "EssStatusZBAT", "EssStatusZGEN", });
-    internal_static_essmodule_ESSStatusProfile_descriptor =
-      getDescriptor().getMessageTypes().get(20);
-    internal_static_essmodule_ESSStatusProfile_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_essmodule_ESSStatusProfile_descriptor,
-        new java.lang.String[] { "StatusMessageInfo", "Ess", "EssStatus", });
     internal_static_essmodule_ESSPoint_descriptor =
-      getDescriptor().getMessageTypes().get(21);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_essmodule_ESSPoint_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_ESSPoint_descriptor,
-        new java.lang.String[] { "BlackStartEnabled", "FrequencySetPointEnabled", "Function", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "Reset", "State", "SyncBackToGrid", "TransToIslndOnGridLossEnabled", "VoltageSetPointEnabled", "StartTime", });
+        new java.lang.String[] { "BlackStartEnabled", "Function", "Mode", "RampRates", "Reset", "State", "TransToIslndOnGridLossEnabled", "EnterServiceOperation", "HzWOperation", "LimitWOperation", "PFOperation", "TmHzTripOperation", "TmVoltTripOperation", "VArOperation", "VoltVarOperation", "VoltWOperation", "WVarOperation", "WOperation", });
+    internal_static_essmodule_ESSCurvePoint_descriptor =
+      getDescriptor().getMessageTypes().get(16);
+    internal_static_essmodule_ESSCurvePoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSCurvePoint_descriptor,
+        new java.lang.String[] { "Control", "StartTime", });
     internal_static_essmodule_ESSCSG_descriptor =
-      getDescriptor().getMessageTypes().get(22);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_essmodule_ESSCSG_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_ESSCSG_descriptor,
         new java.lang.String[] { "CrvPts", });
     internal_static_essmodule_ESSControlScheduleFSCH_descriptor =
-      getDescriptor().getMessageTypes().get(23);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_essmodule_ESSControlScheduleFSCH_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_ESSControlScheduleFSCH_descriptor,
         new java.lang.String[] { "ValDCSG", });
     internal_static_essmodule_EssControlFSCC_descriptor =
-      getDescriptor().getMessageTypes().get(24);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_essmodule_EssControlFSCC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_EssControlFSCC_descriptor,
         new java.lang.String[] { "ControlFSCC", "EssControlScheduleFSCH", });
     internal_static_essmodule_ESSControl_descriptor =
-      getDescriptor().getMessageTypes().get(25);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_essmodule_ESSControl_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_ESSControl_descriptor,
         new java.lang.String[] { "ControlValue", "Check", "EssControlFSCC", });
     internal_static_essmodule_ESSControlProfile_descriptor =
-      getDescriptor().getMessageTypes().get(26);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_essmodule_ESSControlProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_essmodule_ESSControlProfile_descriptor,
         new java.lang.String[] { "ControlMessageInfo", "Ess", "EssControl", });
+    internal_static_essmodule_ESSDiscreteControlDBAT_descriptor =
+      getDescriptor().getMessageTypes().get(22);
+    internal_static_essmodule_ESSDiscreteControlDBAT_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSDiscreteControlDBAT_descriptor,
+        new java.lang.String[] { "LogicalNodeForControl", "Control", });
+    internal_static_essmodule_ESSDiscreteControl_descriptor =
+      getDescriptor().getMessageTypes().get(23);
+    internal_static_essmodule_ESSDiscreteControl_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSDiscreteControl_descriptor,
+        new java.lang.String[] { "ControlValue", "Check", "EssDiscreteControlDBAT", });
+    internal_static_essmodule_ESSDiscreteControlProfile_descriptor =
+      getDescriptor().getMessageTypes().get(24);
+    internal_static_essmodule_ESSDiscreteControlProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSDiscreteControlProfile_descriptor,
+        new java.lang.String[] { "ControlMessageInfo", "Ess", "EssDiscreteControl", });
+    internal_static_essmodule_EssEventZBAT_descriptor =
+      getDescriptor().getMessageTypes().get(25);
+    internal_static_essmodule_EssEventZBAT_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_EssEventZBAT_descriptor,
+        new java.lang.String[] { "LogicalNodeForEventAndStatus", "BatHi", "BatLo", "BatSt", "Soc", "Stdby", "SoH", "WHAvail", });
+    internal_static_essmodule_ESSPointStatus_descriptor =
+      getDescriptor().getMessageTypes().get(26);
+    internal_static_essmodule_ESSPointStatus_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSPointStatus_descriptor,
+        new java.lang.String[] { "BlackStartEnabled", "FrequencySetPointEnabled", "Function", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "State", "SyncBackToGrid", "TransToIslndOnGridLossEnabled", "VoltageSetPointEnabled", "EnterServiceOperation", "HzWOperation", "LimitWOperation", "PFOperation", "TmHzTripOperation", "TmVoltTripOperation", "VArOperation", "VoltVarOperation", "VoltWOperation", "WVarOperation", });
+    internal_static_essmodule_ESSEventAndStatusZGEN_descriptor =
+      getDescriptor().getMessageTypes().get(27);
+    internal_static_essmodule_ESSEventAndStatusZGEN_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSEventAndStatusZGEN_descriptor,
+        new java.lang.String[] { "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "GnSynSt", "PointStatus", });
+    internal_static_essmodule_ESSEventZGEN_descriptor =
+      getDescriptor().getMessageTypes().get(28);
+    internal_static_essmodule_ESSEventZGEN_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSEventZGEN_descriptor,
+        new java.lang.String[] { "ESSEventAndStatusZGEN", });
+    internal_static_essmodule_ESSEvent_descriptor =
+      getDescriptor().getMessageTypes().get(29);
+    internal_static_essmodule_ESSEvent_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSEvent_descriptor,
+        new java.lang.String[] { "EventValue", "EssEventZBAT", "EssEventZGEN", });
+    internal_static_essmodule_ESSEventProfile_descriptor =
+      getDescriptor().getMessageTypes().get(30);
+    internal_static_essmodule_ESSEventProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSEventProfile_descriptor,
+        new java.lang.String[] { "EventMessageInfo", "Ess", "EssEvent", });
+    internal_static_essmodule_ESSReading_descriptor =
+      getDescriptor().getMessageTypes().get(31);
+    internal_static_essmodule_ESSReading_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSReading_descriptor,
+        new java.lang.String[] { "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", });
+    internal_static_essmodule_ESSReadingProfile_descriptor =
+      getDescriptor().getMessageTypes().get(32);
+    internal_static_essmodule_ESSReadingProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSReadingProfile_descriptor,
+        new java.lang.String[] { "ReadingMessageInfo", "Ess", "EssReading", });
+    internal_static_essmodule_EssStatusZBAT_descriptor =
+      getDescriptor().getMessageTypes().get(33);
+    internal_static_essmodule_EssStatusZBAT_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_EssStatusZBAT_descriptor,
+        new java.lang.String[] { "LogicalNodeForEventAndStatus", "BatSt", "GriMod", "Soc", "Stdby", "SoH", "WHAvail", });
+    internal_static_essmodule_ESSStatusZGEN_descriptor =
+      getDescriptor().getMessageTypes().get(34);
+    internal_static_essmodule_ESSStatusZGEN_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSStatusZGEN_descriptor,
+        new java.lang.String[] { "ESSEventAndStatusZGEN", });
+    internal_static_essmodule_ESSStatus_descriptor =
+      getDescriptor().getMessageTypes().get(35);
+    internal_static_essmodule_ESSStatus_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSStatus_descriptor,
+        new java.lang.String[] { "StatusValue", "EssStatusZBAT", "EssStatusZGEN", });
+    internal_static_essmodule_ESSStatusProfile_descriptor =
+      getDescriptor().getMessageTypes().get(36);
+    internal_static_essmodule_ESSStatusProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_essmodule_ESSStatusProfile_descriptor,
+        new java.lang.String[] { "StatusMessageInfo", "Ess", "EssStatus", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMin);

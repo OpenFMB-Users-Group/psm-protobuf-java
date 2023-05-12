@@ -29,74 +29,6 @@ private static final long serialVersionUID = 0L;
     return new CheckConditions();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private CheckConditions(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            com.google.protobuf.BoolValue.Builder subBuilder = null;
-            if (interlockCheck_ != null) {
-              subBuilder = interlockCheck_.toBuilder();
-            }
-            interlockCheck_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(interlockCheck_);
-              interlockCheck_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.BoolValue.Builder subBuilder = null;
-            if (synchroCheck_ != null) {
-              subBuilder = synchroCheck_.toBuilder();
-            }
-            synchroCheck_ = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(synchroCheck_);
-              synchroCheck_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_CheckConditions_descriptor;
@@ -151,7 +83,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getInterlockCheckOrBuilder() {
-    return getInterlockCheck();
+    return interlockCheck_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : interlockCheck_;
   }
 
   public static final int SYNCHROCHECK_FIELD_NUMBER = 2;
@@ -189,7 +121,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.BoolValueOrBuilder getSynchroCheckOrBuilder() {
-    return getSynchroCheck();
+    return synchroCheck_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : synchroCheck_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -212,7 +144,7 @@ private static final long serialVersionUID = 0L;
     if (synchroCheck_ != null) {
       output.writeMessage(2, getSynchroCheck());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -229,7 +161,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(2, getSynchroCheck());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -254,7 +186,7 @@ private static final long serialVersionUID = 0L;
       if (!getSynchroCheck()
           .equals(other.getSynchroCheck())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -273,7 +205,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + SYNCHROCHECK_FIELD_NUMBER;
       hash = (53 * hash) + getSynchroCheck().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -394,32 +326,26 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.CheckConditions.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (interlockCheckBuilder_ == null) {
-        interlockCheck_ = null;
-      } else {
-        interlockCheck_ = null;
+      bitField0_ = 0;
+      interlockCheck_ = null;
+      if (interlockCheckBuilder_ != null) {
+        interlockCheckBuilder_.dispose();
         interlockCheckBuilder_ = null;
       }
-      if (synchroCheckBuilder_ == null) {
-        synchroCheck_ = null;
-      } else {
-        synchroCheck_ = null;
+      synchroCheck_ = null;
+      if (synchroCheckBuilder_ != null) {
+        synchroCheckBuilder_.dispose();
         synchroCheckBuilder_ = null;
       }
       return this;
@@ -448,52 +374,25 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.CheckConditions buildPartial() {
       openfmb.commonmodule.CheckConditions result = new openfmb.commonmodule.CheckConditions(this);
-      if (interlockCheckBuilder_ == null) {
-        result.interlockCheck_ = interlockCheck_;
-      } else {
-        result.interlockCheck_ = interlockCheckBuilder_.build();
-      }
-      if (synchroCheckBuilder_ == null) {
-        result.synchroCheck_ = synchroCheck_;
-      } else {
-        result.synchroCheck_ = synchroCheckBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.commonmodule.CheckConditions result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.interlockCheck_ = interlockCheckBuilder_ == null
+            ? interlockCheck_
+            : interlockCheckBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.synchroCheck_ = synchroCheckBuilder_ == null
+            ? synchroCheck_
+            : synchroCheckBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.commonmodule.CheckConditions) {
@@ -512,7 +411,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasSynchroCheck()) {
         mergeSynchroCheck(other.getSynchroCheck());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -527,19 +426,47 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.CheckConditions parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getInterlockCheckFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getSynchroCheckFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.CheckConditions) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private com.google.protobuf.BoolValue interlockCheck_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -555,7 +482,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the interlockCheck field is set.
      */
     public boolean hasInterlockCheck() {
-      return interlockCheckBuilder_ != null || interlockCheck_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -589,11 +516,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         interlockCheck_ = value;
-        onChanged();
       } else {
         interlockCheckBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -609,11 +536,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.BoolValue.Builder builderForValue) {
       if (interlockCheckBuilder_ == null) {
         interlockCheck_ = builderForValue.build();
-        onChanged();
       } else {
         interlockCheckBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -627,17 +554,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeInterlockCheck(com.google.protobuf.BoolValue value) {
       if (interlockCheckBuilder_ == null) {
-        if (interlockCheck_ != null) {
-          interlockCheck_ =
-            com.google.protobuf.BoolValue.newBuilder(interlockCheck_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          interlockCheck_ != null &&
+          interlockCheck_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
+          getInterlockCheckBuilder().mergeFrom(value);
         } else {
           interlockCheck_ = value;
         }
-        onChanged();
       } else {
         interlockCheckBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -650,14 +578,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue interlockCheck = 1;</code>
      */
     public Builder clearInterlockCheck() {
-      if (interlockCheckBuilder_ == null) {
-        interlockCheck_ = null;
-        onChanged();
-      } else {
-        interlockCheck_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      interlockCheck_ = null;
+      if (interlockCheckBuilder_ != null) {
+        interlockCheckBuilder_.dispose();
         interlockCheckBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -670,7 +597,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue interlockCheck = 1;</code>
      */
     public com.google.protobuf.BoolValue.Builder getInterlockCheckBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getInterlockCheckFieldBuilder().getBuilder();
     }
@@ -726,7 +653,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the synchroCheck field is set.
      */
     public boolean hasSynchroCheck() {
-      return synchroCheckBuilder_ != null || synchroCheck_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -756,11 +683,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         synchroCheck_ = value;
-        onChanged();
       } else {
         synchroCheckBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -774,11 +701,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.BoolValue.Builder builderForValue) {
       if (synchroCheckBuilder_ == null) {
         synchroCheck_ = builderForValue.build();
-        onChanged();
       } else {
         synchroCheckBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -790,17 +717,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeSynchroCheck(com.google.protobuf.BoolValue value) {
       if (synchroCheckBuilder_ == null) {
-        if (synchroCheck_ != null) {
-          synchroCheck_ =
-            com.google.protobuf.BoolValue.newBuilder(synchroCheck_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          synchroCheck_ != null &&
+          synchroCheck_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
+          getSynchroCheckBuilder().mergeFrom(value);
         } else {
           synchroCheck_ = value;
         }
-        onChanged();
       } else {
         synchroCheckBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -811,14 +739,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue synchroCheck = 2;</code>
      */
     public Builder clearSynchroCheck() {
-      if (synchroCheckBuilder_ == null) {
-        synchroCheck_ = null;
-        onChanged();
-      } else {
-        synchroCheck_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      synchroCheck_ = null;
+      if (synchroCheckBuilder_ != null) {
+        synchroCheckBuilder_.dispose();
         synchroCheckBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -829,7 +756,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.BoolValue synchroCheck = 2;</code>
      */
     public com.google.protobuf.BoolValue.Builder getSynchroCheckBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getSynchroCheckFieldBuilder().getBuilder();
     }
@@ -901,7 +828,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new CheckConditions(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

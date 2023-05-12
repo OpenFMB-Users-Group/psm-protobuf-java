@@ -29,100 +29,6 @@ private static final long serialVersionUID = 0L;
     return new RampRate();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private RampRate(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (negativeReactivePowerKVArPerMin_ != null) {
-              subBuilder = negativeReactivePowerKVArPerMin_.toBuilder();
-            }
-            negativeReactivePowerKVArPerMin_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(negativeReactivePowerKVArPerMin_);
-              negativeReactivePowerKVArPerMin_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (negativeRealPowerKWPerMin_ != null) {
-              subBuilder = negativeRealPowerKWPerMin_.toBuilder();
-            }
-            negativeRealPowerKWPerMin_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(negativeRealPowerKWPerMin_);
-              negativeRealPowerKWPerMin_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (positiveReactivePowerKVArPerMin_ != null) {
-              subBuilder = positiveReactivePowerKVArPerMin_.toBuilder();
-            }
-            positiveReactivePowerKVArPerMin_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(positiveReactivePowerKVArPerMin_);
-              positiveReactivePowerKVArPerMin_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            com.google.protobuf.FloatValue.Builder subBuilder = null;
-            if (positiveRealPowerKWPerMin_ != null) {
-              subBuilder = positiveRealPowerKWPerMin_.toBuilder();
-            }
-            positiveRealPowerKWPerMin_ = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(positiveRealPowerKWPerMin_);
-              positiveRealPowerKWPerMin_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_RampRate_descriptor;
@@ -171,7 +77,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getNegativeReactivePowerKVArPerMinOrBuilder() {
-    return getNegativeReactivePowerKVArPerMin();
+    return negativeReactivePowerKVArPerMin_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : negativeReactivePowerKVArPerMin_;
   }
 
   public static final int NEGATIVEREALPOWERKWPERMIN_FIELD_NUMBER = 2;
@@ -209,7 +115,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getNegativeRealPowerKWPerMinOrBuilder() {
-    return getNegativeRealPowerKWPerMin();
+    return negativeRealPowerKWPerMin_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : negativeRealPowerKWPerMin_;
   }
 
   public static final int POSITIVEREACTIVEPOWERKVARPERMIN_FIELD_NUMBER = 3;
@@ -247,7 +153,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPositiveReactivePowerKVArPerMinOrBuilder() {
-    return getPositiveReactivePowerKVArPerMin();
+    return positiveReactivePowerKVArPerMin_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : positiveReactivePowerKVArPerMin_;
   }
 
   public static final int POSITIVEREALPOWERKWPERMIN_FIELD_NUMBER = 4;
@@ -285,7 +191,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public com.google.protobuf.FloatValueOrBuilder getPositiveRealPowerKWPerMinOrBuilder() {
-    return getPositiveRealPowerKWPerMin();
+    return positiveRealPowerKWPerMin_ == null ? com.google.protobuf.FloatValue.getDefaultInstance() : positiveRealPowerKWPerMin_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -314,7 +220,7 @@ private static final long serialVersionUID = 0L;
     if (positiveRealPowerKWPerMin_ != null) {
       output.writeMessage(4, getPositiveRealPowerKWPerMin());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -339,7 +245,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(4, getPositiveRealPowerKWPerMin());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -374,7 +280,7 @@ private static final long serialVersionUID = 0L;
       if (!getPositiveRealPowerKWPerMin()
           .equals(other.getPositiveRealPowerKWPerMin())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -401,7 +307,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + POSITIVEREALPOWERKWPERMIN_FIELD_NUMBER;
       hash = (53 * hash) + getPositiveRealPowerKWPerMin().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -522,44 +428,36 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.RampRate.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (negativeReactivePowerKVArPerMinBuilder_ == null) {
-        negativeReactivePowerKVArPerMin_ = null;
-      } else {
-        negativeReactivePowerKVArPerMin_ = null;
+      bitField0_ = 0;
+      negativeReactivePowerKVArPerMin_ = null;
+      if (negativeReactivePowerKVArPerMinBuilder_ != null) {
+        negativeReactivePowerKVArPerMinBuilder_.dispose();
         negativeReactivePowerKVArPerMinBuilder_ = null;
       }
-      if (negativeRealPowerKWPerMinBuilder_ == null) {
-        negativeRealPowerKWPerMin_ = null;
-      } else {
-        negativeRealPowerKWPerMin_ = null;
+      negativeRealPowerKWPerMin_ = null;
+      if (negativeRealPowerKWPerMinBuilder_ != null) {
+        negativeRealPowerKWPerMinBuilder_.dispose();
         negativeRealPowerKWPerMinBuilder_ = null;
       }
-      if (positiveReactivePowerKVArPerMinBuilder_ == null) {
-        positiveReactivePowerKVArPerMin_ = null;
-      } else {
-        positiveReactivePowerKVArPerMin_ = null;
+      positiveReactivePowerKVArPerMin_ = null;
+      if (positiveReactivePowerKVArPerMinBuilder_ != null) {
+        positiveReactivePowerKVArPerMinBuilder_.dispose();
         positiveReactivePowerKVArPerMinBuilder_ = null;
       }
-      if (positiveRealPowerKWPerMinBuilder_ == null) {
-        positiveRealPowerKWPerMin_ = null;
-      } else {
-        positiveRealPowerKWPerMin_ = null;
+      positiveRealPowerKWPerMin_ = null;
+      if (positiveRealPowerKWPerMinBuilder_ != null) {
+        positiveRealPowerKWPerMinBuilder_.dispose();
         positiveRealPowerKWPerMinBuilder_ = null;
       }
       return this;
@@ -588,62 +486,35 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.RampRate buildPartial() {
       openfmb.commonmodule.RampRate result = new openfmb.commonmodule.RampRate(this);
-      if (negativeReactivePowerKVArPerMinBuilder_ == null) {
-        result.negativeReactivePowerKVArPerMin_ = negativeReactivePowerKVArPerMin_;
-      } else {
-        result.negativeReactivePowerKVArPerMin_ = negativeReactivePowerKVArPerMinBuilder_.build();
-      }
-      if (negativeRealPowerKWPerMinBuilder_ == null) {
-        result.negativeRealPowerKWPerMin_ = negativeRealPowerKWPerMin_;
-      } else {
-        result.negativeRealPowerKWPerMin_ = negativeRealPowerKWPerMinBuilder_.build();
-      }
-      if (positiveReactivePowerKVArPerMinBuilder_ == null) {
-        result.positiveReactivePowerKVArPerMin_ = positiveReactivePowerKVArPerMin_;
-      } else {
-        result.positiveReactivePowerKVArPerMin_ = positiveReactivePowerKVArPerMinBuilder_.build();
-      }
-      if (positiveRealPowerKWPerMinBuilder_ == null) {
-        result.positiveRealPowerKWPerMin_ = positiveRealPowerKWPerMin_;
-      } else {
-        result.positiveRealPowerKWPerMin_ = positiveRealPowerKWPerMinBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.commonmodule.RampRate result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.negativeReactivePowerKVArPerMin_ = negativeReactivePowerKVArPerMinBuilder_ == null
+            ? negativeReactivePowerKVArPerMin_
+            : negativeReactivePowerKVArPerMinBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.negativeRealPowerKWPerMin_ = negativeRealPowerKWPerMinBuilder_ == null
+            ? negativeRealPowerKWPerMin_
+            : negativeRealPowerKWPerMinBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.positiveReactivePowerKVArPerMin_ = positiveReactivePowerKVArPerMinBuilder_ == null
+            ? positiveReactivePowerKVArPerMin_
+            : positiveReactivePowerKVArPerMinBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.positiveRealPowerKWPerMin_ = positiveRealPowerKWPerMinBuilder_ == null
+            ? positiveRealPowerKWPerMin_
+            : positiveRealPowerKWPerMinBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.commonmodule.RampRate) {
@@ -668,7 +539,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasPositiveRealPowerKWPerMin()) {
         mergePositiveRealPowerKWPerMin(other.getPositiveRealPowerKWPerMin());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -683,19 +554,61 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.RampRate parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getNegativeReactivePowerKVArPerMinFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getNegativeRealPowerKWPerMinFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getPositiveReactivePowerKVArPerMinFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getPositiveRealPowerKWPerMinFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.RampRate) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private com.google.protobuf.FloatValue negativeReactivePowerKVArPerMin_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -709,7 +622,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the negativeReactivePowerKVArPerMin field is set.
      */
     public boolean hasNegativeReactivePowerKVArPerMin() {
-      return negativeReactivePowerKVArPerMinBuilder_ != null || negativeReactivePowerKVArPerMin_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -739,11 +652,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         negativeReactivePowerKVArPerMin_ = value;
-        onChanged();
       } else {
         negativeReactivePowerKVArPerMinBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -757,11 +670,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (negativeReactivePowerKVArPerMinBuilder_ == null) {
         negativeReactivePowerKVArPerMin_ = builderForValue.build();
-        onChanged();
       } else {
         negativeReactivePowerKVArPerMinBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -773,17 +686,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeNegativeReactivePowerKVArPerMin(com.google.protobuf.FloatValue value) {
       if (negativeReactivePowerKVArPerMinBuilder_ == null) {
-        if (negativeReactivePowerKVArPerMin_ != null) {
-          negativeReactivePowerKVArPerMin_ =
-            com.google.protobuf.FloatValue.newBuilder(negativeReactivePowerKVArPerMin_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          negativeReactivePowerKVArPerMin_ != null &&
+          negativeReactivePowerKVArPerMin_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getNegativeReactivePowerKVArPerMinBuilder().mergeFrom(value);
         } else {
           negativeReactivePowerKVArPerMin_ = value;
         }
-        onChanged();
       } else {
         negativeReactivePowerKVArPerMinBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -794,14 +708,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue negativeReactivePowerKVArPerMin = 1;</code>
      */
     public Builder clearNegativeReactivePowerKVArPerMin() {
-      if (negativeReactivePowerKVArPerMinBuilder_ == null) {
-        negativeReactivePowerKVArPerMin_ = null;
-        onChanged();
-      } else {
-        negativeReactivePowerKVArPerMin_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      negativeReactivePowerKVArPerMin_ = null;
+      if (negativeReactivePowerKVArPerMinBuilder_ != null) {
+        negativeReactivePowerKVArPerMinBuilder_.dispose();
         negativeReactivePowerKVArPerMinBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -812,7 +725,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue negativeReactivePowerKVArPerMin = 1;</code>
      */
     public com.google.protobuf.FloatValue.Builder getNegativeReactivePowerKVArPerMinBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getNegativeReactivePowerKVArPerMinFieldBuilder().getBuilder();
     }
@@ -864,7 +777,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the negativeRealPowerKWPerMin field is set.
      */
     public boolean hasNegativeRealPowerKWPerMin() {
-      return negativeRealPowerKWPerMinBuilder_ != null || negativeRealPowerKWPerMin_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -894,11 +807,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         negativeRealPowerKWPerMin_ = value;
-        onChanged();
       } else {
         negativeRealPowerKWPerMinBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -912,11 +825,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (negativeRealPowerKWPerMinBuilder_ == null) {
         negativeRealPowerKWPerMin_ = builderForValue.build();
-        onChanged();
       } else {
         negativeRealPowerKWPerMinBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -928,17 +841,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeNegativeRealPowerKWPerMin(com.google.protobuf.FloatValue value) {
       if (negativeRealPowerKWPerMinBuilder_ == null) {
-        if (negativeRealPowerKWPerMin_ != null) {
-          negativeRealPowerKWPerMin_ =
-            com.google.protobuf.FloatValue.newBuilder(negativeRealPowerKWPerMin_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          negativeRealPowerKWPerMin_ != null &&
+          negativeRealPowerKWPerMin_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getNegativeRealPowerKWPerMinBuilder().mergeFrom(value);
         } else {
           negativeRealPowerKWPerMin_ = value;
         }
-        onChanged();
       } else {
         negativeRealPowerKWPerMinBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -949,14 +863,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue negativeRealPowerKWPerMin = 2;</code>
      */
     public Builder clearNegativeRealPowerKWPerMin() {
-      if (negativeRealPowerKWPerMinBuilder_ == null) {
-        negativeRealPowerKWPerMin_ = null;
-        onChanged();
-      } else {
-        negativeRealPowerKWPerMin_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      negativeRealPowerKWPerMin_ = null;
+      if (negativeRealPowerKWPerMinBuilder_ != null) {
+        negativeRealPowerKWPerMinBuilder_.dispose();
         negativeRealPowerKWPerMinBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -967,7 +880,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue negativeRealPowerKWPerMin = 2;</code>
      */
     public com.google.protobuf.FloatValue.Builder getNegativeRealPowerKWPerMinBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getNegativeRealPowerKWPerMinFieldBuilder().getBuilder();
     }
@@ -1019,7 +932,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the positiveReactivePowerKVArPerMin field is set.
      */
     public boolean hasPositiveReactivePowerKVArPerMin() {
-      return positiveReactivePowerKVArPerMinBuilder_ != null || positiveReactivePowerKVArPerMin_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1049,11 +962,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         positiveReactivePowerKVArPerMin_ = value;
-        onChanged();
       } else {
         positiveReactivePowerKVArPerMinBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1067,11 +980,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (positiveReactivePowerKVArPerMinBuilder_ == null) {
         positiveReactivePowerKVArPerMin_ = builderForValue.build();
-        onChanged();
       } else {
         positiveReactivePowerKVArPerMinBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1083,17 +996,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePositiveReactivePowerKVArPerMin(com.google.protobuf.FloatValue value) {
       if (positiveReactivePowerKVArPerMinBuilder_ == null) {
-        if (positiveReactivePowerKVArPerMin_ != null) {
-          positiveReactivePowerKVArPerMin_ =
-            com.google.protobuf.FloatValue.newBuilder(positiveReactivePowerKVArPerMin_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          positiveReactivePowerKVArPerMin_ != null &&
+          positiveReactivePowerKVArPerMin_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getPositiveReactivePowerKVArPerMinBuilder().mergeFrom(value);
         } else {
           positiveReactivePowerKVArPerMin_ = value;
         }
-        onChanged();
       } else {
         positiveReactivePowerKVArPerMinBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1104,14 +1018,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue positiveReactivePowerKVArPerMin = 3;</code>
      */
     public Builder clearPositiveReactivePowerKVArPerMin() {
-      if (positiveReactivePowerKVArPerMinBuilder_ == null) {
-        positiveReactivePowerKVArPerMin_ = null;
-        onChanged();
-      } else {
-        positiveReactivePowerKVArPerMin_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      positiveReactivePowerKVArPerMin_ = null;
+      if (positiveReactivePowerKVArPerMinBuilder_ != null) {
+        positiveReactivePowerKVArPerMinBuilder_.dispose();
         positiveReactivePowerKVArPerMinBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1122,7 +1035,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue positiveReactivePowerKVArPerMin = 3;</code>
      */
     public com.google.protobuf.FloatValue.Builder getPositiveReactivePowerKVArPerMinBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getPositiveReactivePowerKVArPerMinFieldBuilder().getBuilder();
     }
@@ -1174,7 +1087,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the positiveRealPowerKWPerMin field is set.
      */
     public boolean hasPositiveRealPowerKWPerMin() {
-      return positiveRealPowerKWPerMinBuilder_ != null || positiveRealPowerKWPerMin_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1204,11 +1117,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         positiveRealPowerKWPerMin_ = value;
-        onChanged();
       } else {
         positiveRealPowerKWPerMinBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1222,11 +1135,11 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.FloatValue.Builder builderForValue) {
       if (positiveRealPowerKWPerMinBuilder_ == null) {
         positiveRealPowerKWPerMin_ = builderForValue.build();
-        onChanged();
       } else {
         positiveRealPowerKWPerMinBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1238,17 +1151,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePositiveRealPowerKWPerMin(com.google.protobuf.FloatValue value) {
       if (positiveRealPowerKWPerMinBuilder_ == null) {
-        if (positiveRealPowerKWPerMin_ != null) {
-          positiveRealPowerKWPerMin_ =
-            com.google.protobuf.FloatValue.newBuilder(positiveRealPowerKWPerMin_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          positiveRealPowerKWPerMin_ != null &&
+          positiveRealPowerKWPerMin_ != com.google.protobuf.FloatValue.getDefaultInstance()) {
+          getPositiveRealPowerKWPerMinBuilder().mergeFrom(value);
         } else {
           positiveRealPowerKWPerMin_ = value;
         }
-        onChanged();
       } else {
         positiveRealPowerKWPerMinBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1259,14 +1173,13 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue positiveRealPowerKWPerMin = 4;</code>
      */
     public Builder clearPositiveRealPowerKWPerMin() {
-      if (positiveRealPowerKWPerMinBuilder_ == null) {
-        positiveRealPowerKWPerMin_ = null;
-        onChanged();
-      } else {
-        positiveRealPowerKWPerMin_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      positiveRealPowerKWPerMin_ = null;
+      if (positiveRealPowerKWPerMinBuilder_ != null) {
+        positiveRealPowerKWPerMinBuilder_.dispose();
         positiveRealPowerKWPerMinBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1277,7 +1190,7 @@ private static final long serialVersionUID = 0L;
      * <code>.google.protobuf.FloatValue positiveRealPowerKWPerMin = 4;</code>
      */
     public com.google.protobuf.FloatValue.Builder getPositiveRealPowerKWPerMinBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getPositiveRealPowerKWPerMinFieldBuilder().getBuilder();
     }
@@ -1349,7 +1262,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new RampRate(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

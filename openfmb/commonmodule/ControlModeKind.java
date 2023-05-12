@@ -157,7 +157,7 @@ public enum ControlModeKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(19);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(22);
   }
 
   private static final ControlModeKind[] VALUES = values();

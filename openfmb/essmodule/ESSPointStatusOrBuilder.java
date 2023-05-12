@@ -117,7 +117,7 @@ public interface ESSPointStatusOrBuilder extends
 
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 5;</code>
@@ -126,7 +126,7 @@ public interface ESSPointStatusOrBuilder extends
   boolean hasPctHzDroop();
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 5;</code>
@@ -135,7 +135,7 @@ public interface ESSPointStatusOrBuilder extends
   com.google.protobuf.FloatValue getPctHzDroop();
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctHzDroop = 5;</code>
@@ -144,7 +144,7 @@ public interface ESSPointStatusOrBuilder extends
 
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 6;</code>
@@ -153,7 +153,7 @@ public interface ESSPointStatusOrBuilder extends
   boolean hasPctVDroop();
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 6;</code>
@@ -162,7 +162,7 @@ public interface ESSPointStatusOrBuilder extends
   com.google.protobuf.FloatValue getPctVDroop();
   /**
    * <pre>
-   * Black start enable
+   * MISSING DOCUMENTATION!!!
    * </pre>
    *
    * <code>.google.protobuf.FloatValue pctVDroop = 6;</code>
@@ -357,4 +357,274 @@ public interface ESSPointStatusOrBuilder extends
    * <code>.commonmodule.StatusSPS voltageSetPointEnabled = 13;</code>
    */
   openfmb.commonmodule.StatusSPSOrBuilder getVoltageSetPointEnabledOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 14;</code>
+   * @return Whether the enterServiceOperation field is set.
+   */
+  boolean hasEnterServiceOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 14;</code>
+   * @return The enterServiceOperation.
+   */
+  openfmb.commonmodule.EnterServiceAPC getEnterServiceOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.EnterServiceAPC enterServiceOperation = 14;</code>
+   */
+  openfmb.commonmodule.EnterServiceAPCOrBuilder getEnterServiceOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.HzWAPC hzWOperation = 15;</code>
+   * @return Whether the hzWOperation field is set.
+   */
+  boolean hasHzWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.HzWAPC hzWOperation = 15;</code>
+   * @return The hzWOperation.
+   */
+  openfmb.commonmodule.HzWAPC getHzWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.HzWAPC hzWOperation = 15;</code>
+   */
+  openfmb.commonmodule.HzWAPCOrBuilder getHzWOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.LimitWAPC limitWOperation = 16;</code>
+   * @return Whether the limitWOperation field is set.
+   */
+  boolean hasLimitWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.LimitWAPC limitWOperation = 16;</code>
+   * @return The limitWOperation.
+   */
+  openfmb.commonmodule.LimitWAPC getLimitWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.LimitWAPC limitWOperation = 16;</code>
+   */
+  openfmb.commonmodule.LimitWAPCOrBuilder getLimitWOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.PFSPC pFOperation = 17;</code>
+   * @return Whether the pFOperation field is set.
+   */
+  boolean hasPFOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.PFSPC pFOperation = 17;</code>
+   * @return The pFOperation.
+   */
+  openfmb.commonmodule.PFSPC getPFOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.PFSPC pFOperation = 17;</code>
+   */
+  openfmb.commonmodule.PFSPCOrBuilder getPFOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmHzCSG tmHzTripOperation = 18;</code>
+   * @return Whether the tmHzTripOperation field is set.
+   */
+  boolean hasTmHzTripOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmHzCSG tmHzTripOperation = 18;</code>
+   * @return The tmHzTripOperation.
+   */
+  openfmb.commonmodule.TmHzCSG getTmHzTripOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmHzCSG tmHzTripOperation = 18;</code>
+   */
+  openfmb.commonmodule.TmHzCSGOrBuilder getTmHzTripOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 19;</code>
+   * @return Whether the tmVoltTripOperation field is set.
+   */
+  boolean hasTmVoltTripOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 19;</code>
+   * @return The tmVoltTripOperation.
+   */
+  openfmb.commonmodule.TmVoltCSG getTmVoltTripOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.TmVoltCSG tmVoltTripOperation = 19;</code>
+   */
+  openfmb.commonmodule.TmVoltCSGOrBuilder getTmVoltTripOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VarSPC vArOperation = 20;</code>
+   * @return Whether the vArOperation field is set.
+   */
+  boolean hasVArOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VarSPC vArOperation = 20;</code>
+   * @return The vArOperation.
+   */
+  openfmb.commonmodule.VarSPC getVArOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VarSPC vArOperation = 20;</code>
+   */
+  openfmb.commonmodule.VarSPCOrBuilder getVArOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltVarCSG voltVarOperation = 21;</code>
+   * @return Whether the voltVarOperation field is set.
+   */
+  boolean hasVoltVarOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltVarCSG voltVarOperation = 21;</code>
+   * @return The voltVarOperation.
+   */
+  openfmb.commonmodule.VoltVarCSG getVoltVarOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltVarCSG voltVarOperation = 21;</code>
+   */
+  openfmb.commonmodule.VoltVarCSGOrBuilder getVoltVarOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltWCSG voltWOperation = 22;</code>
+   * @return Whether the voltWOperation field is set.
+   */
+  boolean hasVoltWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltWCSG voltWOperation = 22;</code>
+   * @return The voltWOperation.
+   */
+  openfmb.commonmodule.VoltWCSG getVoltWOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.VoltWCSG voltWOperation = 22;</code>
+   */
+  openfmb.commonmodule.VoltWCSGOrBuilder getVoltWOperationOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WVarCSG wVarOperation = 23;</code>
+   * @return Whether the wVarOperation field is set.
+   */
+  boolean hasWVarOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WVarCSG wVarOperation = 23;</code>
+   * @return The wVarOperation.
+   */
+  openfmb.commonmodule.WVarCSG getWVarOperation();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.WVarCSG wVarOperation = 23;</code>
+   */
+  openfmb.commonmodule.WVarCSGOrBuilder getWVarOperationOrBuilder();
 }

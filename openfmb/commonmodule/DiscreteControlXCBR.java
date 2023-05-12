@@ -29,113 +29,6 @@ private static final long serialVersionUID = 0L;
     return new DiscreteControlXCBR();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private DiscreteControlXCBR(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 10: {
-            openfmb.commonmodule.LogicalNodeForControl.Builder subBuilder = null;
-            if (logicalNodeForControl_ != null) {
-              subBuilder = logicalNodeForControl_.toBuilder();
-            }
-            logicalNodeForControl_ = input.readMessage(openfmb.commonmodule.LogicalNodeForControl.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(logicalNodeForControl_);
-              logicalNodeForControl_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 18: {
-            openfmb.commonmodule.PhaseDPC.Builder subBuilder = null;
-            if (pos_ != null) {
-              subBuilder = pos_.toBuilder();
-            }
-            pos_ = input.readMessage(openfmb.commonmodule.PhaseDPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(pos_);
-              pos_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 26: {
-            openfmb.commonmodule.ControlINC.Builder subBuilder = null;
-            if (protectionMode_ != null) {
-              subBuilder = protectionMode_.toBuilder();
-            }
-            protectionMode_ = input.readMessage(openfmb.commonmodule.ControlINC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(protectionMode_);
-              protectionMode_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 34: {
-            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
-            if (recloseEnabled_ != null) {
-              subBuilder = recloseEnabled_.toBuilder();
-            }
-            recloseEnabled_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(recloseEnabled_);
-              recloseEnabled_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          case 42: {
-            openfmb.commonmodule.ControlSPC.Builder subBuilder = null;
-            if (resetProtectionPickup_ != null) {
-              subBuilder = resetProtectionPickup_.toBuilder();
-            }
-            resetProtectionPickup_ = input.readMessage(openfmb.commonmodule.ControlSPC.parser(), extensionRegistry);
-            if (subBuilder != null) {
-              subBuilder.mergeFrom(resetProtectionPickup_);
-              resetProtectionPickup_ = subBuilder.buildPartial();
-            }
-
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_DiscreteControlXCBR_descriptor;
@@ -184,7 +77,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.LogicalNodeForControlOrBuilder getLogicalNodeForControlOrBuilder() {
-    return getLogicalNodeForControl();
+    return logicalNodeForControl_ == null ? openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance() : logicalNodeForControl_;
   }
 
   public static final int POS_FIELD_NUMBER = 2;
@@ -222,7 +115,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.PhaseDPCOrBuilder getPosOrBuilder() {
-    return getPos();
+    return pos_ == null ? openfmb.commonmodule.PhaseDPC.getDefaultInstance() : pos_;
   }
 
   public static final int PROTECTIONMODE_FIELD_NUMBER = 3;
@@ -263,7 +156,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlINCOrBuilder getProtectionModeOrBuilder() {
-    return getProtectionMode();
+    return protectionMode_ == null ? openfmb.commonmodule.ControlINC.getDefaultInstance() : protectionMode_;
   }
 
   public static final int RECLOSEENABLED_FIELD_NUMBER = 4;
@@ -301,7 +194,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlSPCOrBuilder getRecloseEnabledOrBuilder() {
-    return getRecloseEnabled();
+    return recloseEnabled_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : recloseEnabled_;
   }
 
   public static final int RESETPROTECTIONPICKUP_FIELD_NUMBER = 5;
@@ -339,7 +232,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public openfmb.commonmodule.ControlSPCOrBuilder getResetProtectionPickupOrBuilder() {
-    return getResetProtectionPickup();
+    return resetProtectionPickup_ == null ? openfmb.commonmodule.ControlSPC.getDefaultInstance() : resetProtectionPickup_;
   }
 
   private byte memoizedIsInitialized = -1;
@@ -371,7 +264,7 @@ private static final long serialVersionUID = 0L;
     if (resetProtectionPickup_ != null) {
       output.writeMessage(5, getResetProtectionPickup());
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -400,7 +293,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(5, getResetProtectionPickup());
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -440,7 +333,7 @@ private static final long serialVersionUID = 0L;
       if (!getResetProtectionPickup()
           .equals(other.getResetProtectionPickup())) return false;
     }
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -471,7 +364,7 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + RESETPROTECTIONPICKUP_FIELD_NUMBER;
       hash = (53 * hash) + getResetProtectionPickup().hashCode();
     }
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -592,50 +485,41 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.DiscreteControlXCBR.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
-      if (logicalNodeForControlBuilder_ == null) {
-        logicalNodeForControl_ = null;
-      } else {
-        logicalNodeForControl_ = null;
+      bitField0_ = 0;
+      logicalNodeForControl_ = null;
+      if (logicalNodeForControlBuilder_ != null) {
+        logicalNodeForControlBuilder_.dispose();
         logicalNodeForControlBuilder_ = null;
       }
-      if (posBuilder_ == null) {
-        pos_ = null;
-      } else {
-        pos_ = null;
+      pos_ = null;
+      if (posBuilder_ != null) {
+        posBuilder_.dispose();
         posBuilder_ = null;
       }
-      if (protectionModeBuilder_ == null) {
-        protectionMode_ = null;
-      } else {
-        protectionMode_ = null;
+      protectionMode_ = null;
+      if (protectionModeBuilder_ != null) {
+        protectionModeBuilder_.dispose();
         protectionModeBuilder_ = null;
       }
-      if (recloseEnabledBuilder_ == null) {
-        recloseEnabled_ = null;
-      } else {
-        recloseEnabled_ = null;
+      recloseEnabled_ = null;
+      if (recloseEnabledBuilder_ != null) {
+        recloseEnabledBuilder_.dispose();
         recloseEnabledBuilder_ = null;
       }
-      if (resetProtectionPickupBuilder_ == null) {
-        resetProtectionPickup_ = null;
-      } else {
-        resetProtectionPickup_ = null;
+      resetProtectionPickup_ = null;
+      if (resetProtectionPickupBuilder_ != null) {
+        resetProtectionPickupBuilder_.dispose();
         resetProtectionPickupBuilder_ = null;
       }
       return this;
@@ -664,67 +548,40 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.DiscreteControlXCBR buildPartial() {
       openfmb.commonmodule.DiscreteControlXCBR result = new openfmb.commonmodule.DiscreteControlXCBR(this);
-      if (logicalNodeForControlBuilder_ == null) {
-        result.logicalNodeForControl_ = logicalNodeForControl_;
-      } else {
-        result.logicalNodeForControl_ = logicalNodeForControlBuilder_.build();
-      }
-      if (posBuilder_ == null) {
-        result.pos_ = pos_;
-      } else {
-        result.pos_ = posBuilder_.build();
-      }
-      if (protectionModeBuilder_ == null) {
-        result.protectionMode_ = protectionMode_;
-      } else {
-        result.protectionMode_ = protectionModeBuilder_.build();
-      }
-      if (recloseEnabledBuilder_ == null) {
-        result.recloseEnabled_ = recloseEnabled_;
-      } else {
-        result.recloseEnabled_ = recloseEnabledBuilder_.build();
-      }
-      if (resetProtectionPickupBuilder_ == null) {
-        result.resetProtectionPickup_ = resetProtectionPickup_;
-      } else {
-        result.resetProtectionPickup_ = resetProtectionPickupBuilder_.build();
-      }
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.commonmodule.DiscreteControlXCBR result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.logicalNodeForControl_ = logicalNodeForControlBuilder_ == null
+            ? logicalNodeForControl_
+            : logicalNodeForControlBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.pos_ = posBuilder_ == null
+            ? pos_
+            : posBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.protectionMode_ = protectionModeBuilder_ == null
+            ? protectionMode_
+            : protectionModeBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.recloseEnabled_ = recloseEnabledBuilder_ == null
+            ? recloseEnabled_
+            : recloseEnabledBuilder_.build();
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.resetProtectionPickup_ = resetProtectionPickupBuilder_ == null
+            ? resetProtectionPickup_
+            : resetProtectionPickupBuilder_.build();
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.commonmodule.DiscreteControlXCBR) {
@@ -752,7 +609,7 @@ private static final long serialVersionUID = 0L;
       if (other.hasResetProtectionPickup()) {
         mergeResetProtectionPickup(other.getResetProtectionPickup());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -767,19 +624,68 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.DiscreteControlXCBR parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              input.readMessage(
+                  getLogicalNodeForControlFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              input.readMessage(
+                  getPosFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              input.readMessage(
+                  getProtectionModeFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            case 34: {
+              input.readMessage(
+                  getRecloseEnabledFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              input.readMessage(
+                  getResetProtectionPickupFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.DiscreteControlXCBR) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private openfmb.commonmodule.LogicalNodeForControl logicalNodeForControl_;
     private com.google.protobuf.SingleFieldBuilderV3<
@@ -793,7 +699,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the logicalNodeForControl field is set.
      */
     public boolean hasLogicalNodeForControl() {
-      return logicalNodeForControlBuilder_ != null || logicalNodeForControl_ != null;
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <pre>
@@ -823,11 +729,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         logicalNodeForControl_ = value;
-        onChanged();
       } else {
         logicalNodeForControlBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -841,11 +747,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.LogicalNodeForControl.Builder builderForValue) {
       if (logicalNodeForControlBuilder_ == null) {
         logicalNodeForControl_ = builderForValue.build();
-        onChanged();
       } else {
         logicalNodeForControlBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -857,17 +763,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeLogicalNodeForControl(openfmb.commonmodule.LogicalNodeForControl value) {
       if (logicalNodeForControlBuilder_ == null) {
-        if (logicalNodeForControl_ != null) {
-          logicalNodeForControl_ =
-            openfmb.commonmodule.LogicalNodeForControl.newBuilder(logicalNodeForControl_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000001) != 0) &&
+          logicalNodeForControl_ != null &&
+          logicalNodeForControl_ != openfmb.commonmodule.LogicalNodeForControl.getDefaultInstance()) {
+          getLogicalNodeForControlBuilder().mergeFrom(value);
         } else {
           logicalNodeForControl_ = value;
         }
-        onChanged();
       } else {
         logicalNodeForControlBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000001;
+      onChanged();
       return this;
     }
     /**
@@ -878,14 +785,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
     public Builder clearLogicalNodeForControl() {
-      if (logicalNodeForControlBuilder_ == null) {
-        logicalNodeForControl_ = null;
-        onChanged();
-      } else {
-        logicalNodeForControl_ = null;
+      bitField0_ = (bitField0_ & ~0x00000001);
+      logicalNodeForControl_ = null;
+      if (logicalNodeForControlBuilder_ != null) {
+        logicalNodeForControlBuilder_.dispose();
         logicalNodeForControlBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -896,7 +802,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.LogicalNodeForControl logicalNodeForControl = 1 [(.uml.option_parent_message) = true];</code>
      */
     public openfmb.commonmodule.LogicalNodeForControl.Builder getLogicalNodeForControlBuilder() {
-      
+      bitField0_ |= 0x00000001;
       onChanged();
       return getLogicalNodeForControlFieldBuilder().getBuilder();
     }
@@ -948,7 +854,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the pos field is set.
      */
     public boolean hasPos() {
-      return posBuilder_ != null || pos_ != null;
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -978,11 +884,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         pos_ = value;
-        onChanged();
       } else {
         posBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -996,11 +902,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.PhaseDPC.Builder builderForValue) {
       if (posBuilder_ == null) {
         pos_ = builderForValue.build();
-        onChanged();
       } else {
         posBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1012,17 +918,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergePos(openfmb.commonmodule.PhaseDPC value) {
       if (posBuilder_ == null) {
-        if (pos_ != null) {
-          pos_ =
-            openfmb.commonmodule.PhaseDPC.newBuilder(pos_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000002) != 0) &&
+          pos_ != null &&
+          pos_ != openfmb.commonmodule.PhaseDPC.getDefaultInstance()) {
+          getPosBuilder().mergeFrom(value);
         } else {
           pos_ = value;
         }
-        onChanged();
       } else {
         posBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000002;
+      onChanged();
       return this;
     }
     /**
@@ -1033,14 +940,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.PhaseDPC Pos = 2;</code>
      */
     public Builder clearPos() {
-      if (posBuilder_ == null) {
-        pos_ = null;
-        onChanged();
-      } else {
-        pos_ = null;
+      bitField0_ = (bitField0_ & ~0x00000002);
+      pos_ = null;
+      if (posBuilder_ != null) {
+        posBuilder_.dispose();
         posBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1051,7 +957,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.PhaseDPC Pos = 2;</code>
      */
     public openfmb.commonmodule.PhaseDPC.Builder getPosBuilder() {
-      
+      bitField0_ |= 0x00000002;
       onChanged();
       return getPosFieldBuilder().getBuilder();
     }
@@ -1104,7 +1010,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the protectionMode field is set.
      */
     public boolean hasProtectionMode() {
-      return protectionModeBuilder_ != null || protectionMode_ != null;
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <pre>
@@ -1136,11 +1042,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         protectionMode_ = value;
-        onChanged();
       } else {
         protectionModeBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1155,11 +1061,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlINC.Builder builderForValue) {
       if (protectionModeBuilder_ == null) {
         protectionMode_ = builderForValue.build();
-        onChanged();
       } else {
         protectionModeBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1172,17 +1078,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeProtectionMode(openfmb.commonmodule.ControlINC value) {
       if (protectionModeBuilder_ == null) {
-        if (protectionMode_ != null) {
-          protectionMode_ =
-            openfmb.commonmodule.ControlINC.newBuilder(protectionMode_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000004) != 0) &&
+          protectionMode_ != null &&
+          protectionMode_ != openfmb.commonmodule.ControlINC.getDefaultInstance()) {
+          getProtectionModeBuilder().mergeFrom(value);
         } else {
           protectionMode_ = value;
         }
-        onChanged();
       } else {
         protectionModeBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000004;
+      onChanged();
       return this;
     }
     /**
@@ -1194,14 +1101,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlINC ProtectionMode = 3;</code>
      */
     public Builder clearProtectionMode() {
-      if (protectionModeBuilder_ == null) {
-        protectionMode_ = null;
-        onChanged();
-      } else {
-        protectionMode_ = null;
+      bitField0_ = (bitField0_ & ~0x00000004);
+      protectionMode_ = null;
+      if (protectionModeBuilder_ != null) {
+        protectionModeBuilder_.dispose();
         protectionModeBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1213,7 +1119,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlINC ProtectionMode = 3;</code>
      */
     public openfmb.commonmodule.ControlINC.Builder getProtectionModeBuilder() {
-      
+      bitField0_ |= 0x00000004;
       onChanged();
       return getProtectionModeFieldBuilder().getBuilder();
     }
@@ -1267,7 +1173,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the recloseEnabled field is set.
      */
     public boolean hasRecloseEnabled() {
-      return recloseEnabledBuilder_ != null || recloseEnabled_ != null;
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
@@ -1297,11 +1203,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         recloseEnabled_ = value;
-        onChanged();
       } else {
         recloseEnabledBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1315,11 +1221,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (recloseEnabledBuilder_ == null) {
         recloseEnabled_ = builderForValue.build();
-        onChanged();
       } else {
         recloseEnabledBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1331,17 +1237,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeRecloseEnabled(openfmb.commonmodule.ControlSPC value) {
       if (recloseEnabledBuilder_ == null) {
-        if (recloseEnabled_ != null) {
-          recloseEnabled_ =
-            openfmb.commonmodule.ControlSPC.newBuilder(recloseEnabled_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000008) != 0) &&
+          recloseEnabled_ != null &&
+          recloseEnabled_ != openfmb.commonmodule.ControlSPC.getDefaultInstance()) {
+          getRecloseEnabledBuilder().mergeFrom(value);
         } else {
           recloseEnabled_ = value;
         }
-        onChanged();
       } else {
         recloseEnabledBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000008;
+      onChanged();
       return this;
     }
     /**
@@ -1352,14 +1259,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC RecloseEnabled = 4;</code>
      */
     public Builder clearRecloseEnabled() {
-      if (recloseEnabledBuilder_ == null) {
-        recloseEnabled_ = null;
-        onChanged();
-      } else {
-        recloseEnabled_ = null;
+      bitField0_ = (bitField0_ & ~0x00000008);
+      recloseEnabled_ = null;
+      if (recloseEnabledBuilder_ != null) {
+        recloseEnabledBuilder_.dispose();
         recloseEnabledBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1370,7 +1276,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC RecloseEnabled = 4;</code>
      */
     public openfmb.commonmodule.ControlSPC.Builder getRecloseEnabledBuilder() {
-      
+      bitField0_ |= 0x00000008;
       onChanged();
       return getRecloseEnabledFieldBuilder().getBuilder();
     }
@@ -1422,7 +1328,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the resetProtectionPickup field is set.
      */
     public boolean hasResetProtectionPickup() {
-      return resetProtectionPickupBuilder_ != null || resetProtectionPickup_ != null;
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
@@ -1452,11 +1358,11 @@ private static final long serialVersionUID = 0L;
           throw new NullPointerException();
         }
         resetProtectionPickup_ = value;
-        onChanged();
       } else {
         resetProtectionPickupBuilder_.setMessage(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1470,11 +1376,11 @@ private static final long serialVersionUID = 0L;
         openfmb.commonmodule.ControlSPC.Builder builderForValue) {
       if (resetProtectionPickupBuilder_ == null) {
         resetProtectionPickup_ = builderForValue.build();
-        onChanged();
       } else {
         resetProtectionPickupBuilder_.setMessage(builderForValue.build());
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1486,17 +1392,18 @@ private static final long serialVersionUID = 0L;
      */
     public Builder mergeResetProtectionPickup(openfmb.commonmodule.ControlSPC value) {
       if (resetProtectionPickupBuilder_ == null) {
-        if (resetProtectionPickup_ != null) {
-          resetProtectionPickup_ =
-            openfmb.commonmodule.ControlSPC.newBuilder(resetProtectionPickup_).mergeFrom(value).buildPartial();
+        if (((bitField0_ & 0x00000010) != 0) &&
+          resetProtectionPickup_ != null &&
+          resetProtectionPickup_ != openfmb.commonmodule.ControlSPC.getDefaultInstance()) {
+          getResetProtectionPickupBuilder().mergeFrom(value);
         } else {
           resetProtectionPickup_ = value;
         }
-        onChanged();
       } else {
         resetProtectionPickupBuilder_.mergeFrom(value);
       }
-
+      bitField0_ |= 0x00000010;
+      onChanged();
       return this;
     }
     /**
@@ -1507,14 +1414,13 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC ResetProtectionPickup = 5;</code>
      */
     public Builder clearResetProtectionPickup() {
-      if (resetProtectionPickupBuilder_ == null) {
-        resetProtectionPickup_ = null;
-        onChanged();
-      } else {
-        resetProtectionPickup_ = null;
+      bitField0_ = (bitField0_ & ~0x00000010);
+      resetProtectionPickup_ = null;
+      if (resetProtectionPickupBuilder_ != null) {
+        resetProtectionPickupBuilder_.dispose();
         resetProtectionPickupBuilder_ = null;
       }
-
+      onChanged();
       return this;
     }
     /**
@@ -1525,7 +1431,7 @@ private static final long serialVersionUID = 0L;
      * <code>.commonmodule.ControlSPC ResetProtectionPickup = 5;</code>
      */
     public openfmb.commonmodule.ControlSPC.Builder getResetProtectionPickupBuilder() {
-      
+      bitField0_ |= 0x00000010;
       onChanged();
       return getResetProtectionPickupFieldBuilder().getBuilder();
     }
@@ -1597,7 +1503,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new DiscreteControlXCBR(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

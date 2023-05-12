@@ -258,7 +258,7 @@ public enum DirectionModeKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(20);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(23);
   }
 
   private static final DirectionModeKind[] VALUES = values();

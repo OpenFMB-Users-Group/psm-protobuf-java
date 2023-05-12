@@ -168,4 +168,58 @@ public interface EssEventZBATOrBuilder extends
    * <code>.commonmodule.StatusSPS Stdby = 6;</code>
    */
   openfmb.commonmodule.StatusSPSOrBuilder getStdbyOrBuilder();
+
+  /**
+   * <pre>
+   * State of health of the DER storage.
+   * </pre>
+   *
+   * <code>.commonmodule.MV SoH = 7;</code>
+   * @return Whether the soH field is set.
+   */
+  boolean hasSoH();
+  /**
+   * <pre>
+   * State of health of the DER storage.
+   * </pre>
+   *
+   * <code>.commonmodule.MV SoH = 7;</code>
+   * @return The soH.
+   */
+  openfmb.commonmodule.MV getSoH();
+  /**
+   * <pre>
+   * State of health of the DER storage.
+   * </pre>
+   *
+   * <code>.commonmodule.MV SoH = 7;</code>
+   */
+  openfmb.commonmodule.MVOrBuilder getSoHOrBuilder();
+
+  /**
+   * <pre>
+   * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+   * </pre>
+   *
+   * <code>.commonmodule.MV WHAvail = 8;</code>
+   * @return Whether the wHAvail field is set.
+   */
+  boolean hasWHAvail();
+  /**
+   * <pre>
+   * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+   * </pre>
+   *
+   * <code>.commonmodule.MV WHAvail = 8;</code>
+   * @return The wHAvail.
+   */
+  openfmb.commonmodule.MV getWHAvail();
+  /**
+   * <pre>
+   * Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)
+   * </pre>
+   *
+   * <code>.commonmodule.MV WHAvail = 8;</code>
+   */
+  openfmb.commonmodule.MVOrBuilder getWHAvailOrBuilder();
 }

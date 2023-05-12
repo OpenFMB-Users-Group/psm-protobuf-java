@@ -168,4 +168,112 @@ public interface GenerationEventAndStatusZGENOrBuilder extends
    * <code>.generationmodule.GenerationPointStatus PointStatus = 6;</code>
    */
   openfmb.generationmodule.GenerationPointStatusOrBuilder getPointStatusOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_AlrmKind Alrm = 7;</code>
+   * @return Whether the alrm field is set.
+   */
+  boolean hasAlrm();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_AlrmKind Alrm = 7;</code>
+   * @return The alrm.
+   */
+  openfmb.commonmodule.Optional_AlrmKind getAlrm();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_AlrmKind Alrm = 7;</code>
+   */
+  openfmb.commonmodule.Optional_AlrmKindOrBuilder getAlrmOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+   * @return Whether the gridConnectionState field is set.
+   */
+  boolean hasGridConnectionState();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+   * @return The gridConnectionState.
+   */
+  openfmb.commonmodule.Optional_GridConnectionStateKind getGridConnectionState();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_GridConnectionStateKind GridConnectionState = 8;</code>
+   */
+  openfmb.commonmodule.Optional_GridConnectionStateKindOrBuilder getGridConnectionStateOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+   * @return Whether the manAlrmInfo field is set.
+   */
+  boolean hasManAlrmInfo();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+   * @return The manAlrmInfo.
+   */
+  com.google.protobuf.StringValue getManAlrmInfo();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.google.protobuf.StringValue ManAlrmInfo = 9;</code>
+   */
+  com.google.protobuf.StringValueOrBuilder getManAlrmInfoOrBuilder();
+
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+   * @return Whether the operatingState field is set.
+   */
+  boolean hasOperatingState();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+   * @return The operatingState.
+   */
+  openfmb.commonmodule.Optional_OperatingStateKind getOperatingState();
+  /**
+   * <pre>
+   * MISSING DOCUMENTATION!!!
+   * </pre>
+   *
+   * <code>.commonmodule.Optional_OperatingStateKind OperatingState = 10;</code>
+   */
+  openfmb.commonmodule.Optional_OperatingStateKindOrBuilder getOperatingStateOrBuilder();
 }

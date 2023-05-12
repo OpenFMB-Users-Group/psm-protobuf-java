@@ -30,69 +30,6 @@ private static final long serialVersionUID = 0L;
     return new TimeQuality();
   }
 
-  @java.lang.Override
-  public final com.google.protobuf.UnknownFieldSet
-  getUnknownFields() {
-    return this.unknownFields;
-  }
-  private TimeQuality(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    this();
-    if (extensionRegistry == null) {
-      throw new java.lang.NullPointerException();
-    }
-    com.google.protobuf.UnknownFieldSet.Builder unknownFields =
-        com.google.protobuf.UnknownFieldSet.newBuilder();
-    try {
-      boolean done = false;
-      while (!done) {
-        int tag = input.readTag();
-        switch (tag) {
-          case 0:
-            done = true;
-            break;
-          case 8: {
-
-            clockFailure_ = input.readBool();
-            break;
-          }
-          case 16: {
-
-            clockNotSynchronized_ = input.readBool();
-            break;
-          }
-          case 24: {
-
-            leapSecondsKnown_ = input.readBool();
-            break;
-          }
-          case 32: {
-            int rawValue = input.readEnum();
-
-            timeAccuracy_ = rawValue;
-            break;
-          }
-          default: {
-            if (!parseUnknownField(
-                input, unknownFields, extensionRegistry, tag)) {
-              done = true;
-            }
-            break;
-          }
-        }
-      }
-    } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-      throw e.setUnfinishedMessage(this);
-    } catch (java.io.IOException e) {
-      throw new com.google.protobuf.InvalidProtocolBufferException(
-          e).setUnfinishedMessage(this);
-    } finally {
-      this.unknownFields = unknownFields.build();
-      makeExtensionsImmutable();
-    }
-  }
   public static final com.google.protobuf.Descriptors.Descriptor
       getDescriptor() {
     return openfmb.commonmodule.Commonmodule.internal_static_commonmodule_TimeQuality_descriptor;
@@ -107,7 +44,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int CLOCKFAILURE_FIELD_NUMBER = 1;
-  private boolean clockFailure_;
+  private boolean clockFailure_ = false;
   /**
    * <pre>
    * If true, the time source of the sending device is unreliable and the value of the time stamp
@@ -123,7 +60,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int CLOCKNOTSYNCHRONIZED_FIELD_NUMBER = 2;
-  private boolean clockNotSynchronized_;
+  private boolean clockNotSynchronized_ = false;
   /**
    * <pre>
    * If true, the time source of the sending device is not synchronised with the external UTC time.
@@ -138,7 +75,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int LEAPSECONDSKNOWN_FIELD_NUMBER = 3;
-  private boolean leapSecondsKnown_;
+  private boolean leapSecondsKnown_ = false;
   /**
    * <pre>
    * If true, the value in 'P_Timestamp.SecondSinceEpoch' contains all leap seconds occurred.
@@ -157,7 +94,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int TIMEACCURACY_FIELD_NUMBER = 4;
-  private int timeAccuracy_;
+  private int timeAccuracy_ = 0;
   /**
    * <pre>
    * Information about the quality of the time source of the sending IED.
@@ -178,8 +115,7 @@ private static final long serialVersionUID = 0L;
    * @return The timeAccuracy.
    */
   @java.lang.Override public openfmb.commonmodule.TimeAccuracyKind getTimeAccuracy() {
-    @SuppressWarnings("deprecation")
-    openfmb.commonmodule.TimeAccuracyKind result = openfmb.commonmodule.TimeAccuracyKind.valueOf(timeAccuracy_);
+    openfmb.commonmodule.TimeAccuracyKind result = openfmb.commonmodule.TimeAccuracyKind.forNumber(timeAccuracy_);
     return result == null ? openfmb.commonmodule.TimeAccuracyKind.UNRECOGNIZED : result;
   }
 
@@ -209,7 +145,7 @@ private static final long serialVersionUID = 0L;
     if (timeAccuracy_ != openfmb.commonmodule.TimeAccuracyKind.TimeAccuracyKind_UNDEFINED.getNumber()) {
       output.writeEnum(4, timeAccuracy_);
     }
-    unknownFields.writeTo(output);
+    getUnknownFields().writeTo(output);
   }
 
   @java.lang.Override
@@ -234,7 +170,7 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.CodedOutputStream
         .computeEnumSize(4, timeAccuracy_);
     }
-    size += unknownFields.getSerializedSize();
+    size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
   }
@@ -256,7 +192,7 @@ private static final long serialVersionUID = 0L;
     if (getLeapSecondsKnown()
         != other.getLeapSecondsKnown()) return false;
     if (timeAccuracy_ != other.timeAccuracy_) return false;
-    if (!unknownFields.equals(other.unknownFields)) return false;
+    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
 
@@ -278,7 +214,7 @@ private static final long serialVersionUID = 0L;
         getLeapSecondsKnown());
     hash = (37 * hash) + TIMEACCURACY_FIELD_NUMBER;
     hash = (53 * hash) + timeAccuracy_;
-    hash = (29 * hash) + unknownFields.hashCode();
+    hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
   }
@@ -399,30 +335,22 @@ private static final long serialVersionUID = 0L;
 
     // Construct using openfmb.commonmodule.TimeQuality.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessageV3
-              .alwaysUseFieldBuilders) {
-      }
+
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
+      bitField0_ = 0;
       clockFailure_ = false;
-
       clockNotSynchronized_ = false;
-
       leapSecondsKnown_ = false;
-
       timeAccuracy_ = 0;
-
       return this;
     }
 
@@ -449,46 +377,27 @@ private static final long serialVersionUID = 0L;
     @java.lang.Override
     public openfmb.commonmodule.TimeQuality buildPartial() {
       openfmb.commonmodule.TimeQuality result = new openfmb.commonmodule.TimeQuality(this);
-      result.clockFailure_ = clockFailure_;
-      result.clockNotSynchronized_ = clockNotSynchronized_;
-      result.leapSecondsKnown_ = leapSecondsKnown_;
-      result.timeAccuracy_ = timeAccuracy_;
+      if (bitField0_ != 0) { buildPartial0(result); }
       onBuilt();
       return result;
     }
 
-    @java.lang.Override
-    public Builder clone() {
-      return super.clone();
+    private void buildPartial0(openfmb.commonmodule.TimeQuality result) {
+      int from_bitField0_ = bitField0_;
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        result.clockFailure_ = clockFailure_;
+      }
+      if (((from_bitField0_ & 0x00000002) != 0)) {
+        result.clockNotSynchronized_ = clockNotSynchronized_;
+      }
+      if (((from_bitField0_ & 0x00000004) != 0)) {
+        result.leapSecondsKnown_ = leapSecondsKnown_;
+      }
+      if (((from_bitField0_ & 0x00000008) != 0)) {
+        result.timeAccuracy_ = timeAccuracy_;
+      }
     }
-    @java.lang.Override
-    public Builder setField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.setField(field, value);
-    }
-    @java.lang.Override
-    public Builder clearField(
-        com.google.protobuf.Descriptors.FieldDescriptor field) {
-      return super.clearField(field);
-    }
-    @java.lang.Override
-    public Builder clearOneof(
-        com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-      return super.clearOneof(oneof);
-    }
-    @java.lang.Override
-    public Builder setRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        int index, java.lang.Object value) {
-      return super.setRepeatedField(field, index, value);
-    }
-    @java.lang.Override
-    public Builder addRepeatedField(
-        com.google.protobuf.Descriptors.FieldDescriptor field,
-        java.lang.Object value) {
-      return super.addRepeatedField(field, value);
-    }
+
     @java.lang.Override
     public Builder mergeFrom(com.google.protobuf.Message other) {
       if (other instanceof openfmb.commonmodule.TimeQuality) {
@@ -513,7 +422,7 @@ private static final long serialVersionUID = 0L;
       if (other.timeAccuracy_ != 0) {
         setTimeAccuracyValue(other.getTimeAccuracyValue());
       }
-      this.mergeUnknownFields(other.unknownFields);
+      this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
     }
@@ -528,19 +437,53 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
-      openfmb.commonmodule.TimeQuality parsedMessage = null;
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
       try {
-        parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              clockFailure_ = input.readBool();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 16: {
+              clockNotSynchronized_ = input.readBool();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 16
+            case 24: {
+              leapSecondsKnown_ = input.readBool();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 24
+            case 32: {
+              timeAccuracy_ = input.readEnum();
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 32
+            default: {
+              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
       } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        parsedMessage = (openfmb.commonmodule.TimeQuality) e.getUnfinishedMessage();
         throw e.unwrapIOException();
       } finally {
-        if (parsedMessage != null) {
-          mergeFrom(parsedMessage);
-        }
-      }
+        onChanged();
+      } // finally
       return this;
     }
+    private int bitField0_;
 
     private boolean clockFailure_ ;
     /**
@@ -567,8 +510,9 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setClockFailure(boolean value) {
-      
+
       clockFailure_ = value;
+      bitField0_ |= 0x00000001;
       onChanged();
       return this;
     }
@@ -582,7 +526,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearClockFailure() {
-      
+      bitField0_ = (bitField0_ & ~0x00000001);
       clockFailure_ = false;
       onChanged();
       return this;
@@ -611,8 +555,9 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setClockNotSynchronized(boolean value) {
-      
+
       clockNotSynchronized_ = value;
+      bitField0_ |= 0x00000002;
       onChanged();
       return this;
     }
@@ -625,7 +570,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearClockNotSynchronized() {
-      
+      bitField0_ = (bitField0_ & ~0x00000002);
       clockNotSynchronized_ = false;
       onChanged();
       return this;
@@ -662,8 +607,9 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setLeapSecondsKnown(boolean value) {
-      
+
       leapSecondsKnown_ = value;
+      bitField0_ |= 0x00000004;
       onChanged();
       return this;
     }
@@ -680,7 +626,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearLeapSecondsKnown() {
-      
+      bitField0_ = (bitField0_ & ~0x00000004);
       leapSecondsKnown_ = false;
       onChanged();
       return this;
@@ -708,8 +654,8 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder setTimeAccuracyValue(int value) {
-      
       timeAccuracy_ = value;
+      bitField0_ |= 0x00000008;
       onChanged();
       return this;
     }
@@ -723,8 +669,7 @@ private static final long serialVersionUID = 0L;
      */
     @java.lang.Override
     public openfmb.commonmodule.TimeAccuracyKind getTimeAccuracy() {
-      @SuppressWarnings("deprecation")
-      openfmb.commonmodule.TimeAccuracyKind result = openfmb.commonmodule.TimeAccuracyKind.valueOf(timeAccuracy_);
+      openfmb.commonmodule.TimeAccuracyKind result = openfmb.commonmodule.TimeAccuracyKind.forNumber(timeAccuracy_);
       return result == null ? openfmb.commonmodule.TimeAccuracyKind.UNRECOGNIZED : result;
     }
     /**
@@ -740,7 +685,7 @@ private static final long serialVersionUID = 0L;
       if (value == null) {
         throw new NullPointerException();
       }
-      
+      bitField0_ |= 0x00000008;
       timeAccuracy_ = value.getNumber();
       onChanged();
       return this;
@@ -754,7 +699,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearTimeAccuracy() {
-      
+      bitField0_ = (bitField0_ & ~0x00000008);
       timeAccuracy_ = 0;
       onChanged();
       return this;
@@ -792,7 +737,18 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      return new TimeQuality(input, extensionRegistry);
+      Builder builder = newBuilder();
+      try {
+        builder.mergeFrom(input, extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(builder.buildPartial());
+      } catch (com.google.protobuf.UninitializedMessageException e) {
+        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(e)
+            .setUnfinishedMessage(builder.buildPartial());
+      }
+      return builder.buildPartial();
     }
   };
 

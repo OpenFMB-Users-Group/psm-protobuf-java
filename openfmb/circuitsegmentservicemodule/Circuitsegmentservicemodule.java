@@ -148,26 +148,26 @@ public final class Circuitsegmentservicemodule {
       "dule.IdentifiedObjectB\004\200\265\030\001\022a\n\030circuitSe" +
       "gmentStatusDCSC\030\002 \001(\01325.circuitsegmentse" +
       "rvicemodule.CircuitSegmentStatusDCSCB\010\210\265" +
-      "\030\001\220\265\030\001\"\204\002\n\033CircuitSegmentStatusProfile\022>" +
-      "\n\020eventMessageInfo\030\001 \001(\0132\036.commonmodule." +
-      "EventMessageInfoB\004\200\265\030\001\022D\n\021applicationSys" +
-      "tem\030\002 \001(\0132\037.commonmodule.ApplicationSyst" +
-      "emB\010\210\265\030\001\220\265\030\001\022Y\n\024circuitSegmentStatus\030\003 \001" +
-      "(\01321.circuitsegmentservicemodule.Circuit" +
-      "SegmentStatusB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001*\302\002\n\035Circui" +
-      "tSegmentServiceModeKind\022+\n\'CircuitSegmen" +
-      "tServiceModeKind_UNDEFINED\020\000\022&\n\"CircuitS" +
-      "egmentServiceModeKind_none\020\001\022&\n\"CircuitS" +
-      "egmentServiceModeKind_auto\020\002\022(\n$CircuitS" +
-      "egmentServiceModeKind_manual\020\003\022)\n%Circui" +
-      "tSegmentServiceModeKind_netzero\020\004\022\'\n#Cir" +
-      "cuitSegmentServiceModeKind_start\020\005\022&\n\"Ci" +
-      "rcuitSegmentServiceModeKind_stop\020\006B\261\001\n#o" +
-      "penfmb.circuitsegmentservicemoduleP\001Zbgi" +
-      "tlab.com/openfmb/psm/ops/protobuf/go-ope" +
-      "nfmb-ops-protobuf/v2/openfmb/circuitsegm" +
-      "entservicemodule\252\002#openfmb.circuitsegmen" +
-      "tservicemoduleb\006proto3"
+      "\030\001\220\265\030\001\"\206\002\n\033CircuitSegmentStatusProfile\022@" +
+      "\n\021statusMessageInfo\030\001 \001(\0132\037.commonmodule" +
+      ".StatusMessageInfoB\004\200\265\030\001\022D\n\021applicationS" +
+      "ystem\030\002 \001(\0132\037.commonmodule.ApplicationSy" +
+      "stemB\010\210\265\030\001\220\265\030\001\022Y\n\024circuitSegmentStatus\030\003" +
+      " \001(\01321.circuitsegmentservicemodule.Circu" +
+      "itSegmentStatusB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001*\302\002\n\035Circ" +
+      "uitSegmentServiceModeKind\022+\n\'CircuitSegm" +
+      "entServiceModeKind_UNDEFINED\020\000\022&\n\"Circui" +
+      "tSegmentServiceModeKind_none\020\001\022&\n\"Circui" +
+      "tSegmentServiceModeKind_auto\020\002\022(\n$Circui" +
+      "tSegmentServiceModeKind_manual\020\003\022)\n%Circ" +
+      "uitSegmentServiceModeKind_netzero\020\004\022\'\n#C" +
+      "ircuitSegmentServiceModeKind_start\020\005\022&\n\"" +
+      "CircuitSegmentServiceModeKind_stop\020\006B\261\001\n" +
+      "#openfmb.circuitsegmentservicemoduleP\001Zb" +
+      "gitlab.com/openfmb/psm/ops/protobuf/go-o" +
+      "penfmb-ops-protobuf/v2/openfmb/circuitse" +
+      "gmentservicemodule\252\002#openfmb.circuitsegm" +
+      "entservicemoduleb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -241,7 +241,7 @@ public final class Circuitsegmentservicemodule {
     internal_static_circuitsegmentservicemodule_CircuitSegmentStatusProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_circuitsegmentservicemodule_CircuitSegmentStatusProfile_descriptor,
-        new java.lang.String[] { "EventMessageInfo", "ApplicationSystem", "CircuitSegmentStatus", });
+        new java.lang.String[] { "StatusMessageInfo", "ApplicationSystem", "CircuitSegmentStatus", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(openfmb.Uml.optionMultiplicityMin);

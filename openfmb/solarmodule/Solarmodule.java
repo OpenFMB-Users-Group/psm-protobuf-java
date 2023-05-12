@@ -15,10 +15,50 @@ public final class Solarmodule {
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarInverter_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarInverter_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarCapabilityConfiguration_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarCapabilityConfiguration_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarCapabilityOverride_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarCapabilityOverride_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarCapabilityOverrideProfile_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarCapabilityOverrideProfile_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarCapabilityRatings_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarCapabilityRatings_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarCapability_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarCapability_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarCapabilityProfile_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarCapabilityProfile_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_solarmodule_SolarPoint_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_solarmodule_SolarPoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarCurvePoint_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarCurvePoint_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_solarmodule_SolarCSG_descriptor;
   static final 
@@ -40,15 +80,25 @@ public final class Solarmodule {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_solarmodule_SolarControl_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_solarmodule_SolarInverter_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_solarmodule_SolarInverter_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_solarmodule_SolarControlProfile_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_solarmodule_SolarControlProfile_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarDiscreteControlPV_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarDiscreteControlPV_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarDiscreteControl_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarDiscreteControl_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_solarmodule_SolarDiscreteControlProfile_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_solarmodule_SolarDiscreteControlProfile_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
     internal_static_solarmodule_SolarPointStatus_descriptor;
   static final 
@@ -111,100 +161,175 @@ public final class Solarmodule {
       "\n\035solarmodule/solarmodule.proto\022\013solarmo" +
       "dule\032\tuml.proto\032\036google/protobuf/wrapper" +
       "s.proto\032\037commonmodule/commonmodule.proto" +
-      "\"\322\004\n\nSolarPoint\022:\n\030frequencySetPointEnab" +
-      "led\030\001 \001(\0132\030.commonmodule.ControlSPC\0223\n\004m" +
-      "ode\030\002 \001(\0132%.commonmodule.ENG_GridConnect" +
-      "ModeKind\022/\n\npctHzDroop\030\003 \001(\0132\033.google.pr" +
-      "otobuf.FloatValue\022.\n\tpctVDroop\030\004 \001(\0132\033.g" +
-      "oogle.protobuf.FloatValue\022)\n\trampRates\030\005" +
-      " \001(\0132\026.commonmodule.RampRate\022<\n\032reactive" +
-      "PwrSetPointEnabled\030\006 \001(\0132\030.commonmodule." +
-      "ControlSPC\0228\n\026realPwrSetPointEnabled\030\007 \001" +
-      "(\0132\030.commonmodule.ControlSPC\022\'\n\005reset\030\010 " +
-      "\001(\0132\030.commonmodule.ControlSPC\022/\n\005state\030\t" +
-      " \001(\0132 .commonmodule.Optional_StateKind\0228" +
-      "\n\026voltageSetPointEnabled\030\n \001(\0132\030.commonm" +
-      "odule.ControlSPC\022;\n\tstartTime\030\013 \001(\0132\036.co" +
-      "mmonmodule.ControlTimestampB\010\210\265\030\001\220\265\030\001\"=\n" +
-      "\010SolarCSG\0221\n\006crvPts\030\001 \003(\0132\027.solarmodule." +
-      "SolarPointB\010\210\265\030\001\220\265\030\001\"L\n\030SolarControlSche" +
-      "duleFSCH\0220\n\007ValDCSG\030\001 \001(\0132\025.solarmodule." +
-      "SolarCSGB\010\210\265\030\001\220\265\030\001\"\221\001\n\020SolarControlFSCC\022" +
-      "4\n\013controlFSCC\030\001 \001(\0132\031.commonmodule.Cont" +
-      "rolFSCCB\004\200\265\030\001\022G\n\030SolarControlScheduleFSC" +
-      "H\030\002 \001(\0132%.solarmodule.SolarControlSchedu" +
-      "leFSCH\"\255\001\n\014SolarControl\0226\n\014controlValue\030" +
-      "\001 \001(\0132\032.commonmodule.ControlValueB\004\200\265\030\001\022" +
-      ",\n\005check\030\002 \001(\0132\035.commonmodule.CheckCondi" +
-      "tions\0227\n\020solarControlFSCC\030\003 \001(\0132\035.solarm" +
-      "odule.SolarControlFSCC\"U\n\rSolarInverter\022" +
-      "D\n\023conductingEquipment\030\001 \001(\0132!.commonmod" +
-      "ule.ConductingEquipmentB\004\200\265\030\001\"\327\001\n\023SolarC" +
-      "ontrolProfile\022B\n\022controlMessageInfo\030\001 \001(" +
-      "\0132 .commonmodule.ControlMessageInfoB\004\200\265\030" +
-      "\001\0229\n\014solarControl\030\002 \001(\0132\031.solarmodule.So" +
-      "larControlB\010\210\265\030\001\220\265\030\001\022;\n\rsolarInverter\030\003 " +
-      "\001(\0132\032.solarmodule.SolarInverterB\010\210\265\030\001\220\265\030" +
-      "\001:\004\300\363\030\001\"\356\003\n\020SolarPointStatus\0229\n\030frequenc" +
-      "ySetPointEnabled\030\001 \001(\0132\027.commonmodule.St" +
-      "atusSPS\0223\n\004mode\030\002 \001(\0132%.commonmodule.ENG" +
-      "_GridConnectModeKind\022/\n\npctHzDroop\030\003 \001(\013" +
-      "2\033.google.protobuf.FloatValue\022.\n\tpctVDro" +
-      "op\030\004 \001(\0132\033.google.protobuf.FloatValue\022)\n" +
-      "\trampRates\030\005 \001(\0132\026.commonmodule.RampRate" +
-      "\022;\n\032reactivePwrSetPointEnabled\030\006 \001(\0132\027.c" +
-      "ommonmodule.StatusSPS\0227\n\026realPwrSetPoint" +
-      "Enabled\030\007 \001(\0132\027.commonmodule.StatusSPS\022/" +
-      "\n\005state\030\010 \001(\0132 .commonmodule.Optional_St" +
-      "ateKind\0227\n\026voltageSetPointEnabled\030\t \001(\0132" +
-      "\027.commonmodule.StatusSPS\"\262\002\n\027SolarEventA" +
-      "ndStatusZGEN\022V\n\034logicalNodeForEventAndSt" +
-      "atus\030\001 \001(\0132*.commonmodule.LogicalNodeFor" +
-      "EventAndStatusB\004\200\265\030\001\022)\n\010AuxPwrSt\030\002 \001(\0132\027" +
-      ".commonmodule.StatusSPS\0226\n\013DynamicTest\030\003" +
-      " \001(\0132!.commonmodule.ENS_DynamicTestKind\022" +
-      "(\n\007EmgStop\030\004 \001(\0132\027.commonmodule.StatusSP" +
-      "S\0222\n\013PointStatus\030\005 \001(\0132\035.solarmodule.Sol" +
-      "arPointStatus\"\224\001\n\016SolarEventZGEN\022K\n\027sola" +
-      "rEventAndStatusZGEN\030\001 \001(\0132$.solarmodule." +
-      "SolarEventAndStatusZGENB\004\200\265\030\001\0225\n\006GriMod\030" +
-      "\002 \001(\0132%.commonmodule.ENG_GridConnectMode" +
-      "Kind\"u\n\nSolarEvent\0222\n\neventValue\030\001 \001(\0132\030" +
-      ".commonmodule.EventValueB\004\200\265\030\001\0223\n\016solarE" +
-      "ventZGEN\030\002 \001(\0132\033.solarmodule.SolarEventZ" +
-      "GEN\"\315\001\n\021SolarEventProfile\022>\n\020eventMessag" +
-      "eInfo\030\001 \001(\0132\036.commonmodule.EventMessageI" +
-      "nfoB\004\200\265\030\001\0225\n\nsolarEvent\030\002 \001(\0132\027.solarmod" +
-      "ule.SolarEventB\010\210\265\030\001\220\265\030\001\022;\n\rsolarInverte" +
-      "r\030\003 \001(\0132\032.solarmodule.SolarInverterB\010\210\265\030" +
-      "\001\220\265\030\001:\004\300\363\030\001\"\376\001\n\014SolarReading\022b\n\"conducti" +
-      "ngEquipmentTerminalReading\030\001 \001(\01320.commo" +
-      "nmodule.ConductingEquipmentTerminalReadi" +
-      "ngB\004\200\265\030\001\022*\n\tphaseMMTN\030\002 \001(\0132\027.commonmodu" +
-      "le.PhaseMMTN\022.\n\013readingMMTR\030\003 \001(\0132\031.comm" +
-      "onmodule.ReadingMMTR\022.\n\013readingMMXU\030\004 \001(" +
-      "\0132\031.commonmodule.ReadingMMXU\"\327\001\n\023SolarRe" +
-      "adingProfile\022B\n\022readingMessageInfo\030\001 \001(\013" +
-      "2 .commonmodule.ReadingMessageInfoB\004\200\265\030\001" +
-      "\022;\n\rsolarInverter\030\002 \001(\0132\032.solarmodule.So" +
-      "larInverterB\010\210\265\030\001\220\265\030\001\0229\n\014solarReading\030\003 " +
-      "\001(\0132\031.solarmodule.SolarReadingB\010\210\265\030\001\220\265\030\001" +
-      ":\004\300\363\030\001\"\225\001\n\017SolarStatusZGEN\022K\n\027solarEvent" +
-      "AndStatusZGEN\030\001 \001(\0132$.solarmodule.SolarE" +
-      "ventAndStatusZGENB\004\200\265\030\001\0225\n\006GriMod\030\002 \001(\0132" +
-      "%.commonmodule.ENG_GridConnectModeKind\"z" +
-      "\n\013SolarStatus\0224\n\013statusValue\030\001 \001(\0132\031.com" +
-      "monmodule.StatusValueB\004\200\265\030\001\0225\n\017solarStat" +
-      "usZGEN\030\002 \001(\0132\034.solarmodule.SolarStatusZG" +
-      "EN\"\322\001\n\022SolarStatusProfile\022@\n\021statusMessa" +
-      "geInfo\030\001 \001(\0132\037.commonmodule.StatusMessag" +
-      "eInfoB\004\200\265\030\001\022;\n\rsolarInverter\030\002 \001(\0132\032.sol" +
-      "armodule.SolarInverterB\010\210\265\030\001\220\265\030\001\0227\n\013sola" +
-      "rStatus\030\003 \001(\0132\030.solarmodule.SolarStatusB" +
-      "\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\201\001\n\023openfmb.solarmoduleP" +
-      "\001ZRgitlab.com/openfmb/psm/ops/protobuf/g" +
-      "o-openfmb-ops-protobuf/v2/openfmb/solarm" +
-      "odule\252\002\023openfmb.solarmoduleb\006proto3"
+      "\"U\n\rSolarInverter\022D\n\023conductingEquipment" +
+      "\030\001 \001(\0132!.commonmodule.ConductingEquipmen" +
+      "tB\004\200\265\030\001\"x\n\034SolarCapabilityConfiguration\022" +
+      "X\n\035sourceCapabilityConfiguration\030\001 \001(\0132+" +
+      ".commonmodule.SourceCapabilityConfigurat" +
+      "ionB\004\200\265\030\001\"\264\001\n\027SolarCapabilityOverride\022>\n" +
+      "\020identifiedObject\030\001 \001(\0132\036.commonmodule.I" +
+      "dentifiedObjectB\004\200\265\030\001\022Y\n\034solarCapability" +
+      "Configuration\030\002 \001(\0132).solarmodule.SolarC" +
+      "apabilityConfigurationB\010\210\265\030\001\220\265\030\001\"\376\001\n\036Sol" +
+      "arCapabilityOverrideProfile\022H\n\025capabilit" +
+      "yMessageInfo\030\001 \001(\0132#.commonmodule.Capabi" +
+      "lityMessageInfoB\004\200\265\030\001\022O\n\027solarCapability" +
+      "Override\030\002 \001(\0132$.solarmodule.SolarCapabi" +
+      "lityOverrideB\010\210\265\030\001\220\265\030\001\022;\n\rsolarInverter\030" +
+      "\003 \001(\0132\032.solarmodule.SolarInverterB\010\210\265\030\001\220" +
+      "\265\030\001:\004\300\363\030\001\"f\n\026SolarCapabilityRatings\022L\n\027s" +
+      "ourceCapabilityRatings\030\001 \001(\0132%.commonmod" +
+      "ule.SourceCapabilityRatingsB\004\200\265\030\001\"\355\001\n\017So" +
+      "larCapability\022:\n\016nameplateValue\030\001 \001(\0132\034." +
+      "commonmodule.NameplateValueB\004\200\265\030\001\022O\n\034sol" +
+      "arCapabilityConfiguration\030\002 \001(\0132).solarm" +
+      "odule.SolarCapabilityConfiguration\022M\n\026so" +
+      "larCapabilityRatings\030\003 \001(\0132#.solarmodule" +
+      ".SolarCapabilityRatingsB\010\210\265\030\001\220\265\030\001\"\346\001\n\026So" +
+      "larCapabilityProfile\022H\n\025capabilityMessag" +
+      "eInfo\030\001 \001(\0132#.commonmodule.CapabilityMes" +
+      "sageInfoB\004\200\265\030\001\022?\n\017solarCapability\030\002 \001(\0132" +
+      "\034.solarmodule.SolarCapabilityB\010\210\265\030\001\220\265\030\001\022" +
+      ";\n\rsolarInverter\030\003 \001(\0132\032.solarmodule.Sol" +
+      "arInverterB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\271\006\n\nSolarPoin" +
+      "t\0223\n\004mode\030\002 \001(\0132%.commonmodule.ENG_GridC" +
+      "onnectModeKind\022)\n\trampRates\030\005 \001(\0132\026.comm" +
+      "onmodule.RampRate\022\'\n\005reset\030\010 \001(\0132\030.commo" +
+      "nmodule.ControlSPC\022/\n\005state\030\t \001(\0132 .comm" +
+      "onmodule.Optional_StateKind\022<\n\025enterServ" +
+      "iceOperation\030\014 \001(\0132\035.commonmodule.EnterS" +
+      "erviceAPC\022*\n\014hzWOperation\030\r \001(\0132\024.common" +
+      "module.HzWAPC\0220\n\017limitWOperation\030\016 \001(\0132\027" +
+      ".commonmodule.LimitWAPC\022(\n\013pFOperation\030\017" +
+      " \001(\0132\023.commonmodule.PFSPC\0220\n\021tmHzTripOpe" +
+      "ration\030\020 \001(\0132\025.commonmodule.TmHzCSG\0224\n\023t" +
+      "mVoltTripOperation\030\021 \001(\0132\027.commonmodule." +
+      "TmVoltCSG\022*\n\014vArOperation\030\022 \001(\0132\024.common" +
+      "module.VarSPC\0222\n\020voltVarOperation\030\023 \001(\0132" +
+      "\030.commonmodule.VoltVarCSG\022.\n\016voltWOperat" +
+      "ion\030\024 \001(\0132\026.commonmodule.VoltWCSG\022,\n\rwVa" +
+      "rOperation\030\025 \001(\0132\025.commonmodule.WVarCSG\022" +
+      "3\n\021blackStartEnabled\030\026 \001(\0132\030.commonmodul" +
+      "e.ControlSPC\022&\n\nwOperation\030\030 \001(\0132\022.commo" +
+      "nmodule.WSPCJ\004\010\001\020\002J\004\010\003\020\004J\004\010\004\020\005J\004\010\006\020\007J\004\010\007" +
+      "\020\010J\004\010\013\020\014J\004\010\027\020\030\"\202\001\n\017SolarCurvePoint\0222\n\007co" +
+      "ntrol\030\001 \001(\0132\027.solarmodule.SolarPointB\010\210\265" +
+      "\030\001\220\265\030\001\022;\n\tstartTime\030\002 \001(\0132\036.commonmodule" +
+      ".ControlTimestampB\010\210\265\030\001\220\265\030\001\"B\n\010SolarCSG\022" +
+      "6\n\006crvPts\030\001 \003(\0132\034.solarmodule.SolarCurve" +
+      "PointB\010\210\265\030\001\220\265\030\001\"L\n\030SolarControlScheduleF" +
+      "SCH\0220\n\007ValDCSG\030\001 \001(\0132\025.solarmodule.Solar" +
+      "CSGB\010\210\265\030\001\220\265\030\001\"\221\001\n\020SolarControlFSCC\0224\n\013co" +
+      "ntrolFSCC\030\001 \001(\0132\031.commonmodule.ControlFS" +
+      "CCB\004\200\265\030\001\022G\n\030SolarControlScheduleFSCH\030\002 \001" +
+      "(\0132%.solarmodule.SolarControlScheduleFSC" +
+      "H\"\255\001\n\014SolarControl\0226\n\014controlValue\030\001 \001(\013" +
+      "2\032.commonmodule.ControlValueB\004\200\265\030\001\022,\n\005ch" +
+      "eck\030\002 \001(\0132\035.commonmodule.CheckConditions" +
+      "\0227\n\020solarControlFSCC\030\003 \001(\0132\035.solarmodule" +
+      ".SolarControlFSCC\"\327\001\n\023SolarControlProfil" +
+      "e\022B\n\022controlMessageInfo\030\001 \001(\0132 .commonmo" +
+      "dule.ControlMessageInfoB\004\200\265\030\001\0229\n\014solarCo" +
+      "ntrol\030\002 \001(\0132\031.solarmodule.SolarControlB\010" +
+      "\210\265\030\001\220\265\030\001\022;\n\rsolarInverter\030\003 \001(\0132\032.solarm" +
+      "odule.SolarInverterB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\214\001\n\026" +
+      "SolarDiscreteControlPV\022H\n\025logicalNodeFor" +
+      "Control\030\001 \001(\0132#.commonmodule.LogicalNode" +
+      "ForControlB\004\200\265\030\001\022(\n\007control\030\002 \001(\0132\027.sola" +
+      "rmodule.SolarPoint\"\301\001\n\024SolarDiscreteCont" +
+      "rol\0226\n\014controlValue\030\001 \001(\0132\032.commonmodule" +
+      ".ControlValueB\004\200\265\030\001\022,\n\005check\030\002 \001(\0132\035.com" +
+      "monmodule.CheckConditions\022C\n\026solarDiscre" +
+      "teControlPV\030\003 \001(\0132#.solarmodule.SolarDis" +
+      "creteControlPV\"\357\001\n\033SolarDiscreteControlP" +
+      "rofile\022B\n\022controlMessageInfo\030\001 \001(\0132 .com" +
+      "monmodule.ControlMessageInfoB\004\200\265\030\001\022I\n\024so" +
+      "larDiscreteControl\030\002 \001(\0132!.solarmodule.S" +
+      "olarDiscreteControlB\010\210\265\030\001\220\265\030\001\022;\n\rsolarIn" +
+      "verter\030\003 \001(\0132\032.solarmodule.SolarInverter" +
+      "B\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\303\010\n\020SolarPointStatus\0229\n" +
+      "\030frequencySetPointEnabled\030\001 \001(\0132\027.common" +
+      "module.StatusSPS\0223\n\004mode\030\002 \001(\0132%.commonm" +
+      "odule.ENG_GridConnectModeKind\022/\n\npctHzDr" +
+      "oop\030\003 \001(\0132\033.google.protobuf.FloatValue\022." +
+      "\n\tpctVDroop\030\004 \001(\0132\033.google.protobuf.Floa" +
+      "tValue\022)\n\trampRates\030\005 \001(\0132\026.commonmodule" +
+      ".RampRate\022;\n\032reactivePwrSetPointEnabled\030" +
+      "\006 \001(\0132\027.commonmodule.StatusSPS\0227\n\026realPw" +
+      "rSetPointEnabled\030\007 \001(\0132\027.commonmodule.St" +
+      "atusSPS\022/\n\005state\030\010 \001(\0132 .commonmodule.Op" +
+      "tional_StateKind\0227\n\026voltageSetPointEnabl" +
+      "ed\030\t \001(\0132\027.commonmodule.StatusSPS\0223\n\021bla" +
+      "ckStartEnabled\030\n \001(\0132\030.commonmodule.Cont" +
+      "rolSPC\022<\n\025enterServiceOperation\030\013 \001(\0132\035." +
+      "commonmodule.EnterServiceAPC\022,\n\014hzWOpera" +
+      "tion\030\014 \001(\0132\026.commonmodule.HzWPoint\0220\n\017li" +
+      "mitWOperation\030\r \001(\0132\027.commonmodule.Limit" +
+      "WAPC\022(\n\013pFOperation\030\016 \001(\0132\023.commonmodule" +
+      ".PFSPC\0220\n\016syncBackToGrid\030\017 \001(\0132\030.commonm" +
+      "odule.ControlSPC\0220\n\021tmHzTripOperation\030\020 " +
+      "\001(\0132\025.commonmodule.TmHzCSG\0224\n\023tmVoltTrip" +
+      "Operation\030\021 \001(\0132\027.commonmodule.TmVoltCSG" +
+      "\022*\n\014vArOperation\030\022 \001(\0132\024.commonmodule.Va" +
+      "rSPC\0222\n\020voltVarOperation\030\023 \001(\0132\030.commonm" +
+      "odule.VoltVarCSG\022.\n\016voltWOperation\030\024 \001(\013" +
+      "2\026.commonmodule.VoltWCSG\022,\n\rwVarOperatio" +
+      "n\030\025 \001(\0132\025.commonmodule.WVarCSG\"\316\004\n\027Solar" +
+      "EventAndStatusZGEN\022V\n\034logicalNodeForEven" +
+      "tAndStatus\030\001 \001(\0132*.commonmodule.LogicalN" +
+      "odeForEventAndStatusB\004\200\265\030\001\022)\n\010AuxPwrSt\030\002" +
+      " \001(\0132\027.commonmodule.StatusSPS\0226\n\013Dynamic" +
+      "Test\030\003 \001(\0132!.commonmodule.ENS_DynamicTes" +
+      "tKind\022(\n\007EmgStop\030\004 \001(\0132\027.commonmodule.St" +
+      "atusSPS\0222\n\013PointStatus\030\005 \001(\0132\035.solarmodu" +
+      "le.SolarPointStatus\022-\n\004Alrm\030\006 \001(\0132\037.comm" +
+      "onmodule.Optional_AlrmKind\022(\n\007GnSynSt\030\007 " +
+      "\001(\0132\027.commonmodule.StatusSPS\022K\n\023GridConn" +
+      "ectionState\030\010 \001(\0132..commonmodule.Optiona" +
+      "l_GridConnectionStateKind\0221\n\013ManAlrmInfo" +
+      "\030\t \001(\0132\034.google.protobuf.StringValue\022A\n\016" +
+      "OperatingState\030\n \001(\0132).commonmodule.Opti" +
+      "onal_OperatingStateKind\"\224\001\n\016SolarEventZG" +
+      "EN\022K\n\027solarEventAndStatusZGEN\030\001 \001(\0132$.so" +
+      "larmodule.SolarEventAndStatusZGENB\004\200\265\030\001\022" +
+      "5\n\006GriMod\030\002 \001(\0132%.commonmodule.ENG_GridC" +
+      "onnectModeKind\"u\n\nSolarEvent\0222\n\neventVal" +
+      "ue\030\001 \001(\0132\030.commonmodule.EventValueB\004\200\265\030\001" +
+      "\0223\n\016solarEventZGEN\030\002 \001(\0132\033.solarmodule.S" +
+      "olarEventZGEN\"\315\001\n\021SolarEventProfile\022>\n\020e" +
+      "ventMessageInfo\030\001 \001(\0132\036.commonmodule.Eve" +
+      "ntMessageInfoB\004\200\265\030\001\0225\n\nsolarEvent\030\002 \001(\0132" +
+      "\027.solarmodule.SolarEventB\010\210\265\030\001\220\265\030\001\022;\n\rso" +
+      "larInverter\030\003 \001(\0132\032.solarmodule.SolarInv" +
+      "erterB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\376\001\n\014SolarReading\022b" +
+      "\n\"conductingEquipmentTerminalReading\030\001 \001" +
+      "(\01320.commonmodule.ConductingEquipmentTer" +
+      "minalReadingB\004\200\265\030\001\022*\n\tphaseMMTN\030\002 \001(\0132\027." +
+      "commonmodule.PhaseMMTN\022.\n\013readingMMTR\030\003 " +
+      "\001(\0132\031.commonmodule.ReadingMMTR\022.\n\013readin" +
+      "gMMXU\030\004 \001(\0132\031.commonmodule.ReadingMMXU\"\327" +
+      "\001\n\023SolarReadingProfile\022B\n\022readingMessage" +
+      "Info\030\001 \001(\0132 .commonmodule.ReadingMessage" +
+      "InfoB\004\200\265\030\001\022;\n\rsolarInverter\030\002 \001(\0132\032.sola" +
+      "rmodule.SolarInverterB\010\210\265\030\001\220\265\030\001\0229\n\014solar" +
+      "Reading\030\003 \001(\0132\031.solarmodule.SolarReading" +
+      "B\010\210\265\030\001\220\265\030\001:\004\300\363\030\001\"\225\001\n\017SolarStatusZGEN\022K\n\027" +
+      "solarEventAndStatusZGEN\030\001 \001(\0132$.solarmod" +
+      "ule.SolarEventAndStatusZGENB\004\200\265\030\001\0225\n\006Gri" +
+      "Mod\030\002 \001(\0132%.commonmodule.ENG_GridConnect" +
+      "ModeKind\"z\n\013SolarStatus\0224\n\013statusValue\030\001" +
+      " \001(\0132\031.commonmodule.StatusValueB\004\200\265\030\001\0225\n" +
+      "\017solarStatusZGEN\030\002 \001(\0132\034.solarmodule.Sol" +
+      "arStatusZGEN\"\322\001\n\022SolarStatusProfile\022@\n\021s" +
+      "tatusMessageInfo\030\001 \001(\0132\037.commonmodule.St" +
+      "atusMessageInfoB\004\200\265\030\001\022;\n\rsolarInverter\030\002" +
+      " \001(\0132\032.solarmodule.SolarInverterB\010\210\265\030\001\220\265" +
+      "\030\001\0227\n\013solarStatus\030\003 \001(\0132\030.solarmodule.So" +
+      "larStatusB\010\210\265\030\001\220\265\030\001:\004\300\363\030\001B\201\001\n\023openfmb.so" +
+      "larmoduleP\001ZRgitlab.com/openfmb/psm/ops/" +
+      "protobuf/go-openfmb-ops-protobuf/v2/open" +
+      "fmb/solarmodule\252\002\023openfmb.solarmoduleb\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -213,104 +338,164 @@ public final class Solarmodule {
           com.google.protobuf.WrappersProto.getDescriptor(),
           openfmb.commonmodule.Commonmodule.getDescriptor(),
         });
-    internal_static_solarmodule_SolarPoint_descriptor =
+    internal_static_solarmodule_SolarInverter_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_solarmodule_SolarInverter_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarInverter_descriptor,
+        new java.lang.String[] { "ConductingEquipment", });
+    internal_static_solarmodule_SolarCapabilityConfiguration_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_solarmodule_SolarCapabilityConfiguration_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarCapabilityConfiguration_descriptor,
+        new java.lang.String[] { "SourceCapabilityConfiguration", });
+    internal_static_solarmodule_SolarCapabilityOverride_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_solarmodule_SolarCapabilityOverride_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarCapabilityOverride_descriptor,
+        new java.lang.String[] { "IdentifiedObject", "SolarCapabilityConfiguration", });
+    internal_static_solarmodule_SolarCapabilityOverrideProfile_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_solarmodule_SolarCapabilityOverrideProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarCapabilityOverrideProfile_descriptor,
+        new java.lang.String[] { "CapabilityMessageInfo", "SolarCapabilityOverride", "SolarInverter", });
+    internal_static_solarmodule_SolarCapabilityRatings_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_solarmodule_SolarCapabilityRatings_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarCapabilityRatings_descriptor,
+        new java.lang.String[] { "SourceCapabilityRatings", });
+    internal_static_solarmodule_SolarCapability_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_solarmodule_SolarCapability_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarCapability_descriptor,
+        new java.lang.String[] { "NameplateValue", "SolarCapabilityConfiguration", "SolarCapabilityRatings", });
+    internal_static_solarmodule_SolarCapabilityProfile_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_solarmodule_SolarCapabilityProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarCapabilityProfile_descriptor,
+        new java.lang.String[] { "CapabilityMessageInfo", "SolarCapability", "SolarInverter", });
+    internal_static_solarmodule_SolarPoint_descriptor =
+      getDescriptor().getMessageTypes().get(7);
     internal_static_solarmodule_SolarPoint_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarPoint_descriptor,
-        new java.lang.String[] { "FrequencySetPointEnabled", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "Reset", "State", "VoltageSetPointEnabled", "StartTime", });
+        new java.lang.String[] { "Mode", "RampRates", "Reset", "State", "EnterServiceOperation", "HzWOperation", "LimitWOperation", "PFOperation", "TmHzTripOperation", "TmVoltTripOperation", "VArOperation", "VoltVarOperation", "VoltWOperation", "WVarOperation", "BlackStartEnabled", "WOperation", });
+    internal_static_solarmodule_SolarCurvePoint_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_solarmodule_SolarCurvePoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarCurvePoint_descriptor,
+        new java.lang.String[] { "Control", "StartTime", });
     internal_static_solarmodule_SolarCSG_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_solarmodule_SolarCSG_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarCSG_descriptor,
         new java.lang.String[] { "CrvPts", });
     internal_static_solarmodule_SolarControlScheduleFSCH_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_solarmodule_SolarControlScheduleFSCH_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarControlScheduleFSCH_descriptor,
         new java.lang.String[] { "ValDCSG", });
     internal_static_solarmodule_SolarControlFSCC_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_solarmodule_SolarControlFSCC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarControlFSCC_descriptor,
         new java.lang.String[] { "ControlFSCC", "SolarControlScheduleFSCH", });
     internal_static_solarmodule_SolarControl_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_solarmodule_SolarControl_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarControl_descriptor,
         new java.lang.String[] { "ControlValue", "Check", "SolarControlFSCC", });
-    internal_static_solarmodule_SolarInverter_descriptor =
-      getDescriptor().getMessageTypes().get(5);
-    internal_static_solarmodule_SolarInverter_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_solarmodule_SolarInverter_descriptor,
-        new java.lang.String[] { "ConductingEquipment", });
     internal_static_solarmodule_SolarControlProfile_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_solarmodule_SolarControlProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarControlProfile_descriptor,
         new java.lang.String[] { "ControlMessageInfo", "SolarControl", "SolarInverter", });
+    internal_static_solarmodule_SolarDiscreteControlPV_descriptor =
+      getDescriptor().getMessageTypes().get(14);
+    internal_static_solarmodule_SolarDiscreteControlPV_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarDiscreteControlPV_descriptor,
+        new java.lang.String[] { "LogicalNodeForControl", "Control", });
+    internal_static_solarmodule_SolarDiscreteControl_descriptor =
+      getDescriptor().getMessageTypes().get(15);
+    internal_static_solarmodule_SolarDiscreteControl_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarDiscreteControl_descriptor,
+        new java.lang.String[] { "ControlValue", "Check", "SolarDiscreteControlPV", });
+    internal_static_solarmodule_SolarDiscreteControlProfile_descriptor =
+      getDescriptor().getMessageTypes().get(16);
+    internal_static_solarmodule_SolarDiscreteControlProfile_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_solarmodule_SolarDiscreteControlProfile_descriptor,
+        new java.lang.String[] { "ControlMessageInfo", "SolarDiscreteControl", "SolarInverter", });
     internal_static_solarmodule_SolarPointStatus_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_solarmodule_SolarPointStatus_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarPointStatus_descriptor,
-        new java.lang.String[] { "FrequencySetPointEnabled", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "State", "VoltageSetPointEnabled", });
+        new java.lang.String[] { "FrequencySetPointEnabled", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "State", "VoltageSetPointEnabled", "BlackStartEnabled", "EnterServiceOperation", "HzWOperation", "LimitWOperation", "PFOperation", "SyncBackToGrid", "TmHzTripOperation", "TmVoltTripOperation", "VArOperation", "VoltVarOperation", "VoltWOperation", "WVarOperation", });
     internal_static_solarmodule_SolarEventAndStatusZGEN_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_solarmodule_SolarEventAndStatusZGEN_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarEventAndStatusZGEN_descriptor,
-        new java.lang.String[] { "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "PointStatus", });
+        new java.lang.String[] { "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "PointStatus", "Alrm", "GnSynSt", "GridConnectionState", "ManAlrmInfo", "OperatingState", });
     internal_static_solarmodule_SolarEventZGEN_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_solarmodule_SolarEventZGEN_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarEventZGEN_descriptor,
         new java.lang.String[] { "SolarEventAndStatusZGEN", "GriMod", });
     internal_static_solarmodule_SolarEvent_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_solarmodule_SolarEvent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarEvent_descriptor,
         new java.lang.String[] { "EventValue", "SolarEventZGEN", });
     internal_static_solarmodule_SolarEventProfile_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_solarmodule_SolarEventProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarEventProfile_descriptor,
         new java.lang.String[] { "EventMessageInfo", "SolarEvent", "SolarInverter", });
     internal_static_solarmodule_SolarReading_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_solarmodule_SolarReading_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarReading_descriptor,
         new java.lang.String[] { "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", });
     internal_static_solarmodule_SolarReadingProfile_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(23);
     internal_static_solarmodule_SolarReadingProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarReadingProfile_descriptor,
         new java.lang.String[] { "ReadingMessageInfo", "SolarInverter", "SolarReading", });
     internal_static_solarmodule_SolarStatusZGEN_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(24);
     internal_static_solarmodule_SolarStatusZGEN_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarStatusZGEN_descriptor,
         new java.lang.String[] { "SolarEventAndStatusZGEN", "GriMod", });
     internal_static_solarmodule_SolarStatus_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(25);
     internal_static_solarmodule_SolarStatus_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarStatus_descriptor,
         new java.lang.String[] { "StatusValue", "SolarStatusZGEN", });
     internal_static_solarmodule_SolarStatusProfile_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(26);
     internal_static_solarmodule_SolarStatusProfile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_solarmodule_SolarStatusProfile_descriptor,

@@ -156,7 +156,7 @@ public enum RealPowerControlKind
   }
   public static final com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(22);
+    return openfmb.commonmodule.Commonmodule.getDescriptor().getEnumTypes().get(27);
   }
 
   private static final RealPowerControlKind[] VALUES = values();
